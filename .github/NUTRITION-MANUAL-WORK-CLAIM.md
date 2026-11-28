@@ -1,8 +1,10 @@
 # Nutrition and Dietetics manual work claim
 
-State: FREE
-Owner: none
-Scope: No active writer lease. Nutrition workstream reserved in draft PR35. Coordinate before candidate or navigation changes.
+State: CLAIMED
+Owner: publication-pr35-reconcile-20261128T211217Z
+Scope: isolated PR35 exact 125-file reconciliation to current production-fixed base only; no clinical content or shared navigation edits, no live merge.
+Claimed UTC: 2026-11-28T21:12:17Z
+Expiry UTC: 2026-11-28T21:42:17Z
 
 ## Latest released checkpoint — foundational carbohydrate difficulty supplement
 
