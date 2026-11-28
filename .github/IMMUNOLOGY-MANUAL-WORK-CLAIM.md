@@ -1,10 +1,10 @@
 # Immunology, Allergy and Rheumatology chapter claim
 
-State: FREE
-Owner: none
-Scope: PR77 Bank01 targeted corrections and concept package complete. No active writer.
-Claimed UTC: 2026-11-28T16:36:09Z
-Expiry UTC: 2026-11-28T17:06:09Z
+State: CLAIMED
+Owner: immunology-pr77-companions-20261128T2126Z
+Scope: additive four concept/diagram packages for published PR77 only, isolated draft. No existing MCQ, shared navigation or other chapter edits.
+Claimed UTC: 2026-11-28T21:26:02Z
+Expiry UTC: 2026-11-28T21:56:02Z
 
 Preflight: Main chapter README and MCQs directory contain four preserved starter questions, no full mocks and only a past-paper research register. No matching open PR, branch or chapter-specific claim was returned. Other existing scopes and learner history are protected. All candidate work is separate from production until required reviews and integration.
 
