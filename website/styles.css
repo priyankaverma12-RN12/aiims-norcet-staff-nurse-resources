@@ -1115,19 +1115,20 @@ html[data-theme=dark]{--period-accuracy-bg:#243e53;--period-accuracy-ink:#a6d9ff
 }
 @media(max-width:360px){.week-day-outcomes{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
-/* Keep the period grid content-sized; the previous percentage height and 1fr
-   track could inflate its intrinsic height. Equal badge rows retain all values. */
-#home .performance-period{display:flex;flex-direction:column;align-items:stretch;height:auto;min-height:0;gap:2px;line-height:1.2;padding:6px}
+
+/* Compact performance layout: two highlighted tiles per row on wide screens,
+   four single-column tiles on phones. No percentage heights or tall empty tracks. */
+#home .performance-period{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;height:auto;min-height:0;gap:2px;line-height:1.2;padding:6px}
 #home .performance-period>.period-title,#home .performance-period>.period-solved-label{line-height:1.2}
-#home .performance-period>.period-badges{display:grid;grid-template-rows:repeat(4,1fr);flex:1 0 auto;gap:3px;margin-top:3px;line-height:1.2}
-#home .performance-period .period-badge{display:grid;grid-template-rows:auto auto auto;align-content:start;gap:0;padding:3px 5px;margin:0;line-height:1.15;min-height:0}
+#home .performance-period>.period-badges{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,1fr);flex:0 0 auto;gap:4px;margin-top:3px;line-height:1.2}
+#home .performance-period .period-badge{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto;align-content:start;gap:0;padding:4px 6px;margin:0;line-height:1.15;min-height:0}
 #home .period-badge-label{font-size:11px;line-height:1.2}
 #home .period-badge-value{font-size:14px;line-height:1.15}
 #home .period-badge-sub{font-size:10.5px;line-height:1.2;white-space:normal}
 @media(max-width:600px){
  #home .performance-period{padding:4px;gap:1px}
- #home .performance-period>.period-badges{gap:2px;margin-top:2px}
- #home .performance-period .period-badge{padding:2px 3px}
+ #home .performance-period>.period-badges{grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(4,1fr);gap:2px;margin-top:2px}
+ #home .performance-period .period-badge{padding:2px 3px;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto}
  #home .period-badge-label{font-size:10.4px}
  #home .period-badge-value{font-size:13px}
  #home .period-badge-sub{font-size:10px}
