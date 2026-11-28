@@ -1,10 +1,10 @@
 # Community Health Nursing manual chapter claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: community-pr62-b08-20261128T2123Z
+Scope: PR62 Batch08 IPHS 2022 facility planning and staffing standards only; no shared navigation, PR61 or learner data changes.
+Claimed UTC: 2026-11-28T21:23:00Z
+Expiry UTC: 2026-11-28T21:53:00Z
 
 ## Verified Batch 01 checkpoint — 28 November 2026
 
