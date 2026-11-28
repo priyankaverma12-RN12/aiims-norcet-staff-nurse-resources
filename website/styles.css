@@ -1036,3 +1036,12 @@ html[data-theme=dark] .week-outcome[data-kind=incorrect]>b{color:#ffacb4}
 #library #question-breakdown{margin:0;padding:.5rem var(--panel-gutter);line-height:1.5;overflow-wrap:anywhere}
 #home-question-total{font-variant-numeric:tabular-nums}
 #home .panel-text-link{flex-wrap:wrap;gap:.2rem}
+
+/* V12.8 visible accuracy in each period card, with explicit graded denominators. */
+.performance-period .period-accuracy{font-size:.79rem;font-weight:750;color:var(--count-week);margin-top:.35rem;font-variant-numeric:tabular-nums}
+.performance-period .period-correct{font-size:.7rem;line-height:1.3;color:var(--muted)}
+.performance-period{height:100%;overflow-wrap:anywhere}
+.performance-stat[data-kind=correct]>strong,.performance-stat[data-kind=incorrect]>strong{overflow-wrap:anywhere}
+.performance-stat>small,.week-outcome-percent{font-variant-numeric:tabular-nums}
+.week-outcome .week-outcome-percent{color:var(--muted)}
+@media(max-width:600px){.performance-period .period-accuracy{font-size:.7rem}.performance-period .period-correct{font-size:.63rem}.performance-stat[data-kind=correct]>strong,.performance-stat[data-kind=incorrect]>strong{font-size:clamp(1rem,4vw,1.4rem)}}
