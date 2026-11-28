@@ -1,10 +1,10 @@
 # Endocrine manual work claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: issue72-pr54-release-first-20261128T2218Z
+Scope: Merge existing exact PR54, 680 topic MCQs, no shared navigation edits or new authorship.
+Claimed UTC: 2026-11-28T22:18:00Z
+Expiry UTC: 2026-11-28T22:48:00Z
 
 Last owner: endocrine-b07-15d-20261128T2139Z
 Release: Batch 07 continued with 15D thyroidectomy-specific surveillance and voice recovery at 56c96da6b90f0d4a12eaf166f3dab9611a89b2e3. Five new files read back exactly. All 1619 previous branch blobs preserved. Remote reparse: 20 distinct normalized new stems, 80 separate Roman Hinglish rationales, 20 clues, 7 Easy/7 Medium/6 Difficult, five answer keys of each letter, zero structural/key defects.
