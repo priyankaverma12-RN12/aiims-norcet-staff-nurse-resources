@@ -1,4 +1,4 @@
-# Acute Cholangitis and Common Duct Stones — Easy Balancing Supplement — 4 Original MCQs
+# Cholangitis and Duct Stones: Biliary Drainage and Procedure Findings — Easy Balancing Supplement — 4 Original MCQs
 
 **Study-ready draft, not studied.** Original NORCET / HPRCA / PGIMER practice. No live or historical question credit.
 
