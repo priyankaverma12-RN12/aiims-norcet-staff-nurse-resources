@@ -51,7 +51,7 @@ with sync_playwright() as p:
             raise AssertionError("Published JSON does not exactly match deployment snapshot: "+filename)
         print("Published JSON exact readback:",filename,flush=True)
     # Compare public versioned assets with the exact checked-out deployment bytes.
-    asset_versions={"styles.css":"12.0","app.js":"12.0","progress.js":"11.8","routine.js":"12.0","study-ui.js":"11.8","quiz.js":"11.9","media.js":"11.9.2","favicon.svg":"1"}
+    asset_versions={"styles.css":"12.10","app.js":"12.8.1-count","titles.js":"11.4.1","progress.js":"12.2","routine.js":"12.10","study-ui.js":"12.4","quiz.js":"12.7","media.js":"11.9.2","favicon.svg":"1"}
     for filename,version in asset_versions.items():
         response=api.get(urljoin(base,filename)+"?v="+version+"&build="+commit,headers={"Cache-Control":"no-cache"})
         assert response.ok and response.body()==(site/filename).read_bytes(), f"Published asset differs: {filename}"
@@ -69,6 +69,15 @@ with sync_playwright() as p:
             assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2"),"Horizontal overflow"
         page.goto(base+"?build="+commit)
         expect(page.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
+        expect(page.locator("#library")).to_be_hidden()
+        expect(page.locator("#home #library")).to_have_count(0)
+        expect(page.locator("#chapters .chapter")).to_have_count(0)
+        for panel_id in ("#performance-panel","#daily-panel"):
+            expect(page.locator(panel_id)).to_have_attribute("open","")
+        for panel_id in ("#recent-panel","#saved-panel"):
+            expect(page.locator(panel_id)).not_to_have_attribute("open","")
+            expect(page.locator(panel_id+" > .study-panel-body")).to_be_hidden()
+        expect(page.locator(".daily-help")).to_have_count(0)
         for filename,version in asset_versions.items():
             assert page.evaluate("""([name,version])=>[...document.querySelectorAll('script[src],link[rel=stylesheet],link[rel=icon]')].some(e=>{const u=new URL(e.src||e.href);return u.pathname.endsWith('/'+name)&&u.searchParams.get('v')===version})""",[filename,version]), f"Wrong live asset version: {filename}"
         expect(page.locator(".daily-progress-label strong")).to_have_text("0 / 50 MCQs")
@@ -80,21 +89,60 @@ with sync_playwright() as p:
         expect(page.locator(".daily-total strong")).to_have_text("0 MCQs")
         expect(page.locator(".daily-goal-select select")).to_have_count(0)
         expect(page.locator("#home-link")).to_have_attribute("aria-current","page")
-        expect(page.locator("#library-overview")).not_to_have_attribute("open","")
-        page.locator("#library-overview>summary").click()
-        assert page.locator(".stats").bounding_box()["height"]<=(255 if width<600 else 110)
+        expect(page.locator("#library-overview")).to_be_hidden()
+        expect(page.locator("#home #library-overview")).to_have_count(0)
+        expect(page.locator("#performance-panel")).to_have_attribute("open","")
+        expect(page.locator(".performance-period")).to_have_count(3)
+        assert page.locator(".performance-period").evaluate_all("""cards=>{const labels=['Accuracy','Correct','Incorrect','Unanswered'];const rows=cards.map(c=>[...c.querySelectorAll('.period-badge')]);return cards.length===3&&rows.every(r=>r.map(x=>x.querySelector('.period-badge-label').textContent).join('|')===labels.join('|'))&&rows[0].every((x,i)=>rows.every(r=>Math.abs(r[i].getBoundingClientRect().top-x.getBoundingClientRect().top)<2&&Math.abs(r[i].getBoundingClientRect().height-x.getBoundingClientRect().height)<2&&getComputedStyle(r[i]).backgroundColor===getComputedStyle(x).backgroundColor))}""")
+        expect(page.locator(".performance-stat")).to_have_count(4)
+        expect(page.locator(".performance-stat[data-kind=accuracy] strong")).to_have_text("—")
         assert page.locator(".hero").bounding_box()["height"]<=(300 if width<600 else 240)
-        assert page.locator(".stats").bounding_box()["y"]<page.locator("#daily-study").bounding_box()["y"]
-        expect(page.locator(".daily-week-details")).not_to_have_attribute("open","")
+        assert page.locator("#performance-panel").bounding_box()["y"]<page.locator("#daily-study").bounding_box()["y"]
+        expect(page.locator(".daily-week-details")).to_have_attribute("open","")
+        expect(page.locator(".study-day.today")).to_be_visible()
+        expect(page.locator(".week-highlights .week-highlight")).to_have_count(3)
+        expect(page.locator(".week-summary-title")).to_have_text("Last 7 days")
+        expect(page.locator(".week-summary-days")).to_contain_text("/ 7 days studied")
+        expect(page.locator(".week-summary-count")).to_contain_text("MCQs studied")
+        period_height=page.locator(".performance-periods").bounding_box()["height"]
+        print("V12.10 measured performance grid height:",period_height,page.locator(".performance-period").evaluate_all("els=>els.map(e=>({height:e.getBoundingClientRect().height,width:e.getBoundingClientRect().width,display:getComputedStyle(e).display,badges:[...e.querySelectorAll('.period-badge')].map(b=>({height:b.getBoundingClientRect().height,text:b.innerText}))}))"),flush=True)
+        assert period_height<=280, f"Performance grid height {period_height} exceeds 280px"
+        assert page.locator("#home-performance").evaluate("e=>!e.innerText.toLowerCase().includes('graded')")
+        assert page.locator(".daily-week-details").evaluate("e=>!e.innerText.toLowerCase().includes('graded') && e.scrollWidth<=e.clientWidth+2")
+        expect(page.locator(".study-day.no-activity .week-idle-label").first).to_be_visible()
+        expect(page.locator(".study-day.today .week-outcome")).to_have_count(4)
+        page.locator(".daily-week-details>summary").click()
+        expect(page.locator(".study-day.today")).to_be_hidden()
         page.locator(".daily-week-details>summary").click()
         expect(page.locator(".study-day.today")).to_be_visible()
-        page.locator(".daily-week-details>summary").click()
         print(f"V11.7 compact live overview and weekly disclosure passed at {width}x{height}.",flush=True)
-        expect(page.locator("#mcq-total")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",expected["totals"]["mcq"]))
+        totals=expected["totals"]
+        kinds=("mcq","mock","pyq","imported","embedded")
+        total_label=page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(totals[k] for k in kinds))
+        expect(page.locator("#home-question-total")).to_have_text(total_label+" available questions")
+        expect(page.locator("#home-question-breakdown")).to_be_visible()
+        for kind in kinds:
+            expect(page.locator("#home-question-count-"+kind)).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",totals[kind]))
+        page.locator("#library-link").click()
+        expect(page.locator("#library #library-overview")).to_be_visible()
+        expect(page.locator("#mcq-total")).to_have_text(total_label)
+        for kind in kinds:
+            expect(page.locator("#question-count-"+kind)).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",totals[kind]))
+        expect(page.locator("#question-breakdown")).to_be_visible()
+        assert page.locator(".stats").bounding_box()["height"]<=(255 if width<600 else 110)
+        expect(page.locator("#library .library-toolbar h1")).to_have_text("Chapters")
+        expect(page.locator("#chapters .chapter").first).to_be_visible(timeout=30000)
+        expect(page.locator("#home")).to_be_hidden()
+        expect(page.locator("#library-link")).to_have_attribute("aria-current","page")
+        assert "?library=1" in page.url
+        page.goto(base+"?build="+commit+"#library")
+        expect(page.locator("#chapters .chapter").first).to_be_visible(timeout=30000)
+        expect(page.locator("#home")).to_be_hidden()
+        assert "library=1" in page.url and not page.url.endswith("#library")
+        assert page.locator("#library .library-toolbar .panel-icon").evaluate_all("els=>els.every(e=>e.getBoundingClientRect().width>=44&&e.getBoundingClientRect().height>=44)")
+        print(f"V12.5 live dedicated Library and expanded Home passed at {width}x{height}.",flush=True)
         if width<600:
             expect(page.locator("#library-filters")).to_be_hidden()
-            expect(page.locator("#recent-panel")).not_to_have_attribute("open","")
-            expect(page.locator("#saved-panel")).not_to_have_attribute("open","")
             assert page.locator(".library-toolbar").bounding_box()["height"]<=60
             page.locator("#library-panel-toggle").click()
             expect(page.locator("#library-results")).to_be_hidden()
@@ -142,7 +190,7 @@ with sync_playwright() as p:
         expect(bank.locator(".study-tag[data-role=type]")).to_have_text("MCQ practice")
         expect(bank.locator(".study-tag[data-role=status]")).to_have_text("Not started")
         bank.locator("input[type=checkbox]").check()
-        expect(bank.locator(".study-tag[data-role=status]")).to_have_text("✓ Completed")
+        expect(bank.locator(".study-tag[data-role=status]")).to_have_text("Completed")
         expect(bank.locator(".tracked-resource-line strong")).to_have_text("100%")
         assert page.evaluate("(p)=>loadCompletion()[p].slots",sample)==44
         # Marks from any study list must count toward the daily home goal immediately.
@@ -219,6 +267,11 @@ with sync_playwright() as p:
         print(f"Library, directory, compact index, reader and Metrics synchronized completion controls and inventory counts passed at {width}x{height}.",flush=True)
         go({"progress":"1","chapter":chapter["id"]})
         expect(page.locator(".completion-stat").first).to_be_visible(timeout=30000)
+        if width<=600:
+            expect(page.locator("#progress-filter-toggle")).to_have_attribute("aria-expanded","false")
+            expect(page.locator("#progress-filter-panel")).to_be_hidden()
+            page.locator("#progress-filter-toggle").click()
+            expect(page.locator("#progress-chapter")).to_be_visible()
         expect(page.locator(".completion-stat").first.locator("strong")).to_have_text("0%")
         expect(page.locator(".completion-chapter").first).not_to_have_attribute("open","")
         expand_chapter(page,"progress")
@@ -247,6 +300,11 @@ with sync_playwright() as p:
         expect(page.locator(".completion-chapter").first).not_to_have_attribute("open","")
         expand_folders(page,"progress","mcq")
         expect(page.locator(".completion-resource input:checked").first).to_be_visible(timeout=30000)
+        if width<=600:
+            expect(page.locator("#progress-filter-toggle")).to_have_attribute("aria-expanded","false")
+            expect(page.locator("#progress-filter-panel")).to_be_hidden()
+            page.locator("#progress-filter-toggle").click()
+            expect(page.locator("#progress-filter")).to_be_visible()
         page.locator("#progress-filter").select_option("done")
         expand_folders(page,"progress","mcq")
         expect(page.locator(".completion-resource")).to_have_count(1)
@@ -291,6 +349,10 @@ with sync_playwright() as p:
         assert page.locator(".metric-records").first.evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")==(1 if width<900 else 2)
         expect(records.first.locator(".metric-record-title")).to_be_visible()
         expect(records.first.locator(".metric-record-count")).to_be_visible()
+        expect(page.locator("#metrics-filter-panel")).to_be_hidden()
+        expect(page.locator("#metrics-filter-toggle")).to_have_attribute("aria-expanded","false")
+        page.locator("#metrics-filter-toggle").click()
+        expect(page.locator("#metrics-filter-panel")).to_be_visible()
         page.locator("#metrics-category").select_option("mock")
         expand_folders(page,only="mock")
         expect(records).to_have_count(sum(r["category"]=="mock" for r in chapter["records"]))
@@ -320,6 +382,8 @@ with sync_playwright() as p:
         if theory:
             go({"doc":theory[0]})
             ready()
+            if width<=600:
+                page.locator("#reader-panel-toggle-0").click()
             expect(page.locator("#sections a[data-study-section=Concepts] [data-role=theory-count]")).to_be_visible()
             expect(page.locator("#resource-subtitle [data-role=theory-count]")).to_have_text("1 theory topic · 0 done")
             page.locator("#reader-completion input[type=checkbox]").check()
@@ -327,6 +391,8 @@ with sync_playwright() as p:
             page.locator("#reader-completion input[type=checkbox]").uncheck()
             go({"metrics":"1","chapter":chapter["id"]})
             expect(page.locator(".theory-metric-completed")).to_contain_text("0 completed")
+        if page.locator("#metrics-filter-panel").get_attribute("open") is None:
+            page.locator("#metrics-filter-toggle").click()
         page.locator("#metrics-category").select_option("")
         print(f"Theory inventory, exact topic destinations and live completion count passed at {width}x{height}.",flush=True)
 
@@ -347,14 +413,15 @@ with sync_playwright() as p:
             expect(page.locator(".index-resource-group[open]")).to_have_count(1)
             expect(group.locator(".index-link-list")).to_be_visible()
             summary.click()
-        for selector in ("#original-index > summary",".outline-card > summary"):
+        outline_control="#reader-panel-toggle-1" if width<=600 else ".outline-card > summary"
+        for selector in ("#original-index > summary",outline_control):
             assert page.locator(selector).bounding_box()["height"]>=44
         print(f"Published V11.8 closed and isolated folders and 44px targets passed at {width}x{height}.",flush=True)
         if width<600:
             expect(page.locator(".outline-card")).not_to_have_attribute("open","")
-            page.locator(".outline-card summary").click()
+            page.locator("#reader-panel-toggle-1").click()
             expect(page.locator(".outline-card")).to_have_attribute("open","")
-            page.locator(".outline-card summary").click()
+            page.locator("#reader-panel-toggle-1").click()
         page.locator("#original-index > summary").click()
         expect(page.locator("#original-index")).to_have_attribute("open","")
         assert page.locator("#original-index a[href]").count()>0
@@ -397,6 +464,7 @@ with sync_playwright() as p:
         ready()
         expect(page.locator(".quiz-bank-progress small")).to_contain_text("1 / 44 checked")
         expect(page.locator(".quiz-bank-progress-line strong").last).to_have_text("2.3%")
+        expect(page.locator(".quiz-bank-progress-line strong").first).to_have_text("In progress")
         page.get_by_role("button",name="Continue remaining 43 questions").click()
         expect(page.locator(".question-meta h3")).to_have_text("Question 1 / 43")
         for j in range(43):
@@ -407,6 +475,7 @@ with sync_playwright() as p:
         expect(page.locator(".quiz-bank-progress-line strong").last).to_have_text("100%")
         expect(page.locator(".quiz-bank-progress small")).to_contain_text("44 / 44 checked")
         expect(page.locator(".quiz-bank-progress")).to_have_class(__import__("re").compile("is-completed"))
+        expect(page.locator(".quiz-bank-progress-line strong").first).to_have_text("Completed")
         page.get_by_role("button",name="Finish learning").click()
         page.get_by_role("button",name="Back to study material").click()
         expect(page.locator("#reader-completion input")).to_be_checked()
@@ -414,6 +483,8 @@ with sync_playwright() as p:
         ready()
         expect(page.locator(".quiz-bank-progress-line strong").last).to_have_text("100%")
         go({"progress":"1","chapter":"Respiratory-System"})
+        if width<=600:
+            page.locator("#progress-filter-toggle").click()
         page.locator("#progress-filter").select_option("done")
         expand_folders(page,"progress","mcq")
         expect(page.locator(".completion-resource")).to_have_count(1)
@@ -424,6 +495,7 @@ with sync_playwright() as p:
         go({"doc":sample})
         ready()
         expect(page.locator(".quiz-bank-progress-line strong").last).to_have_text("0%")
+        expect(page.locator(".quiz-bank-progress-line strong").first).to_have_text("Not started")
         # Submitted timed answers count, but tentative selections do not.
         page.get_by_role("button",name="Start timed practice").click()
         page.locator(".quiz-option input[value=B]").check()
@@ -431,6 +503,37 @@ with sync_playwright() as p:
         page.get_by_role("button",name="Submit test").click()
         page.get_by_role("button",name="Submit and see results").click()
         expect(page.locator(".quiz-bank-progress small")).to_contain_text("1 / 44 checked")
+        assert page.evaluate("(p)=>Object.values(loadRoutine().outcomes[localDay()][p]).some(v=>v==='correct'||v==='incorrect')",sample)
+        # All 44 were already checked today; a later partial submission must not erase earlier grades.
+        assert page.evaluate("(p)=>Object.values(loadRoutine().outcomes[localDay()][p]).filter(v=>v==='skipped').length",sample)==0
+        assert page.evaluate("()=>performanceStudyStats(loadRoutine()).daily.solved")==44
+        # Independent empty browser storage verifies a genuine first-time partial timed submission.
+        with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce") as fresh:
+            probe=fresh.new_page()
+            probe.goto(base+"?"+urlencode({"doc":sample,"build":commit}))
+            expect(probe.locator("#status")).to_have_text(__import__("re").compile(r"^Live source"),timeout=30000)
+            probe.get_by_role("button",name="Start timed practice").click()
+            probe.locator(".quiz-option input[value=B]").check()
+            probe.get_by_role("button",name="Submit test").click()
+            probe.get_by_role("button",name="Submit and see results").click()
+            assert probe.evaluate("()=>performanceStudyStats(loadRoutine()).daily.solved")==1
+            assert probe.evaluate("()=>performanceStudyStats(loadRoutine()).daily.unanswered")==43
+            probe.goto(base+"?build="+commit)
+            expect(probe.locator(".performance-period[data-period=daily] strong")).to_have_text("1")
+            expect(probe.locator(".performance-stat[data-kind=correct] strong")).to_have_text("1")
+            expect(probe.locator(".performance-stat[data-kind=incorrect] strong")).to_have_text("0")
+            expect(probe.locator(".performance-stat[data-kind=accuracy] strong")).to_have_text("100.0%")
+            expect(probe.locator(".performance-period[data-period=daily] .period-accuracy .period-badge-value")).to_have_text("100.0%")
+            expect(probe.locator(".performance-period[data-period=daily] .period-correct .period-badge-value")).to_have_text("1 / 1")
+            expect(probe.locator(".performance-period[data-period=daily] .period-skips .period-badge-sub")).to_have_text("97.7% skipped")
+            assert probe.locator(".performance-period").evaluate_all("""cards=>{const labels=['Accuracy','Correct','Incorrect','Unanswered'];const rows=cards.map(c=>[...c.querySelectorAll('.period-badge')]);return cards.length===3&&rows.every(r=>r.map(x=>x.querySelector('.period-badge-label').textContent).join('|')===labels.join('|'))&&rows[0].every((x,i)=>rows.every(r=>Math.abs(r[i].getBoundingClientRect().top-x.getBoundingClientRect().top)<2&&Math.abs(r[i].getBoundingClientRect().height-x.getBoundingClientRect().height)<2&&getComputedStyle(r[i]).backgroundColor===getComputedStyle(x).backgroundColor))}""")
+            expect(probe.locator(".performance-stat[data-kind=unanswered] small")).to_have_text("97.7% of solved + skipped")
+            expect(probe.locator(".performance-stat[data-kind=unanswered] strong")).to_have_text("43")
+            expect(probe.locator(".daily-week-details")).to_have_attribute("open","")
+            expect(probe.locator(".study-day.today .week-day-accuracy b")).to_have_text("100.0%")
+            expect(probe.locator(".study-day.today .week-outcome[data-kind=unanswered] b")).to_have_text("43")
+            assert probe.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
+        print(f"V12.7 published distinct daily answers, first-time skips and weighted accuracy passed at {width}x{height}.",flush=True)
         page.reload()
         expect(page.locator(".quiz-bank-progress small")).to_contain_text("1 / 44 checked",timeout=30000)
         # A wrong answer can be practised immediately, without waiting for the revision date.
@@ -510,16 +613,33 @@ with sync_playwright() as p:
         expect(page.locator(".metric-record")).to_have_count(0)
         expect(page.locator(".metric-category").first).to_be_visible(timeout=10000)
         assert page.locator(".metric-category").count()>=4
+        expect(page.locator("#metrics-filter-panel")).to_be_hidden()
+        page.locator("#metrics-filter-toggle").click()
         page.locator("#metrics-search").fill("no matching topic xyz")
         expect(page.locator("#metrics-list .empty-state")).to_be_visible()
         page.locator("#clear-metrics").click()
         expect(page.locator("#metrics-search")).to_have_value("")
+        page.keyboard.press("Escape")
+        expect(page.locator("#metrics-filter-panel")).to_be_hidden()
+        expect(page.locator(".history-period")).to_have_count(3)
+        assert page.locator(".history-periods").evaluate("e=>{const r=[...e.children].map(c=>c.getBoundingClientRect());return r.length===3&&Math.max(...r.map(x=>x.top))-Math.min(...r.map(x=>x.top))<2&&Math.max(...r.map(x=>x.width))-Math.min(...r.map(x=>x.width))<2}")
+        print(f"V12.6 live alignment passed at {width}x{height}.",flush=True)
+        print(f"V12.4 live Metrics filter and compact activity passed at {width}x{height}.",flush=True)
         fit()
         go({"progress":"1","chapter":"Respiratory-System"})
         expect(page.locator("#progress-link")).to_have_attribute("aria-current","page")
+        if width<=600:
+            filter_icon=page.locator("#progress-filter-toggle")
+            expect(filter_icon).to_have_attribute("aria-expanded","false")
+            expect(page.locator("#progress-filter-panel")).to_be_hidden()
+            expect(page.locator("#progress-filter-panel>summary")).to_be_hidden()
+            assert filter_icon.bounding_box()["width"]>=44
+            assert filter_icon.bounding_box()["height"]>=44
+            filter_icon.click()
+            expect(page.locator("#progress-chapter")).to_have_value("Respiratory-System")
         for panel_id,inside in (("#progress-summary-panel","#progress-summary"),("#progress-filter-panel","#progress-search")):
             panel=page.locator(panel_id)
-            summary=panel.locator(":scope > summary")
+            summary=page.locator("#progress-filter-toggle") if panel_id=="#progress-filter-panel" and width<=600 else panel.locator(":scope > summary")
             assert summary.bounding_box()["height"]>=44
             summary.click()
             expect(page.locator(inside)).to_be_hidden()
@@ -528,35 +648,65 @@ with sync_playwright() as p:
             fit()
         page.locator("#progress-search").fill("no matching topic xyz")
         expect(page.locator("#progress-list .empty-state")).to_be_visible()
+        if width<=600:
+            filter_icon.click()
+            expect(page.locator("#progress-filter-panel")).to_be_hidden()
+            expect(page.locator("#progress-list .empty-state")).to_be_visible()
+            filter_icon.click()
+            expect(page.locator("#progress-search")).to_have_value("no matching topic xyz")
+            print(f"V12.1 live compact progress filter and preserved selections passed at {width}x{height}.",flush=True)
         page.locator("#clear-progress").click()
         expect(page.locator("#progress-search")).to_have_value("")
         expect(page.locator("#progress-chapter")).to_have_value("")
         go({"doc":sample})
         ready()
         expect(page.locator("#library-link")).to_have_attribute("aria-current","page")
-        for panel_id,inside in (("#reader-sections-panel","#sections"),("#reading-tools-panel","#reading-size")):
-            panel=page.locator(panel_id)
-            summary=panel.locator(":scope > summary")
-            assert summary.bounding_box()["height"]>=44
-            summary.click()
-            expect(page.locator(inside)).to_be_hidden()
-            expect(page.locator(".quiz-panel")).to_be_visible()
-            summary.click()
-            expect(page.locator(inside)).to_be_visible()
-            fit()
-        print(f"V12 live reader and progress disclosures passed at {width}x{height}.",flush=True)
+        if width<=600:
+            for i,panel_id in enumerate(("#reader-sections-panel","#reader-outline-panel","#reading-tools-panel")):
+                icon=page.locator(f"#reader-panel-toggle-{i}")
+                expect(icon).to_have_attribute("aria-expanded","false")
+                expect(page.locator(panel_id)).to_be_hidden()
+                assert icon.bounding_box()["height"]>=44
+                icon.click()
+                expect(page.locator(panel_id)).to_be_visible()
+                icon.click()
+                expect(page.locator(panel_id)).to_be_hidden()
+            expect(page.locator(".practice-intro")).to_be_hidden()
+            expect(page.locator(".mobile-bank-context")).not_to_have_attribute("open","")
+            assert page.locator(".mobile-bank-context + h3").bounding_box()["y"]<height
+            page.locator("#reader-panel-toggle-2").click()
+        else:
+            for panel_id,inside in (("#reader-sections-panel","#sections"),("#reading-tools-panel","#reading-size")):
+                panel=page.locator(panel_id)
+                summary=panel.locator(":scope > summary")
+                assert summary.bounding_box()["height"]>=44
+                summary.click()
+                expect(page.locator(inside)).to_be_hidden()
+                summary.click()
+                expect(page.locator(inside)).to_be_visible()
         page.locator("#reading-size").select_option("large")
         expect(page.locator("body")).to_have_attribute("data-reading-size","large")
         page.locator("#focus-study").click()
         expect(page.locator("#reader-aside")).not_to_be_visible()
         expect(page.locator("#focus-study")).to_have_attribute("aria-pressed","true")
         page.keyboard.press("Escape")
-        expect(page.locator("#reader-aside")).to_be_visible()
+        expect(page.locator("#focus-study")).to_have_attribute("aria-pressed","false")
+        if width>600:
+            expect(page.locator("#reader-aside")).to_be_visible()
+        else:
+            expect(page.locator("#reader-panel-toggle-2")).to_be_visible()
         page.reload()
         ready()
+        if width<=600:
+            expect(page.locator("#reading-tools-panel")).to_be_hidden()
+            page.locator("#reader-panel-toggle-2").click()
         expect(page.locator("#reading-size")).to_have_value("large")
         page.locator("#reading-size").select_option("normal")
-        expect(page.locator(".study-mode-guide")).to_be_visible()
+        if width<=600:
+            page.locator("#reader-panel-toggle-2").click()
+            expect(page.locator(".study-mode-guide")).to_be_hidden()
+        else:
+            expect(page.locator(".study-mode-guide")).to_be_visible()
         fit()
         print(f"V11 home, library, chapter tabs, reader controls, practice, metrics and progress polish passed at {width}x{height}.",flush=True)
         # Cross-tab completion and saved question practice with real source.
@@ -607,5 +757,20 @@ with sync_playwright() as p:
 
         print(f"Automatic bank completion, cumulative coverage, remaining questions, reload, chapter tracker and reset passed at {width}x{height}.",flush=True)
         print(f"Published V8 UI {width}x{height}: chapter metrics, compact index, original source links, PYQ answers, reduced motion and responsive layout passed.",flush=True)
+        go({"doc":"Chapters/Respiratory-System/External-Practice-MCQs/"})
+        ready()
+        expect(page.locator("#reader-title")).to_have_text("External Practice Tests")
+        expect(page.locator(".file-card")).to_have_count(3)
+        fit()
+        go({"doc":"Chapters/Respiratory-System/External-Practice-MCQs/Respiratory-High-Yield-External-Test-03-30.md"})
+        ready()
+        expect(page.locator("#practice[data-scoreable=true]")).to_be_visible()
+        expect(page.locator("#practice")).to_contain_text("30 questions available for practice.")
+        fit()
+        go({"doc":"Chapters/Respiratory-System/External-Practice-MCQs/New-Heights-Academy-External-Test-02-50-Answer-Companion.md"})
+        ready()
+        expect(page.locator("#practice")).to_have_count(0)
+        fit()
+        print(f"Published external practice catalog and separate 30-question bank passed at {width}x{height}.",flush=True)
         ctx.close()
     browser.close()
