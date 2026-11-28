@@ -488,7 +488,31 @@ with sync_playwright() as p:
         page.get_by_role("button",name="Submit and see results").click()
         expect(page.locator(".quiz-bank-progress small")).to_contain_text("1 / 44 checked")
         assert page.evaluate("(p)=>Object.values(loadRoutine().outcomes[localDay()][p]).some(v=>v==='correct'||v==='incorrect')",sample)
-        assert page.evaluate("(p)=>Object.values(loadRoutine().outcomes[localDay()][p]).filter(v=>v==='skipped').length",sample)>0
+        # All 44 were already checked today; a later partial submission must not erase earlier grades.
+        assert page.evaluate("(p)=>Object.values(loadRoutine().outcomes[localDay()][p]).filter(v=>v==='skipped').length",sample)==0
+        assert page.evaluate("()=>performanceStudyStats(loadRoutine()).daily.solved")==44
+        # Independent empty browser storage verifies a genuine first-time partial timed submission.
+        with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce") as fresh:
+            probe=fresh.new_page()
+            probe.goto(base+"?"+urlencode({"doc":sample,"build":commit}))
+            expect(probe.locator("#status")).to_have_text(__import__("re").compile(r"^Live source"),timeout=30000)
+            probe.get_by_role("button",name="Start timed practice").click()
+            probe.locator(".quiz-option input[value=B]").check()
+            probe.get_by_role("button",name="Submit test").click()
+            probe.get_by_role("button",name="Submit and see results").click()
+            assert probe.evaluate("()=>performanceStudyStats(loadRoutine()).daily.solved")==1
+            assert probe.evaluate("()=>performanceStudyStats(loadRoutine()).daily.unanswered")==43
+            probe.goto(base+"?build="+commit)
+            expect(probe.locator(".performance-period[data-period=daily] strong")).to_have_text("1")
+            expect(probe.locator(".performance-stat[data-kind=correct] strong")).to_have_text("1")
+            expect(probe.locator(".performance-stat[data-kind=incorrect] strong")).to_have_text("0")
+            expect(probe.locator(".performance-stat[data-kind=accuracy] strong")).to_have_text("100.0%")
+            expect(probe.locator(".performance-stat[data-kind=unanswered] strong")).to_have_text("43")
+            expect(probe.locator(".daily-week-details")).to_have_attribute("open","")
+            expect(probe.locator(".study-day.today .week-day-accuracy b")).to_have_text("100.0%")
+            expect(probe.locator(".study-day.today .week-outcome[data-kind=unanswered] b")).to_have_text("43")
+            assert probe.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
+        print(f"V12.7 published distinct daily answers, first-time skips and weighted accuracy passed at {width}x{height}.",flush=True)
         page.reload()
         expect(page.locator(".quiz-bank-progress small")).to_contain_text("1 / 44 checked",timeout=30000)
         # A wrong answer can be practised immediately, without waiting for the revision date.
