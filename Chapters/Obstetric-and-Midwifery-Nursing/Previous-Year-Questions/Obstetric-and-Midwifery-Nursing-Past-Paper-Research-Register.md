@@ -2,25 +2,15 @@
 
 **Research queue.** The archive links below are starting points for source checking, not proof that a specific question appeared in an exam. Question-level evidence must be added separately. No official question or key is claimed here.
 
-## Exam archives and official portals
-
-- [AIIMS official notices](https://www.aiimsexams.ac.in/)
-- [NORCET recall archive](https://nextnurse.in/pyq/norcet)
-- [PGIMER archive](https://nextnurse.in/pyq/pgimer-nursing-officer)
-- [ESIC archive](https://nextnurse.in/pyq/esic-nursing-officer)
-- [RRB, DSSSB, other AIIMS and staff nurse paper directory](https://nextnurse.in/pyq)
-- [DSSSB archive](https://nextnurse.in/pyq/dsssb-nursing-officer)
-- [HPRCA official downloads](https://hprca.hp.gov.in/DownloadCategory.aspx)
-- [HP staff nurse paper collection](https://himexam.com/hp-staff-nurse-previous-question-papers-pdf-download/)
-- [NPrep NORCET cycle archive](https://nprep.in/blogs/aiims-norcet-previous-year-question-papers-pdf)
-- [Careers360 candidate recall papers](https://medicine.careers360.com/download/sample-papers/norcet-mains-previous-year-questions-papers)
-
-## Research and evidence requirements
+- [AIIMS official notices](https://www.aiimsexams.ac.in/) and [NORCET recall archive](https://nextnurse.in/pyq/norcet)
+- [PGIMER archive](https://nextnurse.in/pyq/pgimer-nursing-officer) and [ESIC archive](https://nextnurse.in/pyq/esic-nursing-officer)
+- [RRB, DSSSB, other AIIMS and staff nurse paper directory](https://nextnurse.in/pyq) and [DSSSB archive](https://nextnurse.in/pyq/dsssb-nursing-officer)
+- [HPRCA official downloads](https://hprca.hp.gov.in/DownloadCategory.aspx) and [HP staff nurse paper collection](https://himexam.com/hp-staff-nurse-previous-question-papers-pdf-download/)
+- [NPrep NORCET cycle archive](https://nprep.in/blogs/aiims-norcet-previous-year-question-papers-pdf) and [Careers360 candidate recall papers](https://medicine.careers360.com/download/sample-papers/norcet-mains-previous-year-questions-papers)
 
 Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, state PSC/SSB/CHO and NHM exams. Record the exam, year, shift, paper or question number, exact evidence status and source link for each question. Write independently worded practice adaptations where verbatim reproduction is not permitted. Keep answers and complete conversational Hinglish explanations with each item. Dedicated teaching and MCQ video links need topic-specific verification.
 
-- [Chapter](../README.md)
-- [Original questions](../MCQs/Obstetric-and-Midwifery-Nursing-Topic-Wise-Starter-MCQs.md)
+[Chapter](../README.md) · [Original questions](../MCQs/Obstetric-and-Midwifery-Nursing-Topic-Wise-Starter-MCQs.md)
 
 ## Question-level evidence added
 [1 source-linked reported questions with English options and Hinglish answers](Obstetric-and-Midwifery-Nursing-Source-Linked-Reported-PYQs.md). Official paper/key matching remains pending.
@@ -145,3 +135,33 @@ Total indexed reported adaptations: 5. These are not authenticated verbatim offi
 ## WHO Labour Care Guide — 28 November 2026
 
 [LCG research gaps](07J-WHO-Labour-Care-Guide-Evidence.md). WHO official form visually inspected, manual and implementation text checked. HPRCA post 25026 key portal returned 403, no matched LCG item or official key. RRB traditional partograph leads remain allocated to 07I. Twenty candidate-linked original video gaps, zero specific verified mappings or playback. Historical adaptation count unchanged at 27 in Obstetrics.
+
+
+## Nursing management in normal labour — 28 November 2026
+
+[07K evidence and gaps](07K-Nursing-Management-in-Normal-Labour-Evidence.md). WHO direct text reviewed, NICE and NHM indexed. HPRCA retained placental fragment lead and DSSSB AMTSL lead not recounted. Zero new historical adaptations. Twenty broad candidate links and twenty specific video gaps. Obstetrics historical adaptation count remains 27.
+
+
+## Hypertensive disorders classification — 28 November 2026
+
+[08A clinical and exam evidence](08A-Hypertensive-Disorders-Classification-and-Recognition-Evidence.md). ISSHP recommendations and classification table, NHM CEmONC 2024 and INC OBG Nursing II Unit I extracted text directly reviewed. PDF screenshots failed. NORCET 7 Prelims 2024 reported abruption association retrieved and reserved for 08B. HPRCA 25026 paper retrieval failed. No new historical adaptations. Twenty broad video candidate links, twenty specific gaps. Obstetrics adaptations remain 27.
+
+
+## Pre-eclampsia — 28 November 2026
+
+[08B evidence and reported adaptation](08B-Pre-eclampsia-Evidence.md). Direct Testbook NORCET 7 Prelims 2024 reported abruption association retrieved. One independently worded clinical scenario adaptation, official key unauthenticated. HPRCA 25026 Shift 3 Q62 neonatal assessment indexed only, no count. Direct ISSHP, NHM and NICE NCBI text reviewed. Twenty original video candidate gaps and one adaptation gap. Obstetrics historical adaptations now 28.
+
+
+## Eclampsia — 28 November 2026
+
+[08C clinical and historical evidence](08C-Eclampsia-Evidence.md). NORCET 20 November 2021 Shift II monitoring report corroborated by two indexed versions, direct opens failed. Ambiguous duplicate reflex alternatives and temperature exception, no new adaptation counted. NHM, ISSHP, WHO and NICE retrieved. 20 specific video gaps. Obstetrics historical adaptations remain 28.
+
+
+## HELLP syndrome — 28 November 2026
+
+[08D evidence and reported adaptation](08D-HELLP-Syndrome-Evidence.md). RRB Staff Nurse 20 July 2019 Shift III report directly retrieved, pre-eclampsia association, one independently worded adaptation. Official booklet and key pending. HPRCA post 25026 listing indexed only. Direct StatPearls, NHM and NICE NCBI text, specialty guidance indexed. Twenty-one specific video gaps. Obstetrics adaptations 29.
+
+
+## Hypertensive treatment and nursing management — 28 November 2026
+
+[08E evidence register](08E-Hypertensive-Treatment-Evidence.md). Twenty original slots, no newly authenticated historical adaptation. UKTIS, LactMed, NHS SPS and NICE source mappings documented; independent clinical review and question-specific video coverage pending. Obstetrics historical adaptations remain 29.

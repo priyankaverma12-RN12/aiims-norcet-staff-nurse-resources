@@ -22,3 +22,8 @@ console.log('Folder names and generic heading fallbacks passed.');
 assert.equal(resourceMeta('Chapters/Cardiovascular-System/Concepts/Cardiovascular-System-Master-Guide.md','Cardiovascular System — Master Study Guide').type,'Theory');
 assert.equal(resourceMeta('Chapters/Endocrine-System/Concepts/Endocrine-System-Master-Guide.md','Complete Concepts Index').type,'Study guide');
 assert.equal(resourceMeta('Chapters/Nursing-Foundations/Concepts/05-IPC-Cross-Chapter-Allocation.md','Legacy allocation').type,'Study guide');
+
+assert.equal(resourceMeta('Chapters/Respiratory-System/External-Practice-MCQs/').title,'External Practice Tests');
+assert.equal(resourceMeta('Chapters/Respiratory-System/External-Practice-MCQs/README.md').type,'Resource index');
+assert.equal(resourceMeta('Chapters/Respiratory-System/External-Practice-MCQs/Respiratory-High-Yield-External-Test-03-30.md','Respiratory high-yield practice',30).type,'Imported practice');
+assert.equal(resourceMeta('Chapters/Respiratory-System/External-Practice-MCQs/New-Heights-Academy-External-Test-02-50-Answer-Companion.md','Answer companion',0).type,'Study guide');

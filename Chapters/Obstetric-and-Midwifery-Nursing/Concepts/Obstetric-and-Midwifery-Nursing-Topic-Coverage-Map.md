@@ -2,8 +2,6 @@
 
 This is a curriculum-based checklist, not full theory notes. No learning completion is recorded.
 
-## Topics to study
-
 - Reproductive anatomy and antenatal care
 - Pregnancy diagnosis
 - Physiological changes during pregnancy — [detailed concepts](03-Physiological-Changes-During-Pregnancy.md), [20 original MCQs](../MCQs/03-Physiological-Changes-During-Pregnancy-20-MCQs.md), [reported exam practice](../Previous-Year-Questions/03-Physiological-Changes-Reported-Exam-Practice.md). Combined overview publish ho chuka hai. Individual systems ki practice neeche allocate ki gayi hai.
@@ -41,9 +39,14 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
   - Maternal-fetal intrapartum assessment: [Concepts](07H-Maternal-Fetal-Intrapartum-Assessment.md) · [20 originals](../MCQs/07H-Maternal-Fetal-Intrapartum-Assessment-20-MCQs.md) · [Evidence](../Previous-Year-Questions/07H-Maternal-Fetal-Intrapartum-Assessment-Evidence.md). Published, independent review pending.
   - Traditional and modified partograph: [Concepts](07I-Partograph.md) · [20 originals](../MCQs/07I-Partograph-20-MCQs.md) · [Reported adaptation and evidence](../Previous-Year-Questions/07I-Partograph-Evidence.md). Published, independent review pending.
   - WHO Labour Care Guide: [Concepts](07J-WHO-Labour-Care-Guide.md) · [20 originals](../MCQs/07J-WHO-Labour-Care-Guide-20-MCQs.md) · [Evidence](../Previous-Year-Questions/07J-WHO-Labour-Care-Guide-Evidence.md). Published, independent review pending.
-  - Nursing management: pending.
+  - Nursing management: [Concepts](07K-Nursing-Management-in-Normal-Labour.md) · [20 originals](../MCQs/07K-Nursing-Management-in-Normal-Labour-20-MCQs.md) · [Evidence](../Previous-Year-Questions/07K-Nursing-Management-in-Normal-Labour-Evidence.md). Published, independent review pending.
 - partograph and delivery
-- hypertensive disorders
+- Hypertensive disorders
+  - Classification and recognition: [Concepts](08A-Hypertensive-Disorders-Classification-and-Recognition.md) · [20 originals](../MCQs/08A-Hypertensive-Disorders-Classification-and-Recognition-20-MCQs.md) · [Evidence](../Previous-Year-Questions/08A-Hypertensive-Disorders-Classification-and-Recognition-Evidence.md). Published, independent review pending.
+  - Pre-eclampsia: [Concepts](08B-Pre-eclampsia.md) · [20 originals](../MCQs/08B-Pre-eclampsia-20-MCQs.md) · [Reported adaptation and evidence](../Previous-Year-Questions/08B-Pre-eclampsia-Evidence.md). Published, independent review pending.
+  - Eclampsia: [Concepts](08C-Eclampsia.md) · [20 originals](../MCQs/08C-Eclampsia-20-MCQs.md) · [Evidence](../Previous-Year-Questions/08C-Eclampsia-Evidence.md). Published, independent review pending.
+  - HELLP syndrome: [Concepts](08D-HELLP-Syndrome.md) · [20 originals](../MCQs/08D-HELLP-Syndrome-20-MCQs.md) · [Reported adaptation and evidence](../Previous-Year-Questions/08D-HELLP-Syndrome-Evidence.md). Published, independent review pending.
+  - Hypertension management and nursing monitoring: [Concepts](08E-Hypertensive-Treatment-and-Nursing-Management.md) · [20 originals](../MCQs/08E-Hypertensive-Treatment-and-Nursing-Management-20-MCQs.md) · [Evidence](../Previous-Year-Questions/08E-Hypertensive-Treatment-Evidence.md). Independent review pending.
 - antepartum hemorrhage
 - obstetric emergencies
 - PPH
@@ -69,11 +72,6 @@ Late deceleration contraction ke baad fetal heart rate girne ka pattern hai. Pla
 Placenta previa mein placenta cervix ke paas ho sakta hai. Digital examination se placenta disturb hokar severe bleeding badh sakti hai. Isliye placental location confirm hone tak exam avoid karte hain.
 
 ## Sources
+[Indian Nursing Council curriculum](https://thc.nic.in/Central%20Governmental%20Regulations/Indian%20Nursing%20Council%20%28Revised%20Regulations%20and%20Curriculum%20For%20B.Sc.%28Nursing%29%20%28Program%29%20Regulations%2C2020..pdf) · [AIIMS NORCET 10 official notice](https://www.aiimsraipur.edu.in/upload/vacancies/69a2c1a491171_Advertisement%20for%20NORCET%2010.pdf) · [NORCET 11 notice copy](https://dshelpingforever.co.in/wp-content/uploads/2026/07/AIIMS-NORCET-11-Recruitment-2026-Notification-PDF.pdf) · [OpenStax nursing textbooks](https://www2.openstax.org/nursing-2026)
 
-- [Indian Nursing Council curriculum](https://thc.nic.in/Central%20Governmental%20Regulations/Indian%20Nursing%20Council%20%28Revised%20Regulations%20and%20Curriculum%20For%20B.Sc.%28Nursing%29%20%28Program%29%20Regulations%2C2020..pdf)
-- [AIIMS NORCET 10 official notice](https://www.aiimsraipur.edu.in/upload/vacancies/69a2c1a491171_Advertisement%20for%20NORCET%2010.pdf)
-- [NORCET 11 notice copy](https://dshelpingforever.co.in/wp-content/uploads/2026/07/AIIMS-NORCET-11-Recruitment-2026-Notification-PDF.pdf)
-- [OpenStax nursing textbooks](https://www2.openstax.org/nursing-2026)
-
-- [Chapter](../README.md)
-- [MCQs](../MCQs/Obstetric-and-Midwifery-Nursing-Topic-Wise-Starter-MCQs.md)
+[Chapter](../README.md) · [MCQs](../MCQs/Obstetric-and-Midwifery-Nursing-Topic-Wise-Starter-MCQs.md)

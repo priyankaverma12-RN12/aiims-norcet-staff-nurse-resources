@@ -34,16 +34,9 @@ Antipsychotic medicine se rare severe reaction ho sakti hai. Fever, muscle rigid
 Alcohol ke lambe use ke baad body uske effect ki aadat bana leti hai. Achanak stop karne par nervous system overactive ho sakta hai. Severe withdrawal seizures aur delirium tak ja sakti hai, isliye urgent protocol chahiye.
 
 ## Sources
+[Indian Nursing Council curriculum](https://thc.nic.in/Central%20Governmental%20Regulations/Indian%20Nursing%20Council%20%28Revised%20Regulations%20and%20Curriculum%20For%20B.Sc.%28Nursing%29%20%28Program%29%20Regulations%2C2020..pdf) · [AIIMS NORCET 10 official notice](https://www.aiimsraipur.edu.in/upload/vacancies/69a2c1a491171_Advertisement%20for%20NORCET%2010.pdf) · [NORCET 11 notice copy](https://dshelpingforever.co.in/wp-content/uploads/2026/07/AIIMS-NORCET-11-Recruitment-2026-Notification-PDF.pdf) · [OpenStax nursing textbooks](https://www2.openstax.org/nursing-2026)
 
-- [Indian Nursing Council curriculum](https://thc.nic.in/Central%20Governmental%20Regulations/Indian%20Nursing%20Council%20%28Revised%20Regulations%20and%20Curriculum%20For%20B.Sc.%28Nursing%29%20%28Program%29%20Regulations%2C2020..pdf)
-- [AIIMS NORCET 10 official notice](https://www.aiimsraipur.edu.in/upload/vacancies/69a2c1a491171_Advertisement%20for%20NORCET%2010.pdf)
-- [NORCET 11 notice copy](https://dshelpingforever.co.in/wp-content/uploads/2026/07/AIIMS-NORCET-11-Recruitment-2026-Notification-PDF.pdf)
-- [OpenStax nursing textbooks](https://www2.openstax.org/nursing-2026)
-
-## Continue studying
-
-- [Chapter](../README.md)
-- [MCQs](../MCQs/Mental-Health-Nursing-Topic-Wise-Starter-MCQs.md)
+[Chapter](../README.md) · [MCQs](../MCQs/Mental-Health-Nursing-Topic-Wise-Starter-MCQs.md)
 
 
 ## Complete chapter working coverage register — 28 November 2026
@@ -53,7 +46,7 @@ Ye working map Mental Health Nursing I/II ke B.Sc. Nursing regulation outline au
 | Group | Topic scope | Editorial importance | Status |
 |---|---|---|---|
 | 01 | Mental status examination, speech, affect, perception, thought, cognition, insight, judgment and documentation | 🔴 MOST IMPORTANT | [Concepts](01-Mental-Status-Examination.md), [30 original MCQs](../MCQs/01-Mental-Status-Examination-30-MCQs.md), [3 reported adaptations](../Previous-Year-Questions/01-MSE-Reported-Exam-Practice.md). Study-ready. Independent audit and exact videos pending. |
-| 02 | History taking, psychosocial assessment, MMSE and other screening tools, neurological examination, EEG, CT/MRI, blood chemistry and psychometric tests | 🟠 HIGH YIELD | 02A [concepts](02A-Psychiatric-History-Taking.md), [30 MCQs](../MCQs/02A-Psychiatric-History-Taking-30-MCQs.md), [reported practice](../Previous-Year-Questions/02A-History-Assessment-Reported-Evidence.md). 02B [concepts](02B-Psychosocial-Assessment.md), [30 MCQs](../MCQs/02B-Psychosocial-Assessment-30-MCQs.md), [reported practice](../Previous-Year-Questions/02B-Psychosocial-Assessment-Reported-Evidence.md). 02C [concepts](02C-Cognitive-Screening-MMSE.md), [30 MCQs](../MCQs/02C-Cognitive-Screening-MMSE-30-MCQs.md), [reported practice](../Previous-Year-Questions/02C-MMSE-Reported-Evidence.md). Neurological examination, EEG, CT/MRI, blood chemistry and psychometric tests pending. |
+| 02 | History taking, psychosocial assessment, MMSE and other screening tools, neurological examination, EEG, CT/MRI, blood chemistry and psychometric tests | 🟠 HIGH YIELD | 02A [concepts](02A-Psychiatric-History-Taking.md), [30 MCQs](../MCQs/02A-Psychiatric-History-Taking-30-MCQs.md), [reported practice](../Previous-Year-Questions/02A-History-Assessment-Reported-Evidence.md). 02B [concepts](02B-Psychosocial-Assessment.md), [30 MCQs](../MCQs/02B-Psychosocial-Assessment-30-MCQs.md), [reported practice](../Previous-Year-Questions/02B-Psychosocial-Assessment-Reported-Evidence.md). 02C [concepts](02C-Cognitive-Screening-MMSE.md), [30 MCQs](../MCQs/02C-Cognitive-Screening-MMSE-30-MCQs.md), [reported practice](../Previous-Year-Questions/02C-MMSE-Reported-Evidence.md). 02D [concepts](02D-Neurological-Examination.md), [30 MCQs](../MCQs/02D-Neurological-Examination-30-MCQs.md), [reported practice](../Previous-Year-Questions/02D-Neurological-Examination-Reported-Evidence.md). 02E [concepts](02E-Electroencephalogram-EEG.md), [30 MCQs](../MCQs/02E-Electroencephalogram-EEG-30-MCQs.md), [reported practice](../Previous-Year-Questions/02E-EEG-Reported-Evidence.md). CT/MRI, blood chemistry and psychometric tests pending. |
 | 03 | Mental health concepts, history of psychiatry, normal and abnormal behaviour, standards, ethics, roles and multidisciplinary team | 🟡 IMPORTANT | Pending |
 | 04 | Brain, limbic system, neurotransmission, biopsychosocial models, etiology, classification ICD-11 and DSM, terminology | 🟠 HIGH YIELD | Pending |
 | 05 | Personality development, psychodynamics and defence mechanisms | 🔴 MOST IMPORTANT | Pending |
