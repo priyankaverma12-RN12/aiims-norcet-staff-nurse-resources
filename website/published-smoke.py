@@ -106,7 +106,10 @@ with sync_playwright() as p:
         totals=expected["totals"]
         kinds=("mcq","mock","pyq","imported","embedded")
         total_label=page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(totals[k] for k in kinds))
-        expect(page.locator("#home-question-total")).to_contain_text(total_label+" available questions")
+        expect(page.locator("#home-question-total")).to_have_text(total_label+" available questions")
+        expect(page.locator("#home-question-breakdown")).to_be_visible()
+        for kind in kinds:
+            expect(page.locator("#home-question-count-"+kind)).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",totals[kind]))
         page.locator("#library-link").click()
         expect(page.locator("#library #library-overview")).to_be_visible()
         expect(page.locator("#mcq-total")).to_have_text(total_label)
