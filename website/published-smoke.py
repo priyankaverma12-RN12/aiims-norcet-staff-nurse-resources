@@ -51,7 +51,7 @@ with sync_playwright() as p:
             raise AssertionError("Published JSON does not exactly match deployment snapshot: "+filename)
         print("Published JSON exact readback:",filename,flush=True)
     # Compare public versioned assets with the exact checked-out deployment bytes.
-    asset_versions={"styles.css":"12.6","app.js":"12.5","progress.js":"12.2","routine.js":"12.4","study-ui.js":"12.4","quiz.js":"12.3","media.js":"11.9.2","favicon.svg":"1"}
+    asset_versions={"styles.css":"12.6","app.js":"12.5.1","titles.js":"11.4.1","progress.js":"12.2","routine.js":"12.4","study-ui.js":"12.4","quiz.js":"12.3","media.js":"11.9.2","favicon.svg":"1"}
     for filename,version in asset_versions.items():
         response=api.get(urljoin(base,filename)+"?v="+version+"&build="+commit,headers={"Cache-Control":"no-cache"})
         assert response.ok and response.body()==(site/filename).read_bytes(), f"Published asset differs: {filename}"
@@ -693,5 +693,20 @@ with sync_playwright() as p:
 
         print(f"Automatic bank completion, cumulative coverage, remaining questions, reload, chapter tracker and reset passed at {width}x{height}.",flush=True)
         print(f"Published V8 UI {width}x{height}: chapter metrics, compact index, original source links, PYQ answers, reduced motion and responsive layout passed.",flush=True)
+        go({"doc":"Chapters/Respiratory-System/External-Practice-MCQs/"})
+        ready()
+        expect(page.locator("#reader-title")).to_have_text("External Practice Tests")
+        expect(page.locator(".file-card")).to_have_count(3)
+        fit()
+        go({"doc":"Chapters/Respiratory-System/External-Practice-MCQs/Respiratory-High-Yield-External-Test-03-30.md"})
+        ready()
+        expect(page.locator("#practice[data-scoreable=true]")).to_be_visible()
+        expect(page.locator("#practice")).to_contain_text("30 questions available for practice.")
+        fit()
+        go({"doc":"Chapters/Respiratory-System/External-Practice-MCQs/New-Heights-Academy-External-Test-02-50-Answer-Companion.md"})
+        ready()
+        expect(page.locator("#practice")).to_have_count(0)
+        fit()
+        print(f"Published external practice catalog and separate 30-question bank passed at {width}x{height}.",flush=True)
         ctx.close()
     browser.close()

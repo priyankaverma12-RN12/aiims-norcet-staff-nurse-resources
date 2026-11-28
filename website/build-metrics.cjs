@@ -12,6 +12,7 @@ function category(rel){
  if(folder==='Previous-Year-Questions')return 'pyq';
  if(folder==='Mock-Tests'||folder==='MCQs'&&/(?:^|[-_ ])mock(?:[-_ .]|\d)/i.test(file))return 'mock';
  if(folder==='MCQs'&&/imported|uploaded/i.test(file))return 'imported';
+ if(folder==='External-Practice-MCQs')return 'imported';
  if(folder==='MCQs')return 'mcq';
  return 'embedded';
 }
@@ -20,6 +21,7 @@ assert.equal(countSlots('A. a\nB. b\nD. d'),0);
 assert.equal(countSlots('A. a\nB. b\nC. c\nD. d\nA. e\nB. f\nC. g\nD. h'),2);
 assert.equal(category('Chapters/X/MCQs/Day-01-Final-Mock-15.md'),'mock');
 assert.equal(category('Chapters/X/Previous-Year-Questions/Reported-Evidence.md'),'pyq');
+assert.equal(category('Chapters/X/External-Practice-MCQs/Test-03.md'),'imported');
 const cats=['mcq','mock','pyq','imported','embedded'];
 function blank(){return Object.fromEntries(cats.map(k=>[k,0]))}
 function walk(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(dir,e.name)):e.isFile()&&e.name.endsWith('.md')?[path.join(dir,e.name)]:[])}
@@ -40,6 +42,11 @@ for(const ent of fs.readdirSync(chapterRoot,{withFileTypes:true})){
 }
 for(const ent of fs.readdirSync(chapterRoot,{withFileTypes:true})){if(!ent.isFile()||!ent.name.endsWith('.md'))continue;const rel='Chapters/'+ent.name,md=fs.readFileSync(path.join(chapterRoot,ent.name),'utf8');resources[rel]=resourceMeta(rel,md.match(/^#\s+(.+)$/m)?.[1]||'',0)}
 const totals=blank(),banks=blank();for(const c of chapters)for(const k of cats){totals[k]+=c.totals[k];banks[k]+=c.banks[k];assert.equal(c.totals[k],c.records.filter(x=>x.category===k).reduce((s,x)=>s+x.slots,0))}
+const respiratory=chapters.find(c=>c.id==='Respiratory-System');
+const externalFull=respiratory.records.find(f=>f.path==='Chapters/Respiratory-System/External-Practice-MCQs/Respiratory-High-Yield-External-Test-03-30.md');
+assert(externalFull&&externalFull.category==='imported'&&externalFull.slots===30&&externalFull.scoreable===30,'External Test 03 must expose 30 imported scoreable questions');
+assert(!respiratory.records.some(f=>f.path==='Chapters/Respiratory-System/External-Practice-MCQs/New-Heights-Academy-External-Test-02-50-Answer-Companion.md'||f.path==='Chapters/Respiratory-System/External-Practice-MCQs/README.md'),'Companion and catalog are not question banks');
+assert(respiratory.records.some(f=>f.path==='Chapters/Respiratory-System/MCQs/Medical-Surgical-Test-01-Imported-60.md'&&f.category==='imported'&&f.slots===60),'Original Test 01 imported path and count must remain unchanged');
 const output={schema:1,generatedAt:new Date().toISOString(),sourceCommit:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),method:'Counts include questions with four answer choices in the study files. Some questions appear in both topic practice and mock tests. Reported exam questions may not be official papers. Theory counts use published theory documents, one topic per document; indexes, research notes and drafts are excluded. Notes without questions do not add to question counts.',chapters,totals,banks,resources};
 fs.writeFileSync(path.join(__dirname,'study-metrics.json'),JSON.stringify(output));
 console.log('STUDY METRICS:',JSON.stringify({chapters:chapters.length,totals,banks}), 'all per-file sums verified.');
