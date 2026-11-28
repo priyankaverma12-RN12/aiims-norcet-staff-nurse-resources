@@ -4,6 +4,22 @@
 
 [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary topic study and exam practice. These links do not establish original question provenance; all 20 existing MCQs remain original practice. No official NORCET or Staff Nurse question-level match is asserted. The Kerala PSC exam listing and final key refer to the same paper code; the actual OMR paper was not retrievable during this check. The final key was retrieved as text; visual PDF rendering was unavailable. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Textbook | [OpenStax 4.1 Types of tissues](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-1-types-of-tissues) | Four tissue classes and membranes |
+| Textbook | [OpenStax 5.1 Layers of skin](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin) | Epidermis and dermis |
+| Textbook | [OpenStax 5.3 Functions of integument](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system) | Thermoregulation, protection and sensation |
+| Textbook | [OpenStax 5.4 Integumentary disorders and injuries](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-4-diseases-disorders-and-injuries-of-the-integumentary-system) | Skin injury and disease overview |
+| Practice questions | [OpenStax chapter 4 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-review-questions) | Publisher practice, not an exam PYQ |
+| Video | [RegisteredNurseRN integumentary overview](https://www.youtube.com/watch?v=nbbK1EnxABQ) | Skin layers and accessory structures |
+| Official Staff Nurse paper listing | [Kerala PSC 87/2025, 18 July 2025](https://keralapsc.gov.in/staff-nurse-grade-iinurse-grade-ii) | Full-exam practice; linked OMR PDF could not be retrieved during verification |
+| Official final answer key PDF | [Kerala PSC 87/2025 final key](https://www.keralapsc.gov.in/sites/default/files/2025-08/final_key_staff_nurse_grii.pdf) | Match paper booklet code; official key text retrieved |
+| Official NORCET information | [AIIMS NORCET-10 advertisement](https://aiimsexams.ac.in/advertisement/699d90c3a5c5ab7d59ac721b) | Exam information, not a PYQ or answer key |
+
 ### Q1. Which epithelial tissue is best suited for rapid diffusion across alveolar walls?
 
 **Difficulty:** Medium | **Priority:** Medium

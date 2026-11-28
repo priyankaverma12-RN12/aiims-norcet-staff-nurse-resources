@@ -4,6 +4,21 @@
 
 [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary topic study and exam practice. These links do not establish original question provenance; all 20 existing MCQs remain original practice. No official NORCET or Staff Nurse question-level match is asserted. The Kerala PSC exam listing and final key refer to the same paper code; the actual OMR paper was not retrievable during this check. The final key was retrieved as text; visual PDF rendering was unavailable. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Textbook | [OpenStax 3.1 Cell membrane](https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane) | Diffusion, osmosis and active transport |
+| Textbook | [OpenStax 3.2 Cytoplasm and organelles](https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles) | Organelles and ATP production |
+| Textbook | [OpenStax 3.3 Nucleus and DNA replication](https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication) | Nuclear organization and DNA |
+| Practice questions | [OpenStax chapter 3 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/3-review-questions) | Publisher practice, not an exam PYQ |
+| Video | [RegisteredNurseRN Cell membrane transport](https://www.youtube.com/watch?v=hsG2IzLGotY) | Passive and active transport; osmosis |
+| Official Staff Nurse paper listing | [Kerala PSC 87/2025, 18 July 2025](https://keralapsc.gov.in/staff-nurse-grade-iinurse-grade-ii) | Full-exam practice; linked OMR PDF could not be retrieved during verification |
+| Official final answer key PDF | [Kerala PSC 87/2025 final key](https://www.keralapsc.gov.in/sites/default/files/2025-08/final_key_staff_nurse_grii.pdf) | Match paper booklet code; official key text retrieved |
+| Official NORCET information | [AIIMS NORCET-10 advertisement](https://aiimsexams.ac.in/advertisement/699d90c3a5c5ab7d59ac721b) | Exam information, not a PYQ or answer key |
+
 ### Q1. A cell with high ATP demand contains abundant which organelle?
 
 **Difficulty:** Medium | **Priority:** Medium
