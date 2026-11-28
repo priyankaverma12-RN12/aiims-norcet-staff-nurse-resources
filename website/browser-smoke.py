@@ -306,8 +306,14 @@ try:
         assert page.locator("#content details").count() >= 44
         assert page.locator("#content details[open]").count() == 0
         image = page.locator('#content img[src*="airway-zones.svg"]').first
+        bank_context=page.locator('.mobile-bank-context')
+        expect(bank_context).not_to_have_attribute('open','')
+        bank_context.locator(':scope > summary').click()
+        expect(image).to_be_visible()
         image.scroll_into_view_if_needed()
         page.wait_for_function("Array.from(document.querySelectorAll('#content img')).some(i => i.src.includes('airway-zones.svg') && i.complete && i.naturalWidth > 0)", timeout=30000)
+        bank_context.locator(':scope > summary').click()
+        expect(bank_context).not_to_have_attribute('open','')
         expect(page.locator(".quiz-panel")).to_contain_text("44 questions available for practice")
         expect(page.locator("#content h1").first).to_have_text("Day 1 — Respiratory Anatomy & Physiology")
         page.get_by_role("button",name="Learn with instant feedback").click()
@@ -505,6 +511,10 @@ try:
         page.goto(base + "?" + urlencode({"doc": sample}))
         ready(page)
         fallback = page.locator('img[src*="airway-zones.svg"]').first
+        fallback_context=page.locator('.mobile-bank-context')
+        expect(fallback_context).not_to_have_attribute('open','')
+        fallback_context.locator(':scope > summary').click()
+        expect(fallback).to_be_visible()
         fallback.scroll_into_view_if_needed()
         page.wait_for_function("Array.from(document.querySelectorAll('#content img')).some(i => i.src.includes('media-cache') && i.src.includes('airway-zones.svg') && i.complete && i.naturalWidth > 0)", timeout=30000)
         page.unroute("https://raw.githubusercontent.com/**/airway-zones.svg")
