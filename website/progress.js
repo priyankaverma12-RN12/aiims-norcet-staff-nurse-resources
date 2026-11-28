@@ -213,7 +213,24 @@ async function showProgress(){
   const focusPath=document.activeElement?.dataset.progressPath;
   opened.clear();openedGroups.clear();if(!reset){for(const card of list.querySelectorAll('.completion-chapter[open]'))opened.add(card.dataset.chapter);for(const group of list.querySelectorAll('.completion-category[open]'))openedGroups.add(group.dataset.group)}
 const marks=loadCompletion(),routine=loadRoutine(),scoped=scope(),s=completionSummary(scoped,marks,routine);
-  summary.replaceChildren(summaryBox('Overall completion',s,aggregateProgress(scoped,marks,routine)));const inv=node('div',undefined,'completion-stat progress-inventory');const inventoryChapters=data.chapters.filter(c=>!chapter.value||c.id===chapter.value),kinds=['mcq','mock','pyq','imported','embedded'];const total=inventoryChapters.reduce((n,c)=>n+kinds.reduce((a,k)=>a+Number(c.totals[k]||0),0),0);inv.append(node('span','Available questions'),node('strong',total.toLocaleString('en-IN')),node('small','Includes practice slots; completion excludes drafts.'));for(const [key,label] of [['mcq','Topic MCQs'],['mock','Mock questions'],['pyq','PYQs / reported practice'],['imported','External MCQs'],['embedded','Embedded MCQs']])inv.append(node('small',label+': '+inventoryChapters.reduce((n,c)=>n+Number(c.totals[key]||0),0).toLocaleString('en-IN')));summary.append(inv);
+  summary.replaceChildren(summaryBox('Overall completion',s,aggregateProgress(scoped,marks,routine)));const inv=node('section',undefined,'completion-stat progress-inventory');
+  inv.setAttribute('aria-label','Question bank overview');
+  const inventoryChapters=data.chapters.filter(c=>!chapter.value||c.id===chapter.value);
+  const categories=[['mcq','Topic MCQs'],['mock','Mock questions'],['pyq','PYQs / reported practice'],['imported','External MCQs'],['embedded','Embedded MCQs']].map(([key,label])=>({key,label,count:inventoryChapters.reduce((n,c)=>n+Number(c.totals[key]||0),0)}));
+  const total=categories.reduce((n,c)=>n+c.count,0);
+  const heading=node('div',undefined,'inventory-heading');
+  heading.append(node('span','Available questions'),node('strong',total.toLocaleString('en-IN')));
+  const distribution=node('div',undefined,'inventory-distribution');
+  distribution.setAttribute('aria-hidden','true');
+  const tiles=node('div',undefined,'inventory-tiles');
+  for(const {key,label,count} of categories){
+   const segment=node('span',undefined,'inventory-segment');segment.dataset.kind=key;segment.style.flexGrow=String(count);distribution.append(segment);
+   const tile=node('div',undefined,'inventory-tile');tile.dataset.kind=key;
+   const caption=node('span',label,'inventory-tile-label');
+   tile.append(node('strong',count.toLocaleString('en-IN')),caption);tiles.append(tile);
+  }
+  distribution.hidden=!total;
+  inv.append(heading,distribution,tiles,node('small','Includes practice slots; completion excludes drafts.','inventory-note'));summary.append(inv);
 
   const search=query.value.trim().toLowerCase(),selected=kind.value,show=filter.value;
   list.replaceChildren();let visible=0;
