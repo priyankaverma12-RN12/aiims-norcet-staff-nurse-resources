@@ -1,10 +1,10 @@
 # Hepatobiliary and Pancreatic System manual chapter claim
 
-State: CLAIMED
-Owner: hepatobiliary-b16-balance-20261128T211032Z
-Scope: PR60 isolated residual difficulty supplements 34B–37B and 06B/07B only, no previous bank, shared navigation or other claim edits.
-Claimed UTC: 2026-11-28T21:10:32Z
-Expiry UTC: 2026-11-28T21:40:32Z
+State: FREE
+Owner: none
+Scope: No active lease. Chapter candidate reserved in draft PR60. Coordinate before editing candidate or navigation.
+Claimed UTC: none
+Expiry UTC: none
 
 ## Released checkpoint — 28 November 2026
 
@@ -74,3 +74,7 @@ Candidate head 47bd4fb2848593e264d1156f5647b59a59cf3c27. Added 30 Easy originals
 ## Batch 15 partial released checkpoint — 28 November 2026
 
 Candidate head 77ac2b78bb3026fd5913e355c7958a38574f5f19. Added 24 Easy originals in 34A–37A, 96 individual rationales and 24 clues. Exact four bank writes, two corrections and inventory readbacks passed. Final 24 distinct stems, zero exact matches against 132 targeted prior stems, 96 options/rationales, 24 aligned keys and closed details. Cumulative 1,163 staged originals, 4,652 rationales, 1,163 clues, 47 base banks plus 38 supplements (85 question files), six guides and one SVG. Difficulty 356 Easy/438 Medium/369 Difficult. Previous 81 question files preserved. Topics 38–47 already approximately balanced. First forward deficit pass complete, residual topic deficits and genuine curriculum gaps remain; no certification or mocks yet. Continue targeted deficit-based authorship, then curriculum certification and original-exclusive balanced mocks under PR67. Independent clinical/semantic/distractor, source/video, concepts/diagrams, preflight, navigation, reconciliation and CI gates pending. No live credit, mock, PYQ, policy changes, other claim changes or learner history/schedule changes. Released only own claim.
+
+## Batch 16 partial released checkpoint — 29 November 2026 IST
+
+Candidate head b640c88d8270221f915c1bb5f0a115f44d549d58. Added 17 distinct residual Easy originals, 68 individual Roman Hinglish rationales and 17 clues across 06B/07B/34B/35B/36B/37B. All six bank and inventory writes exactly read back. Final parser 17 distinct stems, zero normalized exact matches against 156 targeted earlier stems, 68 options/rationales, 17 aligned keys and closed details. Cumulative 1,180 staged originals, 4,720 rationales, 1,180 clues, 47 base banks plus 44 supplements (91 question files), six guides and one SVG. Difficulty 373 Easy/438 Medium/369 Difficult. Earlier 85 question files preserved. No padding or new-topic 99 batch claimed. No live credit, mock or PYQ. Continue bounded genuine gap checks and deficit authorship, reconcile individual INC objectives and sibling allocations (including hereditary pancreatitis, congenital biliary and hepatic trauma where distinct). Coverage certification still pending, no mocks before it. Independent clinical/semantic/distractor, local source/protocol/video, concepts/diagrams, preflight, navigation, latest-main and CI gates pending. No other claims, policy, learner history or schedule changes. Released only own claim.
