@@ -133,6 +133,13 @@ try:
         expect(page.locator("#library")).to_be_hidden()
         for panel_id in ("#library-overview","#daily-panel","#recent-panel","#saved-panel"):
             expect(page.locator(panel_id)).to_have_attribute("open","")
+        question_inventory=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))
+        totals=question_inventory["totals"]
+        kinds=("mcq","mock","pyq","imported","embedded")
+        expect(page.locator("#mcq-total")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(totals[k] for k in kinds)))
+        for kind in kinds:
+            expect(page.locator("#question-count-"+kind)).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",totals[kind]))
+        expect(page.locator("#question-breakdown")).to_be_visible()
         page.locator("#library-link").click()
         expect(cards).to_have_count(count,timeout=30000)
         assert page.locator("#library .library-toolbar").evaluate("e=>Math.abs(e.querySelector('h1').getBoundingClientRect().left-e.getBoundingClientRect().left)<2")
