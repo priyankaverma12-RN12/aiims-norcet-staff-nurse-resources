@@ -1,10 +1,10 @@
 # Community Health Nursing manual chapter claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: community-pr62-b07-20261128T2118Z
+Scope: PR62 Batch07 only, non-destructive initial overlap allocation register and distinct community-level family planning logistics and services; no changes to PR61, shared navigation or learner data.
+Claimed UTC: 2026-11-28T21:18:00Z
+Expiry UTC: 2026-11-28T21:48:00Z
 
 ## Verified Batch 01 checkpoint — 28 November 2026
 
