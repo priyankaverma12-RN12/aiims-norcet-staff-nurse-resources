@@ -1,10 +1,10 @@
 # Hepatobiliary and Pancreatic System manual chapter claim
 
-State: FREE
-Owner: none
-Scope: No active lease. Chapter candidate reserved in draft PR60. Coordinate before editing candidate or navigation.
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: pr60-publication-reconcile-20261128T220045Z
+Scope: PR60 draft-only additive exact-blob reconciliation to current main; no navigation, clinical question, website or other claim edits.
+Claimed UTC: 2026-11-28T22:00:45Z
+Expiry UTC: 2026-11-28T22:30:45Z
 
 ## Released checkpoint — 28 November 2026
 
