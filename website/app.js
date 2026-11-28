@@ -144,9 +144,9 @@ function compactMobileBank(content,p){
   const d=clean(declared+' '+label),v=clean(context);
   if(/(^|\.)youtube\.com$|^youtu\.be$|(^|\.)youtube-nocookie\.com$/i.test(url.hostname)){
    if(/mcq|quiz|question.{0,15}(?:practice|answer)|practice.{0,15}question/i.test(d))return 'MCQ practice video';
-   if(/concept|lecture|lesson|tutorial|explanation/i.test(d))return 'Concept video';
+   if(/concept|lecture|lesson|tutorial|explanation/i.test(d)||/^concept video\s*:/i.test(v))return 'Concept video';
    if(/\bMCQ practice\b/i.test(v)&&!/concept.{0,10}video/i.test(v))return 'MCQ practice video';
-   return /video/i.test(d)?'Video':'Video';
+   return 'Video';
   }
   if(/answer[ -]?key|final.key/i.test(d+' '+url.pathname))return 'Answer key';
   if(/official (?:recruitment |exam )?booklet|retrieved (?:source|memory.based|question)|question report|reported question|historical source|exam evidence/i.test(d))return 'Exam evidence';
@@ -181,7 +181,9 @@ function compactMobileBank(content,p){
    register(url.href,label,type,note,type==='Exam evidence'||evidence?(cardLabel||current):'');
   }
  }
- const table=(items,cls)=>{const t=node('table',undefined,'bank-reference-table '+cls),head=node('thead'),hr=node('tr');for(const label of ['Reference type','Source / link','How to use']){const th=node('th',label);th.scope='col';hr.append(th)}head.append(hr);t.append(head);const body=node('tbody');for(const item of items){const row=node('tr');row.dataset.referenceKind=item.type;const link=node('a',item.label);link.href=item.url.href;if(item.url.origin!==location.origin){link.target='_blank';link.rel='noopener noreferrer'}const cell=node('td');cell.append(link);const description=[...item.questions].length?[...item.questions].join(', ')+' · ':'';row.append(node('td',item.type),cell,node('td',description+[...item.notes].join(' · ')||(item.type==='Past paper / reported source'?'Related exam practice; exact match not established.':item.type==='Exam evidence'?'See original question evidence; not necessarily an official PYQ.':'Supplementary resource.')));body.append(row)}t.append(body);return t};
+ // Replace plain reference-only bibliography lines with the consolidated footer table, preserving the heading anchor.
+ for(const h of children.filter(e=>content.contains(e)&&/^H[2-6]$/.test(e.tagName)&&/^references$/i.test(clean(e.textContent)))){const para=h.nextElementSibling;if(!para||para.tagName!=='P'||para.id)continue;const links=[...para.querySelectorAll('a[href]')];if(!links.length||!links.every(l=>records.has(l.href)))continue;const clone=para.cloneNode(true);clone.querySelectorAll('a').forEach(l=>l.remove());if(/^[\s·|,;–—-]*$/.test(clone.textContent)){movedNotes.push(h);para.remove()}}
+ const table=(items,cls)=>{const t=node('table',undefined,'bank-reference-table '+cls),head=node('thead'),hr=node('tr');for(const label of ['Reference type','Source / link','How to use']){const th=node('th',label);th.scope='col';hr.append(th)}head.append(hr);t.append(head);const body=node('tbody');for(const item of items){const row=node('tr');row.dataset.referenceKind=item.type;const link=node('a',item.label);link.href=item.url.href;if(item.url.origin!==location.origin){link.target='_blank';link.rel='noopener noreferrer'}const cell=node('td');cell.append(link);const description=[...item.questions].length?[...item.questions].join(', ')+' · ':'';row.append(node('td',item.type),cell,node('td',description+([...item.notes].join(' · ')||(item.type==='Past paper / reported source'?'Related exam practice; exact match not established.':item.type==='Exam evidence'?'See original question evidence; not necessarily an official PYQ.':'Supplementary resource.'))));body.append(row)}t.append(body);return t};
  const all=[...records.values()].sort((x,y)=>priority[x.type]-priority[y.type]),top=all.filter(x=>priority[x.type]<8),bottom=all.filter(x=>priority[x.type]>=8);
  details.append(node('p','Exam references and videos are supplementary unless the original question evidence identifies a verified paper and question number.','muted'));
  if(top.length)details.append(table(top,'bank-practice-table'));else details.append(node('p','No exam or video links are documented for this bank yet.','muted'));
