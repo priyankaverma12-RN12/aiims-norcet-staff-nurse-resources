@@ -101,6 +101,7 @@ try:
         assert page.locator(".topbar").evaluate("e=>getComputedStyle(e).position")== "sticky"
         # V11.2: actual computed layout, keyboard focus and daily milestone grid.
         expect(page.locator("#home #library-overview")).to_have_count(0)
+        expect(page.locator("#home-question-total")).to_contain_text("available questions")
         expect(page.locator("#library-overview")).to_be_hidden()
         expect(page.locator("#performance-panel")).to_have_attribute("open","")
         expect(page.locator(".performance-period")).to_have_count(3)
@@ -141,6 +142,12 @@ try:
         assert __import__("urllib.parse",fromlist=["parse_qs"]).parse_qs(__import__("urllib.parse",fromlist=["urlsplit"]).urlsplit(page.url).query)["library"]==["1"]
         expect(cards).to_have_count(count,timeout=30000)
         expect(page.locator("#library #library-overview")).to_be_visible()
+        totals=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))["totals"]
+        kinds=("mcq","mock","pyq","imported","embedded")
+        expect(page.locator("#mcq-total")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(totals[k] for k in kinds)))
+        for kind in kinds:
+            expect(page.locator("#question-count-"+kind)).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",totals[kind]))
+        expect(page.locator("#question-breakdown")).to_be_visible()
         assert page.locator(".stats>.stat").count()==7
         assert page.locator(".stats").evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")==7
         assert page.locator(".stats").bounding_box()["height"]<=110

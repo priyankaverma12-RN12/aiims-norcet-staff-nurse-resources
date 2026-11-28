@@ -2,7 +2,7 @@
 
 State: CLAIMED
 Owner: hepatobiliary-b17-20261128T211821Z
-Scope: PR60 isolated hereditary pancreatitis and congenital bile duct cyst nursing banks only, excluding neonatal jaundice and existing pancreatic intervention objectives. No navigation or other claim edits.
+Scope: PR60 isolated hereditary pancreatitis, congenital bile duct cyst, adult hepatic trauma, hepatic cystic echinococcosis clinical management and gallbladder polyp assessment banks only. Exclude neonatal jaundice, biochemical bilirubin metabolism, general parasitology, existing PSC polyp referral objective, pancreatic interventions and generic trauma/resuscitation objectives. No navigation or other claim edits.
 Claimed UTC: 2026-11-28T21:18:21Z
 Expiry UTC: 2026-11-28T21:48:21Z
 

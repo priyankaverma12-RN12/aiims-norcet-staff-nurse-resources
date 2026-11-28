@@ -103,9 +103,16 @@ with sync_playwright() as p:
         page.locator(".daily-week-details>summary").click()
         expect(page.locator(".study-day.today")).to_be_visible()
         print(f"V11.7 compact live overview and weekly disclosure passed at {width}x{height}.",flush=True)
-        expect(page.locator("#mcq-total")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",expected["totals"]["mcq"]))
+        totals=expected["totals"]
+        kinds=("mcq","mock","pyq","imported","embedded")
+        total_label=page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(totals[k] for k in kinds))
+        expect(page.locator("#home-question-total")).to_contain_text(total_label+" available questions")
         page.locator("#library-link").click()
         expect(page.locator("#library #library-overview")).to_be_visible()
+        expect(page.locator("#mcq-total")).to_have_text(total_label)
+        for kind in kinds:
+            expect(page.locator("#question-count-"+kind)).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",totals[kind]))
+        expect(page.locator("#question-breakdown")).to_be_visible()
         assert page.locator(".stats").bounding_box()["height"]<=(255 if width<600 else 110)
         expect(page.locator("#library .library-toolbar h1")).to_have_text("Chapters")
         expect(page.locator("#chapters .chapter").first).to_be_visible(timeout=30000)

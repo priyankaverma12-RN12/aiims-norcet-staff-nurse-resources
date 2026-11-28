@@ -1031,3 +1031,8 @@ html[data-theme=dark] .week-outcome[data-kind=incorrect]>b{color:#ffacb4}
 .week-outcome[data-kind=unanswered]>b{color:var(--muted)}
 .week-day-note{grid-column:1/-1;border-top:1px solid var(--line);padding-top:.25rem}
 @media(max-width:600px){.study-week .study-day{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:.35rem;padding:.4rem .5rem}.week-day-outcomes{grid-column:1/-1;border-top:1px solid var(--line);padding-top:.25rem}.week-highlight{padding:.35rem .3rem}.week-highlight>b{font-size:1.05rem}.week-highlight>small{font-size:.64rem}}
+
+/* Preserve the published five-category inventory in the relocated Library. */
+#library #question-breakdown{margin:0;padding:.5rem var(--panel-gutter);line-height:1.5;overflow-wrap:anywhere}
+#home-question-total{font-variant-numeric:tabular-nums}
+#home .panel-text-link{flex-wrap:wrap;gap:.2rem}
