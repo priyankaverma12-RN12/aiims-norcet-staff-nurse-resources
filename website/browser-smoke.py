@@ -141,6 +141,12 @@ try:
         assert __import__("urllib.parse",fromlist=["parse_qs"]).parse_qs(__import__("urllib.parse",fromlist=["urlsplit"]).urlsplit(page.url).query)["library"]==["1"]
         expect(cards).to_have_count(count,timeout=30000)
         expect(page.locator("#library #library-overview")).to_be_visible()
+        question_totals=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))["totals"]
+        question_kinds=("mcq","mock","pyq","imported","embedded")
+        expect(page.locator("#mcq-total")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(question_totals[k] for k in question_kinds)))
+        for kind in question_kinds:
+            expect(page.locator("#question-count-"+kind)).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",question_totals[kind]))
+        expect(page.locator("#question-breakdown")).to_be_visible()
         assert page.locator(".stats>.stat").count()==7
         assert page.locator(".stats").evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")==7
         assert page.locator(".stats").bounding_box()["height"]<=110
@@ -571,6 +577,12 @@ try:
             expect(mobile.locator("#chapters .chapter").first).to_be_visible(timeout=30000)
             expect(mobile.locator("#home")).to_be_hidden()
             expect(mobile.locator("#library #library-overview")).to_be_visible()
+            question_totals=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))["totals"]
+            question_kinds=("mcq","mock","pyq","imported","embedded")
+            expect(mobile.locator("#mcq-total")).to_have_text(mobile.evaluate("(n)=>n.toLocaleString('en-IN')",sum(question_totals[k] for k in question_kinds)))
+            for kind in question_kinds:
+                expect(mobile.locator("#question-count-"+kind)).to_have_text(mobile.evaluate("(n)=>n.toLocaleString('en-IN')",question_totals[kind]))
+            expect(mobile.locator("#question-breakdown")).to_be_visible()
             if width<=600:
                 assert mobile.locator(".stats").bounding_box()["height"]<=255
             expect(mobile.locator("#library-link")).to_have_attribute("aria-current","page")

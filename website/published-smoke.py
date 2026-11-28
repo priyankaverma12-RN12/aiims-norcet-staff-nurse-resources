@@ -103,9 +103,14 @@ with sync_playwright() as p:
         page.locator(".daily-week-details>summary").click()
         expect(page.locator(".study-day.today")).to_be_visible()
         print(f"V11.7 compact live overview and weekly disclosure passed at {width}x{height}.",flush=True)
-        expect(page.locator("#mcq-total")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",expected["totals"]["mcq"]))
         page.locator("#library-link").click()
         expect(page.locator("#library #library-overview")).to_be_visible()
+        question_totals=expected["totals"]
+        question_kinds=("mcq","mock","pyq","imported","embedded")
+        expect(page.locator("#mcq-total")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(question_totals[k] for k in question_kinds)))
+        for kind in question_kinds:
+            expect(page.locator("#question-count-"+kind)).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",question_totals[kind]))
+        expect(page.locator("#question-breakdown")).to_be_visible()
         assert page.locator(".stats").bounding_box()["height"]<=(255 if width<600 else 110)
         expect(page.locator("#library .library-toolbar h1")).to_have_text("Chapters")
         expect(page.locator("#chapters .chapter").first).to_be_visible(timeout=30000)
