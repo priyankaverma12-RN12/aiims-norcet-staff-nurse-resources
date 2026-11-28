@@ -2,7 +2,7 @@
 
 State: CLAIMED
 Owner: endocrine-b07-15b-20261128T2125Z
-Scope: PR54 isolated 15B adult outpatient diabetes sick-day preparedness candidate only, preserve reconciled base and existing 620 originals. No navigation or prior bank edits.
+Scope: PR54 isolated 15B completed and 15C adult male hypogonadism treatment monitoring and testosterone safety candidate only. Preserve prior 640 originals and reconciled base. No navigation or previous banks.
 Claimed UTC: 2026-11-28T21:25:00Z
 Expiry UTC: 2026-11-28T21:55:00Z
 
