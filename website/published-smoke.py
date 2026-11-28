@@ -51,7 +51,7 @@ with sync_playwright() as p:
             raise AssertionError("Published JSON does not exactly match deployment snapshot: "+filename)
         print("Published JSON exact readback:",filename,flush=True)
     # Compare public versioned assets with the exact checked-out deployment bytes.
-    asset_versions={"styles.css":"12.7","app.js":"12.7","titles.js":"11.4.1","progress.js":"12.2","routine.js":"12.7","study-ui.js":"12.4","quiz.js":"12.7","media.js":"11.9.2","favicon.svg":"1"}
+    asset_versions={"styles.css":"12.7","app.js":"12.7.2-count","titles.js":"11.4.1","progress.js":"12.2","routine.js":"12.7","study-ui.js":"12.4","quiz.js":"12.7","media.js":"11.9.2","favicon.svg":"1"}
     for filename,version in asset_versions.items():
         response=api.get(urljoin(base,filename)+"?v="+version+"&build="+commit,headers={"Cache-Control":"no-cache"})
         assert response.ok and response.body()==(site/filename).read_bytes(), f"Published asset differs: {filename}"
