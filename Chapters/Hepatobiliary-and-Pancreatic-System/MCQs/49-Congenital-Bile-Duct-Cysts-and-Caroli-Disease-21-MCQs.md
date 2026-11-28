@@ -213,26 +213,26 @@
 
 </details>
 
-### Q10. A patient with a suspected bile duct cyst asks why ERCP is not automatically selected just to define its anatomy. Which explanation is appropriate?
+### Q10. An adult with previously normal bile duct imaging now has ductal enlargement upstream from an impacted stone. Which issue should the team clarify before diagnosing a congenital bile duct cyst?
 
 **Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice
 
-- **A.** ERCP can never visualize a cyst
-- **B.** MRCP always requires a bile duct incision
-- **C.** MRCP may define anatomy without the procedural risks of duct cannulation
-- **D.** Every cyst requires urgent ERCP even without symptoms
+- **A.** Whether the patient has an isolated pancreatic pseudocyst in every case
+- **B.** Whether all duct dilation is congenital irrespective of its cause
+- **C.** Whether the ultrasound can determine the patient's blood group
+- **D.** Whether the new enlargement represents acquired obstruction-related duct dilation
 
 <details><summary>Answer aur explanation dekho</summary>
 
-**Correct: C. MRCP may define anatomy without the procedural risks of duct cannulation**
+**Correct: D. Whether the new enlargement represents acquired obstruction-related duct dilation**
 
 **Option-wise explanation:**
-- **A (Galat):** ERCP duct anatomy visualize kar sakti hai.
-- **B (Galat):** MRCP mein surgical duct incision required nahi hai.
-- **C (Sahi):** MRCP noninvasive imaging provide kar sakti hai. ERCP selected diagnostic ya therapeutic indications ke liye use hoti hai because cannulation complications possible hain.
-- **D (Galat):** Clinical indication procedure decide karti hai.
+- **A (Galat):** Pancreatic pseudocyst ek possible differential hai, lekin is case mein identified duct stone ko ignore nahi karna chahiye.
+- **B (Galat):** Congenital duct cyst aur acquired dilation separate processes hain. Previous imaging aur obstruction ka pattern distinction mein help karte hain.
+- **C (Galat):** Blood group imaging se determine nahi hota aur ye differential clarify nahi karta.
+- **D (Sahi):** Impacted stone bile flow obstruct karke upstream duct dilation cause kar sakta hai. Prior normal imaging aur current anatomy compare karne se acquired obstruction ko assess karne mein help milti hai.
 
-**Exam clue:** Use noninvasive anatomy mapping when suitable.
+**Exam clue:** Exclude acquired obstruction before labeling duct dilation a congenital cyst.
 
 </details>
 
