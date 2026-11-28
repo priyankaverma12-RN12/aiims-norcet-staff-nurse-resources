@@ -13,8 +13,8 @@ Scope: new topic-bank files in this chapter only. Existing README, coverage map,
 | [Skin anatomy and physiology](01-Skin-Anatomy-and-Physiology-20-MCQs.md) | 20 | 80 | `3da727f017fe3dcddba5814af9ac49cab42f04e5` |
 | [Inflammatory skin disorders](02-Inflammatory-Skin-Disorders-20-MCQs.md) | 20 | 80 | `f94d56f6cd64f616844c62459ac535e20e931038` |
 | [Skin infections](03-Skin-Infections-20-MCQs.md) | 20 | 80 | `944e6542e8b08f36cee64eca13780bcfccacd9cc` |
-| [Wound healing and nursing care](04-Wound-Healing-and-Nursing-Care-20-MCQs.md) | 20 | 80 | `78d49bdccba2c9e33aad4d95eeb1690349502750` |
-| [Pressure injuries](05-Pressure-Injuries-20-MCQs.md) | 20 | 80 | `ac942e2d8153b998e96b6237618f2606336a928c` |
+| Wound healing and nursing care (archived, not scored) | 20 | 80 | `78d49bdccba2c9e33aad4d95eeb1690349502750` |
+| Pressure injuries (archived, not scored) | 20 | 80 | `ac942e2d8153b998e96b6237618f2606336a928c` |
 | Total | 100 | 400 | |
 
 ## Structural validation
@@ -35,3 +35,7 @@ Scope: new topic-bank files in this chapter only. Existing README, coverage map,
 Complete preflight, explicit ownership reconciliation and independent clinical/semantic review. Add detailed concept notes, original diagrams, specific teaching and dedicated question-practice evidence, and expand individual subtopics without duplicating this first batch. Recheck the mapped remaining burn-depth/TBSA, inhalation injury, fluid resuscitation, grafts and rehabilitation topics and subdivide safely. Complete topic coverage before ten mock-exclusive 120-question tests in two-test batches, then source-traced PYQ coverage across India including military nursing. Do not count source leads as PYQs. Do not merge until existing PR8 navigation overlap is reconciled and all publication gates are met. Existing four starters, historical adaptation, navigation, schedules and learner history have not been altered. No chapter-completion claim.
 
 [Chapter](../README.md) · [Existing topic map](../Concepts/Integumentary-System-and-Burns-Topic-Coverage-Map.md) · [Existing starter bank](Integumentary-System-and-Burns-Topic-Wise-Starter-MCQs.md) · [Mock plan](../Mock-Tests/Integumentary-System-and-Burns-Mock-Test-Plan.md) · [PYQ register](../Previous-Year-Questions/Integumentary-System-and-Burns-Past-Paper-Research-Register.md)
+
+## Release subset — 29 November 2026
+
+Preserve the original 100-question candidate milestone above. For this release, only banks 01–03 (60 original slots, 240 option rationales) are candidates for live credit. Banks 04–05 (40 questions) are preserved byte-for-byte under `.github/audits/pr38-overlap-hold/` outside the website catalog, pending item-level reconciliation of 14 strong and 3 related Foundations overlap flags recorded in PR38 discussion. No question authored, no existing live question or learner identity edited. Archive is not scored or claimed as unique inventory. Exact-head regression and deployment verification remain necessary; no independent clinical certification claimed.
