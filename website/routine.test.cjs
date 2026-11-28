@@ -92,3 +92,11 @@ assert.equal(performanceStudyStats(old,day).daily.incorrect,1);
 assert.equal(performanceStudyStats(old,day).daily.solved,1);
 assert.equal(performanceStudyStats(old,day).daily.unanswered,0);
 console.log('V12.7 exact daily outcomes, legacy unknowns, skip-only tests, repeated answers and period accuracy passed.');
+
+const {rollingStudyStats}=require('./routine.js');
+const rolling=rollingStudyStats(perf,{[other]:{slots:50,at:new Date(2026,10,28,12).toISOString()}},day);
+assert.equal(rolling.days.length,7);assert.equal(rolling.days[0].day,'2026-11-22');assert.equal(rolling.days[6].day,day);
+assert.equal(rolling.days[6].solved,4);assert.equal(rolling.days[6].studied,54);assert.equal(rolling.days[6].unknown,1);assert.equal(rolling.days[6].unanswered,13);
+assert.equal(rolling.total.solved,6);assert.equal(rolling.total.studied,56);assert.equal(rolling.total.accuracy,80);assert.equal(rolling.total.activeDays,2);assert.equal(rolling.total.goalDays,1);
+assert.equal(rollingStudyStats(emptyRoutine(),{},day).total.accuracy,null);
+console.log('V12.7 rolling seven-day history, weighted accuracy, manual credits and active/goal days passed.');
