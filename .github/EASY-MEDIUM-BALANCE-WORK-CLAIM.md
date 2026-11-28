@@ -1,10 +1,10 @@
 # Easy/Medium balancing lane claim
 
-State: CLAIMED
-Owner: issue72-pr68-reconcile
-Scope: PR68 existing 24 additive bank files only; no new authorship, clinical or navigation edits.
-Claimed UTC: 2026-11-28T22:02:47.087Z
-Expiry UTC: 2026-11-28T22:32:47.087Z
+State: FREE
+Owner: none
+Scope: none
+Claimed UTC: none
+Expiry UTC: none
 
 ## Verified Batch 01 checkpoint — 28 November 2026
 
