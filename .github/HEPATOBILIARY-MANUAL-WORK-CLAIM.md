@@ -2,7 +2,7 @@
 
 State: CLAIMED
 Owner: hepatobiliary-b16-balance-20261128T211032Z
-Scope: PR60 isolated residual difficulty supplements 34B–37B only, no previous bank, shared navigation or other claim edits.
+Scope: PR60 isolated residual difficulty supplements 34B–37B and 06B/07B only, no previous bank, shared navigation or other claim edits.
 Claimed UTC: 2026-11-28T21:10:32Z
 Expiry UTC: 2026-11-28T21:40:32Z
 
