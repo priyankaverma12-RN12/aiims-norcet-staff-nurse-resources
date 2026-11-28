@@ -476,6 +476,8 @@ with sync_playwright() as p:
         page.get_by_role("button",name="Submit test").click()
         page.get_by_role("button",name="Submit and see results").click()
         expect(page.locator(".quiz-bank-progress small")).to_contain_text("1 / 44 checked")
+        assert page.evaluate("(p)=>Object.values(loadRoutine().outcomes[localDay()][p]).some(v=>v==='correct'||v==='incorrect')",sample)
+        assert page.evaluate("(p)=>Object.values(loadRoutine().outcomes[localDay()][p]).filter(v=>v==='skipped').length",sample)>0
         page.reload()
         expect(page.locator(".quiz-bank-progress small")).to_contain_text("1 / 44 checked",timeout=30000)
         # A wrong answer can be practised immediately, without waiting for the revision date.
