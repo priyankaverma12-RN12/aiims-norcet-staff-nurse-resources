@@ -48,46 +48,17 @@ function mountStudyHistory(){
 async function showMetrics(){
  $('home').hidden=true;$('reader').hidden=true;$('metrics').hidden=false;document.title='Study metrics | Nursing Study Hub';mountStudyHistory();
  const data=await getMetrics();if(!data){$('metrics-status').textContent='Question counts could not load. Your study progress is safe.';const retry=node('button','Try again');retry.type='button';retry.onclick=()=>location.reload();$('metrics-status').after(retry);return}
- progressCatalog=completionRecords(data);const requested=params.get('chapter'),select=$('metrics-chapter'),category=$('metrics-category'),search=$('metrics-search'),grid=$('metrics-totals'),list=$('metrics-list');
+ progressCatalog=completionRecords(data);const requested=params.get('chapter'),select=$('metrics-chapter'),grid=$('metrics-totals');
  for(const c of data.chapters){const o=node('option',c.name);o.value=c.id;select.append(o)}if(data.chapters.some(c=>c.id===requested))select.value=requested;
  $('metrics-status').textContent='Counts updated '+new Date(data.generatedAt).toLocaleDateString('en-IN',{dateStyle:'medium'});$('metrics-status').title='Source commit '+data.sourceCommit;
  $('metrics-method').textContent=data.method;
- const folderKinds=['theory','mcq','mock','pyq','other'];
  function draw(){
-  const chapters=select.value?data.chapters.filter(c=>c.id===select.value):data.chapters,k=category.value,q=search.value.trim().toLowerCase();grid.replaceChildren();list.replaceChildren();let visible=0;
+  const chapters=select.value?data.chapters.filter(c=>c.id===select.value):data.chapters;grid.replaceChildren();
   const theory=chapters.flatMap(c=>theoryRecords(data,'Chapters/'+c.id+'/README.md')),theoryTile=metricCard('Theory topics',theory.length);theoryTile.dataset.category='theory';const theoryDone=node('small',undefined,'theory-metric-completed');theoryTile.append(theoryDone);grid.append(theoryTile);liveProgressRefresh(()=>{const ids=new Set(theory.map(r=>r.path)),s=completionSummary(progressCatalog.filter(r=>r.kind==='theory'&&ids.has(r.path)),loadCompletion(),loadRoutine());theoryDone.textContent=s.done+' completed · '+scopeProgressText(progressCatalog.filter(r=>r.kind==='theory'&&ids.has(r.path)))},theoryTile);
   const totals={};for(const key of Object.keys(metricLabels)){totals[key]=chapters.reduce((sum,c)=>sum+(c.totals[key]||0),0);const mock=key==='mock'?mockSummary(data,chapters.flatMap(c=>c.records)):null;const tile=metricCard(mock?'Mock tests':metricLabels[key],mock?mock.tests:totals[key]);tile.dataset.category=key;if(mock){tile.append(node('small',countPhrase(mock.questions,'question'),'mock-question-total'));if(mock.drafts)tile.append(node('small',countPhrase(mock.drafts,'unfinished mock section')+' · '+countPhrase(mock.draftQuestions,'question'),'mock-draft-total'));if(mock.otherQuestions)tile.append(node('small',countPhrase(mock.otherQuestions,'other mock question')))}if(['mcq','mock','pyq'].includes(key)){const ids=new Set(chapters.map(c=>c.id)),status=node('small',undefined,'metric-study-status');tile.append(bindScopeStatus(status,progressCatalog.filter(r=>ids.has(r.chapter)&&studyFolderKind(r.kind)===key)))}grid.append(tile)}
-  for(const c of chapters){
-   const topics=theoryRecords(data,'Chapters/'+c.id+'/README.md'),available=[...topics,...c.records];const matches=available.filter(f=>(!k||f.category===k)&&(!q||(f.title+' '+f.path+' '+c.name).toLowerCase().includes(q)));
-   if((q||k)&&!matches.length&&!(k==='theory'&&select.value===c.id&&!q))continue;visible+=matches.length;
-   const card=node('details',undefined,'metric-chapter'),summary=node('summary'),title=node('span',c.name,'metric-chapter-title');card.dataset.chapter=c.id;
-   summary.append(title,node('small',countPhrase(new Set(matches.map(f=>f.path)).size,'resource'),'metric-chapter-count'));card.append(summary);
-   const tools=node('div',undefined,'metric-chapter-tools');const progressLink=node('a','My chapter progress →');progressLink.href='./?progress=1&chapter='+encodeURIComponent(c.id);tools.append(studyLink('Open chapter →','Chapters/'+c.id+'/README.md'),progressLink,node('span',countPhrase(c.evidenceFiles,'exam note or source list','exam notes and source lists')));card.append(tools);
-   const folders=node('div',undefined,'metric-folders');card.append(folders);
-   function populate(){if(folders.children.length)return;for(const kind of folderKinds){
-    const entries=matches.filter(f=>studyFolderKind(f.category)===kind);
-    if(!entries.length&&(k||q||kind==='other')&&!(k==='theory'&&kind==='theory'&&select.value===c.id&&!q))continue;
-    const group=node('details',undefined,'metric-category');group.dataset.kind=kind;
-    const head=node('summary'),copy=node('span',studyFolderLabel(kind),'metric-category-name');
-    const count=kind==='theory'?countPhrase(entries.length,'topic'):kind==='mock'?mockCountText(mockSummary(data,entries)):countPhrase(entries.reduce((sum,f)=>sum+f.slots,0),'question');
-    const groupPaths=new Set(entries.map(f=>f.path)),status=node('small',undefined,'metric-study-status');head.append(copy,node('small',count,'metric-category-count'));copy.append(bindScopeStatus(status,progressCatalog.filter(r=>groupPaths.has(r.path))));group.append(head);
-    const rows=node('div',undefined,'metric-records');group.append(rows);folders.append(group);
-    function populateRows(){if(rows.children.length)return;for(const f of entries){
-    const row=node('a',undefined,'metric-record'),left=node('div',undefined,'metric-record-copy');
-    row.href=route(f.path);row.dataset.category=f.category;
-    const glyph=node('span',({theory:'▱',mcq:'▤',mock:'◷',pyq:'◴',imported:'↓',embedded:'▧'}[f.category]||'▤'),'metric-record-icon');glyph.setAttribute('aria-hidden','true');
-    const type=resourceTypeTag(f.path);type.dataset.role='type';left.append(node('span',knownTitle(f.path),'metric-record-title'),type);const personal=studyLabel(f.path);if(personal)left.append(personal);
-    const count=node('div',undefined,'metric-record-count');if(f.category==='theory')count.append(node('strong','1'),node('span','topic'));else count.append(node('strong',f.slots.toLocaleString('en-IN')),node('span',f.slots===1?'question':'questions'));
-    const arrow=node('span','›','metric-record-arrow');arrow.setAttribute('aria-hidden','true');
-    row.append(glyph,left,count,arrow);rows.append(resourceCardWithProgress(row,f.path,{count:false}))
-   }if(!entries.length)rows.append(node('p',kind==='theory'?'No published theory notes yet.':'No published resources yet.','muted'))}
-    group.ontoggle=()=>{if(group.open)populateRows()};
-   }}
-   card.ontoggle=()=>{if(card.open)populate()};list.append(card);
-  }
-  if(!list.children.length)list.append(node('p','No matching topics. Try another search or clear the filters.','empty-state'));$('metrics-match-count').textContent=countPhrase(visible,k||q||select.value?'matching resource':'resource');$('clear-metrics').hidden=!select.value&&!category.value&&!q;
+
  }
- select.onchange=()=>{const u=new URL(location.href);if(select.value)u.searchParams.set('chapter',select.value);else u.searchParams.delete('chapter');history.replaceState(history.state,'',u.href);draw()};category.onchange=draw;search.oninput=draw;$('clear-metrics').onclick=()=>{select.value='';category.value='';search.value='';select.onchange();if($('metrics-filter-panel').open)search.focus();else $('metrics-filter-toggle').focus()};draw();
+ select.onchange=()=>{const u=new URL(location.href);if(select.value)u.searchParams.set('chapter',select.value);else u.searchParams.delete('chapter');history.replaceState(history.state,'',u.href);draw()};draw();
 }
 function isIndexDocument(p){return /\/(?:README|[^/]*[- ]Index|[^/]*-Topic-Coverage-Map|[^/]*-Mock-Test-Plan)\.md$/i.test(p)&&!p.includes('/Mock-Tests/Original-Only-')}
 function compactIndex(content,p,catalog){
@@ -103,7 +74,7 @@ function compactIndex(content,p,catalog){
  }
  if(!groups.size)return;
  const panel=node('section',undefined,'compact-index');
- const filter=node('input');filter.type='search';filter.placeholder='Find a topic or study resource…';filter.setAttribute('aria-label','Find a topic in this index');panel.append(filter);const groupList=node('div',undefined,'index-resource-groups');panel.append(groupList);
+ const filter=node('input');filter.type='search';filter.placeholder='Find a topic or study resource…';filter.setAttribute('aria-label','Find a topic in this index');panel.append(filter);mountInlineSearch(filter);const groupList=node('div',undefined,'index-resource-groups');panel.append(groupList);
  function draw(){groupList.replaceChildren();const query=filter.value.trim().toLowerCase();for(const kind of ['theory','mcq','mock','pyq','other']){const links=groups.get(kind)||[],label=studyFolderLabel(kind),matches=links.filter(l=>!query||(l.text+' '+label).toLowerCase().includes(query));if(!matches.length&&(query||kind==='other'||!/^Chapters\/[^/]+\/README\.md$/.test(p)))continue;const section=node('details',undefined,'index-resource-group');section.dataset.kind=kind;const summary=node('summary');summary.append(node('strong',label));if(kind==='theory'){const unique=new Set(matches.map(l=>l.path).filter(path=>getResourceMeta(path).type==='Theory'&&!getResourceMeta(path).draft));summary.append(node('span',theoryCountText(unique.size)+' linked here'))}else summary.append(node('span',countPhrase(matches.length,'study item')));const status=node('small',undefined,'index-study-status'),paths=new Set(matches.map(l=>l.path));summary.querySelector('strong').append(bindScopeStatus(status,(progressCatalog||[]).filter(r=>paths.has(r.path)),' · '));section.append(summary);const list=node('div',undefined,'index-link-list');for(const l of matches){const a=node('a',l.text);a.href=l.href;list.append(resourceCardWithProgress(a,l.path))}if(!matches.length)list.append(node('p','No linked resources yet.','muted'));section.append(list);groupList.append(section)}if(!groupList.children.length)groupList.append(node('p','No matching resources.','muted'))}
  filter.oninput=draw;draw();
  const original=node('details',undefined,'original-index');original.id='original-index';original.append(node('summary','Full original index and study notes'));const nodes=[...content.childNodes];for(const n of nodes)if(n!==title)original.append(n);content.append(panel,original);
