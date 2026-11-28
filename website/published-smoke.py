@@ -51,7 +51,7 @@ with sync_playwright() as p:
             raise AssertionError("Published JSON does not exactly match deployment snapshot: "+filename)
         print("Published JSON exact readback:",filename,flush=True)
     # Compare public versioned assets with the exact checked-out deployment bytes.
-    asset_versions={"styles.css":"12.11","app.js":"12.11","titles.js":"11.4.1","progress.js":"12.11","routine.js":"12.11","study-ui.js":"12.11","quiz.js":"12.7","media.js":"11.9.2","favicon.svg":"1"}
+    asset_versions={"styles.css":"12.11-personal","app.js":"12.11-personal","titles.js":"11.4.1","progress.js":"12.11","routine.js":"12.11-personal","study-ui.js":"12.11","quiz.js":"12.7","media.js":"11.9.2","favicon.svg":"1"}
     for filename,version in asset_versions.items():
         response=api.get(urljoin(base,filename)+"?v="+version+"&build="+commit,headers={"Cache-Control":"no-cache"})
         assert response.ok and response.body()==(site/filename).read_bytes(), f"Published asset differs: {filename}"
@@ -67,6 +67,19 @@ with sync_playwright() as p:
             expect(page.locator("#status")).to_have_text(__import__("re").compile(r"^Live source"),timeout=30000)
         def fit():
             assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2"),"Horizontal overflow"
+        # Dedicated personal routes; existing storage and Home panels remain intact.
+        personal = ctx.new_page()
+        personal.goto(base + "?saved=1")
+        expect(personal.locator("#saved-page")).to_be_visible(timeout=30000)
+        expect(personal.locator("#home")).to_be_hidden()
+        expect(personal.locator("#marks .empty-state")).to_be_visible()
+        personal.evaluate("localStorage.setItem('nursing-last','Chapters/Respiratory-System/README.md')")
+        personal.goto(base + "?resume=1")
+        expect(personal.locator("#resume-page")).to_be_visible(timeout=30000)
+        expect(personal.locator("#recent .recent-card").first).to_be_visible(timeout=30000)
+        assert "Respiratory-System" in personal.locator("#recent .recent-card").first.get_attribute("href")
+        personal.evaluate("localStorage.removeItem('nursing-last')")
+        personal.close()
         page.goto(base+"?build="+commit)
         expect(page.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
         expect(page.locator("#library")).to_be_hidden()

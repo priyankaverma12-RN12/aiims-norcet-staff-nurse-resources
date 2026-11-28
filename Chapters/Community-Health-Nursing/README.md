@@ -1,6 +1,8 @@
 # Community Health Nursing
 
-**Starter stage, not studied.** This chapter has 4 original questions. It is not complete yet.
+**Verified published inventory (29 November 2026 IST): 1,406 topic MCQs · 0 mock slots · 4 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46199916305).
+
+Study expansion in progress; four original starter questions remain included in the topic count. Availability does not imply learner completion or independent clinical certification. [Browse all MCQ banks](MCQs/). [Canonical PR61 index](MCQs/Community-Health-Nursing-Batch-01-Candidate-Index.md) · [Allocated PR62 index](MCQs/Community-Health-Nursing-Topic-Wise-MCQ-Index.md). The combined inventory excludes 62 alternate-practice questions and six held items; earlier candidate checkpoints below are historical records.
 
 | Section | Open |
 |---|---|
