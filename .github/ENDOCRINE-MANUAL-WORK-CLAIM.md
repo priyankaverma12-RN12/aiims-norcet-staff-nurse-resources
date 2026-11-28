@@ -1,17 +1,18 @@
 # Endocrine manual work claim
 
-State: CLAIMED
-Owner: endocrine-b03-20261128-0912Z
-Scope: PR54 isolated adult adrenal disease nursing candidates only. No shared navigation or existing content changes.
-Claimed UTC: 2026-11-28T09:11:49Z
-Expiry UTC: 2026-11-28T09:41:49Z
+State: FREE
+Owner: none
+Scope: none
+Claimed UTC: none
+Expiry UTC: none
 
-Last owner: endocrine-b02-20261128-0857Z
-Released: 2026-11-28 after isolated Batch 02 authoring, targeted correction and remote readback.
-
-Resume existing draft PR #54: https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/pull/54
-Verified head: 5d92ca7d6ada78b5f097ffb795496fd35461de0c
-Verified content checkpoint: bcee56a82908637e22c1818b1b68155c98815d07
-Candidate checkpoint: Chapters/Endocrine-System/Batch-02-Candidate-Checkpoint.md
-
-200 staged original MCQs, 800 individual Roman Hinglish rationales, 200 exam clues, ten concept guides, ten original SVGs and ten evidence registers. Batch 02 added 100 originals across five topics, with three targeted semantic corrections. All 200 stems distinct by normalization and zero exact matches against 336 legacy slots (216 distinct normalized legacy stems). Answer structure and keys verified. No live inventory, new mock or PYQ credit. Prior Batch 01 unchanged. Reacquire only this claim after fresh coordination. Complete bounded preflight, exhaustive cross-repository and active-draft semantic checks, independent clinical/difficulty/language review, INC inventory, item-specific video evidence, SVG rendering, PR7/8 navigation clearance, latest-main reconciliation and CI before integration. No other claims, learner history or five hourly automations changed. Continue uncovered topics only after inventory and relevant gates, not regeneration or status-only repetition.
+Last owner: endocrine-b07-15d-20261128T2139Z
+Release: Batch 07 continued with 15D thyroidectomy-specific surveillance and voice recovery at 56c96da6b90f0d4a12eaf166f3dab9611a89b2e3. Five new files read back exactly. All 1619 previous branch blobs preserved. Remote reparse: 20 distinct normalized new stems, 80 separate Roman Hinglish rationales, 20 clues, 7 Easy/7 Medium/6 Difficult, five answer keys of each letter, zero structural/key defects.
+Draft PR: #54
+Verified checkpoint: 56c96da6b90f0d4a12eaf166f3dab9611a89b2e3
+Content head: 56c96da6b90f0d4a12eaf166f3dab9611a89b2e3
+Checkpoint: Chapters/Endocrine-System/Batch-07-15D-Candidate-Checkpoint.md
+Inventory: 680 staged originals, 2720 individual Roman Hinglish rationales, 680 clues, 34 banks, 34 concepts, 34 SVGs, 34 evidence registers.
+Batch 07: 80/100 staged, 28 Easy, 28 Medium, 24 Difficult. Up to 20 further only after verifying a meaningful distinct uncovered topic.
+Previous CI 46192364501 success at febdd91b5da3e0abf15dfe1f5132096107b2cf2a. Latest CI 46192961578: in_progress/null.
+No live/mock/PYQ credit. Indexed guideline excerpts for 15D and bounded legacy, thyroid cancer, Graves, hypoparathyroidism and adjacent perioperative/oncology path screening completed. Full direct source access not established, independent clinical/semantic/difficulty/language, comprehensive curriculum, video, visual rendering, navigation, latest-main reconciliation and exact-head CI gates remain open. Prior calcium/vitamin D deferral retained. Next: coordinate independent release disposition under Issue72 for existing candidates, or only a verified meaningful residual topic. Mock-exclusive 120-question tests require curriculum coverage certification. Preserve concurrent work, learner history and five hourly automations.
