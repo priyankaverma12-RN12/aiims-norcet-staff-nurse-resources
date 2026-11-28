@@ -1,5 +1,9 @@
 # 🩺 Renal and Urinary System — NORCET and Staff Nurse
 
+**Verified published inventory (29 November 2026 IST): 1,382 topic MCQs · 0 mock slots · 32 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46196214840) · [Browse all MCQ banks](MCQs/).
+
+The totals include all catalogued banks; earlier named practice packages and progress notes below are retained as historical records, not the overall inventory. Availability does not imply learner completion or independent clinical certification.
+
 **Study-ready expansion in progress, not studied.** Easy Roman Hinglish theory · English questions · hidden option-by-option explanations · original diagrams.
 
 ![Original urinary tract and kidney anatomy schematic](Assets/renal-urinary-tract-and-kidney.svg)
@@ -58,4 +62,4 @@ Pehle anatomy diagram aur notes padho. Phir 30 questions solve karo. Answer dekh
 
 [Full syllabus index](../NORCET-Full-Chapter-Index.md) · [Repository home](../../README.md)
 
-<!-- Manual Renal scope claim: FREE. Owner: none. Released after isolated PR63 verified checkpoint a734b801a989e93745ff8e57a76ba99d25ff2e6b. This run added 72 originals, 288 individual Roman Hinglish rationales, 72 clues, three full banks and two Easy/Medium supplements; all earlier 676 originals preserved. Cumulative 748 staged originals, 2992 rationales, 748 clues, 35 full banks and eight supplements. Transplantation batch already completed by earlier run, not regenerated. PR52 preserved at 0b85a13d9bb5b7f6c56a8a9f16d0630043d90d12. Main remains 604 originals and 22 diagrams; no live credit. Next: remaining genuine 12C/13C and earlier renal Easy/Medium deficits under PR67, targeted coverage reconciliation and required independent publication gates. PR52 isolated reconciliation prepared against current main under learner authorization 7241831345, retaining 30 staged originals and all PR63 material. Independent release decision and new CI required before live publication. -->
+<!-- Manual Renal scope claim: FREE. Owner: none. Released after isolated PR63 candidate publication navigation index checkpoint fcd3abd49c6e1c2cf806dfcf7314d3b6ba1712ad. All 748 staged originals, 2992 rationales, 43 banks and prior checkpoint a734b801a989e93745ff8e57a76ba99d25ff2e6b preserved. Merged PR52 main inventory remains 634 originals, 23 diagrams and 30 reported adaptations. Expected eligible PR63 integrated original count 1382. PR8 scoped navigation release requested in 7246125845; independent clinical/semantic and remaining publication gates pending. No live count changes, learner history or schedule edits. -->
