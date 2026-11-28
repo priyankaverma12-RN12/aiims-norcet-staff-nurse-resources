@@ -51,7 +51,7 @@ with sync_playwright() as p:
             raise AssertionError("Published JSON does not exactly match deployment snapshot: "+filename)
         print("Published JSON exact readback:",filename,flush=True)
     # Compare public versioned assets with the exact checked-out deployment bytes.
-    asset_versions={"styles.css":"12.6","app.js":"12.5.1","titles.js":"11.4.1","progress.js":"12.2","routine.js":"12.4","study-ui.js":"12.4","quiz.js":"12.3","media.js":"11.9.2","favicon.svg":"1"}
+    asset_versions={"styles.css":"12.7","app.js":"12.7","titles.js":"11.4.1","progress.js":"12.2","routine.js":"12.7","study-ui.js":"12.4","quiz.js":"12.7","media.js":"11.9.2","favicon.svg":"1"}
     for filename,version in asset_versions.items():
         response=api.get(urljoin(base,filename)+"?v="+version+"&build="+commit,headers={"Cache-Control":"no-cache"})
         assert response.ok and response.body()==(site/filename).read_bytes(), f"Published asset differs: {filename}"
@@ -72,7 +72,7 @@ with sync_playwright() as p:
         expect(page.locator("#library")).to_be_hidden()
         expect(page.locator("#home #library")).to_have_count(0)
         expect(page.locator("#chapters .chapter")).to_have_count(0)
-        for panel_id in ("#library-overview","#daily-panel","#recent-panel","#saved-panel"):
+        for panel_id in ("#performance-panel","#daily-panel","#recent-panel","#saved-panel"):
             expect(page.locator(panel_id)).to_have_attribute("open","")
         expect(page.locator(".daily-help")).to_have_count(0)
         for filename,version in asset_versions.items():
@@ -86,10 +86,14 @@ with sync_playwright() as p:
         expect(page.locator(".daily-total strong")).to_have_text("0 MCQs")
         expect(page.locator(".daily-goal-select select")).to_have_count(0)
         expect(page.locator("#home-link")).to_have_attribute("aria-current","page")
-        expect(page.locator("#library-overview")).to_have_attribute("open","")
-        assert page.locator(".stats").bounding_box()["height"]<=(255 if width<600 else 110)
+        expect(page.locator("#library-overview")).to_be_hidden()
+        expect(page.locator("#home #library-overview")).to_have_count(0)
+        expect(page.locator("#performance-panel")).to_have_attribute("open","")
+        expect(page.locator(".performance-period")).to_have_count(3)
+        expect(page.locator(".performance-stat")).to_have_count(4)
+        expect(page.locator(".performance-stat[data-kind=accuracy] strong")).to_have_text("—")
         assert page.locator(".hero").bounding_box()["height"]<=(300 if width<600 else 240)
-        assert page.locator(".stats").bounding_box()["y"]<page.locator("#daily-study").bounding_box()["y"]
+        assert page.locator("#performance-panel").bounding_box()["y"]<page.locator("#daily-study").bounding_box()["y"]
         expect(page.locator(".daily-week-details")).not_to_have_attribute("open","")
         page.locator(".daily-week-details>summary").click()
         expect(page.locator(".study-day.today")).to_be_visible()
@@ -97,6 +101,8 @@ with sync_playwright() as p:
         print(f"V11.7 compact live overview and weekly disclosure passed at {width}x{height}.",flush=True)
         expect(page.locator("#mcq-total")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",expected["totals"]["mcq"]))
         page.locator("#library-link").click()
+        expect(page.locator("#library #library-overview")).to_be_visible()
+        assert page.locator(".stats").bounding_box()["height"]<=(255 if width<600 else 110)
         expect(page.locator("#library .library-toolbar h1")).to_have_text("Chapters")
         expect(page.locator("#chapters .chapter").first).to_be_visible(timeout=30000)
         expect(page.locator("#home")).to_be_hidden()
