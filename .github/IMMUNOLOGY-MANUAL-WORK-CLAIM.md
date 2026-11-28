@@ -1,8 +1,8 @@
 # Immunology, Allergy and Rheumatology chapter claim
 
-State: CLAIMED
-Owner: immunology-pr77-companions-20261128T2126Z
-Scope: additive four concept/diagram packages for published PR77 only, isolated draft. No existing MCQ, shared navigation or other chapter edits.
+State: FREE
+Owner: none
+Scope: PR77 companion follow-up draft complete. No active writer.
 Claimed UTC: 2026-11-28T21:26:02Z
 Expiry UTC: 2026-11-28T21:56:02Z
 
@@ -28,3 +28,7 @@ Released own claim after exact candidate readbacks at 7dda9c318cf1ad968aae115539
 ## Targeted Bank01 and concept checkpoint — 28 November 2026
 
 Released own claim after exact readbacks at 5bc8d9817e8be3d43d491276d5f436a46b3b0753. Bank01 correction 317b5d024f53fea95a43ccb9aec4e9f6d688b86c, allergy guide 47bf8efb4b4836ab135b52ec1caf7ae0b8546a2e, diagram 5bc8d9817e8be3d43d491276d5f436a46b3b0753, teaching/practice video metadata with playback gaps. PR77 comment 7242385748. All 99 originals, 33/33/33 and 396 rationales preserved. No repeat of sequential review. Remaining four concepts/diagrams and targeted semantic/difficulty fixes, video/source/clinical clearance, navigation and fresh CI. No live credit. Other claims and all five schedules unchanged.
+
+## Published PR77 and companion follow-up — 29 November 2026
+
+PR77 merged 23dd2571ad5f4a19da16e53d8f8990fddeaca26a, 103 live confirmed by Issue72 7242977330 deployment 46169880737, all six main banks read back. New additive-only draft PR82 at 22b22758dae1144d64da30ea546c7419c31dee78, four concept guides, four SVGs and evidence/navigation checkpoint, ten commits exact readbacks. No existing question edits, no new MCQ credit. Remaining visual/video, clinical/semantic and navigation release gates recorded in companion checkpoint. Preserve all other sessions and schedules.
