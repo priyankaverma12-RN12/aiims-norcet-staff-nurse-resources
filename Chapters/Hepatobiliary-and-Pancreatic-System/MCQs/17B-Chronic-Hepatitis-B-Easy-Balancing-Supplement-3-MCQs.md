@@ -1,4 +1,4 @@
-# Chronic hepatitis B monitoring — Easy balancing supplement — 3 original MCQs
+# Chronic hepatitis B therapy targets and fibrosis assessment — Easy balancing supplement — 3 original MCQs
 
 **Study-ready draft, not studied.** Original NORCET / HPRCA / PGIMER practice, not historical exam evidence or live inventory. Existing bank preserved.
 
