@@ -483,3 +483,80 @@ The learner authorizes a separate manual chapter-completion lane for the thirtee
 - Phase 2: after completing topic coverage, author ten chapter-exclusive mock tests of 120 questions each (1,200 unique mock-exclusive items). Aim for two entire mocks or 240 new mock-exclusive questions with 960 individual option rationales in one run. Do not reuse, assemble or superficially rewrite topic-bank, legacy mock, revision or PYQ questions. Use current mock timing/scoring and navigation rules and preserve past attempts. Validate coverage, clinical answers, distinct scenarios, difficulty and all four rationales.
 - Phase 3: systematically extract and map chapter-relevant previous-year questions across AIIMS NORCET and other AIIMS, PGIMER, SGPGI, JIPMER, ESIC, RRB, DSSSB, KGMU, HPRCA/HPSSC/HP state recruitment, military/Army and other defence nursing recruitment where publicly available, state staff nurse, PSC/SSB, CHO and NHM examinations. Research in earlier phases is allowed, but maintain separate historical inventories. Authenticate actual paper and key when accessible, label retrieved recalls, independently worded source-based adaptations, sample practice and related concepts honestly, record exam/year/shift/item/page/timestamp only when supported, and never fabricate exam history or bulk-copy protected papers. Record topic-level and question-level source evidence, exact gaps and dedicated verified YouTube MCQ-practice references distinct from lectures. Archive links alone do not count as PYQs.
 - Commit validated batches to GitHub with exact remote readbacks, a chapter-local inventory and next checkpoint. When prerequisites or independent review are incomplete, use an isolated draft candidate with exact staged counts and no live inventory credit. Reconcile latest main and overlapping PRs without force, obtain explicit coordination where needed, validate and verify live readback before counting publication. Do not skip safety gates merely to reach 100 or 240 items. Resume the same unfinished chapter on the next run. Preserve the five existing hourly automations.
+
+## Batch-policy reconciliation (PR36)
+
+The priority-thirteen lane's 20-original minimum per meaningful topic and five-topic/100-original target are execution targets, not limits or permission to weaken validation. Keep expressly assigned higher targets in other lanes. Record partial validated batches and the next unfinished topic rather than padding. Check open and draft PRs as well as current claims before reserving scope. In the historical-question phase include relevant publicly evidenced Military Nursing Service and military staff nurse examinations within the existing India-wide research scope. Preserve all earlier quality, evidence, ownership, learner-history and automation requirements.
+
+## Latest learner correction — content-first creation, 28 November 2026
+
+For forward content-creation sessions, prioritize actual new question authorship and commits rather than repeated retrospective audits. Select the lowest actual MCQ, mock and PYQ coverage among unclaimed priority chapters after checking current claims, chapter files, recent activity and open/draft PRs, including planned workstreams. Never interrupt another owner or regenerate a staged bank. Finish one selected chapter before advancing. Preserve all five hourly automations and the separate audit jobs. This correction changes sequencing, not clinical accuracy, evidence integrity or safe publication requirements.
+
+- Author 20 genuinely distinct original questions per meaningful topic, targeting five topics and 100 originals per run. A finished 20-question bank should not wait merely for an earlier 30–40 target. Preserve higher established totals. Prioritize HP staff nurse/HPRCA/HPSSC and NORCET/AIIMS/PGIMER exam-standard questions, with a useful mix of explicit Easy, Medium and Difficult labels and realistic clinical application. Keep four plausible English options, hidden answers, four individual detailed conversational Roman Hinglish rationales, exam clues, priority and honest source metadata. Research authoritative clinical sources while writing.
+- Complete topic-wise MCQ banks first, then ten chapter-only original-exclusive mocks of 120 questions each, targeting two complete tests per run, then source-traced previous-year practice mapped to its actual topic. Include AIIMS NORCET, PGIMER, HPRCA/HPSSC, military and other state/central staff nurse exams. Keep verified historical evidence separate from original practice and label adaptations and recalls honestly.
+- Perform concise incremental checks of the NEW content for clinical correctness, distinct objectives, four-option/key alignment, format and sources while authoring. Do not repeat unchanged historical audits, run audit-only content sessions or block creation on retrospective review. Dedicated audit jobs retain their responsibilities. If an independent review or shared navigation release gate is outstanding, record it once and continue isolated new content commits where ownership allows. Do not bypass mandatory integration checks or count drafts as live.
+- Put content in descriptive chapter-local MCQs, Mock-Tests and Previous-Year-Questions files, preserving existing IDs, learner history, claims and current chapter structure. Commit finished batches safely, verify exact remote readbacks, report new committed and live counts separately and record the next unfinished topic. Release only your own claim. Continue the same chapter next run. No force pushes, invented sources, duplicate questions or unsupported completion claims.
+
+## Latest learner rule — repository-wide Easy/Medium balancing (28 November 2026)
+
+This rule applies to all chapters, manual sessions and publishing lanes and supersedes earlier preferences for predominantly Medium/Difficult or harder new practice. Existing clinical, ownership, provenance, original-only mock, learner-history and safe-release rules remain binding. Preserve all five hourly automations and separate audit responsibilities.
+
+- Target approximately one-third each Easy, Medium and Difficult among completed topic-bank originals. Easy means foundational recall or routine nursing knowledge, Medium means straightforward nursing application, common clinical scenarios or calculations, and Difficult means syllabus-relevant multi-step clinical reasoning. Never use obscurity or specialist-level material merely to raise difficulty. The distribution is a learner-selected practice target, not an official examination quota. Research against INC curriculum and AIIMS NORCET, HPRCA/HPSSC HP staff nurse and other Indian state/central staff nurse exam scope.
+- For the dedicated balancing lane, begin at the first chapter in the existing curriculum index (Nursing Foundations), work topic by topic in order, temporarily defer claimed or overlapping scopes and revisit them before declaring completion. Count existing labels per meaningful topic as a brief incremental check, not a retrospective audit. Add only genuinely new Easy and Medium questions during the balancing phase, ordinarily 5–6 per deficient topic per pass and up to 100 per run. Allocate by actual deficits, not a fixed 50/50 split. Aim for 15–20 distinct originals per topic where appropriate (15 = 5/5/5, 18 = 6/6/6, 20 = 7/7/6). Seven of each is 21. Preserve larger existing banks and higher established targets, and add beyond the initial target where needed to correct imbalance. Do not delete, relabel without evidence, or duplicate existing questions to force ratios. Record outstanding deficits honestly, including topics needing Difficult items later.
+- All new complete 120-question chapter mocks must contain exactly 40 Easy, 40 Medium and 40 Difficult independently authored mock-exclusive questions. During Easy/Medium balancing, author only the deficient Easy/Medium portions and keep incomplete mocks staged, unless sufficient distinct Difficult mock-exclusive questions are already available for that same test. Never reuse topic-bank questions or other mocks. Preserve published mock identities, scoring, attempts and history. Balance legacy mocks through safe separately coordinated additions or successor tests rather than silently changing completed attempts.
+- Keep English stems and four English options, visible difficulty and priority, honest original-practice provenance, hidden correct answer, four individual full-sentence conversational Roman Hinglish rationales, exam clue and specific verified authoritative references. Retain dedicated MCQ-practice video evidence or explicitly record gaps. Compare new stems and substantive learning objectives against existing banks, concepts, mocks, PYQs and overlapping staged PRs. Check current claims and reserve exclusive scope before writing. Do not repeat historical audits in the content lane. Commit actual validated content in chapter-local packages, verify exact remote readbacks, distinguish staged from live, record counts by difficulty and next unfinished topic, and release only your own claim. Independent review and mandatory publication gates still apply.
+
+## Latest learner instruction — release-first publication (29 November 2026)
+
+This instruction supersedes earlier publication sequencing and optional independent-approval waiting rules in all repository guides, checkpoints and manual publishing lanes. The learner explicitly authorizes merging existing publication-ready PRs without waiting for a separate human approval that is not required by branch protection. Select the safest ready PR first and continue with other eligible PRs, prioritizing actual publication and visible MCQ inventory growth. Do not restart completed audits, repeat unchanged source or content reviews, or run broad retrospective audits as a prerequisite for a ready release. Record unresolved optional evidence/reviewer gaps honestly once; lack of optional independent review is not, by itself, a release blocker. Learner publication authorization is not independent clinical certification.
+
+Retain a concise release preflight: respect active ownership and scope; reconcile overlapping changes without deleting content or history; resolve known material clinical/key defects, unsafe guidance, duplicates that would inflate counts, broken links and incomplete scored mocks; require passing applicable CI and respect actual branch protection. Use targeted corrections only for concrete problems. A draft label alone is not a reason to wait if the actual content is ready. Preserve incomplete material outside scored inventory and distinguish practice, historical adaptations and original questions. Never invent approvals, clinical validation, counts or sources. Do not force merge failing or conflicting changes or disable tests. Superseded or redundant PRs must be reconciled or closed only after verifying their intended changes are already retained. Preserve current learner identities, personal performance, navigation, concurrent sessions and all five hourly automations. After each eligible content merge confirm successful production and automatically derived exact Home/Library total and five category counts plus README inventory. Report staged and live counts separately. Do not redo a completed production verification absent a new relevant deployment.
+
+
+## Latest learner instruction — continuous 120-question production (29 November 2026)
+
+This is the current learner-authorized forward production instruction. It supersedes conflicting earlier 100-question/one-third difficulty targets, content-lane sequencing, and optional approval waiting rules. Retain mandatory CI, branch protection, clinical correctness, provenance, active scope ownership, learner history, existing content and all five automations. Do not modify automation schedules or other owners' claims.
+
+> Continue actual HP Staff Nurse, HPRCA, AIIMS NORCET and All India Staff Nurse content production from the latest verified GitHub checkpoint.
+>
+> Select chapters with the least MCQs, Mock Tests and Previous-Year Questions.
+>
+> Research nursing books, MCQ websites, official examination papers, PDFs, answer keys and YouTube across all Indian states and Union Territories.
+>
+> Generate 120 genuinely distinct original MCQs per standard cycle: 45 Easy, 45 Medium and 30 Difficult. Difficult questions must not exceed NORCET Mains level.
+>
+> All questions and answer options must be in English only.
+>
+> All explanations must be in detailed, beginner-friendly Roman Hinglish using simple layman language. Explain all four options individually, the underlying concept, clinical importance, common examination confusion and memory tricks.
+>
+> Add actual examination name, year, shift and question number wherever verified. Distinguish officially verified PYQs, reported PYQs, adapted questions and original practice questions.
+>
+> For authentic PYQs, add the actual original examination paper or PDF link and official answer key directly inside the question explanation.
+>
+> If the official paper is unavailable, add the actual website, book, PDF or video source from which the question was obtained. Clearly label its provenance.
+>
+> Search YouTube for exact-question explanations, examination paper discussions, MCQ practice and related concept videos. Add verified video titles, channels, direct links and timestamps inside the individual question explanation.
+>
+> Continuously expand MCQs, distinct mock-exclusive questions and authentic available PYQs.
+>
+> Prevent exact, semantic and cross-category duplicates across the entire repository and active PRs.
+>
+> Populate the existing Notes & References section with properly formatted responsive tables containing academic references, original examination papers, answer keys, alternative question sources, YouTube explanations, practice videos, MCQ websites, revision notes, related mocks and PYQs.
+>
+> Follow the mandatory strategy:
+>
+> RESEARCH → GENERATE → DEDUPLICATE → VALIDATE ONCE → COMMIT → PUSH → PR → MERGE → DEPLOY → UPDATE COUNTS → REPEAT.
+>
+> Do not repeat completed audits, regenerate existing content, wait unnecessarily for optional approvals or accumulate unpublished drafts.
+>
+> I explicitly authorize eligible PR merges.
+>
+> Preserve clinical accuracy, required CI, existing content, learner history, concurrent sessions and all five automations.
+>
+> Verify actual Home, Library, MCQ, Mock Test, PYQ, chapter and GitHub README counts after every successful deployment.
+>
+> Continue selecting the least-covered chapters until all documented coverage goals are achieved.
+>
+> Perform actual work and provide the latest verified continuation checkpoint.
+
+Implementation: prioritize actual deployed chapter deficits while excluding active or staged overlapping scopes. Continue from prior validated partial batches, never pad a batch or fabricate citations, exact-question matches, historical evidence, video timestamps or deployment results. Use original wording for new practice and lawful source attribution for historical questions. Keep the original-only mock-exclusive pool separate from topic practice and PYQs. Distinguish a slot count from a unique-question count. The difficulty distribution is a learner-defined standard cycle, not an official exam quota. Preserve existing coverage goals and question identities. Where a reliable original paper, answer key or exact-question video is unavailable, explicitly record the missing evidence and supply verified relevant alternatives without claiming equivalence. Validate new or changed material once, with targeted fixes and mandatory CI, not repetitive historical audits. Report partial cycles and actual remaining counts honestly. No automatic claim of independent clinical certification. 
