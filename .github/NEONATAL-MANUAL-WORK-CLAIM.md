@@ -1,10 +1,10 @@
 # Neonatal Nursing manual chapter claim
 
-State: CLAIMED
-Owner: issue72-pr57-release-first-20261128T2232Z
-Scope: Publish existing reconciled 572 Neonatal originals only.
-Claimed UTC: 2026-11-28T22:32:00Z
-Expiry UTC: 2026-11-28T23:02:00Z
+State: FREE
+Owner: none
+Scope: none
+Claimed UTC: none
+Expiry UTC: none
 
 ## Verified released checkpoint — 2026-11-28
 
