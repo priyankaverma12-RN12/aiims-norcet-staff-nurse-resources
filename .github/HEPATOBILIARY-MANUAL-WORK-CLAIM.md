@@ -1,10 +1,10 @@
 # Hepatobiliary and Pancreatic System manual chapter claim
 
-State: FREE
-Owner: none
-Scope: No active lease. Chapter candidate reserved in draft PR60. Coordinate before editing candidate or navigation.
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: hepatobiliary-b17-20261128T211821Z
+Scope: PR60 isolated hereditary pancreatitis and congenital bile duct cyst nursing banks only, excluding neonatal jaundice and existing pancreatic intervention objectives. No navigation or other claim edits.
+Claimed UTC: 2026-11-28T21:18:21Z
+Expiry UTC: 2026-11-28T21:48:21Z
 
 ## Released checkpoint — 28 November 2026
 
