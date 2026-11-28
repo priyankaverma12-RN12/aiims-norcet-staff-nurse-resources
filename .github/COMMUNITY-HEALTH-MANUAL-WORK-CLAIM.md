@@ -1,10 +1,10 @@
 # Community Health Nursing manual chapter claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: issue72-pr62-allocated-publication
+Scope: Publish 35 existing allocated PR62 paths including four exact archive banks; no new authorship.
+Claimed UTC: 2026-11-28T23:05:04.485Z
+Expiry UTC: 2026-11-28T23:35:04.485Z
 
 ## Verified Batch 01 checkpoint — 28 November 2026
 
