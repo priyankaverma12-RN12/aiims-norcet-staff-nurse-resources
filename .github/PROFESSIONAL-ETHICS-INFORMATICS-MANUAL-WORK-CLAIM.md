@@ -1,10 +1,10 @@
 # Professional Ethics, Law and Informatics — manual work claim
 
-State: CLAIMED
-Owner: manual-informatics-cycle04-20261128T234841Z
-Scope: additive health-data cybersecurity safeguards MCQ bank only, no shared navigation edits. Candidate isolated until actual required build succeeds.
-Claimed UTC: 2026-11-28T23:48:41Z
-Expiry UTC: 2026-11-29T00:18:41Z
+State: FREE
+Owner: none
+Scope: none
+Claimed UTC: none
+Expiry UTC: none
 
 Latest verified checkpoint (29 November 2026 IST): policy PR93 merged a8c2bac51ee7ea7735b53476987aca2e058383d5, four main instruction files verified. Production 46198996621/job 141147525140 succeeded, 36 chapters, 16,587 topic MCQs, 2,730 mock slots, 440 reported PYQs, 90 imported, 80 embedded = 19,927 slots. README already synchronized. Informatics remains four live originals. Candidate PR94 head f73b384219d69b5c2f250bd62552cf6ce49ca187, bank blob 9b9efb3be881633e788a61f59caf3b82341b5c86, exact readback; 16 original questions (6 Easy/6 Medium/4 Difficult), 64 individual rationales, 16 clues and closed answer blocks, balanced answer positions, references and explicit video/official-PYQ gaps. Mandatory CI 46199559307 running at last check; cross-repository dedup scope incomplete, not certified. Chapter navigation overlaps PR7/8; preserve both and coordinate additive bank link. No candidate live credit. Remaining cycle target 39 Easy, 39 Medium, 26 Difficult =104. Complete eligible release before starting a duplicate bank. Preserve learner history, all other ownership and all five automations.
 
@@ -17,3 +17,8 @@ PR94 already merged at d46cfae60731070b7a3df61be9b3e136a5f8b9d8, exact original 
 ## Verified continuation — 29 November 2026, cycle part 3
 
 PR94 actual successor production 46200996047/job 141153258965 SUCCESS, 18,785 topics and 22,127 slots, chapter 20. PR96 concurrent exact-head merge 1de86acf922d332791a51dbc1b20bfd13c7015e1, CI 46201173843 SUCCESS, original main bank blob 49deb43f1dd2bc404c26e52ef73538668c4013ac. Production 46201415804/job 141154228141 SUCCESS: 36 chapter rows sum 18,797 topic/2,730 mock/442 reported PYQ/90 imported/80 embedded =22,139 slots. Chapter 32/0/0. Exact published JSON and 1440x900/390x844 inventory checks passed. Root README count-only update 2fdf223de2f515ff22656a04419627b3ecf93279 exact readback. Chapter README count/link update ee0c398d526063ae7ec4109b25faf45f44042c49 exact readback, PR7/8 handoffs 7247452655/7247453131. No duplicate merges. New PR97 exact head 0dcc351ae7fcb1509bb487d43e279bd5bc72b2db, bank blob 1b32b034c442d825b3f61257807acd856258c73e, 12 original CPOE usability and safety MCQs (4 Easy/5 Medium/3 Difficult), 48 individual Roman Hinglish rationales, 12 clues and hidden answers, balanced keys, source table. AHRQ PSNet and ONC pages retrieved; related concept/video practice indexed, exact item coverage/timestamps unverified. Compared related published HMIS/medication/quality/documentation objectives and selected separate CPOE tasks; full repository-wide semantic screen incomplete. PR97 mergeable, exact-head required CI 46201668933 running. No live credit until deployment. Cycle 40/120 authored (15 Easy/15 Medium/10 Difficult); 28 live from cycle, 12 staged, remaining 80 (30 Easy/30 Medium/20 Difficult). No new mock/PYQ or learner-history/automation changes. Continue Rest button required.
+
+
+## Verified continuation — 29 November 2026, cycle part 4
+
+PR97 already merged at 6547b96ec06092fbfd2c4536d7770924934e568d, CI 46201668933/job 141155048456 SUCCESS, exact main bank blob 1b32b034c442d825b3f61257807acd856258c73e. Successful combined production 46202894895/job 141159331942: 36 rows, 18,809 topic/2,730 mock/442 reported PYQ/90 imported/80 embedded =22,151 slots, chapter 44/0/0, published JSON readback and desktop/mobile inventory checks passed. Root and chapter READMEs already match; no duplicate count write. Successor 46203313432 running at last check. Current direct-main policy requires actual complete candidate build before publishing. Local Git clone/ls-remote failed DNS resolution for github.com; no full build executed. Candidate isolated branch content/informatics-cycle-01-part-04-20261129 commit 7f5bf9d9fe5f0538a1b7a1c781874cec89e19f34, bank blob e34e1cf42f16bfdb4c27b432a06e89541ab880f8, exact readback. 16 original cybersecurity questions (6 Easy/6 Medium/4 Difficult), 64 option rationales, 16 clues and closed answers, four keys each. NRCeS and HHS official indexed references; related video lead only, exact video and authentic PYQ evidence unavailable. Related prior banks screened, full repository semantic dedup incomplete. No new PR or direct-main content commit, no live credit. Cycle 56/120 authored (21 Easy/21 Medium/14 Difficult), 40 live, 16 staged, remaining 64 (24 Easy/24 Medium/16 Difficult). Obtain working build environment, reconcile candidate with latest main and validate once before publication, preserve existing history and all five automations. Continue Rest button required.
