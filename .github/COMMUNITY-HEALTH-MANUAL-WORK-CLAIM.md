@@ -1,10 +1,10 @@
 # Community Health Nursing manual chapter claim
 
-State: CLAIMED
-Owner: community-pr62-selected-items-20261128T2300Z
-Scope: PR62 overlap allocation implementation only; preserve all four originals outside scored catalog, retain 12 reviewed blocks, no new authorship or shared navigation edits.
-Claimed UTC: 2026-11-28T23:00:00Z
-Expiry UTC: 2026-11-28T23:30:00Z
+State: FREE
+Owner: none
+Scope: none
+Claimed UTC: none
+Expiry UTC: none
 
 ## Verified Batch 01 checkpoint — 28 November 2026
 
