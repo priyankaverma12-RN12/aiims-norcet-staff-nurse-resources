@@ -69,3 +69,48 @@ assert.equal(calendarStudyStats(historical,{},'2027-01-01').weekly.answered,1);a
 assert.equal(Object.keys(historical.days).length,6);
 assert.equal(calendarStudyStats(emptyRoutine(),{},'2027-01-01').monthly.answered,0);
 console.log('Calendar activity, retained multi-year history, Monday boundaries, manual deduplication and future-date exclusion passed.');
+
+const {performanceStudyStats,practiceKey}=require('./routine.js');
+const perf=emptyRoutine(),monday='2026-11-23';
+updateRoutine(perf,p,items,{'0':'B','1':'A'},monday,true);
+updateRoutine(perf,p,items,{'0':'A','1':'B','2':'B'},day);
+updateRoutine(perf,p,items,{'0':'B'},day);
+updateRoutine(perf,p,items,{'0':'B','1':'B','2':'B'},day,true);
+updateRoutine(perf,other,items,{},day,true);
+perf.days[day][theory]=['legacy-id','legacy-id'];
+updateRoutine(perf,p,items,{'0':'A'},'2026-12-01',true);
+const stats=performanceStudyStats(perf,day);
+assert.deepEqual(stats.daily,{solved:4,correct:3,incorrect:0,unanswered:13,unknown:1,activeDays:1,graded:3,accuracy:100});
+assert.equal(stats.weekly.solved,6);assert.equal(stats.weekly.correct,4);assert.equal(stats.weekly.incorrect,1);assert.equal(stats.weekly.accuracy,80);assert.equal(stats.weekly.unanswered,19);
+assert.equal(stats.monthly.activeDays,2);
+assert.equal(performanceStudyStats(emptyRoutine(),day).daily.accuracy,null);
+const old={goal:50,days:{[day]:{[p]:[practiceKey(items[0])]}},banks:{}};
+assert.equal(performanceStudyStats(old,day).daily.unknown,1);
+assert.equal(performanceStudyStats(old,day).daily.accuracy,null);
+updateRoutine(old,p,items,{'0':'A'},day);
+assert.equal(performanceStudyStats(old,day).daily.incorrect,1);
+assert.equal(performanceStudyStats(old,day).daily.solved,1);
+assert.equal(performanceStudyStats(old,day).daily.unanswered,0);
+console.log('V12.7 exact daily outcomes, legacy unknowns, skip-only tests, repeated answers and period accuracy passed.');
+
+const {rollingStudyStats}=require('./routine.js');
+const rolling=rollingStudyStats(perf,{[other]:{slots:50,at:new Date(2026,10,28,12).toISOString()}},day);
+assert.equal(rolling.days.length,7);assert.equal(rolling.days[0].day,'2026-11-22');assert.equal(rolling.days[6].day,day);
+assert.equal(rolling.days[6].solved,4);assert.equal(rolling.days[6].studied,54);assert.equal(rolling.days[6].unknown,1);assert.equal(rolling.days[6].unanswered,13);
+assert.equal(rolling.total.solved,6);assert.equal(rolling.total.studied,56);assert.equal(rolling.total.accuracy,80);assert.equal(rolling.total.activeDays,2);assert.equal(rolling.total.goalDays,1);
+assert.equal(rollingStudyStats(emptyRoutine(),{},day).total.accuracy,null);
+console.log('V12.7 rolling seven-day history, weighted accuracy, manual credits and active/goal days passed.');
+
+const {recoverLegacyOutcomes,outcomePercent}=require('./routine.js');
+const legacy=emptyRoutine();updateRoutine(legacy,p,items,{'0':'B','1':'A','2':'B'},day);
+updateRoutine(legacy,p,items,{'2':'A'},offsetDay(day,1));
+delete legacy.outcomes;
+// The last revision entry for question 2 now points to tomorrow, not today's earlier check.
+const recovered=performanceStudyStats(legacy,day);
+assert.equal(recovered.daily.solved,3);assert.equal(recovered.daily.correct,1);assert.equal(recovered.daily.incorrect,1);assert.equal(recovered.daily.unknown,1);assert.equal(recovered.daily.accuracy,50);
+assert.equal(recovered.weekly.correct,1);assert.equal(recovered.weekly.incorrect,1);
+assert.equal(outcomePercent(1,3),'33.3%');assert.equal(outcomePercent(0,0),'—');
+const missing=emptyRoutine();missing.days[day]={[p]:['missing']};missing.banks[p]={last:day,questions:{missing:{right:true,due:'2026-12-04'}}};
+assert.equal(performanceStudyStats(missing,day).daily.unknown,1);
+const beforeDays=JSON.stringify(legacy.days),beforeBanks=JSON.stringify(legacy.banks);recoverLegacyOutcomes(legacy);assert.equal(JSON.stringify(legacy.days),beforeDays);assert.equal(JSON.stringify(legacy.banks),beforeBanks);
+console.log('V12.8 legacy dated grade recovery, no false historical attribution and percentages passed.');
