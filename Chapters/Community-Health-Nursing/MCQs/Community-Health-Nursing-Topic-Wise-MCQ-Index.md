@@ -1,5 +1,7 @@
 # Community Health Nursing — Topic-wise MCQ index (Batch 01 candidate)
 
+**Current release allocation (29 November 2026): 428 eligible candidate topic slots from PR62, comprising 416 non-overlapping-scope candidates plus 12 selected existing questions. 62 previously identified alternate-practice questions and six additionally held questions are excluded from scoring. All 80 originals from the four initial overlapping banks remain byte-identical in `.github/audits/pr62-overlap-hold/`; retained 12 question blocks preserve original numbering, options, keys and rationales. The historical batch counts below describe material as authored, not current scored inventory. PR61 is the canonical allocation for shared objectives. See [allocation register](PR61-PR62-Initial-Overlap-Allocation-Register.md) and [targeted disposition](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/pull/62#issuecomment-7247107604). No new authorship, live credit or independent clinical certification claimed.**
+
 **Study-ready, unattempted, isolated draft.** This batch adds 100 original questions and 400 separate Roman Hinglish option rationales in five topic banks. Four existing starter originals and two previously reported adaptations are preserved. Candidate total 104 original slots if integrated. Main publication count remains unchanged until release. No new mock or PYQ is claimed.
 
 | Topic | New original MCQs |
