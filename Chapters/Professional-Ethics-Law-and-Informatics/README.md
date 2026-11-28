@@ -1,6 +1,8 @@
 # Professional Ethics, Law and Nursing Informatics
 
-**Starter stage, not studied.** This chapter has 4 original questions. It is not complete yet.
+**Verified published inventory (29 November 2026 IST): 20 topic MCQs · 0 mock slots · 0 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46200996047).
+
+Study expansion in progress; four original starter questions remain included. [Health data standards and safe exchange — 16 MCQs](MCQs/01-Health-Data-Standards-and-Safe-Exchange-16-MCQs.md) · [Browse all MCQ banks](MCQs/). Availability does not imply learner completion or independent clinical certification.
 
 **Study resources**
 
