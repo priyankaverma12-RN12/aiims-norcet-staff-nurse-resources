@@ -1,5 +1,9 @@
 # 🧠 Endocrine System — Hamara Illustrated Complete Chapter
 
+**Verified published inventory (29 November 2026 IST): 850 topic MCQs · 140 mock slots · 26 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46196214840) · [Browse all MCQ banks](MCQs/).
+
+The totals include all catalogued banks; earlier named practice packages and progress notes below are retained as historical records, not the overall inventory. Availability does not imply learner completion or independent clinical certification.
+
 ## 🎯 New NORCET-level practice — 52 original questions
 
 Pehle concept padho, phir topic-wise questions solve karo. Mock mein pehle saare 20 questions attempt karo. Answers baad mein kholo. Ye naye questions hain aur abhi attempt nahi hue hain.
@@ -23,12 +27,14 @@ Pehle concept padho, phir topic-wise questions solve karo. Mock mein pehle saare
 🟢 **FOUNDATION** — gland location, hormones, feedback. Priority labels study estimates hain, official weightage nahi.
 
 ## 📖 Start here
-- **8 detailed concept files, disease-wise nursing care, diagnostics and diagrams** — [📚 All 8 concept files](Concepts/Endocrine-System-Master-Guide.md)
-- **Topic-wise questions — 113** — [📝 Topic-wise MCQs](MCQs/Endocrine-Topic-Wise.md)
-- **Three mixed mocks — 25** — [🎯 Mixed mock practice](MCQs/Endocrine-Mixed-Mocks.md)
-- **26 source-linked adapted question entries across NORCET / PGIMER / HP / ESIC / CHO** — [🏥 Previous Year Questions](Previous-Year-Questions/Endocrine-Previous-Year-Questions-Index.md)
-- **Rapid review, emergency clues and values** — [⚡ Quick revision](Revision/Endocrine-Quick-Revision.md)
-- **Clinical and community sources** — [🔎 References](References.md)
+| Study part | Open |
+|---|---|
+| 8 detailed concept files, disease-wise nursing care, diagnostics and diagrams | [📚 All 8 concept files](Concepts/Endocrine-System-Master-Guide.md) |
+| Topic-wise questions — 113 | [📝 Topic-wise MCQs](MCQs/Endocrine-Topic-Wise.md) |
+| Three mixed mocks — 25 | [🎯 Mixed mock practice](MCQs/Endocrine-Mixed-Mocks.md) |
+| 26 source-linked adapted question entries across NORCET / PGIMER / HP / ESIC / CHO | [🏥 Previous Year Questions](Previous-Year-Questions/Endocrine-Previous-Year-Questions-Index.md) |
+| Rapid review, emergency clues and values | [⚡ Quick revision](Revision/Endocrine-Quick-Revision.md) |
+| Clinical and community sources | [🔎 References](References.md) |
 
 **Earlier practice: 138 original entries** (113 topic-wise + 25 mock), including 24 new clinical/community applications. Existing stems/options retained; legacy revision questions sometimes test the same concept. Not claimed as 138 semantically unique questions or official PYQs. All entries unattempted.
 

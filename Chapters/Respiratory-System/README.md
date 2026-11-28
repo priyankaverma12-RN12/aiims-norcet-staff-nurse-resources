@@ -20,6 +20,10 @@ Pehle concept padho, phir topic-wise questions solve karo. Mock mein pehle saare
 
 Yaar, navigation simple rakhi hai: **Chapter → Concepts / MCQs / Previous Year Questions / Revision**. Har day ka ek **detailed notes file** aur ek **long MCQ bank** hai, taaki har chhote topic ke liye alag folder open na karna pade.
 
+## External Practice Tests
+
+[Open the external practice test catalog](External-Practice-MCQs/README.md). Imported tests and answer companions are separate from original topic MCQs, chapter mocks and reported PYQs. The existing 60-question test keeps its original path and saved attempt identity.
+
 ## Medical Surgical Nursing Test 1 — 60 imported MCQs
 
 **[Open your uploaded PDF test — 60 questions](MCQs/Medical-Surgical-Test-01-Imported-60.md)** · 1 hour · 60 marks · practice pending.

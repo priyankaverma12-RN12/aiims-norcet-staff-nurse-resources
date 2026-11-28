@@ -1,7 +1,5 @@
 # Neurological System
 
-[Full syllabus index](../NORCET-Full-Chapter-Index.md) · [Repository home](../../README.md)
-
 **Starter stage, not studied.** This chapter has 124 original questions, including 120 new clinical questions. It is not complete yet.
 
 **Study resources**
@@ -10,6 +8,8 @@
 - **Topic-wise original questions** — [4 starter MCQs](MCQs/Neurological-System-Topic-Wise-Starter-MCQs.md)
 - **Chapter-only mocks** — [Mock plan](Mock-Tests/Neurological-System-Mock-Test-Plan.md)
 - **Previous Year Questions** — [Research register](Previous-Year-Questions/Neurological-System-Past-Paper-Research-Register.md)
+
+[Full syllabus index](../NORCET-Full-Chapter-Index.md) · [Repository home](../../README.md)
 
 [1 source-linked reported Previous Year Questions](Previous-Year-Questions/Neurological-System-Source-Linked-Reported-PYQs.md). These are adapted, not authenticated verbatim official questions.
 
