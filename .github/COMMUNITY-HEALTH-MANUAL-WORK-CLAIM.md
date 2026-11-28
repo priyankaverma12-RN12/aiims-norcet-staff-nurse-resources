@@ -1,10 +1,10 @@
 # Community Health Nursing manual chapter claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: community-pr62-b09-20261128T2130Z
+Scope: PR62 Batch09 National Health Policy 2017 targets and implementation, no shared navigation, PR61 or learner data changes.
+Claimed UTC: 2026-11-28T21:30:00Z
+Expiry UTC: 2026-11-28T22:00:00Z
 
 ## Verified Batch 01 checkpoint — 28 November 2026
 
