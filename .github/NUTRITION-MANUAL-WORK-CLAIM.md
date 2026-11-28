@@ -1,10 +1,10 @@
 # Nutrition and Dietetics manual work claim
 
 State: CLAIMED
-Owner: nutrition-pr35-draft-segregation-20261128T2159Z
-Scope: Preserve exact incomplete mock draft outside website catalog; reconcile candidate only, no new questions or clinical approval.
-Claimed UTC: 2026-11-28T21:59:57Z
-Expiry UTC: 2026-11-28T22:29:57Z
+Owner: nutrition-pr35-index-20261128T2218Z
+Scope: One candidate-only consolidated question-bank navigation index; preserve all banks and incomplete mock draft; no shared navigation or clinical approval.
+Claimed UTC: 2026-11-28T22:18:50Z
+Expiry UTC: 2026-11-28T22:48:50Z
 
 ## Latest released checkpoint — protein supplement and Mock 01 development
 
