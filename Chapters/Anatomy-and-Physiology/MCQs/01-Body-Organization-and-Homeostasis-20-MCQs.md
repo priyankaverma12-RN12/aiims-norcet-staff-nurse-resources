@@ -4,6 +4,21 @@
 
 [Chapter](../README.md)
 
+## Notes and references
+
+The following links are supplementary study and exam-practice resources, not original question provenance. All 20 questions remain original practice. The official Kerala PSC paper listing and final key are linked for full-paper practice; the paper could not be retrieved to verify topic-specific question numbers. No official NORCET PYQ match is asserted. Links checked against publisher or official listing on 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Textbook – structural organization | [OpenStax A&P 2e §1.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body) | Levels of organization and organ systems |
+| Textbook – homeostasis | [OpenStax A&P 2e §1.5](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis) | Feedback mechanisms and temperature regulation |
+| Textbook – anatomical terminology | [OpenStax A&P 2e §1.6](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology) | Directional terms, planes, cavities and regional terms |
+| Video lesson | [RegisteredNurseRN – anatomical position and directional terms](https://www.youtube.com/watch?v=OyaPCwMMOig) | Anatomical position and terminology revision |
+| Video lesson | [RegisteredNurseRN – directional terms and body planes](https://www.youtube.com/watch?v=-6zD6em2oGk) | Body planes and regional terms |
+| Official Staff Nurse exam archive | [Kerala PSC 045/2024 – OMR paper listing](https://www.keralapsc.gov.in/index.php/staff-nurse-grade-ii-junior-male-nurse) | 29 April 2024; full exam practice, not verified as a topic-level match |
+| Official final answer key (PDF) | [Kerala PSC 045/2024](https://www.keralapsc.gov.in/sites/default/files/2024-06/045_2024.pdf) | Use the corresponding booklet version; no individual question mapping asserted |
+| Official NORCET information | [AIIMS NORCET portal](https://www.aiimsexams.ac.in/landingpage/courses/advertisement/66ab7926ebb3815a4b707804) | Exam information only, not a question paper |
+
 ### Q1. A wound lies closer to the elbow than another wound on the same forearm. Which term describes the first wound relative to the second?
 
 **Difficulty:** Medium | **Priority:** Medium
