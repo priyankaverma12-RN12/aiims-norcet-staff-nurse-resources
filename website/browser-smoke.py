@@ -128,7 +128,7 @@ try:
         expect(page.locator(".performance-period[data-period=daily] .period-skips .period-badge-sub")).to_have_text("33.3% skipped")
         assert page.locator(".performance-period").evaluate_all("""cards=>{const labels=['Accuracy','Correct','Incorrect','Unanswered'];const rows=cards.map(c=>[...c.querySelectorAll('.period-badge')]);return cards.length===3&&rows.every(r=>r.map(x=>x.querySelector('.period-badge-label').textContent).join('|')===labels.join('|'))&&rows[0].every((x,i)=>rows.every(r=>Math.abs(r[i].getBoundingClientRect().top-x.getBoundingClientRect().top)<2&&Math.abs(r[i].getBoundingClientRect().height-x.getBoundingClientRect().height)<2&&getComputedStyle(r[i]).backgroundColor===getComputedStyle(x).backgroundColor))}""")
         expect(page.locator(".performance-stat[data-kind=incorrect] small")).to_have_text("50.0% of checked answers")
-        expect(page.locator(".performance-stat[data-kind=unanswered] small")).to_have_text("33.3% of recorded slots")
+        expect(page.locator(".performance-stat[data-kind=unanswered] small")).to_have_text("33.3% of solved + skipped")
         page.evaluate("()=>{const d=loadRoutine();delete d.outcomes;saveRoutine(d);document.dispatchEvent(new CustomEvent('study-progress-change'))}")
         expect(page.locator(".performance-period[data-period=daily] .period-accuracy .period-badge-value")).to_have_text("50.0%")
         page.locator(".performance-period[data-period=weekly]").click()
