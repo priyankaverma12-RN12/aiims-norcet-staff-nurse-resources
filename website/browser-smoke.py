@@ -83,8 +83,11 @@ try:
         expect(page.locator("#library")).to_be_hidden()
         expect(page.locator("#home #library")).to_have_count(0)
         expect(cards).to_have_count(0)
-        for panel_id in ("#performance-panel","#daily-panel","#recent-panel","#saved-panel"):
+        for panel_id in ("#performance-panel","#daily-panel"):
             expect(page.locator(panel_id)).to_have_attribute("open","")
+        for panel_id in ("#recent-panel","#saved-panel"):
+            expect(page.locator(panel_id)).not_to_have_attribute("open","")
+            expect(page.locator(panel_id+" > .study-panel-body")).to_be_hidden()
         count = int(page.locator("#chapter-total").text_content())
         assert count >= 35, f"Expected at least 35 chapters, found {count}"
         expect(page.locator("#daily-study")).to_be_visible()
@@ -122,10 +125,10 @@ try:
         expect(page.locator(".performance-period[data-period=daily] .period-accuracy .period-badge-value")).to_have_text("50.0%")
         expect(page.locator(".performance-period[data-period=daily] .period-correct .period-badge-value")).to_have_text("1 / 2")
         expect(page.locator(".performance-period[data-period=daily] .period-wrong .period-badge-sub")).to_have_text("50.0%")
-        expect(page.locator(".performance-period[data-period=daily] .period-skips .period-badge-sub")).to_have_text("33.3% recorded")
+        expect(page.locator(".performance-period[data-period=daily] .period-skips .period-badge-sub")).to_have_text("33.3% skipped")
         assert page.locator(".performance-period").evaluate_all("""cards=>{const labels=['Accuracy','Correct','Incorrect','Unanswered'];const rows=cards.map(c=>[...c.querySelectorAll('.period-badge')]);return cards.length===3&&rows.every(r=>r.map(x=>x.querySelector('.period-badge-label').textContent).join('|')===labels.join('|'))&&rows[0].every((x,i)=>rows.every(r=>Math.abs(r[i].getBoundingClientRect().top-x.getBoundingClientRect().top)<2&&Math.abs(r[i].getBoundingClientRect().height-x.getBoundingClientRect().height)<2&&getComputedStyle(r[i]).backgroundColor===getComputedStyle(x).backgroundColor))}""")
-        expect(page.locator(".performance-stat[data-kind=incorrect] small")).to_have_text("50.0% of graded")
-        expect(page.locator(".performance-stat[data-kind=unanswered] small")).to_have_text("33.3% of recorded slots")
+        expect(page.locator(".performance-stat[data-kind=incorrect] small")).to_have_text("50.0% of checked answers")
+        expect(page.locator(".performance-stat[data-kind=unanswered] small")).to_have_text("33.3% of solved + skipped")
         page.evaluate("()=>{const d=loadRoutine();delete d.outcomes;saveRoutine(d);document.dispatchEvent(new CustomEvent('study-progress-change'))}")
         expect(page.locator(".performance-period[data-period=daily] .period-accuracy .period-badge-value")).to_have_text("50.0%")
         page.locator(".performance-period[data-period=weekly]").click()
@@ -139,6 +142,15 @@ try:
         expect(page.locator(".daily-week-details")).to_have_attribute("open","")
         expect(page.locator(".study-day.today")).to_be_visible()
         expect(page.locator(".week-highlights .week-highlight")).to_have_count(3)
+        expect(page.locator(".week-summary-title")).to_have_text("Last 7 days")
+        expect(page.locator(".week-summary-days")).to_contain_text("/ 7 days studied")
+        expect(page.locator(".week-summary-count")).to_contain_text("MCQs studied")
+        period_height=page.locator(".performance-periods").bounding_box()["height"]
+        print("V12.10 measured performance grid height:",period_height,page.locator(".performance-period").evaluate_all("els=>els.map(e=>({height:e.getBoundingClientRect().height,width:e.getBoundingClientRect().width,display:getComputedStyle(e).display,badges:[...e.querySelectorAll('.period-badge')].map(b=>({height:b.getBoundingClientRect().height,text:b.innerText}))}))"),flush=True)
+        assert period_height<=280, f"Performance grid height {period_height} exceeds 280px"
+        assert page.locator("#home-performance").evaluate("e=>!e.innerText.toLowerCase().includes('graded')")
+        assert page.locator(".daily-week-details").evaluate("e=>!e.innerText.toLowerCase().includes('graded') && e.scrollWidth<=e.clientWidth+2")
+        expect(page.locator(".study-day.no-activity .week-idle-label").first).to_be_visible()
         expect(page.locator(".study-day.today .week-outcome")).to_have_count(4)
         page.locator(".daily-week-details>summary").click()
         expect(page.locator(".study-day.today")).to_be_hidden()
@@ -175,8 +187,11 @@ try:
         page.locator("#home-link").click()
         expect(page.locator("#home")).to_be_visible()
         expect(page.locator("#library")).to_be_hidden()
-        for panel_id in ("#performance-panel","#daily-panel","#recent-panel","#saved-panel"):
+        for panel_id in ("#performance-panel","#daily-panel"):
             expect(page.locator(panel_id)).to_have_attribute("open","")
+        for panel_id in ("#recent-panel","#saved-panel"):
+            expect(page.locator(panel_id)).not_to_have_attribute("open","")
+            expect(page.locator(panel_id+" > .study-panel-body")).to_be_hidden()
         page.locator("#library-link").click()
         expect(cards).to_have_count(count,timeout=30000)
         assert page.locator("#library .library-toolbar").evaluate("e=>Math.abs(e.querySelector('h1').getBoundingClientRect().left-e.getBoundingClientRect().left)<2")
@@ -465,10 +480,12 @@ try:
 
         page.goto(base)
         page.reload()
+        page.locator("#saved-panel > summary").click()
         expect(page.locator("#marks .saved-question-copy > a").first).to_contain_text("voice box")
         page.locator("#marks .saved-question-copy > a").first.click()
         ready(page)
         page.goto(base)
+        page.locator("#recent-panel > summary").click()
         expect(page.locator("#recent .recent-card").first).to_be_visible()
         expect(page.locator("#recent .recent-continue").first).to_have_text("Resume study →")
         heights=page.locator("#recent .recent-entry").evaluate_all("els=>els.map(e=>e.getBoundingClientRect().height)")
@@ -546,8 +563,11 @@ try:
             expect(mobile.locator("#library")).to_be_hidden()
             expect(mobile.locator("#home #library")).to_have_count(0)
             expect(mobile.locator("#chapters .chapter")).to_have_count(0)
-            for panel_id in ("#performance-panel","#daily-panel","#recent-panel","#saved-panel"):
+            for panel_id in ("#performance-panel","#daily-panel"):
                 expect(mobile.locator(panel_id)).to_have_attribute("open","")
+            for panel_id in ("#recent-panel","#saved-panel"):
+                expect(mobile.locator(panel_id)).not_to_have_attribute("open","")
+                expect(mobile.locator(panel_id+" > .study-panel-body")).to_be_hidden()
             no_overflow(mobile)
             if width<=600:
                 expect(mobile.locator("#library-overview")).to_be_hidden()
@@ -564,6 +584,15 @@ try:
                 expect(mobile.locator(".daily-week-details")).to_have_attribute("open","")
                 expect(mobile.locator(".study-day.today")).to_be_visible()
                 expect(mobile.locator(".week-highlights .week-highlight")).to_have_count(3)
+                expect(mobile.locator(".week-summary-title")).to_have_text("Last 7 days")
+                expect(mobile.locator(".week-summary-days")).to_contain_text("/ 7 days studied")
+                expect(mobile.locator(".week-summary-count")).to_contain_text("MCQs studied")
+                period_height=mobile.locator(".performance-periods").bounding_box()["height"]
+                print("V12.10 measured performance grid height:",period_height,mobile.locator(".performance-period").evaluate_all("els=>els.map(e=>({height:e.getBoundingClientRect().height,width:e.getBoundingClientRect().width,display:getComputedStyle(e).display,badges:[...e.querySelectorAll('.period-badge')].map(b=>({height:b.getBoundingClientRect().height,text:b.innerText}))}))"),flush=True)
+                assert period_height<=280, f"Performance grid height {period_height} exceeds 280px"
+                assert mobile.locator("#home-performance").evaluate("e=>!e.innerText.toLowerCase().includes('graded')")
+                assert mobile.locator(".daily-week-details").evaluate("e=>!e.innerText.toLowerCase().includes('graded') && e.scrollWidth<=e.clientWidth+2")
+                expect(mobile.locator(".study-day.no-activity .week-idle-label").first).to_be_visible()
                 expect(mobile.locator(".study-day.today .week-outcome")).to_have_count(4)
                 mobile.locator(".daily-week-details>summary").tap()
                 expect(mobile.locator(".study-day.today")).to_be_hidden()
