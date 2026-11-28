@@ -1,23 +1,14 @@
 # Professional Ethics, Law and Nursing Informatics
 
-**Starter stage, not studied.** This chapter has 4 original questions. It is not complete yet.
+**Verified published inventory (29 November 2026 IST): 32 topic MCQs · 0 mock slots · 0 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46201415804).
 
-## Study resources
+Study expansion in progress; four original starter questions remain included. [Health data standards and safe exchange — 16 MCQs](MCQs/01-Health-Data-Standards-and-Safe-Exchange-16-MCQs.md) · [Professional ethics and ethical decision-making — 12 MCQs](MCQs/02-Professional-Ethics-and-Ethical-Decision-Making-12-MCQs.md) · [Browse all MCQ banks](MCQs/). Availability does not imply learner completion or independent clinical certification.
 
-### Concepts and topic coverage
-
-- [Topic map](Concepts/Professional-Ethics-Law-and-Informatics-Topic-Coverage-Map.md)
-
-### Topic-wise original questions
-
-- [4 starter MCQs](MCQs/Professional-Ethics-Law-and-Informatics-Topic-Wise-Starter-MCQs.md)
-
-### Chapter-only mocks
-
-- [Mock plan](Mock-Tests/Professional-Ethics-Law-and-Informatics-Mock-Test-Plan.md)
-
-### Previous Year Questions
-
-- [Research register](Previous-Year-Questions/Professional-Ethics-Law-and-Informatics-Past-Paper-Research-Register.md)
+| Section | Open |
+|---|---|
+| Concepts and topic coverage | [Topic map](Concepts/Professional-Ethics-Law-and-Informatics-Topic-Coverage-Map.md) |
+| Topic-wise original questions | [4 starter MCQs](MCQs/Professional-Ethics-Law-and-Informatics-Topic-Wise-Starter-MCQs.md) |
+| Chapter-only mocks | [Mock plan](Mock-Tests/Professional-Ethics-Law-and-Informatics-Mock-Test-Plan.md) |
+| Previous Year Questions | [Research register](Previous-Year-Questions/Professional-Ethics-Law-and-Informatics-Past-Paper-Research-Register.md) |
 
 [Full syllabus index](../NORCET-Full-Chapter-Index.md) · [Repository home](../../README.md)

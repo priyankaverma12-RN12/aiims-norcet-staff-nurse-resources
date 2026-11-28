@@ -4,23 +4,12 @@
 
 Study expansion in progress; four original starter questions remain included in the topic count. Availability does not imply learner completion or independent clinical certification. [Browse all MCQ banks](MCQs/). [Canonical PR61 index](MCQs/Community-Health-Nursing-Batch-01-Candidate-Index.md) · [Allocated PR62 index](MCQs/Community-Health-Nursing-Topic-Wise-MCQ-Index.md). The combined inventory excludes 62 alternate-practice questions and six held items; earlier candidate checkpoints below are historical records.
 
-## Study resources
+**Study resources**
 
-### Concepts and topic coverage
-
-- [Topic map](Concepts/Community-Health-Nursing-Topic-Coverage-Map.md)
-
-### Topic-wise original questions
-
-- [4 starter MCQs](MCQs/Community-Health-Nursing-Topic-Wise-Starter-MCQs.md)
-
-### Chapter-only mocks
-
-- [Mock plan](Mock-Tests/Community-Health-Nursing-Mock-Test-Plan.md)
-
-### Previous Year Questions
-
-- [Research register](Previous-Year-Questions/Community-Health-Nursing-Past-Paper-Research-Register.md)
+- **Concepts and topic coverage** — [Topic map](Concepts/Community-Health-Nursing-Topic-Coverage-Map.md)
+- **Topic-wise original questions** — [4 starter MCQs](MCQs/Community-Health-Nursing-Topic-Wise-Starter-MCQs.md)
+- **Chapter-only mocks** — [Mock plan](Mock-Tests/Community-Health-Nursing-Mock-Test-Plan.md)
+- **Previous Year Questions** — [Research register](Previous-Year-Questions/Community-Health-Nursing-Past-Paper-Research-Register.md)
 
 [Full syllabus index](../NORCET-Full-Chapter-Index.md) · [Repository home](../../README.md)
 

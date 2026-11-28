@@ -4,23 +4,12 @@
 
 Study expansion in progress; availability does not imply learner completion or full curriculum certification. [Browse all MCQ banks](MCQs/).
 
-## Study resources
+**Study resources**
 
-### Concepts and topic coverage
-
-- [Topic map](Concepts/Pharmacology-Topic-Coverage-Map.md)
-
-### Topic-wise original questions
-
-- [4 starter MCQs](MCQs/Pharmacology-Topic-Wise-Starter-MCQs.md)
-
-### Chapter-only mocks
-
-- [Mock plan](Mock-Tests/Pharmacology-Mock-Test-Plan.md)
-
-### Previous Year Questions
-
-- [Research register](Previous-Year-Questions/Pharmacology-Past-Paper-Research-Register.md)
+- **Concepts and topic coverage** — [Topic map](Concepts/Pharmacology-Topic-Coverage-Map.md)
+- **Topic-wise original questions** — [4 starter MCQs](MCQs/Pharmacology-Topic-Wise-Starter-MCQs.md)
+- **Chapter-only mocks** — [Mock plan](Mock-Tests/Pharmacology-Mock-Test-Plan.md)
+- **Previous Year Questions** — [Research register](Previous-Year-Questions/Pharmacology-Past-Paper-Research-Register.md)
 
 [Full syllabus index](../NORCET-Full-Chapter-Index.md) · [Repository home](../../README.md)
 
