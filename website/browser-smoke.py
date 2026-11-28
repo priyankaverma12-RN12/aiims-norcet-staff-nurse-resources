@@ -101,7 +101,13 @@ try:
         assert page.locator(".topbar").evaluate("e=>getComputedStyle(e).position")== "sticky"
         # V11.2: actual computed layout, keyboard focus and daily milestone grid.
         expect(page.locator("#home #library-overview")).to_have_count(0)
-        expect(page.locator("#home-question-total")).to_contain_text("available questions")
+        totals=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))["totals"]
+        kinds=("mcq","mock","pyq","imported","embedded")
+        total_label=page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(totals[k] for k in kinds))
+        expect(page.locator("#home-question-total")).to_have_text(total_label+" available questions")
+        expect(page.locator("#home-question-breakdown")).to_be_visible()
+        for kind in kinds:
+            expect(page.locator("#home-question-count-"+kind)).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",totals[kind]))
         expect(page.locator("#library-overview")).to_be_hidden()
         expect(page.locator("#performance-panel")).to_have_attribute("open","")
         expect(page.locator(".performance-period")).to_have_count(3)
@@ -529,6 +535,10 @@ try:
             mobile = ctx.new_page()
             mobile.goto(base)
             expect(mobile.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
+            expect(mobile.locator("#home-question-total")).to_have_text(total_label+" available questions")
+            expect(mobile.locator("#home-question-breakdown")).to_be_visible()
+            for kind in kinds:
+                expect(mobile.locator("#home-question-count-"+kind)).to_have_text(mobile.evaluate("(n)=>n.toLocaleString('en-IN')",totals[kind]))
             expect(mobile.locator("#library")).to_be_hidden()
             expect(mobile.locator("#home #library")).to_have_count(0)
             expect(mobile.locator("#chapters .chapter")).to_have_count(0)
@@ -584,6 +594,9 @@ try:
             expect(mobile.locator("#chapters .chapter").first).to_be_visible(timeout=30000)
             expect(mobile.locator("#home")).to_be_hidden()
             expect(mobile.locator("#library #library-overview")).to_be_visible()
+            expect(mobile.locator("#mcq-total")).to_have_text(total_label)
+            for kind in kinds:
+                expect(mobile.locator("#question-count-"+kind)).to_have_text(mobile.evaluate("(n)=>n.toLocaleString('en-IN')",totals[kind]))
             if width<=600:
                 assert mobile.locator(".stats").bounding_box()["height"]<=255
             expect(mobile.locator("#library-link")).to_have_attribute("aria-current","page")

@@ -51,7 +51,7 @@ with sync_playwright() as p:
             raise AssertionError("Published JSON does not exactly match deployment snapshot: "+filename)
         print("Published JSON exact readback:",filename,flush=True)
     # Compare public versioned assets with the exact checked-out deployment bytes.
-    asset_versions={"styles.css":"12.8","app.js":"12.7","titles.js":"11.4.1","progress.js":"12.2","routine.js":"12.8","study-ui.js":"12.4","quiz.js":"12.7","media.js":"11.9.2","favicon.svg":"1"}
+    asset_versions={"styles.css":"12.8","app.js":"12.8.1-count","titles.js":"11.4.1","progress.js":"12.2","routine.js":"12.8","study-ui.js":"12.4","quiz.js":"12.7","media.js":"11.9.2","favicon.svg":"1"}
     for filename,version in asset_versions.items():
         response=api.get(urljoin(base,filename)+"?v="+version+"&build="+commit,headers={"Cache-Control":"no-cache"})
         assert response.ok and response.body()==(site/filename).read_bytes(), f"Published asset differs: {filename}"
@@ -106,7 +106,10 @@ with sync_playwright() as p:
         totals=expected["totals"]
         kinds=("mcq","mock","pyq","imported","embedded")
         total_label=page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(totals[k] for k in kinds))
-        expect(page.locator("#home-question-total")).to_contain_text(total_label+" available questions")
+        expect(page.locator("#home-question-total")).to_have_text(total_label+" available questions")
+        expect(page.locator("#home-question-breakdown")).to_be_visible()
+        for kind in kinds:
+            expect(page.locator("#home-question-count-"+kind)).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",totals[kind]))
         page.locator("#library-link").click()
         expect(page.locator("#library #library-overview")).to_be_visible()
         expect(page.locator("#mcq-total")).to_have_text(total_label)
