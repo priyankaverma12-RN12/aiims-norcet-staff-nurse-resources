@@ -2,6 +2,22 @@
 
 **Original practice | Medium/Difficult | Unattempted.** These are not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary topic learning and examination practice, not question provenance. All original MCQs remain original practice. Official Kerala PSC paper 87/2025 listing and final key refer to the same exam; the linked OMR paper could not be retrieved, and the final key was read as text but not visually rendered. No question-level match or official NORCET PYQ is asserted. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Textbook | [OpenStax 18.1 Overview of blood](https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood) | Blood composition and functions |
+| Textbook | [OpenStax 18.2 Production of formed elements](https://openstax.org/books/anatomy-and-physiology-2e/pages/18-2-production-of-the-formed-elements) | Hematopoiesis |
+| Textbook | [OpenStax 18.5 Hemostasis](https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis) | Platelets and coagulation |
+| Practice | [OpenStax chapter 18 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/18-review-questions) | Publisher practice, not PYQs |
+| Video | [Dr Matt & Dr Mike – Blood Clotting](https://www.youtube.com/watch?v=ZcoEajlESiI) | Stages of hemostasis |
+| Textbook download | [OpenStax anatomy and physiology download portal](https://openstax.org/subjects/anatomy-and-physiology) | Free textbook access including PDF option |
+| Official Staff Nurse paper listing | [Kerala PSC 87/2025 (18 July 2025)](https://www.keralapsc.gov.in/ml/node/53712) | Full-exam practice; linked question paper was not retrievable |
+| Official final answer key PDF | [Kerala PSC 87/2025 final key](https://www.keralapsc.gov.in/sites/default/files/2025-08/final_key_staff_nurse_grii.pdf) | Official text verified; visual rendering unavailable; use matching booklet code |
+| Official NORCET information | [AIIMS NORCET-10](https://aiimsexams.ac.in/advertisement/699d90c3a5c5ab7d59ac721b) | Exam information only, not an official PYQ |
+
 ### Q1. Which organ produces most erythropoietin in a healthy adult?
 
 **Difficulty:** Medium | **Priority:** Medium

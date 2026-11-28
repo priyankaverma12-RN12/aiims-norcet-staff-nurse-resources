@@ -2,6 +2,22 @@
 
 **Original practice | Medium/Difficult | Unattempted.** These are not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary topic learning and examination practice, not question provenance. All original MCQs remain original practice. Official Kerala PSC paper 87/2025 listing and final key refer to the same exam; the linked OMR paper could not be retrieved, and the final key was read as text but not visually rendered. No question-level match or official NORCET PYQ is asserted. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Textbook | [OpenStax 10.2 Skeletal muscle](https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle) | Muscle architecture and NMJ |
+| Textbook | [OpenStax 10.3 Muscle fiber contraction and relaxation](https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation) | Cross-bridge cycle and energy |
+| Textbook | [OpenStax 4.4 Muscle tissue and motion](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-4-muscle-tissue-and-motion) | Muscle tissue types |
+| Practice | [OpenStax chapter 10 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/10-review-questions) | Publisher practice, not PYQs |
+| Video | [RegisteredNurseRN skeletal muscle tissue](https://www.youtube.com/watch?v=N0BEov3ZAjQ) | Sarcomere and contraction |
+| Textbook download | [OpenStax anatomy and physiology download portal](https://openstax.org/subjects/anatomy-and-physiology) | Free textbook access including PDF option |
+| Official Staff Nurse paper listing | [Kerala PSC 87/2025 (18 July 2025)](https://www.keralapsc.gov.in/ml/node/53712) | Full-exam practice; linked question paper was not retrievable |
+| Official final answer key PDF | [Kerala PSC 87/2025 final key](https://www.keralapsc.gov.in/sites/default/files/2025-08/final_key_staff_nurse_grii.pdf) | Official text verified; visual rendering unavailable; use matching booklet code |
+| Official NORCET information | [AIIMS NORCET-10](https://aiimsexams.ac.in/advertisement/699d90c3a5c5ab7d59ac721b) | Exam information only, not an official PYQ |
+
 ### Q1. Which muscle tissue is striated, voluntary and usually multinucleated?
 
 **Difficulty:** Medium | **Priority:** Medium

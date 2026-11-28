@@ -2,6 +2,23 @@
 
 **Original practice | Medium/Difficult | Unattempted.** These are not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary topic learning and examination practice, not question provenance. All original MCQs remain original practice. Official Kerala PSC paper 87/2025 listing and final key refer to the same exam; the linked OMR paper could not be retrieved, and the final key was read as text but not visually rendered. No question-level match or official NORCET PYQ is asserted. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Textbook | [OpenStax 6.2 Bone classification](https://openstax.org/books/anatomy-and-physiology-2e/pages/6-2-bone-classification) | Bone types |
+| Textbook | [OpenStax 6.3 Bone structure](https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure) | Bone anatomy and histology |
+| Textbook | [OpenStax 9.1 Classification of joints](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints) | Structural and functional classification |
+| Textbook | [OpenStax 9.4 Synovial joints](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints) | Joint anatomy and movement |
+| Practice | [OpenStax chapter 9 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-review-questions) | Publisher practice, not PYQs |
+| Video | [The Joints Explained – G.BSN by Tutor](https://www.youtube.com/watch?v=kXLf1y5IuCg) | Joint classes and movements |
+| Textbook download | [OpenStax anatomy and physiology download portal](https://openstax.org/subjects/anatomy-and-physiology) | Free textbook access including PDF option |
+| Official Staff Nurse paper listing | [Kerala PSC 87/2025 (18 July 2025)](https://www.keralapsc.gov.in/ml/node/53712) | Full-exam practice; linked question paper was not retrievable |
+| Official final answer key PDF | [Kerala PSC 87/2025 final key](https://www.keralapsc.gov.in/sites/default/files/2025-08/final_key_staff_nurse_grii.pdf) | Official text verified; visual rendering unavailable; use matching booklet code |
+| Official NORCET information | [AIIMS NORCET-10](https://aiimsexams.ac.in/advertisement/699d90c3a5c5ab7d59ac721b) | Exam information only, not an official PYQ |
+
 ### Q1. Which bone cell is primarily responsible for laying down new bone matrix?
 
 **Difficulty:** Medium | **Priority:** Medium
