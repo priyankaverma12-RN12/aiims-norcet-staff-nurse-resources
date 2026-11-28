@@ -8,18 +8,18 @@
 
 **Difficulty:** Easy | **Topic:** Observation identification | **Priority:** High | **Provenance:** Original practice
 
-- **A.** LOINC
-- **B.** DICOM
+- **A.** DICOM
+- **B.** LOINC
 - **C.** ICD
 - **D.** FHIR
 
 <details><summary>Answer aur easy explanation dekho</summary>
 
-**Correct: A. LOINC**
+**Correct: B. LOINC**
 
-- **A. Kyun sahi?** LOINC test ya observation ko ek standard identity deta hai. Jab sodium report doosre hospital ke computer mein pahunchti hai, toh code batata hai ki kaunsi measurement hui thi. Isse nurse result ko sahi test ke saath jod sakti hai.
+- **A. Kyun galat?** DICOM medical images aur unse judi information ko handle karta hai. Ye sodium test ki standard identity dene ka primary system nahi hai.
 
-- **B. Kyun galat?** DICOM medical images aur unse judi information ko handle karta hai. Ye sodium test ki standard identity dene ka primary system nahi hai.
+- **B. Kyun sahi?** LOINC test ya observation ko ek standard identity deta hai. Jab sodium report doosre hospital ke computer mein pahunchti hai, toh code batata hai ki kaunsi measurement hui thi. Isse nurse result ko sahi test ke saath jod sakti hai.
 
 - **C. Kyun galat?** ICD ka main use diseases aur health conditions ko classify karna hai. Is question mein disease nahi, laboratory test ki pehchan poochhi gayi hai.
 
@@ -29,7 +29,7 @@
 
 **Academic references:** [LOINC overview](https://loinc.org/ABOUT) · [EHR Standards for India](https://www.nrces.in/standards/ehr-standards-for-india).
 
-**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead; Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
+**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead. Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
 
 **Exam evidence:** Original practice. No authentic matching paper or official answer key identified. Exact-question video and timestamp remain unverified.
 
@@ -40,27 +40,27 @@
 **Difficulty:** Easy | **Topic:** Medical imaging exchange | **Priority:** High | **Provenance:** Original practice
 
 - **A.** ICD
-- **B.** DICOM
+- **B.** SNOMED CT
 - **C.** LOINC
-- **D.** SNOMED CT
+- **D.** DICOM
 
 <details><summary>Answer aur easy explanation dekho</summary>
 
-**Correct: B. DICOM**
+**Correct: D. DICOM**
 
 - **A. Kyun galat?** ICD disease classification mein kaam aata hai. Image file ko radiology workstation tak bhejne ka main standard ye nahi hai.
 
-- **B. Kyun sahi?** DICOM se X-ray ya CT jaise medical images aur unki related information ko systems ke beech exchange karna possible hota hai. Nurse ko patient ki imaging report sahi patient aur sahi examination ke saath identify karne mein iska importance samajhna chahiye.
+- **B. Kyun galat?** SNOMED CT clinical terms ko common meaning deta hai. Iska role imaging file transmission se alag hai.
 
 - **C. Kyun galat?** LOINC kisi observation ya test ki identity bata sakta hai. Ye actual medical imaging communication ke liye DICOM ka replacement nahi hai.
 
-- **D. Kyun galat?** SNOMED CT clinical terms ko common meaning deta hai. Iska role imaging file transmission se alag hai.
+- **D. Kyun sahi?** DICOM se X-ray ya CT jaise medical images aur unki related information ko systems ke beech exchange karna possible hota hai. Nurse ko patient ki imaging report sahi patient aur sahi examination ke saath identify karne mein iska importance samajhna chahiye.
 
 **Exam clue:** Image ka signal mile toh DICOM ko yaad karo, lekin image ki interpretation trained clinician karta hai.
 
 **Academic references:** [DICOM scope](https://dicom.nema.org/medical/dicom/2023e/output/chtml/part01/chapter_1.html) · [EHR Standards for India](https://www.nrces.in/standards/ehr-standards-for-india).
 
-**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead; Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
+**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead. Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
 
 **Exam evidence:** Original practice. No authentic matching paper or official answer key identified. Exact-question video and timestamp remain unverified.
 
@@ -70,20 +70,20 @@
 
 **Difficulty:** Easy | **Topic:** Clinical terminology | **Priority:** High | **Provenance:** Original practice
 
-- **A.** DICOM
+- **A.** SNOMED CT
 - **B.** JPEG
-- **C.** SNOMED CT
+- **C.** DICOM
 - **D.** PDF
 
 <details><summary>Answer aur easy explanation dekho</summary>
 
-**Correct: C. SNOMED CT**
+**Correct: A. SNOMED CT**
 
-- **A. Kyun galat?** DICOM medical imaging information se juda standard hai. Iska main kaam clinical findings ki common terminology banana nahi hai.
+- **A. Kyun sahi?** SNOMED CT clinical terms ko standard concepts se jodta hai. Jaise alag staff ek hi finding ke liye alag words use karein, toh correct coded concept se systems ko same meaning samajhne mein madad milti hai. Isse handover aur record exchange clearer ho sakta hai.
 
 - **B. Kyun galat?** JPEG ek image format hai. Ismein picture store ho sakti hai, lekin clinical finding ko common machine-readable meaning dena iska purpose nahi hai.
 
-- **C. Kyun sahi?** SNOMED CT clinical terms ko standard concepts se jodta hai. Jaise alag staff ek hi finding ke liye alag words use karein, toh correct coded concept se systems ko same meaning samajhne mein madad milti hai. Isse handover aur record exchange clearer ho sakta hai.
+- **C. Kyun galat?** DICOM medical imaging information se juda standard hai. Iska main kaam clinical findings ki common terminology banana nahi hai.
 
 - **D. Kyun galat?** PDF document ko ek readable form mein store karta hai. Sirf PDF hone se clinical concept automatically standardized nahi ho jaata.
 
@@ -91,7 +91,7 @@
 
 **Academic references:** [SNOMED International](https://www.snomed.org/what-is-snomed-ct) · [EHR Standards for India](https://www.nrces.in/standards/ehr-standards-for-india).
 
-**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead; Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
+**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead. Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
 
 **Exam evidence:** Original practice. No authentic matching paper or official answer key identified. Exact-question video and timestamp remain unverified.
 
@@ -103,26 +103,26 @@
 
 - **A.** JPEG
 - **B.** DICOM
-- **C.** LOINC
-- **D.** ICD
+- **C.** ICD
+- **D.** LOINC
 
 <details><summary>Answer aur easy explanation dekho</summary>
 
-**Correct: D. ICD**
+**Correct: C. ICD**
 
 - **A. Kyun galat?** JPEG image file format hai. Ye mortality categories ko standard tarike se classify nahi karta.
 
 - **B. Kyun galat?** DICOM diagnostic images ke exchange se sambandhit hai. District mortality statistics ke liye ye disease classification nahi hai.
 
-- **C. Kyun galat?** LOINC observations aur tests ki pehchan karta hai. Cause-of-death grouping ka main classification alag hota hai.
+- **C. Kyun sahi?** ICD diseases aur health-related conditions ko categories mein arrange karta hai. Isse different hospitals ke recorded causes of death ko consistent tarike se compare karne mein madad milti hai. Nursing records ki accurate information public health planning mein isi wajah se important hoti hai.
 
-- **D. Kyun sahi?** ICD diseases aur health-related conditions ko categories mein arrange karta hai. Isse different hospitals ke recorded causes of death ko consistent tarike se compare karne mein madad milti hai. Nursing records ki accurate information public health planning mein isi wajah se important hoti hai.
+- **D. Kyun galat?** LOINC observations aur tests ki pehchan karta hai. Cause-of-death grouping ka main classification alag hota hai.
 
 **Exam clue:** ICD mein disease classification yaad rakho, jabki LOINC mein observation ki identity yaad rakho.
 
 **Academic references:** [WHO ICD](https://www.who.int/standards/classifications/classification-of-diseases) · [EHR Standards for India](https://www.nrces.in/standards/ehr-standards-for-india).
 
-**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead; Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
+**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead. Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
 
 **Exam evidence:** Original practice. No authentic matching paper or official answer key identified. Exact-question video and timestamp remain unverified.
 
@@ -132,20 +132,20 @@
 
 **Difficulty:** Easy | **Topic:** Electronic exchange standard | **Priority:** High | **Provenance:** Original practice
 
-- **A.** HL7 FHIR
+- **A.** JPEG only
 - **B.** DICOM only
-- **C.** JPEG only
+- **C.** HL7 FHIR
 - **D.** Spreadsheet macros
 
 <details><summary>Answer aur easy explanation dekho</summary>
 
-**Correct: A. HL7 FHIR**
+**Correct: C. HL7 FHIR**
 
-- **A. Kyun sahi?** HL7 FHIR ek health-data exchange standard hai. ABDM implementation guide mein FHIR ke through digital health records ko structured tarike se share karne ka framework diya gaya hai. Isse alag systems ke beech continuity of care support hoti hai.
+- **A. Kyun galat?** JPEG ek image format hai. Ye health records ke structured exchange ki poori requirements cover nahi karta.
 
 - **B. Kyun galat?** DICOM medical images ke liye important hai, lekin ABDM ke general clinical record exchange framework ko sirf imaging tak limit nahi kiya ja sakta.
 
-- **C. Kyun galat?** JPEG ek image format hai. Ye health records ke structured exchange ki poori requirements cover nahi karta.
+- **C. Kyun sahi?** HL7 FHIR ek health-data exchange standard hai. ABDM implementation guide mein FHIR ke through digital health records ko structured tarike se share karne ka framework diya gaya hai. Isse alag systems ke beech continuity of care support hoti hai.
 
 - **D. Kyun galat?** Spreadsheet macro kisi spreadsheet ka repetitive kaam automate kar sakta hai. Ye ABDM clinical health data ka exchange standard nahi hai.
 
@@ -153,7 +153,7 @@
 
 **Academic references:** [NRCeS ABDM FHIR guide](https://www.nrces.in/ndhm/fhir/r4/index.html).
 
-**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead; Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
+**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead. Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
 
 **Exam evidence:** Original practice. No authentic matching paper or official answer key identified. Exact-question video and timestamp remain unverified.
 
@@ -163,28 +163,28 @@
 
 **Difficulty:** Easy | **Topic:** Health information exchange gateway | **Priority:** High | **Provenance:** Original practice
 
-- **A.** Blood bank refrigerator
-- **B.** Health Information Exchange and Consent Manager
-- **C.** Radiology exposure meter
-- **D.** Hospital attendance register
+- **A.** Health Information Exchange and Consent Manager
+- **B.** Health Facility Registry
+- **C.** Healthcare Professionals Registry
+- **D.** Health Information Provider
 
 <details><summary>Answer aur easy explanation dekho</summary>
 
-**Correct: B. Health Information Exchange and Consent Manager**
+**Correct: A. Health Information Exchange and Consent Manager**
 
-- **A. Kyun galat?** Blood bank refrigerator blood components ki safe storage mein kaam aata hai. Digital consent aur health-record exchange iska function nahi hai.
+- **A. Kyun sahi?** Health Information Exchange and Consent Manager, ya HIECM, ABDM network mein health information sharing ko patient consent se jodne mein madad karta hai. Isse record transfer ke waqt authorization ka process support hota hai. Nurse ko samajhna chahiye ki electronic availability ka matlab unrestricted access nahi hota.
 
-- **B. Kyun sahi?** Health Information Exchange and Consent Manager, ya HIECM, ABDM network mein health information sharing ko patient consent se jodne mein madad karta hai. Isse record transfer ke waqt authorization ka process support hota hai. Nurse ko samajhna chahiye ki electronic availability ka matlab unrestricted access nahi hota.
+- **B. Kyun galat?** Health Facility Registry health facilities ki identity aur listing se related hai. Record sharing ka consent workflow manage karna iska primary function nahi hai.
 
-- **C. Kyun galat?** Radiology exposure meter imaging ke technical measurement se juda hota hai. Ye consent-based record exchange ka component nahi hai.
+- **C. Kyun galat?** Healthcare Professionals Registry health professionals ki identity aur registration information se related hai. Ye record-sharing permission manage karne wala exchange component nahi hai.
 
-- **D. Kyun galat?** Attendance register staff attendance ka record rakhta hai. Ye participating health systems ke clinical record exchange ko manage nahi karta.
+- **D. Kyun galat?** Health Information Provider clinical record create karke share kar sakta hai. Ye exchange mein ek participating entity hai, lekin consent workflow facilitate karne wala HIECM component nahi hai.
 
 **Exam clue:** HIECM ke naam mein exchange aur consent dono likhe hain. Isi se iska purpose yaad rakho.
 
 **Academic references:** [Government of India ABDM update](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2152537) · [NRCeS ABDM FHIR guide](https://www.nrces.in/ndhm/fhir/r4/index.html).
 
-**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead; Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
+**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead. Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
 
 **Exam evidence:** Original practice. No authentic matching paper or official answer key identified. Exact-question video and timestamp remain unverified.
 
@@ -195,27 +195,27 @@
 **Difficulty:** Medium | **Topic:** Provider role in ABDM | **Priority:** High | **Provenance:** Original practice
 
 - **A.** Health Information User receiving the report
-- **B.** Patient acting as a record recipient
-- **C.** Health Information Provider
-- **D.** Consent Manager acting as the patient's approval
+- **B.** Health Facility Registry
+- **C.** Health Information Exchange and Consent Manager
+- **D.** Health Information Provider
 
 <details><summary>Answer aur easy explanation dekho</summary>
 
-**Correct: C. Health Information Provider**
+**Correct: D. Health Information Provider**
 
 - **A. Kyun galat?** Health Information User report dekhna ya receive karna chahta hai. Is case mein laboratory report bana rahi hai, isliye iska current role receiver wala nahi hai.
 
-- **B. Kyun galat?** Patient report ka subject ya recipient ho sakta hai. Laboratory ko patient ka role dena dono ke functions mix kar deta hai.
+- **B. Kyun galat?** Health Facility Registry mein facilities ki identity ka record ho sakta hai. Laboratory ka report create karke share karna ek registry ka function nahi hai.
 
-- **C. Kyun sahi?** Health Information Provider, ya HIP, digital health information generate karta hai aur compliant process se usse share karne ke liye ready rakhta hai. Is example mein laboratory source hai. Nurse ko source identify karna aana chahiye taaki report ke origin par doubt ho toh sahi facility se clarification li ja sake.
+- **C. Kyun galat?** Health Information Exchange and Consent Manager consent-based exchange facilitate karta hai. Report banana aur exchange ke consent workflow ko facilitate karna alag functions hain.
 
-- **D. Kyun galat?** Consent Manager consent ka process facilitate karta hai. Report banana aur patient ki permission manage karna alag functions hain.
+- **D. Kyun sahi?** Health Information Provider, ya HIP, digital health information generate karta hai aur compliant process se usse share karne ke liye ready rakhta hai. Is example mein laboratory source hai. Nurse ko source identify karna aana chahiye taaki report ke origin par doubt ho toh sahi facility se clarification li ja sake.
 
 **Exam clue:** Jis entity ne record banaya aur available kiya, us exchange mein use provider samjho. Receiver ka role alag hai.
 
 **Academic references:** [NRCeS ABDM FHIR guide](https://www.nrces.in/ndhm/fhir/r4/index.html).
 
-**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead; Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
+**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead. Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
 
 **Exam evidence:** Original practice. No authentic matching paper or official answer key identified. Exact-question video and timestamp remain unverified.
 
@@ -226,27 +226,27 @@
 **Difficulty:** Medium | **Topic:** Time-limited digital consent | **Priority:** High | **Provenance:** Original practice
 
 - **A.** Reuse the expired consent indefinitely
-- **B.** Ask the patient for a permanent password
+- **B.** Use the authorized process to obtain a fresh valid consent
 - **C.** Assume that consent is unnecessary because the hospital is registered
-- **D.** Use the authorized process to obtain a fresh valid consent
+- **D.** Ask the patient for a permanent password
 
 <details><summary>Answer aur easy explanation dekho</summary>
 
-**Correct: D. Use the authorized process to obtain a fresh valid consent**
+**Correct: B. Use the authorized process to obtain a fresh valid consent**
 
 - **A. Kyun galat?** Expired consent ko indefinite permission samajhna sahi nahi hai. Time limit khatam hone ke baad purani permission ko automatically active maan kar record nahi kholna chahiye.
 
-- **B. Kyun galat?** Patient ka permanent password lena consent ka proper replacement nahi hai. Isse security risk bhi badh sakta hai.
+- **B. Kyun sahi?** Routine ABDM sharing mein nurse ko authorized workflow ke through valid consent ensure karna chahiye. Jab previous permission expire ho chuki ho, toh nayi valid permission ka process follow karna patient ki control aur privacy ko protect karta hai. Emergency ya legally mandated exceptions ko alag applicable policy ke hisaab se handle kiya jaata hai.
 
 - **C. Kyun galat?** Hospital ka registered hona system mein participation batata hai. Isse routine patient record access ke liye valid consent ki requirement automatically khatam nahi ho jaati.
 
-- **D. Kyun sahi?** Routine ABDM sharing mein nurse ko authorized workflow ke through valid consent ensure karna chahiye. Jab previous permission expire ho chuki ho, toh nayi valid permission ka process follow karna patient ki control aur privacy ko protect karta hai. Emergency ya legally mandated exceptions ko alag applicable policy ke hisaab se handle kiya jaata hai.
+- **D. Kyun galat?** Patient ka permanent password lena consent ka proper replacement nahi hai. Isse security risk bhi badh sakta hai.
 
 **Exam clue:** Consent ko time-bound permission samjho, ek baar milne wala lifelong pass nahi.
 
 **Academic references:** [Government of India consent-based exchange](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2281466&lang=2&reg=48) · [Government of India ABDM update](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2152537).
 
-**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead; Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
+**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead. Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
 
 **Exam evidence:** Original practice. No authentic matching paper or official answer key identified. Exact-question video and timestamp remain unverified.
 
@@ -256,28 +256,28 @@
 
 **Difficulty:** Medium | **Topic:** Decision support and judgment | **Priority:** High | **Provenance:** Original practice
 
-- **A.** Review the clinical context and clarify the plan with the responsible clinician before acting
+- **A.** Change the patient's observations so that the reminder disappears
 - **B.** Follow the reminder automatically regardless of the patient's condition
 - **C.** Disable every reminder for all patients
-- **D.** Change the patient's observations so that the reminder disappears
+- **D.** Review the clinical context and clarify the plan with the responsible clinician before acting
 
 <details><summary>Answer aur easy explanation dekho</summary>
 
-**Correct: A. Review the clinical context and clarify the plan with the responsible clinician before acting**
+**Correct: D. Review the clinical context and clarify the plan with the responsible clinician before acting**
 
-- **A. Kyun sahi?** Clinical decision support nurse aur clinical team ko information ya reminder deta hai. Jab recommendation current patient condition se match nahi karti, toh patient assessment, applicable order aur responsible clinician se clarification important hai. Computer ka suggestion clinical judgment ka replacement nahi hai.
+- **A. Kyun galat?** Observations ko badal kar alert hatana false documentation hai. Isse next clinician wrong data par decision le sakta hai.
 
 - **B. Kyun galat?** Automatic action patient-specific contraindication ko ignore kar sakta hai. Alert useful ho sakta hai, lekin use blindly follow karna safe nahi hai.
 
 - **C. Kyun galat?** Har reminder band karne se useful safety warnings bhi miss ho sakti hain. System-related problem ko authorized team ke through review karna chahiye.
 
-- **D. Kyun galat?** Observations ko badal kar alert hatana false documentation hai. Isse next clinician wrong data par decision le sakta hai.
+- **D. Kyun sahi?** Clinical decision support nurse aur clinical team ko information ya reminder deta hai. Jab recommendation current patient condition se match nahi karti, toh patient assessment, applicable order aur responsible clinician se clarification important hai. Computer ka suggestion clinical judgment ka replacement nahi hai.
 
 **Exam clue:** CDS mein S ka matlab support hai, substitute nahi. Patient ko assess karke decision verify karo.
 
 **Academic references:** [Clinical decision support](https://ecqi.healthit.gov/cds/about).
 
-**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead; Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
+**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead. Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
 
 **Exam evidence:** Original practice. No authentic matching paper or official answer key identified. Exact-question video and timestamp remain unverified.
 
@@ -308,7 +308,7 @@
 
 **Academic references:** [Government of India ABDM personal records](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2017129&lang=2&reg=48) · [Government of India ABDM update](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2152537).
 
-**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead; Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
+**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead. Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
 
 **Exam evidence:** Original practice. No authentic matching paper or official answer key identified. Exact-question video and timestamp remain unverified.
 
@@ -339,7 +339,7 @@
 
 **Academic references:** [EHR Standards for India](https://www.nrces.in/standards/ehr-standards-for-india) · [LOINC overview](https://loinc.org/ABOUT).
 
-**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead; Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
+**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead. Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
 
 **Exam evidence:** Original practice. No authentic matching paper or official answer key identified. Exact-question video and timestamp remain unverified.
 
@@ -349,28 +349,28 @@
 
 **Difficulty:** Medium | **Topic:** Missing results versus measured zero | **Priority:** High | **Provenance:** Original practice
 
-- **A.** A value of zero to complete the field
+- **A.** The accurate reason that the measurement was not obtained
 - **B.** A normal result chosen from the previous shift
 - **C.** An invented average from nearby beds
-- **D.** The accurate reason that the measurement was not obtained
+- **D.** A value of zero to complete the field
 
 <details><summary>Answer aur easy explanation dekho</summary>
 
-**Correct: D. The accurate reason that the measurement was not obtained**
+**Correct: A. The accurate reason that the measurement was not obtained**
 
-- **A. Kyun galat?** Zero ek actual numeric result hota hai. Jab measurement hui hi nahi, toh zero likhne se false finding create ho sakti hai.
+- **A. Kyun sahi?** Nurse ko accurately record karna chahiye ki measurement obtain nahi hui aur kyun nahi hui. Patient ki condition ke hisaab se measurement dobara lena ya issue escalate karna zaroori ho sakta hai. Electronic missing-data reason actual zero se alag meaning rakhta hai.
 
 - **B. Kyun galat?** Previous shift ka normal value abhi ki missing measurement prove nahi karta. Purana result copy karne se change in condition miss ho sakta hai.
 
 - **C. Kyun galat?** Nearby bed ke patients ki values is patient ki measurement nahi hoti. Average invent karna clinical data ko unreliable bana deta hai.
 
-- **D. Kyun sahi?** Nurse ko accurately record karna chahiye ki measurement obtain nahi hui aur kyun nahi hui. Patient ki condition ke hisaab se measurement dobara lena ya issue escalate karna zaroori ho sakta hai. Electronic missing-data reason actual zero se alag meaning rakhta hai.
+- **D. Kyun galat?** Zero ek actual numeric result hota hai. Jab measurement hui hi nahi, toh zero likhne se false finding create ho sakti hai.
 
 **Exam clue:** Not measured aur measured zero alag cheezein hain. Blank ko guess se fill mat karo.
 
 **Academic references:** [HL7 observation definitions](https://hl7.org/fhir/observation-definitions.html).
 
-**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead; Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
+**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead. Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
 
 **Exam evidence:** Original practice. No authentic matching paper or official answer key identified. Exact-question video and timestamp remain unverified.
 
@@ -380,18 +380,18 @@
 
 **Difficulty:** Difficult | **Topic:** Meaning of coded observations | **Priority:** High | **Provenance:** Original practice
 
-- **A.** Verify the original result and arrange correction of the incorrect test mapping through the approved process
-- **B.** Treat the result as fasting because the receiving screen uses that label
+- **A.** Treat the result as fasting because the receiving screen uses that label
+- **B.** Verify the original result and arrange correction of the incorrect test mapping through the approved process
 - **C.** Change the original laboratory report to agree with the receiving screen
 - **D.** Apply fasting reference limits without checking the source
 
 <details><summary>Answer aur easy explanation dekho</summary>
 
-**Correct: A. Verify the original result and arrange correction of the incorrect test mapping through the approved process**
+**Correct: B. Verify the original result and arrange correction of the incorrect test mapping through the approved process**
 
-- **A. Kyun sahi?** Mapping ka matlab ek system ke test ko doosre system ke correct code ya label se jodna hai. Jab original random glucose ko receiving screen fasting dikha rahi hai, toh result ki interpretation badal sakti hai. Nurse original report verify karke approved correction process aur responsible clinician ko involve karti hai. Jab tak difference clear nahi hota, misleading label par clinical decision nahi lena chahiye.
+- **A. Kyun galat?** Receiving screen ka label galat map ho sakta hai. Sirf screen ke naam par fasting interpretation karne se patient ka assessment wrong ho sakta hai.
 
-- **B. Kyun galat?** Receiving screen ka label galat map ho sakta hai. Sirf screen ke naam par fasting interpretation karne se patient ka assessment wrong ho sakta hai.
+- **B. Kyun sahi?** Mapping ka matlab ek system ke test ko doosre system ke correct code ya label se jodna hai. Jab original random glucose ko receiving screen fasting dikha rahi hai, toh result ki interpretation badal sakti hai. Nurse original report verify karke approved correction process aur responsible clinician ko involve karti hai. Jab tak difference clear nahi hota, misleading label par clinical decision nahi lena chahiye.
 
 - **C. Kyun galat?** Original report ko galat receiving label se match karne ke liye badalna record ki authenticity damage karta hai. Correct source ko preserve karna chahiye.
 
@@ -401,7 +401,7 @@
 
 **Academic references:** [LOINC term components](https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term) · [EHR Standards for India](https://www.nrces.in/standards/ehr-standards-for-india).
 
-**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead; Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
+**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead. Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
 
 **Exam evidence:** Original practice. No authentic matching paper or official answer key identified. Exact-question video and timestamp remain unverified.
 
@@ -412,19 +412,19 @@
 **Difficulty:** Difficult | **Topic:** Measurement-unit mismatch | **Priority:** High | **Provenance:** Original practice
 
 - **A.** Document a 72 kg gain without checking the units
-- **B.** Verify the units and correct or reconcile the display using the approved process
-- **C.** Remove the earlier weight so that the graph looks normal
+- **B.** Remove the earlier weight so that the graph looks normal
+- **C.** Verify the units and correct or reconcile the display using the approved process
 - **D.** Average the numbers as 96 kg
 
 <details><summary>Answer aur easy explanation dekho</summary>
 
-**Correct: B. Verify the units and correct or reconcile the display using the approved process**
+**Correct: C. Verify the units and correct or reconcile the display using the approved process**
 
 - **A. Kyun galat?** 132 lb ko 132 kg maan lena wrong unit interpretation hai. Isse ek false large weight gain appear hoga aur care planning mislead ho sakti hai.
 
-- **B. Kyun sahi?** Nurse ko original values aur units verify karni chahiye. 132 lb approximately 60 kg hota hai, isliye readings broadly similar ho sakti hain. Incorrect trend display ko authorized process se reconcile karna aur patient ki actual condition assess karna safe approach hai.
+- **B. Kyun galat?** Purani reading delete karne se real data history lose ho sakti hai. Problem display ki unit handling mein hai, original reading ko chhupana iska solution nahi hai.
 
-- **C. Kyun galat?** Purani reading delete karne se real data history lose ho sakti hai. Problem display ki unit handling mein hai, original reading ko chhupana iska solution nahi hai.
+- **C. Kyun sahi?** Nurse ko original values aur units verify karni chahiye. 132 lb approximately 60 kg hota hai, isliye readings broadly similar ho sakti hain. Incorrect trend display ko authorized process se reconcile karna aur patient ki actual condition assess karna safe approach hai.
 
 - **D. Kyun galat?** Different units wale numeric values directly average nahi kiye ja sakte. 96 kg nikalna mathematically misleading hoga.
 
@@ -432,7 +432,7 @@
 
 **Academic references:** [EHR Standards for India](https://www.nrces.in/standards/ehr-standards-for-india) · [LOINC overview](https://loinc.org/ABOUT).
 
-**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead; Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
+**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead. Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
 
 **Exam evidence:** Original practice. No authentic matching paper or official answer key identified. Exact-question video and timestamp remain unverified.
 
@@ -442,20 +442,20 @@
 
 **Difficulty:** Difficult | **Topic:** Closed-loop result communication | **Priority:** High | **Provenance:** Original practice
 
-- **A.** Wait until the next shift for the electronic inbox to refresh
+- **A.** Use the approved alternative communication route, verify receipt by the responsible clinician and report the interface fault
 - **B.** Assume the result was normal because no alert arrived
-- **C.** Use the approved alternative communication route, verify receipt by the responsible clinician and report the interface fault
+- **C.** Wait until the next shift for the electronic inbox to refresh
 - **D.** Ask the patient to interpret the laboratory result
 
 <details><summary>Answer aur easy explanation dekho</summary>
 
-**Correct: C. Use the approved alternative communication route, verify receipt by the responsible clinician and report the interface fault**
+**Correct: A. Use the approved alternative communication route, verify receipt by the responsible clinician and report the interface fault**
 
-- **A. Kyun galat?** Next shift tak wait karne se urgent result par action delay ho sakta hai. Electronic delivery fail ho chuki hai, isliye alternative route abhi use karna important hai.
+- **A. Kyun sahi?** Closed-loop communication mein information sirf bhejna kaafi nahi hai. Nurse approved route se urgent result communicate karti hai, responsible clinician ke receipt ko confirm karti hai aur required patient assessment aur escalation karti hai. Interface fault bhi report hota hai taaki doosre patients ke results miss na hon.
 
 - **B. Kyun galat?** Alert nahi aana normal result ka proof nahi hai. Interface problem ke kaaran important report bhi screen par nahi aa sakti.
 
-- **C. Kyun sahi?** Closed-loop communication mein information sirf bhejna kaafi nahi hai. Nurse approved route se urgent result communicate karti hai, responsible clinician ke receipt ko confirm karti hai aur required patient assessment aur escalation karti hai. Interface fault bhi report hota hai taaki doosre patients ke results miss na hon.
+- **C. Kyun galat?** Next shift tak wait karne se urgent result par action delay ho sakta hai. Electronic delivery fail ho chuki hai, isliye alternative route abhi use karna important hai.
 
 - **D. Kyun galat?** Patient ko result interpret karne ki responsibility dena safe clinical workflow nahi hai. Urgent report qualified care team tak pahunchni chahiye.
 
@@ -463,7 +463,7 @@
 
 **Academic references:** [SAFER result reporting](https://healthit.gov/resources/2025-safer-guide-test-results-reporting-and-follow-up/) · [Clinical decision support](https://ecqi.healthit.gov/cds/about).
 
-**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead; Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
+**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead. Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
 
 **Exam evidence:** Original practice. No authentic matching paper or official answer key identified. Exact-question video and timestamp remain unverified.
 
@@ -494,7 +494,7 @@
 
 **Academic references:** [HL7 observation time](https://fhir.hl7.org/fhir/observation.html) · [EHR Standards for India](https://www.nrces.in/standards/ehr-standards-for-india).
 
-**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead; Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
+**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead. Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).
 
 **Exam evidence:** Original practice. No authentic matching paper or official answer key identified. Exact-question video and timestamp remain unverified.
 
