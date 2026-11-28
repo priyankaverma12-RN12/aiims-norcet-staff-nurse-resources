@@ -1,10 +1,10 @@
 # Musculoskeletal System manual chapter claim
 
-State: FREE
-Owner: none
-Scope: no active write lease; continuation reserved at PR46.
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: issue72-pr46-publication-46144841455
+Scope: Publication only of 50 existing Musculoskeletal candidate paths.
+Claimed UTC: 2026-11-28T22:54:26.102Z
+Expiry UTC: 2026-11-28T23:24:26.102Z
 
 Released integration-pr46-eight-pairs-20261128T1227Z at verified checkpoint 61bda03143541718363b201dffb8e21421214c98. Eight related gait pairs replaced in commit 4dcd113225edeb4e308ba85044da9300559d4d6e. All twelve identified PR46/48 pairs allocated, earlier Q01/Q07/Q14/Q20 preserved, all 478 originals/1912 rationales retained, 4 Easy/4 Medium replacements. Exact readbacks passed. No live credit; independent clinical/semantic, curriculum, video, navigation and current-head CI gates remain. Preserve other sessions and schedules.
 
