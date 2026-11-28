@@ -7,7 +7,7 @@ function words(s){return String(s||'').replace(/\.md$/i,'').replace(/-/g,' ').re
 function titleCaseFirst(s){return s?s[0].toUpperCase()+s.slice(1):s}
 function resourceMeta(p,sourceHeading='',slots=null){
  const parts=p.split('/').filter(Boolean),chapter=words(parts[1]||'Study library'),name=parts.at(-1)||'',folder=parts[2]||'',isFolder=p.endsWith('/'),filename=words(name);
- const sectionNames={'Concepts':'Theory','MCQs':'MCQs','Mock-Tests':'Mock tests','Previous-Year-Questions':'Previous year questions','Revision':'Revision','Assets':'Illustrations'};
+ const sectionNames={'Concepts':'Theory','MCQs':'MCQs','Mock-Tests':'Mock tests','Previous-Year-Questions':'Previous year questions','External-Practice-MCQs':'External Practice Tests','Revision':'Revision','Assets':'Illustrations'};
  let type=sectionNames[folder]||'Study resource',title=cleanTitle(sourceHeading)||filename;
  const draft=/(?:^|[-_ ])draft(?:[-_ .]|$)/i.test(name);
  if(isFolder){title=sectionNames[name]||words(name);type='Resource collection'}
@@ -19,6 +19,7 @@ function resourceMeta(p,sourceHeading='',slots=null){
  else if(/(?:[- ]Index|[- ]Plan|[- ]Map|[- ]Register|[- ]Audit|[- ]Guide|[- ]Gaps|References)\.md$/i.test(name)){type=/Audit|Register|Gaps/i.test(name)?'Research and evidence notes':'Study guide'}
  else if(draft){type='Draft question set'}
  else if(folder==='Mock-Tests'||folder==='MCQs'&&/(?:^|[-_ ])mock(?:[-_ .]|\d)/i.test(name)){type='Mock test'}
+ else if(folder==='External-Practice-MCQs'){type=/Answer-Companion\.md$/i.test(name)?'Study guide':'Imported practice'}
  else if(folder==='MCQs'&&/imported|uploaded/i.test(name)){type='Imported practice'}
  else if(folder==='MCQs'){type='Topic MCQs'}
  else if(folder==='Previous-Year-Questions'){type='Previous year questions';if(/Reported|Memory-Based|Adaptation/i.test(name+' '+sourceHeading))type='Reported exam practice'}
