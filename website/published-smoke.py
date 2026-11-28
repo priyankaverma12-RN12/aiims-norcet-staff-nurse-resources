@@ -51,7 +51,7 @@ with sync_playwright() as p:
             raise AssertionError("Published JSON does not exactly match deployment snapshot: "+filename)
         print("Published JSON exact readback:",filename,flush=True)
     # Compare public versioned assets with the exact checked-out deployment bytes.
-    asset_versions={"styles.css":"12.6","app.js":"12.5","progress.js":"12.2","routine.js":"12.4","study-ui.js":"12.4","quiz.js":"12.3","media.js":"11.9.2","favicon.svg":"1"}
+    asset_versions={"styles.css":"12.8","app.js":"12.8.1-count","titles.js":"11.4.1","progress.js":"12.2","routine.js":"12.8","study-ui.js":"12.4","quiz.js":"12.7","media.js":"11.9.2","favicon.svg":"1"}
     for filename,version in asset_versions.items():
         response=api.get(urljoin(base,filename)+"?v="+version+"&build="+commit,headers={"Cache-Control":"no-cache"})
         assert response.ok and response.body()==(site/filename).read_bytes(), f"Published asset differs: {filename}"
@@ -72,7 +72,7 @@ with sync_playwright() as p:
         expect(page.locator("#library")).to_be_hidden()
         expect(page.locator("#home #library")).to_have_count(0)
         expect(page.locator("#chapters .chapter")).to_have_count(0)
-        for panel_id in ("#library-overview","#daily-panel","#recent-panel","#saved-panel"):
+        for panel_id in ("#performance-panel","#daily-panel","#recent-panel","#saved-panel"):
             expect(page.locator(panel_id)).to_have_attribute("open","")
         expect(page.locator(".daily-help")).to_have_count(0)
         for filename,version in asset_versions.items():
@@ -86,17 +86,37 @@ with sync_playwright() as p:
         expect(page.locator(".daily-total strong")).to_have_text("0 MCQs")
         expect(page.locator(".daily-goal-select select")).to_have_count(0)
         expect(page.locator("#home-link")).to_have_attribute("aria-current","page")
-        expect(page.locator("#library-overview")).to_have_attribute("open","")
-        assert page.locator(".stats").bounding_box()["height"]<=(255 if width<600 else 110)
+        expect(page.locator("#library-overview")).to_be_hidden()
+        expect(page.locator("#home #library-overview")).to_have_count(0)
+        expect(page.locator("#performance-panel")).to_have_attribute("open","")
+        expect(page.locator(".performance-period")).to_have_count(3)
+        expect(page.locator(".performance-stat")).to_have_count(4)
+        expect(page.locator(".performance-stat[data-kind=accuracy] strong")).to_have_text("—")
         assert page.locator(".hero").bounding_box()["height"]<=(300 if width<600 else 240)
-        assert page.locator(".stats").bounding_box()["y"]<page.locator("#daily-study").bounding_box()["y"]
-        expect(page.locator(".daily-week-details")).not_to_have_attribute("open","")
+        assert page.locator("#performance-panel").bounding_box()["y"]<page.locator("#daily-study").bounding_box()["y"]
+        expect(page.locator(".daily-week-details")).to_have_attribute("open","")
+        expect(page.locator(".study-day.today")).to_be_visible()
+        expect(page.locator(".week-highlights .week-highlight")).to_have_count(3)
+        expect(page.locator(".study-day.today .week-outcome")).to_have_count(4)
+        page.locator(".daily-week-details>summary").click()
+        expect(page.locator(".study-day.today")).to_be_hidden()
         page.locator(".daily-week-details>summary").click()
         expect(page.locator(".study-day.today")).to_be_visible()
-        page.locator(".daily-week-details>summary").click()
         print(f"V11.7 compact live overview and weekly disclosure passed at {width}x{height}.",flush=True)
-        expect(page.locator("#mcq-total")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",expected["totals"]["mcq"]))
+        totals=expected["totals"]
+        kinds=("mcq","mock","pyq","imported","embedded")
+        total_label=page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(totals[k] for k in kinds))
+        expect(page.locator("#home-question-total")).to_have_text(total_label+" available questions")
+        expect(page.locator("#home-question-breakdown")).to_be_visible()
+        for kind in kinds:
+            expect(page.locator("#home-question-count-"+kind)).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",totals[kind]))
         page.locator("#library-link").click()
+        expect(page.locator("#library #library-overview")).to_be_visible()
+        expect(page.locator("#mcq-total")).to_have_text(total_label)
+        for kind in kinds:
+            expect(page.locator("#question-count-"+kind)).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",totals[kind]))
+        expect(page.locator("#question-breakdown")).to_be_visible()
+        assert page.locator(".stats").bounding_box()["height"]<=(255 if width<600 else 110)
         expect(page.locator("#library .library-toolbar h1")).to_have_text("Chapters")
         expect(page.locator("#chapters .chapter").first).to_be_visible(timeout=30000)
         expect(page.locator("#home")).to_be_hidden()
@@ -470,6 +490,34 @@ with sync_playwright() as p:
         page.get_by_role("button",name="Submit test").click()
         page.get_by_role("button",name="Submit and see results").click()
         expect(page.locator(".quiz-bank-progress small")).to_contain_text("1 / 44 checked")
+        assert page.evaluate("(p)=>Object.values(loadRoutine().outcomes[localDay()][p]).some(v=>v==='correct'||v==='incorrect')",sample)
+        # All 44 were already checked today; a later partial submission must not erase earlier grades.
+        assert page.evaluate("(p)=>Object.values(loadRoutine().outcomes[localDay()][p]).filter(v=>v==='skipped').length",sample)==0
+        assert page.evaluate("()=>performanceStudyStats(loadRoutine()).daily.solved")==44
+        # Independent empty browser storage verifies a genuine first-time partial timed submission.
+        with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce") as fresh:
+            probe=fresh.new_page()
+            probe.goto(base+"?"+urlencode({"doc":sample,"build":commit}))
+            expect(probe.locator("#status")).to_have_text(__import__("re").compile(r"^Live source"),timeout=30000)
+            probe.get_by_role("button",name="Start timed practice").click()
+            probe.locator(".quiz-option input[value=B]").check()
+            probe.get_by_role("button",name="Submit test").click()
+            probe.get_by_role("button",name="Submit and see results").click()
+            assert probe.evaluate("()=>performanceStudyStats(loadRoutine()).daily.solved")==1
+            assert probe.evaluate("()=>performanceStudyStats(loadRoutine()).daily.unanswered")==43
+            probe.goto(base+"?build="+commit)
+            expect(probe.locator(".performance-period[data-period=daily] strong")).to_have_text("1")
+            expect(probe.locator(".performance-stat[data-kind=correct] strong")).to_have_text("1")
+            expect(probe.locator(".performance-stat[data-kind=incorrect] strong")).to_have_text("0")
+            expect(probe.locator(".performance-stat[data-kind=accuracy] strong")).to_have_text("100.0%")
+            expect(probe.locator(".performance-period[data-period=daily] .period-accuracy")).to_have_text("Accuracy 100.0%")
+            expect(probe.locator(".performance-stat[data-kind=unanswered] small")).to_have_text("97.7% of recorded slots")
+            expect(probe.locator(".performance-stat[data-kind=unanswered] strong")).to_have_text("43")
+            expect(probe.locator(".daily-week-details")).to_have_attribute("open","")
+            expect(probe.locator(".study-day.today .week-day-accuracy b")).to_have_text("100.0%")
+            expect(probe.locator(".study-day.today .week-outcome[data-kind=unanswered] b")).to_have_text("43")
+            assert probe.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
+        print(f"V12.7 published distinct daily answers, first-time skips and weighted accuracy passed at {width}x{height}.",flush=True)
         page.reload()
         expect(page.locator(".quiz-bank-progress small")).to_contain_text("1 / 44 checked",timeout=30000)
         # A wrong answer can be practised immediately, without waiting for the revision date.
@@ -693,5 +741,20 @@ with sync_playwright() as p:
 
         print(f"Automatic bank completion, cumulative coverage, remaining questions, reload, chapter tracker and reset passed at {width}x{height}.",flush=True)
         print(f"Published V8 UI {width}x{height}: chapter metrics, compact index, original source links, PYQ answers, reduced motion and responsive layout passed.",flush=True)
+        go({"doc":"Chapters/Respiratory-System/External-Practice-MCQs/"})
+        ready()
+        expect(page.locator("#reader-title")).to_have_text("External Practice Tests")
+        expect(page.locator(".file-card")).to_have_count(3)
+        fit()
+        go({"doc":"Chapters/Respiratory-System/External-Practice-MCQs/Respiratory-High-Yield-External-Test-03-30.md"})
+        ready()
+        expect(page.locator("#practice[data-scoreable=true]")).to_be_visible()
+        expect(page.locator("#practice")).to_contain_text("30 questions available for practice.")
+        fit()
+        go({"doc":"Chapters/Respiratory-System/External-Practice-MCQs/New-Heights-Academy-External-Test-02-50-Answer-Companion.md"})
+        ready()
+        expect(page.locator("#practice")).to_have_count(0)
+        fit()
+        print(f"Published external practice catalog and separate 30-question bank passed at {width}x{height}.",flush=True)
         ctx.close()
     browser.close()
