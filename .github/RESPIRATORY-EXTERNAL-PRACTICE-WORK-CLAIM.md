@@ -1,10 +1,10 @@
 # Respiratory external practice integration claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: respiratory-pr75-publication-2026-11-28T21:17:56.298Z
+Scope: PR75 exact-head publication only under learner's explicit merge instruction; no other branches or schedules.
+Claimed UTC: 2026-11-28T21:17:56.298Z
+Expiry UTC: 2026-11-28T21:47:56.298Z
 
 Learner publication authorization recorded in Issue72 continuation. Prior candidate head 0e141662adb3dcd5b3ff82e4144ba18a6927ba52, 30 imported full questions and 50-answer companion preserved. PR7/8 and PR76 remain independent owners; no changes to their branches.
 
