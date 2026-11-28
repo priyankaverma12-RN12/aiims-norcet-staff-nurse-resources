@@ -1,10 +1,10 @@
 # Geriatric Nursing manual work claim
 
-State: CLAIMED
-Owner: geriatric-pr39-disposition-20261128T2154Z
-Scope: Adopt existing non-scored Q16 reference proposal into draft PR39 only; preserve all authored material, no clinical certification or production merge
-Claimed UTC: 2026-11-28T21:54:38Z
-Expiry UTC: 2026-11-28T22:24:38Z
+State: FREE
+Owner: none
+Scope: none
+Claimed UTC: none
+Expiry UTC: none
 
 Last owner: geriatric-priority-20261128-0540Z. Active write lease released. Geriatric chapter candidate remains reserved under open draft PR #39, branch `geriatric-priority-20261128`. Coordinate before resuming or claiming overlapping work; do not restart or merge an unreviewed candidate.
 
