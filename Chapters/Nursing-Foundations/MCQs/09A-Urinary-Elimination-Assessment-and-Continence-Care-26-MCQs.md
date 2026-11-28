@@ -210,7 +210,7 @@ D. Record at least three days, including variations in usual activities
 
 ### Q7. A woman with stress urinary incontinence asks whether a supervised exercise programme should be abandoned after one week without improvement. Which response reflects recommended first-line care?
 
-**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice · **Exam focus:** NORCET / all-India Staff Nurse · **Topic:** Pelvic floor training duration
+**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice · **Exam focus:** NORCET / all-India Staff Nurse · **Topic:** Pelvic floor training duration · **[🟣 AIIMS Jodhpur Nursing Officer, 10 December 2019 — related reported concept only](https://testbook.com/question-answer/a-nurse-teaches-a-pregnant-client-to-perform-kegel--625dc7cca1f2495a3469d230)**
 
 A. Continue the supervised programme for at least three months, with review
 
@@ -229,6 +229,8 @@ D. Perform exercises only when leakage occurs
 - **C — Incorrect:** Catheter stress incontinence ke routine rehabilitation ka substitute nahi hai aur avoidable risks laata hai.
 - **D — Incorrect:** Regular planned practice chahiye. Sirf leakage ke moment par exercise karne se prescribed training dose complete nahi hoti.
 
+**Related exam evidence:** Is reported obstetric question mein pelvic floor strengthening ka purpose poochha gaya tha. Isse is question ki three-month training duration ya correct contraction assessment ka historical appearance prove nahi hota. Official paper aur key verify nahi hue hain.
+
 **Clinical reference:** [NICE NG123](https://www.nice.org.uk/guidance/ng123/chapter/recommendations)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#pelvic-floor-muscle-training)
@@ -243,7 +245,7 @@ D. Perform exercises only when leakage occurs
 
 ### Q8. During instruction, a woman repeatedly bears down instead of lifting and contracting her pelvic floor. What should the nurse do?
 
-**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice · **Exam focus:** NORCET / all-India Staff Nurse · **Topic:** Correct contraction
+**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice · **Exam focus:** NORCET / all-India Staff Nurse · **Topic:** Correct contraction · **[🟣 AIIMS Jodhpur Nursing Officer, 10 December 2019 — related reported concept only](https://testbook.com/question-answer/a-nurse-teaches-a-pregnant-client-to-perform-kegel--625dc7cca1f2495a3469d230)**
 
 A. Increase the number of repetitions immediately
 
@@ -261,6 +263,8 @@ D. Declare pelvic floor therapy ineffective without assessment
 - **B — Incorrect:** Straining abdomen ka pressure badhata hai. Yeh intended pelvic floor contraction ka replacement nahi hai.
 - **C — Correct:** Pehle correct contraction confirm karna chahiye. Trained clinician consent aur privacy ke saath assessment kare, phir suitable exercise plan sikhaye.
 - **D — Incorrect:** Technique correct kiye bina treatment ineffective declare karna premature hai.
+
+**Related exam evidence:** Is reported obstetric question mein pelvic floor strengthening ka purpose poochha gaya tha. Isse is question ki three-month training duration ya correct contraction assessment ka historical appearance prove nahi hota. Official paper aur key verify nahi hue hain.
 
 **Clinical reference:** [NICE NG123](https://www.nice.org.uk/guidance/ng123/chapter/recommendations)
 
@@ -301,7 +305,7 @@ D. One week
 
 **Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
 
-**Dedicated YouTube MCQ practice:** Specific coverage verification pending.
+**▶️ [Related MCQ practice — Canadian Nurse Expert, NCLEX-RN elimination knowledge check](https://www.youtube.com/watch?v=vdQdgMbIF-A).** Publisher description mein bladder training par question practice explicitly listed hai. NICE ki six-week duration wali exact item, timestamp aur playback verify nahi hue hain.
 
 </details>
 
@@ -334,7 +338,7 @@ D. Use the diary to set a tolerable interval and gradually extend it with urge-c
 
 **Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
 
-**Dedicated YouTube MCQ practice:** Specific coverage verification pending.
+**▶️ [Related MCQ practice — Canadian Nurse Expert, NCLEX-RN elimination knowledge check](https://www.youtube.com/watch?v=vdQdgMbIF-A).** Publisher description mein bladder training question practice explicitly listed hai. Is exact gradual interval scenario, timestamp aur playback verify nahi hue hain.
 
 </details>
 
@@ -389,10 +393,12 @@ D. Start a catheter because the patient cannot announce urgency
 
 **Correct answer: C. Provide planned toileting opportunities around the observed pattern and review outcomes**
 
-- **A — Incorrect:** Leakage ke baad hi toilet offer karna prevention ka opportunity miss karta hai.
-- **B — Incorrect:** Patient ki communication limitation ko dekhte hue independent schedule calculation realistic nahi hai.
-- **C — Correct:** Observed voiding pattern ke around scheduled assistance dene se patient ko timely opportunity milti hai. Outcomes ke basis par schedule adjust karte hain.
-- **D — Incorrect:** Communication problem alone indwelling catheter ka indication nahi hai.
+- **A — Incorrect:** Agar nurse sirf wet episode ke baad toilet offer karti hai, toh pehle se leakage prevent karne ka mauka chhoot jaata hai. Dependent patient ko planned assistance ki zaroorat ho sakti hai.
+- **B — Incorrect:** Patient apni need reliably communicate nahi kar pa raha hai. Isliye usse khud schedule calculate karne ko kehne ke bajay caregiver ko safe toileting plan arrange karna chahiye.
+- **C — Correct (best available option):** Nurse observed voiding pattern ke aas-paas pehle se toilet ki assistance plan karti hai aur phir dekhti hai ki leakage kam hua ya nahi. Is approach ko technically habit training ya habit retraining kehna zyada accurate hai, kyunki schedule patient ke usual pattern par based hai. Timed voiding mein caregiver fixed time intervals par toilet offer karta hai, jaise har do ghante. Dono scheduled toileting ke forms hain, lekin same technique nahi hain. Is question mein C hi preventive scheduled assistance ka option hai. Stem ki strict terminology aur option ki wording perfectly match nahi karti.
+- **D — Incorrect:** Patient ki communication difficulty apne aap mein indwelling catheter ka indication nahi hai. Catheter se infection aur injury ka risk ho sakta hai, isliye nurse individual assessment aur authorized indication ke according decision leti hai.
+
+**Terminology clarification:** [CHSS — scheduled voiding](https://www.chsselearning.org.uk/advancing-modules/04-bladder-and-bowel-rehabilitation-following-stroke/assessment-and-intervention/scheduled-voiding/) aur [Cochrane — timed voiding](https://pmc.ncbi.nlm.nih.gov/articles/PMC6993947/) fixed-interval timed voiding aur individual-pattern habit retraining ko alag batate hain. Original English stem, options aur key learner history ke liye preserve kiye gaye hain. Is item ko exact terminology test ke roop mein use na karein jab tak stem correction separately approve aur validate na ho.
 
 **Clinical reference:** [NIDDK treatment](https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/treatment)
 
@@ -474,7 +480,7 @@ D. Assess for retention promptly and seek prescriber review
 
 ### Q15. A patient taking a prescribed diuretic late in the evening reports disrupted sleep from repeated voiding. Which intervention is most appropriate?
 
-**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · Original practice · **Exam focus:** NORCET / all-India Staff Nurse · **Topic:** Diuretic timing
+**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · Original practice · **Exam focus:** NORCET / all-India Staff Nurse · **Topic:** Diuretic timing · **[🟣 PGIMER Chandigarh Staff Nurse Grade II, 2015 — related reported concept only](https://testbook.com/question-answer/a-nurse-teaches-the-client-with-heart-failure-to-t--62b70f3734e031410c43c9ad)**
 
 A. Discuss dose timing with the prescriber while maintaining the prescribed treatment
 
@@ -492,6 +498,10 @@ D. Restrict fluids irrespective of cardiac or renal status
 - **B — Incorrect:** Diuretic ko apne aap stop karne se underlying fluid overload ya blood pressure condition worsen ho sakti hai.
 - **C — Incorrect:** Bedtime par doses combine karna nocturnal urine production aur medication-related harm badha sakta hai.
 - **D — Incorrect:** Cardiac aur renal fluid plans individual hote hain. Blanket restriction safe nahi hai.
+
+**Related exam evidence:** Is third-party report mein morning furosemide aur raat ki sleep disturbance ka relation poochha gaya tha. Is question mein prescriber ke saath dose timing review karna hai. Official paper aur key verify nahi hue hain. Apne aap medicine stop ya dose change mat karo.
+
+[Additional clinical reference — diuretic timing and sleep disturbance, South Tees NHS](https://www.southtees.nhs.uk/resources/diuretics-water-tablets/)
 
 **Clinical reference:** [NHS continence treatment](https://www.nhs.uk/conditions/urinary-incontinence/treatment/)
 

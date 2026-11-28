@@ -1,6 +1,6 @@
 # Obstetric and Midwifery Nursing
 
-**Study-ready, not studied.** Ab is chapter mein 464 indexed original questions hain. Inmein 4 preserved starters, 20 ANC, 20 Pregnancy Diagnosis, 20 physiology overview, 30 cardiovascular/hematological, 19 cardiorespiratory/hematological, 17 renal, 18 gastrointestinal, 19 endocrine, 19 breast, 19 musculoskeletal, 19 skin adaptation, 20 embryonic development, 20 fetal growth, 20 placental, 20 fetal membrane, 20 amniotic fluid, 20 umbilical cord aur 20 fetal movement assessment, 20 fetal heart rate, 20 NST, 20 CST, 20 CTG aur 20 BPP MCQs hain. Chapter abhi complete nahi hai.
+**Study-ready, not studied.** Ab is chapter mein 824 indexed original questions hain. Inmein 4 preserved starters, 20 ANC, 20 Pregnancy Diagnosis, 20 physiology overview, 30 cardiovascular/hematological, 19 cardiorespiratory/hematological, 17 renal, 18 gastrointestinal, 19 endocrine, 19 breast, 19 musculoskeletal, 19 skin adaptation, 20 embryonic development, 20 fetal growth, 20 placental, 20 fetal membrane, 20 amniotic fluid, 20 umbilical cord aur 20 fetal movement assessment, 20 fetal heart rate, 20 NST, 20 CST, 20 CTG, 20 BPP, 20 ultrasound aur 20 Doppler aur 20 normal labour physiology aur 20 signs and onset of labour aur 20 stages of labour aur 20 powers of labour aur 20 passenger fetal factors aur 20 passage maternal pelvis aur 20 mechanism and cardinal movements aur 20 maternal-fetal intrapartum assessment aur 20 partograph aur 20 WHO Labour Care Guide aur 20 nursing management aur 20 hypertensive disorders classification aur 20 pre-eclampsia aur 20 eclampsia aur 20 HELLP syndrome aur 20 hypertensive treatment aur nursing management MCQs hain. Chapter abhi complete nahi hai.
 
 | Section | Open |
 |---|---|
@@ -26,6 +26,22 @@
 | Contraction stress test | [Concepts](Concepts/06D-Contraction-Stress-Test-CST.md) · [20 original MCQs](MCQs/06D-Contraction-Stress-Test-CST-20-MCQs.md) · [SKAU 2026 official-source adaptation](Previous-Year-Questions/06D-CST-Exam-Evidence.md) |
 | Cardiotocography | [Concepts](Concepts/06E-Cardiotocography-CTG.md) · [20 original MCQs](MCQs/06E-Cardiotocography-CTG-20-MCQs.md) · [Reported evidence](Previous-Year-Questions/06E-CTG-Reported-Evidence.md) |
 | Biophysical profile | [Concepts](Concepts/06F-Biophysical-Profile-BPP.md) · [20 original MCQs](MCQs/06F-Biophysical-Profile-BPP-20-MCQs.md) · [Reported evidence](Previous-Year-Questions/06F-BPP-Reported-Evidence.md) |
+| Obstetric ultrasound and biometry | [Concepts](Concepts/06G-Obstetric-Ultrasound-and-Fetal-Biometry.md) · [20 original MCQs](MCQs/06G-Obstetric-Ultrasound-and-Fetal-Biometry-20-MCQs.md) · [Reported evidence](Previous-Year-Questions/06G-Ultrasound-Reported-Evidence.md) |
+| Fetal Doppler studies | [Concepts](Concepts/06H-Fetal-Doppler-Studies.md) · [20 original MCQs](MCQs/06H-Fetal-Doppler-Studies-20-MCQs.md) · [Evidence and research gaps](Previous-Year-Questions/06H-Doppler-Evidence-and-Research-Gaps.md) |
+| Normal labour physiology | [Detailed concepts and flowcharts](Concepts/07A-Normal-Labour-Physiology.md) · [20 original MCQs](MCQs/07A-Normal-Labour-Physiology-20-MCQs.md) · [Exam and video evidence gaps](Previous-Year-Questions/07A-Labour-Physiology-Evidence-and-Research-Gaps.md) |
+| Signs and onset of labour | [Detailed concepts and diagrams](Concepts/07B-Signs-and-Onset-of-Labour.md) · [20 original MCQs](MCQs/07B-Signs-and-Onset-of-Labour-20-MCQs.md) · [Evidence and practice gaps](Previous-Year-Questions/07B-Signs-and-Onset-of-Labour-Evidence.md) |
+| Stages of labour | [Detailed concepts and diagrams](Concepts/07C-Stages-of-Labour.md) · [20 original MCQs](MCQs/07C-Stages-of-Labour-20-MCQs.md) · [Evidence and practice gaps](Previous-Year-Questions/07C-Stages-of-Labour-Evidence.md) |
+| Powers of labour | [Detailed concepts and flowcharts](Concepts/07D-Powers-of-Labour.md) · [20 original MCQs](MCQs/07D-Powers-of-Labour-20-MCQs.md) · [Exam evidence](Previous-Year-Questions/07D-Powers-of-Labour-Evidence.md) |
+| Passenger — fetal factors | [Detailed concepts and diagrams](Concepts/07E-Passenger-Fetal-Factors.md) · [20 original MCQs](MCQs/07E-Passenger-Fetal-Factors-20-MCQs.md) · [Evidence and practice gaps](Previous-Year-Questions/07E-Passenger-Fetal-Factors-Evidence.md) |
+| Passage — maternal pelvis | [Detailed concepts and diagrams](Concepts/07F-Passage-Maternal-Pelvis.md) · [20 original MCQs](MCQs/07F-Passage-Maternal-Pelvis-20-MCQs.md) · [Evidence and practice gaps](Previous-Year-Questions/07F-Passage-Maternal-Pelvis-Evidence.md) |
+| Mechanism and cardinal movements | [Detailed concepts and original flowcharts](Concepts/07G-Mechanism-and-Cardinal-Movements.md) · [20 original MCQs](MCQs/07G-Mechanism-and-Cardinal-Movements-20-MCQs.md) · [One reported HPSSSB adaptation and evidence](Previous-Year-Questions/07G-Mechanism-and-Cardinal-Movements-Evidence.md) |
+| Maternal-fetal intrapartum assessment | [Detailed concepts and original diagrams](Concepts/07H-Maternal-Fetal-Intrapartum-Assessment.md) · [20 original MCQs](MCQs/07H-Maternal-Fetal-Intrapartum-Assessment-20-MCQs.md) · [Evidence and practice gaps](Previous-Year-Questions/07H-Maternal-Fetal-Intrapartum-Assessment-Evidence.md) |
+| Traditional and modified partograph | [Detailed concepts and original plots](Concepts/07I-Partograph.md) · [20 original MCQs](MCQs/07I-Partograph-20-MCQs.md) · [One reported RRB adaptation and evidence](Previous-Year-Questions/07I-Partograph-Evidence.md) |
+| WHO Labour Care Guide | [Detailed concepts and worked examples](Concepts/07J-WHO-Labour-Care-Guide.md) · [20 original MCQs](MCQs/07J-WHO-Labour-Care-Guide-20-MCQs.md) · [Exam and video evidence gaps](Previous-Year-Questions/07J-WHO-Labour-Care-Guide-Evidence.md) |
+| Nursing management in normal labour | [Detailed concepts and flowcharts](Concepts/07K-Nursing-Management-in-Normal-Labour.md) · [20 original MCQs](MCQs/07K-Nursing-Management-in-Normal-Labour-20-MCQs.md) · [Exam and video evidence gaps](Previous-Year-Questions/07K-Nursing-Management-in-Normal-Labour-Evidence.md) |
+| Hypertensive disorders — classification and recognition | [Concepts](Concepts/08A-Hypertensive-Disorders-Classification-and-Recognition.md) · [20 original MCQs](MCQs/08A-Hypertensive-Disorders-Classification-and-Recognition-20-MCQs.md) · [Evidence gaps](Previous-Year-Questions/08A-Hypertensive-Disorders-Classification-and-Recognition-Evidence.md) |
+| Pre-eclampsia | [Concepts and flowcharts](Concepts/08B-Pre-eclampsia.md) · [20 original MCQs](MCQs/08B-Pre-eclampsia-20-MCQs.md) · [Reported adaptation and evidence](Previous-Year-Questions/08B-Pre-eclampsia-Evidence.md) |
+| Hypertensive treatment and nursing management | [Concepts and diagrams](Concepts/08E-Hypertensive-Treatment-and-Nursing-Management.md) · [20 original MCQs](MCQs/08E-Hypertensive-Treatment-and-Nursing-Management-20-MCQs.md) · [Evidence](Previous-Year-Questions/08E-Hypertensive-Treatment-Evidence.md) |
 | Chapter-only mocks | [Mock plan](Mock-Tests/Obstetric-and-Midwifery-Nursing-Mock-Test-Plan.md) |
 | Previous Year Questions | [Research register](Previous-Year-Questions/Obstetric-and-Midwifery-Nursing-Past-Paper-Research-Register.md) |
 
@@ -107,3 +123,79 @@ Ab 20 CTG originals, 80 individual option explanations, two original flowcharts 
 ## Verified BPP expansion — 28 November 2026
 
 20 BPP originals, 80 option explanations, two original diagrams and one NORCET 9 Mains reported-key-discrepancy adaptation published. Obstetrics inventory 464 originals and 24 historical adaptations. Ultrasound next. Independent review and exact playback pending.
+
+## Verified ultrasound expansion — 28 November 2026
+
+20 ultrasound originals, 80 option explanations, two original diagrams and one RMLIMS 7 September 2025 memory-based adaptation published. Obstetrics inventory 484 originals and 25 historical adaptations. Doppler next. Independent review and exact playback pending.
+
+## Verified fetal assessment expansion — 28 November 2026
+
+All eight fetal assessment topic banks published: 160 original questions, 640 option rationales, eight concept files and 14 original Mermaid diagrams. Seven historical adaptations (six reported, one official-source provisional-key adaptation). No defensible Doppler nursing PYQ established. Obstetrics inventory 504 originals and 25 historical adaptations. Next normal labor topics in curriculum order. Independent clinical and semantic audit, exact video playback and rendered UI checks pending.
+
+
+## Normal labour physiology — 28 November 2026
+
+20 new original questions, 80 individual Roman Hinglish explanations, two original Mermaid flowcharts and evidence-gap register. Obstetrics now indexes 524 originals and 25 historical adaptations. All 33 prior Hard labels in 05B (8), 05C (11) and 05D (14) normalized to Difficult without other study-text changes. No new historical adaptation or mock counted. Next: signs of labour, stages, powers/passenger/passage, cardinal movements, maternal-fetal assessment, partograph/WHO Labour Care Guide and nursing care. Independent audit and exact video coverage pending.
+
+## Signs and onset of labour — 28 November 2026
+Is topic mein 20 naye original MCQs aur 80 individual explanations hain. Ab Obstetrics mein 544 indexed originals hain. Clinical, semantic aur video verification ki remaining gaps evidence file mein track karenge.
+
+## Stages of labour — 28 November 2026
+Is topic mein 20 naye original MCQs aur 80 individual explanations hain. Ab Obstetrics mein 564 indexed originals hain. WHO, ACOG aur NICE ke alag thresholds ko clear kiya gaya hai. Remaining independent audit aur video gaps evidence file mein hain.
+
+
+## Powers of labour — 28 November 2026
+
+Ab primary aur secondary powers, uterine activity assessment, MVU aur safe pushing support ke 20 naye original MCQs publish hue hain. Har option ka separate Roman Hinglish explanation hai. Concepts mein do original Mermaid diagrams hain. Obstetrics mein 584 original questions aur 25 historical adaptations hain. Koi new historical adaptation count nahi ki gayi hai. Passenger aur passage ke separate topic banks next hain. Independent clinical, comprehensive semantic, exact video aur rendered UI review pending hai.
+
+## Passenger — 28 November 2026
+Is topic mein 20 naye original MCQs aur 80 individual explanations hain. Ab Obstetrics mein 604 indexed originals hain. Remaining independent audit aur video gaps evidence file mein hain.
+
+## Passage — maternal pelvis — 28 November 2026
+Is topic mein 20 naye original MCQs aur 80 individual explanations hain. Ab Obstetrics mein 624 indexed originals hain. Pelvic anatomy, CPD aur routine pelvimetry ke current guidance ko separate samjhaya gaya hai. Remaining independent audit aur video gaps evidence file mein hain.
+
+
+## Mechanism and cardinal movements — 28 November 2026
+
+Ab fetal adaptation, rotation, head birth, shoulder alignment aur normal versus concerning progress ke 20 original MCQs publish hue hain. Har option ka individual Roman Hinglish explanation hai aur concepts mein do original flowcharts hain. HPSSSB October 2020 ka ek independently worded third-party reported adaptation alag add hua hai. Obstetrics mein 644 originals aur 26 historical adaptations hain. Next maternal-fetal intrapartum assessment, partograph, WHO Labour Care Guide aur nursing management hain. Independent clinical, comprehensive semantic, historical official key aur exact video verification pending hain.
+
+## Maternal-fetal intrapartum assessment — 28 November 2026
+20 original MCQs aur 80 individual Roman Hinglish rationales publish hue hain. Obstetrics 664 originals aur 26 historical adaptations. NICE monitoring intervals aur escalation thresholds named guideline context mein samjhaye hain. Independent audit aur video gaps pending. Next partograph, WHO Labour Care Guide aur nursing management.
+
+## Partograph — 28 November 2026
+20 originals, 80 individual rationales, two original chart SVGs and one separate reported RRB adaptation with four reasons. Obstetrics 684 originals and 27 historical adaptations. Traditional plotting conventions distinguished from current WHO guidance. Next WHO Labour Care Guide and nursing management. Independent audit and exact practice gaps pending.
+
+
+## WHO Labour Care Guide — 28 November 2026
+
+Ab WHO LCG ke supportive care, alert boundaries, cervical time references, second-stage documentation aur shared decision-making ke 20 original MCQs publish hue hain. Har option ka separate Roman Hinglish explanation hai aur concepts mein do original flowcharts aur worked examples hain. Obstetrics mein 704 originals aur 27 historical adaptations hain. Naya historical item count nahi kiya gaya hai. Nursing management next hai. Independent clinical, exhaustive semantic aur exact video review pending hain.
+
+
+## Nursing management in normal labour — 28 November 2026
+
+Ab birth preparation, infection prevention, respectful care, selective intervention aur immediate mother-newborn care ke 20 original MCQs publish hue hain. Har option ka separate Roman Hinglish explanation hai. Do original flowcharts hain. Obstetrics 724 originals aur 27 historical adaptations hain. 07A–K normal labour packages publish ho gaye hain, lekin independent review aur remaining curriculum abhi pending hain. Naya historical item count nahi kiya gaya hai.
+
+
+## Hypertensive disorders — classification and recognition — 28 November 2026
+
+Ab BP measurement, chronic aur gestational hypertension, white-coat aur masked patterns, proteinuria aur pre-eclampsia classification ke 20 original MCQs available hain. Har option ka separate Roman Hinglish explanation aur concepts mein do original flowcharts hain. Obstetrics mein 744 indexed originals aur 27 historical adaptations hain. Independent clinical, semantic aur specific video review abhi pending hain. Agla topic pre-eclampsia hai.
+
+
+## Pre-eclampsia — 28 November 2026
+
+Ab placental mechanism, risk assessment, prevention, maternal complications, birth timing aur postpartum monitoring ke 20 original MCQs available hain. Har option ka separate Roman Hinglish explanation aur concepts mein do original flowcharts hain. NORCET 7 Prelims 2024 ka independently worded reported adaptation separate add hua hai. Obstetrics mein 764 indexed originals aur 28 historical adaptations hain. Independent audit aur specific video verification abhi pending hain. Agla topic eclampsia hai.
+
+
+## Eclampsia — 28 November 2026
+
+[Concepts and diagrams](Concepts/08C-Eclampsia.md) · [20 original MCQs](MCQs/08C-Eclampsia-20-MCQs.md) · [Historical evidence](Previous-Year-Questions/08C-Eclampsia-Evidence.md). Ab seizure response, named magnesium regimens, calculation, safety checks, transfer aur postpartum care ke 20 original questions available hain. Obstetrics mein 784 indexed originals aur 28 historical adaptations hain. Independent review aur specific video mapping abhi pending hain. Agla topic HELLP syndrome hai.
+
+
+## HELLP syndrome — 28 November 2026
+
+[Concepts and diagrams](Concepts/08D-HELLP-Syndrome.md) · [20 original MCQs](MCQs/08D-HELLP-Syndrome-20-MCQs.md) · [Reported adaptation and evidence](Previous-Year-Questions/08D-HELLP-Syndrome-Evidence.md). Ab hemolysis, laboratory classification, differential diagnoses, hepatic complications, hemorrhage readiness aur postpartum care ke 20 naye original questions available hain. RRB Staff Nurse 2019 Shift III ka ek reported adaptation separately include hua hai. Obstetrics mein 804 indexed originals aur 29 historical adaptations hain. Independent review aur video mapping pending hain. Agla topic hypertensive treatment aur monitoring hai.
+
+
+## Hypertensive treatment and nursing management — 28 November 2026
+
+[Concepts and diagrams](Concepts/08E-Hypertensive-Treatment-and-Nursing-Management.md) · [20 original MCQs](MCQs/08E-Hypertensive-Treatment-and-Nursing-Management-20-MCQs.md) · [Evidence](Previous-Year-Questions/08E-Hypertensive-Treatment-Evidence.md). Twenty originals with 80 individual explanations, two original flowcharts and no new historical adaptations. Independent clinical and comprehensive semantic certification and specific video verification remain pending. Obstetrics prospective indexed total after verified deployment: 824 originals and 29 historical adaptations.

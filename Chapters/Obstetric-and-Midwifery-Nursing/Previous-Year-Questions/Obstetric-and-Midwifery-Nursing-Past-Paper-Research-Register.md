@@ -89,3 +89,79 @@ Total indexed reported adaptations: 5. These are not authenticated verbatim offi
 ## BPP — 28 November 2026
 
 [NORCET 9 Mains 27 September 2025 reported-key discrepancy adaptation](06F-BPP-Reported-Evidence.md). Direct third-party item retrieved. The reported 10% false-negative answer conflicts with standard teaching and is not adopted. Official key unavailable. Historical adaptation inventory 24. MCQ-oriented BPP description indexed, exact playback pending.
+
+## Obstetric ultrasound — 28 November 2026
+
+[RMLIMS Lucknow 7 September 2025 memory-based adaptation](06G-Ultrasound-Reported-Evidence.md). Reported 18–20 weeks contextualized against broader clinical window. Official key unavailable. Historical adaptation inventory 25. MCQ-oriented anomaly-scan topic indexed, exact playback pending.
+
+## Fetal Doppler — 28 November 2026
+
+[Research gaps and sources](06H-Doppler-Evidence-and-Research-Gaps.md). No authenticated nursing recruitment item found in targeted searches, zero new historical items counted. Medical-exam video lead is not nursing-specific. All eight fetal assessment packages published. Obstetrics historical adaptation total remains 25.
+
+
+## Normal labour physiology — 28 November 2026
+
+[Clinical and research gaps](07A-Labour-Physiology-Evidence-and-Research-Gaps.md). HPRCA oxytocin-receptor lead not authenticated. DSSSB true-labour and HPSSC third-stage leads reserved. Dedicated MCQ candidate indexed; all 20 specific item mappings and playback pending. No new historical adaptation counted; Obstetrics total 25.
+
+## Signs and onset of labour — 28 November 2026
+[Source and practice gaps](07B-Signs-and-Onset-of-Labour-Evidence.md). DSSSB official paper lead indexed, key not authenticated. Three provisional topic-level video mappings, 17 specific gaps and zero exact playback. No new historical adaptation counted.
+
+## Stages of labour — 28 November 2026
+[Stage-specific evidence and gaps](07C-Stages-of-Labour-Evidence.md). Three related third-party historical leads, no official key, eight broad topic-level video leads, 12 unmapped specific gaps and no exact playback. No new counted historical adaptation.
+
+
+## Powers of labour — 28 November 2026
+
+[Clinical and historical research](07D-Powers-of-Labour-Evidence.md). BHU 2019 frequency report and DSSSB 2019 hypertonic activity report directly retrieved, clinical explanation caveats recorded. RRB 2025 partograph report reserved. HPRCA indexed lead not authenticated. All 20 dedicated item-level video gaps remain pending. No new historical adaptation counted, Obstetrics total 25.
+
+## Passenger — 28 November 2026
+[Clinical and exam research gaps](07E-Passenger-Fetal-Factors-Evidence.md). DSSSB official paper listing and prior Q125/Q126 leads, Himachal reported leads, 9 broad provisional MCQ video mappings and 11 specific gaps. Zero exact playback, no new historical adaptation counted.
+
+## Passage — maternal pelvis — 28 November 2026
+[Clinical and exam research gaps](07F-Passage-Maternal-Pelvis-Evidence.md). AIIMS conjugate and HPSSC guide indexed leads not authenticated. 12 broad provisional MCQ video mappings and 8 unmapped gaps. Zero exact playback and no new historical adaptation counted.
+
+
+## Mechanism and cardinal movements — 28 November 2026
+
+[HPSSSB October 2020 reported adaptation and research gaps](07G-Mechanism-and-Cardinal-Movements-Evidence.md). Direct third-party report and reported external-rotation key retrieved. Official booklet/key not authenticated. DSSSB 2019 restitution report related to original Q14, not recounted. AIIMS Delhi 2019 and HPRCA archive leads pending. Thirteen broad provisional original video mappings, seven unmapped, exact playback pending all originals and adaptation. Obstetrics historical adaptation inventory now 26.
+
+## Maternal-fetal intrapartum assessment — 28 November 2026
+[Clinical and exam evidence](07H-Maternal-Fetal-Intrapartum-Assessment-Evidence.md). NICE NCBI direct text reviewed, publisher indexed. RRB 29 April 2025 Shift 3 pulse notation report reserved for Partograph. HPRCA 25026 final-key listing indexed, direct retrieval failed. Zero new historical adaptations. Broad MCQ session candidate, all 20 specific practice gaps pending.
+
+## Partograph — 28 November 2026
+[One separate reported RRB 29 April 2025 Shift 3 pulse-symbol adaptation and research gaps](07I-Partograph-Evidence.md). Official final key not authenticated. NHM 2024 text corroborates chart convention. Shift 1 contraction question indexed, not counted. Obstetrics adaptations 27. All 20 originals and adaptation retain exact video gaps.
+
+
+## WHO Labour Care Guide — 28 November 2026
+
+[LCG research gaps](07J-WHO-Labour-Care-Guide-Evidence.md). WHO official form visually inspected, manual and implementation text checked. HPRCA post 25026 key portal returned 403, no matched LCG item or official key. RRB traditional partograph leads remain allocated to 07I. Twenty candidate-linked original video gaps, zero specific verified mappings or playback. Historical adaptation count unchanged at 27 in Obstetrics.
+
+
+## Nursing management in normal labour — 28 November 2026
+
+[07K evidence and gaps](07K-Nursing-Management-in-Normal-Labour-Evidence.md). WHO direct text reviewed, NICE and NHM indexed. HPRCA retained placental fragment lead and DSSSB AMTSL lead not recounted. Zero new historical adaptations. Twenty broad candidate links and twenty specific video gaps. Obstetrics historical adaptation count remains 27.
+
+
+## Hypertensive disorders classification — 28 November 2026
+
+[08A clinical and exam evidence](08A-Hypertensive-Disorders-Classification-and-Recognition-Evidence.md). ISSHP recommendations and classification table, NHM CEmONC 2024 and INC OBG Nursing II Unit I extracted text directly reviewed. PDF screenshots failed. NORCET 7 Prelims 2024 reported abruption association retrieved and reserved for 08B. HPRCA 25026 paper retrieval failed. No new historical adaptations. Twenty broad video candidate links, twenty specific gaps. Obstetrics adaptations remain 27.
+
+
+## Pre-eclampsia — 28 November 2026
+
+[08B evidence and reported adaptation](08B-Pre-eclampsia-Evidence.md). Direct Testbook NORCET 7 Prelims 2024 reported abruption association retrieved. One independently worded clinical scenario adaptation, official key unauthenticated. HPRCA 25026 Shift 3 Q62 neonatal assessment indexed only, no count. Direct ISSHP, NHM and NICE NCBI text reviewed. Twenty original video candidate gaps and one adaptation gap. Obstetrics historical adaptations now 28.
+
+
+## Eclampsia — 28 November 2026
+
+[08C clinical and historical evidence](08C-Eclampsia-Evidence.md). NORCET 20 November 2021 Shift II monitoring report corroborated by two indexed versions, direct opens failed. Ambiguous duplicate reflex alternatives and temperature exception, no new adaptation counted. NHM, ISSHP, WHO and NICE retrieved. 20 specific video gaps. Obstetrics historical adaptations remain 28.
+
+
+## HELLP syndrome — 28 November 2026
+
+[08D evidence and reported adaptation](08D-HELLP-Syndrome-Evidence.md). RRB Staff Nurse 20 July 2019 Shift III report directly retrieved, pre-eclampsia association, one independently worded adaptation. Official booklet and key pending. HPRCA post 25026 listing indexed only. Direct StatPearls, NHM and NICE NCBI text, specialty guidance indexed. Twenty-one specific video gaps. Obstetrics adaptations 29.
+
+
+## Hypertensive treatment and nursing management — 28 November 2026
+
+[08E evidence register](08E-Hypertensive-Treatment-Evidence.md). Twenty original slots, no newly authenticated historical adaptation. UKTIS, LactMed, NHS SPS and NICE source mappings documented; independent clinical review and question-specific video coverage pending. Obstetrics historical adaptations remain 29.
