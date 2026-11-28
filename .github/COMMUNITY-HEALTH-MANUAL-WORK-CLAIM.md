@@ -1,10 +1,10 @@
 # Community Health Nursing manual chapter claim
 
-State: CLAIMED
-Owner: community-pr62-b08-20261128T2123Z
-Scope: PR62 Batch08 IPHS 2022 facility planning and staffing standards only; no shared navigation, PR61 or learner data changes.
-Claimed UTC: 2026-11-28T21:23:00Z
-Expiry UTC: 2026-11-28T21:53:00Z
+State: FREE
+Owner: none
+Scope: none
+Claimed UTC: none
+Expiry UTC: none
 
 ## Verified Batch 01 checkpoint — 28 November 2026
 
@@ -79,3 +79,8 @@ PR62 verified head `6fb939a4301db7c09a6077d5869e06cc51e210a1`. Two new banks, 40
 ## PR62 Batch 07 checkpoint — 28 November 2026 UTC
 
 PR62 verified head `0c1e9d5bad97e8c429d3f84c9445c92ceba684ae`. Added 20 family planning programme and commodity security originals, 80 individual Roman Hinglish rationales and 20 clues (7 Easy/7 Medium/6 Difficult). Cumulative 456 staged originals, 1824 rationales, 456 clues, 21 base banks and six supplements, 140 Easy/182 Medium/134 Difficult. Exact new bank, overlap register and index readbacks passed; 20 distinct stems and clues, zero structural/key errors or exact matches against 46 relevant adjacent stems. Git comparison confirms two new files and index append only, zero deletions. Initial overlap register compares 80 PR62 initial stems to 100 PR61 initial stems, proposes PR61 canonical for shared objectives, 62 PR62 alternate practice and 18 distinct candidates pending independent disposition. All originals retained. PR61 unchanged at `760510aafdeed4a8aa25bc29e5f1551247988da3`; new handoff comment 7245953524 requests acknowledgement and independent review. NHM MPV guideline text and screenshot retrieved, FP-LMIS manual text retrieved but screenshot failed; overview full open failed, search excerpt used. Full adjacent semantic/clinical/difficulty and specific source/video, curriculum, concepts/visuals, navigation and CI gates remain pending. No combined unique credit, mock or live addition. Next seek independent disposition on register, screen remaining curriculum gaps and create mocks only after certification. Preserve all five hourly automations and learner history. Released owner community-pr62-b07-20261128T2118Z.
+
+
+## PR62 Batch 08 checkpoint — 28 November 2026 UTC
+
+PR62 verified head `575a7e3c9f8418c4506a70909f699d269e69f310`. Added 20 IPHS 2022 facility planning and manpower originals, 80 individual Roman Hinglish rationales, 20 clues, 7 Easy/7 Medium/6 Difficult. Cumulative 476 staged originals, 1904 rationales, 476 clues, 22 base banks and six supplements, 147 Easy/189 Medium/140 Difficult. New bank and index exact readbacks passed; 20 distinct stems and clues, zero structural/key errors or exact matches against 126 adjacent stems. Git comparison confirms one new bank and index append, zero deletions. PR61 preserved at `760510aafdeed4a8aa25bc29e5f1551247988da3`. Coordination 7245953524 and 7246009849; independent disposition of 62 alternate and 18 distinct candidates not found, unchanged allocation register retained. INC management curriculum specifies IPHS; NHM IPHS Volumes I/II/IV text and infrastructure guidance retrieved, Volume I screenshot passed, II/IV screenshot attempts failed. Independent semantic/clinical/difficulty and question-specific historical/video, concepts/visuals, coverage, navigation and CI remain pending. No combined unique credit, mocks or live additions. Next screen national health policy, planning cycles and alternative/institutional services as meaningful residual curriculum gaps, obtain independent overlap approval and certify coverage before exclusive mocks. Preserve learner history and five hourly automations. Released owner community-pr62-b08-20261128T2123Z.
