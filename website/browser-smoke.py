@@ -16,7 +16,13 @@ sample = "Chapters/Respiratory-System/MCQs/Day-01-Complete-Respiratory-Anatomy-P
 def ready(page):
     expect(page.locator("#status")).to_have_text(__import__("re").compile(r"^Live source"), timeout=30000)
     expect(page.locator("#reader-title")).to_be_visible(timeout=10000)
-    if page.viewport_size["width"]>600:
+    context=page.locator(".mobile-bank-context")
+    if context.count():
+        expect(context.locator(":scope > summary")).to_be_visible()
+        if context.get_attribute("open") is None:
+            expect(context.locator(".bank-reference-table")).to_be_hidden()
+        expect(context.locator(".bank-reference-table a").first).to_be_attached()
+    elif page.viewport_size["width"]>600:
         expect(page.locator("#content h1").first).to_be_visible(timeout=10000)
 
 def no_overflow(page):
