@@ -1,10 +1,10 @@
 # Neonatal Nursing manual chapter claim
 
-State: CLAIMED
-Owner: pr57-release-reconcile-20261128T222452Z
-Scope: Existing PR57 additive reconciliation only, preserve all current main and candidate paths, no new questions or shared navigation writes.
-Claimed UTC: 2026-11-28T22:24:52Z
-Expiry UTC: 2026-11-28T22:54:52Z
+State: FREE
+Owner: none
+Scope: none
+Claimed UTC: none
+Expiry UTC: none
 
 ## Verified released checkpoint — 2026-11-28
 
