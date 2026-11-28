@@ -51,7 +51,7 @@ with sync_playwright() as p:
             raise AssertionError("Published JSON does not exactly match deployment snapshot: "+filename)
         print("Published JSON exact readback:",filename,flush=True)
     # Compare public versioned assets with the exact checked-out deployment bytes.
-    asset_versions={"styles.css":"12.10","app.js":"12.8.1-count","titles.js":"11.4.1","progress.js":"12.2","routine.js":"12.10","study-ui.js":"12.4","quiz.js":"12.7","media.js":"11.9.2","favicon.svg":"1"}
+    asset_versions={"styles.css":"12.11","app.js":"12.11","titles.js":"11.4.1","progress.js":"12.11","routine.js":"12.11","study-ui.js":"12.11","quiz.js":"12.7","media.js":"11.9.2","favicon.svg":"1"}
     for filename,version in asset_versions.items():
         response=api.get(urljoin(base,filename)+"?v="+version+"&build="+commit,headers={"Cache-Control":"no-cache"})
         assert response.ok and response.body()==(site/filename).read_bytes(), f"Published asset differs: {filename}"
@@ -94,8 +94,8 @@ with sync_playwright() as p:
         expect(page.locator("#performance-panel")).to_have_attribute("open","")
         expect(page.locator(".performance-period")).to_have_count(3)
         assert page.locator(".performance-period").evaluate_all("""cards=>{const labels=['Accuracy','Correct','Incorrect','Unanswered'];const rows=cards.map(c=>[...c.querySelectorAll('.period-badge')]);return cards.length===3&&rows.every(r=>r.map(x=>x.querySelector('.period-badge-label').textContent).join('|')===labels.join('|'))&&rows[0].every((x,i)=>rows.every(r=>Math.abs(r[i].getBoundingClientRect().top-x.getBoundingClientRect().top)<2&&Math.abs(r[i].getBoundingClientRect().height-x.getBoundingClientRect().height)<2&&getComputedStyle(r[i]).backgroundColor===getComputedStyle(x).backgroundColor))}""")
-        expect(page.locator(".performance-stat")).to_have_count(4)
-        expect(page.locator(".performance-stat[data-kind=accuracy] strong")).to_have_text("—")
+        expect(page.locator(".performance-detail")).to_have_count(0)
+        expect(page.locator(".performance-period[data-period=daily] .period-accuracy .period-badge-value")).to_have_text("—")
         assert page.locator(".hero").bounding_box()["height"]<=(300 if width<600 else 240)
         assert page.locator("#performance-panel").bounding_box()["y"]<page.locator("#daily-study").bounding_box()["y"]
         expect(page.locator(".daily-week-details")).to_have_attribute("open","")
@@ -119,10 +119,7 @@ with sync_playwright() as p:
         totals=expected["totals"]
         kinds=("mcq","mock","pyq","imported","embedded")
         total_label=page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(totals[k] for k in kinds))
-        expect(page.locator("#home-question-total")).to_have_text(total_label+" available questions")
-        expect(page.locator("#home-question-breakdown")).to_be_visible()
-        for kind in kinds:
-            expect(page.locator("#home-question-count-"+kind)).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",totals[kind]))
+        expect(page.locator("#home-question-inventory")).to_have_count(0)
         page.locator("#library-link").click()
         expect(page.locator("#library #library-overview")).to_be_visible()
         expect(page.locator("#mcq-total")).to_have_text(total_label)
@@ -149,6 +146,9 @@ with sync_playwright() as p:
             page.locator("#library-search-toggle").click()
             expect(page.locator("#library-results")).to_be_visible()
             expect(page.locator("#library-filters")).to_be_visible()
+        if page.locator("#library-filters").is_hidden():
+            page.locator("#library-search-toggle").click()
+        expect(page.locator(".chapter-card-details[open]")).to_have_count(0)
         page.locator("#search").fill("no matching chapter xyz")
         expect(page.locator("#chapters .empty-state")).to_be_visible()
         page.locator("#clear-library").click()
@@ -238,13 +238,13 @@ with sync_playwright() as p:
         ready()
         expect(page.locator("#reader-completion input")).to_be_checked()
         expect(page.locator(".quiz-bank-progress-line strong").last).to_have_text("100%")
-        go({"metrics":"1","chapter":"Respiratory-System"})
-        expand_folders(page,only="mcq")
-        metric=page.locator(".tracked-resource-card").filter(has=page.locator(".metric-record-title",has_text="Day 1 — Respiratory Anatomy & Physiology")).first
+        go({"progress":"1","chapter":"Respiratory-System"})
+        expand_folders(page,"progress","mcq")
+        metric=page.locator(".completion-resource").filter(has=page.locator(f'input[data-progress-path="{sample}"]')).first
         expect(metric.locator("input[type=checkbox]")).to_be_checked()
         page.once("dialog",lambda d:d.accept())
         metric.locator(".completion-reset").click()
-        expect(metric.locator(".tracked-resource-line strong")).to_have_text("0%")
+        expect(metric.locator(".completion-question-label strong")).to_have_text("0% covered")
         page.goto(base+"?build="+commit)
         expect(page.locator(".daily-progress-label strong")).to_have_text("1 / 50 MCQs",timeout=30000)
         expect(page.locator(".daily-count-breakdown")).to_contain_text("0 more marked done")
@@ -252,6 +252,8 @@ with sync_playwright() as p:
         go({"doc":"Chapters/Respiratory-System/README.md"})
         ready()
         expect(page.locator(".resource-subtitle .resource-question-count")).to_contain_text("MCQs")
+        expect(page.locator(".compact-index input[type=search]")).to_be_hidden()
+        page.locator(".compact-index .inline-search-toggle").click()
         page.locator(".compact-index input[type=search]").fill("Respiratory Anatomy")
         expect(page.locator(".index-resource-group[open]")).to_have_count(0)
         page.locator(".index-resource-group[data-kind=mcq]>summary").click()
@@ -267,7 +269,7 @@ with sync_playwright() as p:
         print(f"Library, directory, compact index, reader and Metrics synchronized completion controls and inventory counts passed at {width}x{height}.",flush=True)
         go({"progress":"1","chapter":chapter["id"]})
         expect(page.locator(".completion-stat").first).to_be_visible(timeout=30000)
-        if width<=600:
+        if True:
             expect(page.locator("#progress-filter-toggle")).to_have_attribute("aria-expanded","false")
             expect(page.locator("#progress-filter-panel")).to_be_hidden()
             page.locator("#progress-filter-toggle").click()
@@ -300,7 +302,7 @@ with sync_playwright() as p:
         expect(page.locator(".completion-chapter").first).not_to_have_attribute("open","")
         expand_folders(page,"progress","mcq")
         expect(page.locator(".completion-resource input:checked").first).to_be_visible(timeout=30000)
-        if width<=600:
+        if True:
             expect(page.locator("#progress-filter-toggle")).to_have_attribute("aria-expanded","false")
             expect(page.locator("#progress-filter-panel")).to_be_hidden()
             page.locator("#progress-filter-toggle").click()
@@ -327,39 +329,15 @@ with sync_playwright() as p:
         go({"metrics":"1","chapter":chapter["id"]})
         expect(page.locator("#metrics-totals .metric-tile")).to_have_count(6,timeout=30000)
         expect(page.locator("#metrics-chapter")).to_have_value(chapter["id"])
-        expect(page.locator(".metric-chapter").first).not_to_have_attribute("open","")
-        expand_chapter(page)
-        expect(page.locator(".metric-category[open]")).to_have_count(0)
-        for kind in ("theory","mcq","mock","pyq"):
-            group=page.locator(f".metric-category[data-kind={kind}]")
-            expect(group).to_have_count(1)
-            summary=group.locator(":scope > summary")
-            assert summary.bounding_box()["height"]>=44
-            summary.click()
-            expect(page.locator(".metric-category[open]")).to_have_count(1)
-            expect(group.locator(".metric-record").first).to_be_visible()
-            assert group.locator(".metric-record").evaluate_all("(els,k)=>els.every(e=>studyFolderKind(e.dataset.category)===k)",kind)
-            summary.click()
-        expand_folders(page)
-        records=page.locator(".metric-records a.metric-record:not([data-category=theory])")
-        expect(records).to_have_count(len(chapter["records"]))
-        actual=records.evaluate_all("""els=>els.map(e=>({path:new URL(e.href).searchParams.get('doc'),slots:Number(e.querySelector('.metric-record-count strong').textContent.replace(/,/g,''))}))""")
-        assert sorted((r["path"],r["slots"]) for r in actual)==sorted((r["path"],r["slots"]) for r in chapter["records"])
-        assert records.first.evaluate("""e=>{const s=getComputedStyle(e.closest('.tracked-resource-card')||e);return parseFloat(s.borderTopWidth)>0&&parseFloat(s.borderRadius)>0&&e.getBoundingClientRect().height>=44&&getComputedStyle(e).textDecorationLine==='none'}""")
-        assert page.locator(".metric-records").first.evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")==(1 if width<900 else 2)
-        expect(records.first.locator(".metric-record-title")).to_be_visible()
-        expect(records.first.locator(".metric-record-count")).to_be_visible()
+        expect(page.locator("#metrics-list")).to_have_count(0)
+        expect(page.locator(".metric-chapter")).to_have_count(0)
+        expect(page.locator('#metrics-totals [data-category=mcq] strong')).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",chapter["totals"]["mcq"]))
         expect(page.locator("#metrics-filter-panel")).to_be_hidden()
-        expect(page.locator("#metrics-filter-toggle")).to_have_attribute("aria-expanded","false")
         page.locator("#metrics-filter-toggle").click()
-        expect(page.locator("#metrics-filter-panel")).to_be_visible()
-        page.locator("#metrics-category").select_option("mock")
-        expand_folders(page,only="mock")
-        expect(records).to_have_count(sum(r["category"]=="mock" for r in chapter["records"]))
-        page.locator("#metrics-category").select_option("")
-        expand_folders(page)
-        expect(records).to_have_count(len(chapter["records"]))
-        print(f"Published metrics resource cards {width}x{height}: exact counts, full links, responsive grid and filtering passed.",flush=True)
+        expect(page.locator("#metrics-chapter")).to_be_visible()
+        page.locator("#metrics-chapter").select_option("")
+        expect(page.locator('#metrics-totals [data-category=mcq] strong')).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",expected["totals"]["mcq"]))
+        page.locator("#metrics-chapter").select_option(chapter["id"])
 
         mocks=[f for f in chapter["records"] if f["category"]=="mock" and expected["resources"][f["path"]]["type"]=="Mock test" and not expected["resources"][f["path"]]["draft"]]
         theory=[p for p,m in expected["resources"].items() if p.startswith("Chapters/"+chapter["id"]+"/") and m["type"]=="Theory" and not m["draft"]]
@@ -367,20 +345,13 @@ with sync_playwright() as p:
         expect(page.locator(".mock-question-total")).to_have_text(f"{sum(f['slots'] for f in mocks):,} questions")
         assert page.locator(".metric-tile strong").all_text_contents()==expected_values
         assert page.locator("#study-history-year option").count()>=5
-        page.locator("#metrics-category").select_option("theory")
-        expand_folders(page,only="theory")
-        theory_cards=page.locator(".metric-record[data-category=theory]")
+        go({"progress":"1","chapter":chapter["id"]})
+        expect(page.locator(".progress-inventory strong")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(chapter["totals"][k] for k in kinds)))
+        expand_folders(page,"progress","theory")
+        theory_cards=page.locator(".completion-category[data-kind=theory] .completion-resource")
         expect(theory_cards).to_have_count(len(theory))
-        actual_theory=theory_cards.evaluate_all("els=>els.map(e=>new URL(e.href).searchParams.get('doc'))")
+        actual_theory=theory_cards.locator("a").evaluate_all("els=>els.map(e=>new URL(e.href).searchParams.get('doc'))")
         assert set(actual_theory)==set(theory)
-        if theory:
-            first_theory=page.locator(".tracked-resource-card").filter(has=theory_cards.first).first
-            first_theory.locator("input[type=checkbox]").check()
-            expect(page.locator(".theory-metric-completed")).to_contain_text("1 completed")
-            first_theory.locator("input[type=checkbox]").uncheck()
-            expect(page.locator(".theory-metric-completed")).to_contain_text("0 completed")
-        if theory:
-            go({"doc":theory[0]})
             ready()
             if width<=600:
                 page.locator("#reader-panel-toggle-0").click()
@@ -391,9 +362,8 @@ with sync_playwright() as p:
             page.locator("#reader-completion input[type=checkbox]").uncheck()
             go({"metrics":"1","chapter":chapter["id"]})
             expect(page.locator(".theory-metric-completed")).to_contain_text("0 completed")
-        if page.locator("#metrics-filter-panel").get_attribute("open") is None:
-            page.locator("#metrics-filter-toggle").click()
-        page.locator("#metrics-category").select_option("")
+        go({"metrics":"1","chapter":chapter["id"]})
+        expect(page.locator(".theory-metric-completed")).to_contain_text("0 completed")
         print(f"Theory inventory, exact topic destinations and live completion count passed at {width}x{height}.",flush=True)
 
         assert page.locator(".metric-tile").first.evaluate("(e)=>getComputedStyle(e).animationName==='none'")
@@ -454,9 +424,9 @@ with sync_playwright() as p:
         expect(page.locator(".daily-progress-label strong")).to_have_text("1 / 50 MCQs",timeout=30000)
         expect(page.locator(".daily-action.primary-daily")).to_be_visible()
         expect(page.locator(".study-day.today strong")).to_have_text("1")
-        go({"metrics":"1","chapter":"Respiratory-System"})
-        expand_folders(page,only="mcq")
-        expect(page.locator(".metric-record").filter(has_text="Day 1 — Respiratory Anatomy & Physiology").filter(has_text="1 / 44 practised").first).to_be_visible(timeout=30000)
+        go({"progress":"1","chapter":"Respiratory-System"})
+        expand_folders(page,"progress","mcq")
+        expect(page.locator(".completion-resource").filter(has_text="Day 1 — Respiratory Anatomy & Physiology").filter(has_text="1 / 44 checked").first).to_be_visible(timeout=30000)
         fit()
         # Return to the real bank: existing coverage persists, opening alone does not increase it.
         sample="Chapters/Respiratory-System/MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md"
@@ -483,7 +453,7 @@ with sync_playwright() as p:
         ready()
         expect(page.locator(".quiz-bank-progress-line strong").last).to_have_text("100%")
         go({"progress":"1","chapter":"Respiratory-System"})
-        if width<=600:
+        if True:
             page.locator("#progress-filter-toggle").click()
         page.locator("#progress-filter").select_option("done")
         expand_folders(page,"progress","mcq")
@@ -520,15 +490,13 @@ with sync_playwright() as p:
             assert probe.evaluate("()=>performanceStudyStats(loadRoutine()).daily.unanswered")==43
             probe.goto(base+"?build="+commit)
             expect(probe.locator(".performance-period[data-period=daily] strong")).to_have_text("1")
-            expect(probe.locator(".performance-stat[data-kind=correct] strong")).to_have_text("1")
-            expect(probe.locator(".performance-stat[data-kind=incorrect] strong")).to_have_text("0")
-            expect(probe.locator(".performance-stat[data-kind=accuracy] strong")).to_have_text("100.0%")
+            expect(probe.locator(".performance-detail")).to_have_count(0)
+            expect(probe.locator(".performance-period[data-period=daily] .period-wrong .period-badge-value")).to_have_text("0")
             expect(probe.locator(".performance-period[data-period=daily] .period-accuracy .period-badge-value")).to_have_text("100.0%")
             expect(probe.locator(".performance-period[data-period=daily] .period-correct .period-badge-value")).to_have_text("1 / 1")
             expect(probe.locator(".performance-period[data-period=daily] .period-skips .period-badge-sub")).to_have_text("97.7% skipped")
             assert probe.locator(".performance-period").evaluate_all("""cards=>{const labels=['Accuracy','Correct','Incorrect','Unanswered'];const rows=cards.map(c=>[...c.querySelectorAll('.period-badge')]);return cards.length===3&&rows.every(r=>r.map(x=>x.querySelector('.period-badge-label').textContent).join('|')===labels.join('|'))&&rows[0].every((x,i)=>rows.every(r=>Math.abs(r[i].getBoundingClientRect().top-x.getBoundingClientRect().top)<2&&Math.abs(r[i].getBoundingClientRect().height-x.getBoundingClientRect().height)<2&&getComputedStyle(r[i]).backgroundColor===getComputedStyle(x).backgroundColor))}""")
-            expect(probe.locator(".performance-stat[data-kind=unanswered] small")).to_have_text("97.7% of solved + skipped")
-            expect(probe.locator(".performance-stat[data-kind=unanswered] strong")).to_have_text("43")
+            expect(probe.locator(".performance-period[data-period=daily] .period-skips .period-badge-value")).to_have_text("43")
             expect(probe.locator(".daily-week-details")).to_have_attribute("open","")
             expect(probe.locator(".study-day.today .week-day-accuracy b")).to_have_text("100.0%")
             expect(probe.locator(".study-day.today .week-outcome[data-kind=unanswered] b")).to_have_text("43")
@@ -606,19 +574,12 @@ with sync_playwright() as p:
         # Page-wise polish: active navigation, filter reset, focus mode and reading preferences.
         go({"metrics":"1"})
         expect(page.locator("#metrics-link")).to_have_attribute("aria-current","page")
-        expect(page.locator(".metric-chapter").first).to_be_visible(timeout=30000)
-        expect(page.locator(".metric-record")).to_have_count(0)
-        page.locator(".metric-chapter > summary").first.click()
-        expect(page.locator(".metric-category[open]")).to_have_count(0)
-        expect(page.locator(".metric-record")).to_have_count(0)
-        expect(page.locator(".metric-category").first).to_be_visible(timeout=10000)
-        assert page.locator(".metric-category").count()>=4
+        expect(page.locator("#metrics-totals .metric-tile")).to_have_count(6,timeout=30000)
+        expect(page.locator(".metric-chapter")).to_have_count(0)
+        expect(page.locator("#metrics-list")).to_have_count(0)
         expect(page.locator("#metrics-filter-panel")).to_be_hidden()
         page.locator("#metrics-filter-toggle").click()
-        page.locator("#metrics-search").fill("no matching topic xyz")
-        expect(page.locator("#metrics-list .empty-state")).to_be_visible()
-        page.locator("#clear-metrics").click()
-        expect(page.locator("#metrics-search")).to_have_value("")
+        page.locator("#metrics-chapter").select_option("Respiratory-System")
         page.keyboard.press("Escape")
         expect(page.locator("#metrics-filter-panel")).to_be_hidden()
         expect(page.locator(".history-period")).to_have_count(3)
@@ -628,7 +589,7 @@ with sync_playwright() as p:
         fit()
         go({"progress":"1","chapter":"Respiratory-System"})
         expect(page.locator("#progress-link")).to_have_attribute("aria-current","page")
-        if width<=600:
+        if True:
             filter_icon=page.locator("#progress-filter-toggle")
             expect(filter_icon).to_have_attribute("aria-expanded","false")
             expect(page.locator("#progress-filter-panel")).to_be_hidden()
@@ -639,7 +600,7 @@ with sync_playwright() as p:
             expect(page.locator("#progress-chapter")).to_have_value("Respiratory-System")
         for panel_id,inside in (("#progress-summary-panel","#progress-summary"),("#progress-filter-panel","#progress-search")):
             panel=page.locator(panel_id)
-            summary=page.locator("#progress-filter-toggle") if panel_id=="#progress-filter-panel" and width<=600 else panel.locator(":scope > summary")
+            summary=page.locator("#progress-filter-toggle") if panel_id=="#progress-filter-panel" else panel.locator(":scope > summary")
             assert summary.bounding_box()["height"]>=44
             summary.click()
             expect(page.locator(inside)).to_be_hidden()
@@ -648,7 +609,7 @@ with sync_playwright() as p:
             fit()
         page.locator("#progress-search").fill("no matching topic xyz")
         expect(page.locator("#progress-list .empty-state")).to_be_visible()
-        if width<=600:
+        if True:
             filter_icon.click()
             expect(page.locator("#progress-filter-panel")).to_be_hidden()
             expect(page.locator("#progress-list .empty-state")).to_be_visible()
