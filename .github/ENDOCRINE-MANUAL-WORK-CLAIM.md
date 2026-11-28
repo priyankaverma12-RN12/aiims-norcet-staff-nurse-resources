@@ -1,10 +1,10 @@
 # Endocrine manual work claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: endocrine-b07-15d-20261128T2139Z
+Scope: PR54 isolated new 15D thyroid surgery-specific nursing surveillance and voice recovery candidate only. No shared navigation or prior bank edits.
+Claimed UTC: 2026-11-28T21:39:16Z
+Expiry UTC: 2026-11-28T22:09:16Z
 
 Last owner: endocrine-b07-15b-20261128T2125Z
 Release: Batch 07 continued with 15B diabetes sick-day preparedness and 15C adult male hypogonadism treatment safety. Content commits a1acd626eaa5dffaa34731096b875df5093ce23b and febdd91b5da3e0abf15dfe1f5132096107b2cf2a. All ten new files read back exactly at their commits. All 1609 previous reconciled branch blobs preserved. Remote reparse 40 distinct normalized new stems, 160 separate Roman Hinglish rationales, 40 clues, zero structural/key defects, each bank 7 Easy/7 Medium/6 Difficult and five of each key.
