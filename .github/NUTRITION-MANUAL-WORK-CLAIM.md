@@ -2,7 +2,7 @@
 
 State: CLAIMED
 Owner: nutrition-protein-20261128T2125Z
-Scope: PR35 isolated protein difficulty supplement and candidate-local evidence. No shared navigation or other session changes.
+Scope: PR35 isolated protein difficulty supplement, learner-requested incomplete original-only mock starter, and candidate-local evidence. No shared navigation, publication or other session changes.
 Claimed UTC: 2026-11-28T21:25:40Z
 Expiry UTC: 2026-11-28T21:55:40Z
 
