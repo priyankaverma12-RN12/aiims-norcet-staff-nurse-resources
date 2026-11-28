@@ -51,7 +51,7 @@ with sync_playwright() as p:
             raise AssertionError("Published JSON does not exactly match deployment snapshot: "+filename)
         print("Published JSON exact readback:",filename,flush=True)
     # Compare public versioned assets with the exact checked-out deployment bytes.
-    asset_versions={"styles.css":"12.7","app.js":"12.7","titles.js":"11.4.1","progress.js":"12.2","routine.js":"12.7","study-ui.js":"12.4","quiz.js":"12.7","media.js":"11.9.2","favicon.svg":"1"}
+    asset_versions={"styles.css":"12.8","app.js":"12.7","titles.js":"11.4.1","progress.js":"12.2","routine.js":"12.8","study-ui.js":"12.4","quiz.js":"12.7","media.js":"11.9.2","favicon.svg":"1"}
     for filename,version in asset_versions.items():
         response=api.get(urljoin(base,filename)+"?v="+version+"&build="+commit,headers={"Cache-Control":"no-cache"})
         assert response.ok and response.body()==(site/filename).read_bytes(), f"Published asset differs: {filename}"
@@ -507,6 +507,8 @@ with sync_playwright() as p:
             expect(probe.locator(".performance-stat[data-kind=correct] strong")).to_have_text("1")
             expect(probe.locator(".performance-stat[data-kind=incorrect] strong")).to_have_text("0")
             expect(probe.locator(".performance-stat[data-kind=accuracy] strong")).to_have_text("100.0%")
+            expect(probe.locator(".performance-period[data-period=daily] .period-accuracy")).to_have_text("Accuracy 100.0%")
+            expect(probe.locator(".performance-stat[data-kind=unanswered] small")).to_have_text("97.7% of recorded slots")
             expect(probe.locator(".performance-stat[data-kind=unanswered] strong")).to_have_text("43")
             expect(probe.locator(".daily-week-details")).to_have_attribute("open","")
             expect(probe.locator(".study-day.today .week-day-accuracy b")).to_have_text("100.0%")
