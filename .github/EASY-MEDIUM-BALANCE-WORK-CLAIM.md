@@ -1,10 +1,10 @@
 # Easy/Medium balancing lane claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: ACTIVE
+Owner: ipc-release-bmw-20261128T213425Z
+Scope: PR68 04C BMW explanation and evidence correction only, no navigation edits
+Claimed UTC: 2026-11-28T21:34:25Z
+Expiry UTC: 2026-11-28T22:04:25Z
 
 ## Verified Batch 01 checkpoint — 28 November 2026
 
