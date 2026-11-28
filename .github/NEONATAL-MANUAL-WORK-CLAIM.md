@@ -1,10 +1,10 @@
 # Neonatal Nursing manual chapter claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: neonatal-b07-20261128T2110Z
+Scope: PR57 isolated curriculum gap supplements only; no prior banks or shared navigation
+Claimed UTC: 2026-11-28T21:10:00Z
+Expiry UTC: 2026-11-28T21:40:00Z
 
 ## Verified released checkpoint — 2026-11-28
 
