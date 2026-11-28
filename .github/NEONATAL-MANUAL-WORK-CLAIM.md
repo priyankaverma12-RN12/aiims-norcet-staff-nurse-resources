@@ -1,10 +1,10 @@
 # Neonatal Nursing manual chapter claim
 
-State: CLAIMED
-Owner: neonatal-b07-20261128T2110Z
-Scope: PR57 isolated curriculum gap supplements only; no prior banks or shared navigation
-Claimed UTC: 2026-11-28T21:10:00Z
-Expiry UTC: 2026-11-28T21:40:00Z
+State: FREE
+Owner: none
+Scope: none
+Claimed UTC: none
+Expiry UTC: none
 
 ## Verified released checkpoint — 2026-11-28
 
@@ -51,3 +51,11 @@ Remaining: 460 new topic originals, then ten separate 120-question original-only
 - Candidate: 500 originals, 2000 rationales, 26 banks/guides/diagrams/evidence registers. New difficulty 34/14/12, cumulative 175/176/149. New structural and normalized stem comparison against 440 prior originals and four starters passed. Numerical target achieved; full INC coverage not certified. Zero newly live MCQs or mocks.
 - CI 46171965200 pending; prior 46155747158 failed same website icon-height assertion as 46153684468. PR7/8 clearance not found. Shared website/tests unchanged. Independent clinical/difficulty, semantic, source/video/curriculum, render and preflight gates remain.
 - Next: use Batch 06 curriculum map to resolve actual residual competencies including neonatal tetanus, HIV-exposed newborn, Rh disease, safe sleep/compassionate care and remaining gaps after adjacent-bank screening, then certify coverage and create two original-exclusive 120-item mocks per run (40/40/40). Preserve all 500 and other jobs, learner history and five hourly schedules.
+
+## Released checkpoint — 2026-11-28 UTC batch 07
+- Released owner: neonatal-b07-20261128T2110Z
+- Draft PR57 head: 1603ef63d144c88d6922e4ba40938a77ac5d7d89
+- Added 72 originals, 288 individual Roman Hinglish rationales, six guides, six SVGs, six evidence registers and curriculum-gap inventory. 25 additive chapter-only files, 29 content commits, prior paths unchanged. Exact remote readbacks completed.
+- Candidate totals: 572 originals, 2288 rationales, 32 banks/guides/diagrams/evidence registers. Batch difficulty 24/24/24, cumulative 199/200/173. Structural alignment passed; no normalized-stem matches against 500 prior authored and four starter stems. Not comprehensive semantic certification. Zero newly live questions and mocks.
+- Previous CI 46171965200 succeeded. New CI 46191511437 pending. PR7/8 neonatal clearance not found. Independent clinical/difficulty, semantic, source/video/curriculum, visual rendering, preflight and publication gates remain. No shared website or test changes.
+- Six priority gaps now staged in bounded 12-question supplements. Next: resolve remaining actual curriculum competencies listed in Batch07 inventory after adjacent-bank screening, particularly postmaturity/SGA/LGA, neonatal tube care, sodium/potassium, neonatal ventilator/TTN/air-leak breadth, congenital infections including syphilis and remaining neonatal procedures/danger signs. Do not pad or repeat completed banks. Certify meaningful topic coverage before two original-exclusive 120-question mocks per run, exactly 40/40/40. Preserve concurrent jobs, learner history and five hourly schedules.
