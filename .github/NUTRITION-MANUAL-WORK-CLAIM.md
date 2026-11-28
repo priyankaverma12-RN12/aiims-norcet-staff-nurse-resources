@@ -1,10 +1,64 @@
 # Nutrition and Dietetics manual work claim
 
-State: CLAIMED
-Owner: nutrition-09e-cookery-20261128-1216Z
-Scope: Isolated PR35 Unit X cooking methods and food preparation bank, guide, SVG and candidate inventory. No shared navigation or other chapter changes.
-Claimed UTC: 2026-11-28T12:16:39Z
-Expiry UTC: 2026-11-28T12:46:39Z
+State: FREE
+Owner: none
+Scope: No active writer lease. Nutrition workstream reserved in draft PR35. Coordinate before candidate or navigation changes.
+
+## Latest released checkpoint — protein supplement and Mock 01 development
+
+Candidate head: ce75f504e63443768c8881be2f6a8c623815d607
+Prior owner: nutrition-protein-20261128T2125Z
+Draft PR: https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/pull/35
+
+952 topic-wise originals, 3808 individual rationales, 47 base banks and two six-item supplements, 30 guides and 30 SVGs. Six new Easy protein originals and 24 rationales at 96c33ed964776c5bb435e756fe748d51570e5b69. Mock 01 development draft 12 exclusive originals (6 Easy/6 Medium/0 Difficult), 48 rationales at e62f3dcc39c5ac3d890b9e8db82d17676ef62d66. Not a complete mock. Exact readbacks and key checks passed, 18 unique new stems, zero normalized matches against 240 prior relevant stems. Prior 946 originals and all legacy materials preserved. Three new Nutrition-local files only. Prior exact-head CI 46190434198 successful, final candidate CI 46191992293 queued. No independent clinical/regulatory approval, comprehensive semantic certification or PR7/8 navigation release. User requested merge after MCQ and mock additions. No merge because mock incomplete and publication gates not met. No changes to other jobs, learner history, website or five automations.
+
+Next prioritize completion of mock-exclusive 120 slots, remaining 34 Easy/34 Medium/40 Difficult, and genuine topic coverage deficits. Preserve existing content, complete mandatory independent and publication checks and verify live counts before claiming merge/deployment.
+
+## Latest released checkpoint — foundational carbohydrate difficulty supplement
+
+Candidate head: 5f48b1a2052f2bbec72d0caeb08f659402c2f8f4
+Draft PR: https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/pull/35
+Prior owner: nutrition-carbohydrate-balance-20261128T1736Z
+
+Added six distinct Easy carbohydrate originals and 24 individual Roman Hinglish rationales under merged PR67, bank f9f1c526c23b8b8715402b568d13c62837717a9b blob 300b5029764fea30e43c513a34c9ebbe67151833. Exact remote readback, 6 aligned keys, 24 English options and rationales, 6 clues/evidence rows and closed answer blocks. Direct FAO dietary carbohydrate composition text verified. Zero normalized exact matches against 140 relevant prior Nutrition and Biochemistry stems. Carbohydrate topic now 6 Easy/16 Medium/4 Difficult, partial balancing. Prior 940 originals and all prior assets preserved; exact candidate delta two added Nutrition-local files, supplement and review. PR description verified.
+
+Staged inventory: 946 original MCQs, 3784 rationales, 47 base banks plus one six-item supplement, 30 guides and 30 SVGs. Four legacy originals and one reported adaptation separately preserved. 10C transfer already completed, not regenerated. Exact 10C review-head CI 46169077259 job 141053123293 failed mobile Progress-filter minimum 44px assertion at website/browser-smoke.py line 726; unit tests and catalog generation passed. Shared website issue to coordinate, not a demonstrated Nutrition-content failure. New exact-head CI 46171473790 pending at inspection. Full independent clinical/dietetic/regulatory and semantic review, INC depth, flagged 07D/07E corrections, AMB 2026, dedicated videos, PR7/8 release, latest-main reconciliation and integration gates remain outstanding. No merge or live/mock/PYQ credit. No other job, website, learner history or automation edits.
+
+Next: continue distinct foundational Easy/Medium deficit supplements for 01B proteins and 01C fats or genuine uncovered INC topics, after relevant adjacent-bank screening. Do not regenerate 10C or the six new 01A questions. Complete mandatory independent and integration gates before publication, and certify topic coverage before original-exclusive mocks and authenticated PYQs.
+
+## Latest released checkpoint — 10C diarrhoea dietary care
+
+Candidate head: b65a6f0a1a2aca63f7355b24ee0748b019d797f3
+Draft PR: https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/pull/35
+Prior owner: nutrition-10c-transfer-20261128T1641Z
+
+Transferred prepared 10C bank, 20 originals (7 Easy/7 Medium/6 Difficult), 80 individual Roman Hinglish rationales, 20 exam clues and evidence rows, 20 aligned correct keys with five per option letter. Bank c1f2f01dc1c41d4c3d3ddaaedbe523621eb1d0f8 blob 2e6996172c7fbe372b3952b4aa392f955cc06a95. Guide 8593c6844f85b36106957b544805e82c79e0a2bc; SVG 52057043f5bcd2b1ed054e83694a7dcc5c3fc2c8 identical to locally rendered Git blob ea1da2f44c5e5ae286ecdcf6b1a689dbcfb2a881. All intended content readbacks passed. Bank and guide transfer status, punctuation and source notes updated. Zero normalized exact matches against 260 relevant prior Nutrition/GI/Child Health/Communicable stems. Four Nutrition-local additions only, all existing content preserved. Review and PR description verified.
+
+Staged inventory: 940 original MCQs, 3760 individual rationales, 47 banks, 30 guides, 30 SVGs; four legacy originals and one adaptation separately preserved. Guide-head CI 46166817744 passed. No final review-head workflow returned when checked. Independent clinical/dietetic/pharmacy/regulatory, comprehensive semantic, full INC depth, AMB 2026 retrieval, flagged corrective clusters, specific item videos and PR7/8 release remain outstanding. No production merge, live/mock/PYQ credit, other workstream, website, learner history or automation changes.
+
+Next: screen genuine residual INC gaps and difficulty deficits under current approved content-first rules. Prioritize distinct new questions and necessary targeted corrections. Do not regenerate 10C or other completed banks. Complete mandatory independent and integration gates before publication. Certify topic coverage before original-exclusive mocks and authenticated topic-mapped PYQs.
+
+## Latest released checkpoint — 10B adult underweight and oral nutrition rehabilitation
+
+Candidate head: 5c5a892f0dbeac845d2625116b65f3f1892665cd
+Draft PR: https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/pull/35
+Prior owner: nutrition-10b-oral-rehabilitation-20261128-1345Z
+
+Added 20 original candidates, 80 individual Roman Hinglish rationales, 20 exam clues and evidence rows, 20 aligned keys with five per option letter, 7 Easy/8 Medium/5 Difficult. Final bank 52851e4ec018d676869a0bd6a7f127ed169f7004 blob daaec8089635b2f912ad9fae91851328a3eeb199; guide cb8569da5270754852b450ae21a11d6ca287744b; SVG c45bf59ed1218a56c14abc103e8937ae0ff28c74. All exact readbacks passed. Q14 replaced to avoid direct overlap, other 19 slots preserved. Zero normalized exact matches against 180 relevant prior stems. Prior 900 originals preserved; delta exactly four new Nutrition-local files including review. Both prior 09B TB SVG and new 10B SVG XML parsed, locally rendered and visually inspected from exact matching remote Git blobs. PR description exact readback passed.
+
+Staged inventory: 920 original MCQs, 3680 individual rationales, 46 banks, 29 concept guides, 29 SVGs. Four legacy originals and one reported adaptation separately preserved. Requested CI 46142439765 and baseline CI 46144965167 successful. Exact candidate CI 46151538858 pending at inspection. INC government-hosted Gazette PDF text retrieved, printed p274 Unit IX confirms underweight and diarrhoea; page screenshot unavailable, full programme-specific mapping incomplete. AMB 2026 full guideline still inaccessible. Independent clinical/dietetic/pharmacy/regulatory and comprehensive semantic review, earlier flagged corrections, full curriculum depth, individual videos, PR7/8 explicit release and integration gates outstanding. No live, mock or PYQ credit. No changes to other jobs, website, learner history or five schedules.
+
+Next: distinct diarrhoea dietary-care bank after screening existing 04D Q13/Q14 and active GI, Child and Communicable chapter banks, then other genuine curriculum gaps. Do not regenerate 09C–E or 10A/B. Prioritize actual new content and targeted necessary corrections. Complete mandatory review and release gates before integration, then original-only mocks and authenticated topic-mapped PYQs.
+
+## Latest released checkpoint — 10A GLIM adult malnutrition diagnosis
+
+Candidate head: f842aa6c3142e6d15e39743612ae82dadda7f889
+Inventory: 900 staged originals, 3600 individual Roman Hinglish rationales, 45 banks, 28 guides and 28 SVGs. Four legacy originals and one reported adaptation separately preserved. Prepared GLIM bank transferred, two intake stems clarified with explicit 2025 dating. New 20 originals (7 Easy, 8 Medium, 5 Difficult), 80 rationales, guide and rendered diagram. Bank 0bf6b644f4f055d8d77d84adb86b23e387636cff, guide f15603f57587ebf6297284e4687bee080350939c, SVG 2cdabcaf8e75ea9d145866de769979b40e1a1386. Exact remote readbacks, structural validation, zero normalized matches against 180 targeted Nutrition/Geriatric stems, matching SVG blob and rendering passed. Current CI 46144965167 pending. Draft only. Full preflight, independent clinical/dietetic/pharmacy/regulatory, exhaustive semantic, INC, 2026 GLIM intake Delphi full-text reconciliation, AMB 2026, source/video, earlier flagged clusters, PR7/8 and integration gates incomplete. Next screen distinct adult underweight and diarrhea diet objectives before further content. No other workstream, website, learner history or five automation changes.
+
+## Latest released checkpoint — 09E cookery methods and practical food preparation
+
+Candidate head: dc184bd240acf512acabbe4d79767363a435543e
+Inventory: 880 staged originals, 3520 individual Roman Hinglish rationales, 44 topic banks, 27 concept guides and 27 original SVGs. Four legacy originals and one reported adaptation separately preserved. Added 20 originals (13 Easy, seven Medium), 80 individual rationales, one guide and one diagram. Final bank ffa4d16e0dcb90e6b3a775faf4de0aab09085825; guide 10f800de189a26d181c48f345c1ebc07053b3d41; SVG ce0046f29837c8de0a7a32e77f1f9589d9f939f3. Exact readbacks and final option alignment passed. Zero normalized exact matches against 200 relevant prior stems. SVG rendered and visually inspected. Current CI 46144136547 pending at inspection. No live credit. Independent clinical/dietetic/pharmacy/regulatory, comprehensive semantic, full INC reconciliation, AMB 2026, source/video, flagged clusters, PR7/8 and integration gates outstanding. Next screen adult underweight and diarrhea dietary-care gaps against existing adjacent banks, without regenerating previous topics. Preserve all other workstreams, website, learner history and five automations.
 
 ## Latest released checkpoint — 09D dyslipidemia dietary care
 

@@ -10,6 +10,21 @@
 
 </div>
 
+## 📊 Verified question inventory
+
+**13,995 available question slots · 10,655 topic MCQs · 36 chapters**
+
+| Question category | Published slots |
+|---|---:|
+| Topic MCQs | 10,655 |
+| Mock questions | 2,730 |
+| Reported PYQs | 440 |
+| Imported MCQs | 90 |
+| Embedded MCQs | 80 |
+| **Total** | **13,995** |
+
+Verified snapshot: 29 November 2026 (IST), [successful production deployment](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46191664792). Slots may repeat across categories; this is not a unique-question count. Reported PYQs are not all authenticated official questions. For the latest dynamic inventory, open the [Nursing Study Hub](https://priyankaverma12-rn12.github.io/aiims-norcet-staff-nurse-resources/).
+
 > Ye hamari step-by-step nursing preparation ka repo hai. **Study-ready material bhi publish kiya ja sakta hai jab learner explicitly poora syllabus taiyar karne ko bole.** Medical words English mein, explanation simple Hindi-English mein.
 
 ## 📌 GitHub par notes kaise add karenge?
