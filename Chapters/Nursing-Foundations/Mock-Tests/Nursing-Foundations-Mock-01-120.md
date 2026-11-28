@@ -8,7 +8,7 @@
 
 ### Q1. Which ethical principle refers to acting for the patient's benefit?
 
-**Difficulty:** Medium | **Priority:** Medium
+**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · Legacy topic-bank reuse
 
 - **A.** Confidentiality
 - **B.** Autonomy
@@ -19,17 +19,25 @@
 
 **Correct: D. Beneficence**
 
-Beneficence mein nurse patient ke welfare ko support karne wale actions choose karti hai. Benefit aur patient preference dono consider karne chahiye.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Autonomy choice, veracity truthfulness aur confidentiality privacy se related hain.
+**A kyun galat hai:** Confidentiality mein nurse patient ki private information ko unauthorized disclosure se bachati hai. Yeh information protection hai, welfare ke liye action lene wale principle ka naam nahi hai.
+
+**B kyun galat hai:** Autonomy patient ke khud decision lene ke haq se related hai. Nurse ko beneficence ke naam par capable patient par apna decision thopna nahi chahiye.
+
+**C kyun galat hai:** Veracity ka matlab hai ki nurse sach aur accurate information de. Yeh honesty ka principle hai, jabki beneficence patient ki bhalai par focus karti hai.
+
+**D kyun sahi hai:** Beneficence ka matlab hai ki nurse patient ki bhalai ke liye meaningful action le. Jaise pressure injury ka risk ho, toh nurse patient ke saath safe repositioning plan banati hai. Benefit ke saath risk aur informed preference bhi consider ki jaati hai.
+
+**Exam clue:** Beneficence bhalai karne se aur nonmaleficence avoidable harm rokne se related hai.
 
 </details>
 
-[Source topic bank: Patient education, ethics and culturally safe care, Q2](../MCQs/26-Patient-Education-Ethics-and-Culturally-Safe-Care-20-MCQs.md)
+[Source topic bank: Patient education, ethics and culturally safe care, Q2](../MCQs/26-Patient-Education-Ethics-and-Culturally-Safe-Care-20-MCQs.md#q2-which-ethical-principle-refers-to-acting-for-the-patients-benefit)
 
 ### Q2. Which mechanism contributes to increased venous thromboembolism risk during prolonged immobility?
 
-**Difficulty:** Difficult | **Priority:** High
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Legacy topic-bank reuse
 
 - **A.** Reduced blood viscosity in every case
 - **B.** Reduced skeletal muscle pumping and venous stasis
@@ -40,13 +48,21 @@ Beneficence mein nurse patient ke welfare ko support karne wale actions choose k
 
 **Correct: B. Reduced skeletal muscle pumping and venous stasis**
 
-Leg muscles move blood toward the heart during activity. Bed rest mein muscle pump kam active hota hai aur venous stasis clot risk badha sakti hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Constant walking stasis reduce kar sakti hai. Blood viscosity aur clotting factors necessarily reduce nahi hote.
+**A kyun galat hai:** Blood viscosity blood ke flow ki resistance se related hai. Immobility har patient mein viscosity kam nahi karti aur clot ka risk khatam nahi hota.
+
+**B kyun sahi hai:** Jab hum chalte hain, toh leg muscles contract hokar veins ka blood heart ki taraf bhejti hain. Bed rest mein ye muscle pump kam active hota hai. Blood dheere flow karta hai, jise venous stasis kehte hain. Isse deep vein thrombosis ka risk badhta hai.
+
+**C kyun galat hai:** Bed rest se clotting factors khatam nahi hote. Clot banne ki tendency aur venous flow dono patient ke risk factors par depend karte hain.
+
+**D kyun galat hai:** Walking muscle pump ko active karti hai aur venous return support karti hai. Yeh prolonged immobility ka mechanism nahi hai.
+
+**Exam clue:** Virchow triad mein immobility ko venous stasis se jodo.
 
 </details>
 
-[Source topic bank: Immobility complications and functional rehabilitation, Q1](../MCQs/29-Immobility-Complications-and-Functional-Rehabilitation-20-MCQs.md)
+[Source topic bank: Immobility complications and functional rehabilitation, Q1](../MCQs/29-Immobility-Complications-and-Functional-Rehabilitation-20-MCQs.md#q1-which-mechanism-contributes-to-increased-venous-thromboembolism-risk-during-prolonged-immobility)
 
 ### Q3. A peripheral IV site becomes swollen, cool and pale during infusion of a nonvesicant fluid. Which complication is most likely?
 
@@ -208,16 +224,16 @@ Fever, chills aur flank pain acute hemolytic reaction ya bacterial contamination
 **Correct: A. Impaired oxygenation**
 
 <!-- job5-rationale -->
-Surgery ke baad restlessness, fast breathing aur SpO2 86% serious breathing compromise ka signal ho sakte hain. Oxygen organs ko energy banane ke liye chahiye. Nurse ABCDE rapid assessment kare, help activate kare, reading ki reliability check kare aur patient ko appropriate oxygen aur urgent care protocol ke according support de. Reading recheck karne ke chakkar mein emergency care delay nahi karni hai. Cause ko separately investigate karna hai.
+Operation ke baad patient bechain hai, ek minute mein 32 baar saans le raha hai aur SpO2 86% hai. SpO2 blood mein hemoglobin ke oxygen se jude hone ka approximate percentage batata hai. Ye findings milkar serious breathing problem ka signal de sakti hain. Body ke organs ko energy banane ke liye oxygen ki zaroorat hoti hai, isliye oxygenation ki problem ko routine care se pehle address karna chahiye. Nurse rapid ABCDE assessment karti hai, urgent help bulati hai aur protocol ke hisaab se oxygen aur zaroori support deti hai. Reading ki reliability bhi check karti hai, lekin reading dobara lene ke chakkar mein emergency care delay nahi karti. Actual cause ko assessment ke saath investigate karna padta hai.
 
 **Option-by-option reasoning**
 
-- **A:** Impaired oxygenation current potentially life-threatening problem hai. A best hai.
-- **B:** Discharge diet teaching important hai, lekin unstable breathing ke samay delay ki ja sakti hai.
-- **C:** Constipation ka risk immediate oxygenation threat se kam urgent hai.
-- **D:** Sleep disturbance ka treatment breathing stabilize hone ke baad kiya ja sakta hai.
+- **A:** Impaired oxygenation ka matlab hai ki body ko oxygen milne ki process mein dikkat hai. Patient ki low saturation, fast breathing aur restlessness isi urgent concern ko support karti hain. Isliye A pehli priority hai.
+- **B:** Discharge diet samjhana patient ki recovery ke liye important hai. Lekin abhi patient ki breathing unstable ho sakti hai. Isliye diet teaching ko tab tak postpone karna chahiye jab tak urgent problem address nahi ho jaati.
+- **C:** Constipation ka risk operation ke baad ho sakta hai, lekin question mein oxygen ki kami ka current serious signal mil raha hai. Isliye constipation prevention se pehle breathing aur oxygenation ko assess karna zaroori hai.
+- **D:** Sleep pattern disturb hona patient ke comfort aur recovery ko affect kar sakta hai. Lekin breathing ki serious problem ko address kiye bina sleep par focus karna unsafe hoga.
 
-**Exam clue:** ABC life-threatening problems first. Low saturation ke saath patient ko dekho, sirf monitor ko nahi.
+**Exam clue:** Jab breathing ya oxygenation mein life-threatening problem ka signal mile, toh ABCDE assessment aur urgent help ko priority do. Monitor ki reading ke saath patient ki actual condition bhi dekho.
 
 **Supporting reference:** [Clinical or nursing concept](https://www.resus.org.uk/library/abcde-approach)
 <!-- /job5-rationale -->
@@ -237,7 +253,7 @@ Surgery ke baad restlessness, fast breathing aur SpO2 86% serious breathing comp
 
 ### Q8. Why can prolonged immobilization increase the risk of a joint contracture?
 
-**Difficulty:** Difficult | **Priority:** High
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Legacy topic-bank reuse
 
 - **A.** Cartilage becomes an actively contracting muscle
 - **B.** Muscles and connective tissues can shorten when joints remain in one position
@@ -248,13 +264,21 @@ Surgery ke baad restlessness, fast breathing aur SpO2 86% serious breathing comp
 
 **Correct: B. Muscles and connective tissues can shorten when joints remain in one position**
 
-Fixed posture se soft tissues adapt hokar shorten ho sakte hain. Individualized positioning aur appropriate ROM flexibility maintain karne mein help karte hain.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Cartilage muscle nahi banti. Ligaments disappear hona mechanism nahi hai. Mobility usually reduce ho sakti hai.
+**A kyun galat hai:** Cartilage joint surfaces ko cushion karta hai. Yeh actively contracting muscle mein convert nahi hota.
+
+**B kyun sahi hai:** Jab joint bahut samay tak ek position mein rehta hai, toh muscle aur connective tissue shorten aur stiff ho sakte hain. Persistent movement limitation ko contracture kehte hain. Suitable positioning aur prescribed range-of-motion exercises risk kam karne mein madad karti hain.
+
+**C kyun galat hai:** Ligaments joints ko support karte hain. Immobilization mein flexibility badal sakti hai, lekin ligaments turant disappear nahi hote.
+
+**D kyun galat hai:** Regular movement na milne se stiffness badh sakti hai. Unlimited joint mobility expected nahi hai.
+
+**Exam clue:** Fixed posture aur soft tissue shortening ko contracture se jodo.
 
 </details>
 
-[Source topic bank: Immobility complications and functional rehabilitation, Q4](../MCQs/29-Immobility-Complications-and-Functional-Rehabilitation-20-MCQs.md)
+[Source topic bank: Immobility complications and functional rehabilitation, Q4](../MCQs/29-Immobility-Complications-and-Functional-Rehabilitation-20-MCQs.md#q4-why-can-prolonged-immobilization-increase-the-risk-of-a-joint-contracture)
 
 ### Q9. Which position is commonly used for a pelvic examination with the legs supported in stirrups?
 
@@ -389,7 +413,7 @@ Orthopnea ka matlab letne par saans lene mein dikkat hai. Stable patient ko High
 
 ### Q13. What is a common musculoskeletal consequence of prolonged disuse?
 
-**Difficulty:** Medium | **Priority:** Medium
+**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · Legacy topic-bank reuse
 
 - **A.** Increased muscle mass without activity
 - **B.** Permanent improvement in all joint movements
@@ -400,17 +424,25 @@ Orthopnea ka matlab letne par saans lene mein dikkat hai. Stable patient ko High
 
 **Correct: C. Muscle atrophy and reduced strength**
 
-Muscle workload kam hone se protein balance aur strength change ho sakti hai. Safe activity aur rehabilitation disuse effects reduce karne mein help karte hain.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Inactivity muscle mass ya bone density automatically increase nahi karti. Joint movement limit bhi ho sakti hai.
+**A kyun galat hai:** Muscle ko strength maintain karne ke liye suitable activity aur nutrition chahiye. Disuse se muscle mass apne aap nahi badhta.
+
+**B kyun galat hai:** Joint movement kam hone se stiffness aur contracture ho sakte hain. Har joint ki movement permanently improve nahi hoti.
+
+**C kyun sahi hai:** Jab muscle ka workload kam hota hai, toh protein breakdown aur synthesis ka balance badal sakta hai. Muscle size kam hone ko atrophy kehte hain. Isse strength aur daily activities karne ki ability kam ho sakti hai.
+
+**D kyun galat hai:** Bones ko suitable loading se strength maintain karne mein madad milti hai. Prolonged inactivity mein bone mineral loss bhi ho sakta hai.
+
+**Exam clue:** Disuse ka common result muscle atrophy aur weakness hai.
 
 </details>
 
-[Source topic bank: Immobility complications and functional rehabilitation, Q3](../MCQs/29-Immobility-Complications-and-Functional-Rehabilitation-20-MCQs.md)
+[Source topic bank: Immobility complications and functional rehabilitation, Q3](../MCQs/29-Immobility-Complications-and-Functional-Rehabilitation-20-MCQs.md#q3-what-is-a-common-musculoskeletal-consequence-of-prolonged-disuse)
 
 ### Q14. Which ethical principle supports a competent patient's right to accept or refuse treatment?
 
-**Difficulty:** Medium | **Priority:** Medium
+**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · Legacy topic-bank reuse · **🟣 AIIMS Raipur Nursing Officer, 9 September 2017 — related reported concept**
 
 - **A.** Justice alone
 - **B.** Nonmaleficence alone
@@ -421,13 +453,21 @@ Muscle workload kam hone se protein balance aur strength change ho sakti hai. Sa
 
 **Correct: D. Autonomy**
 
-Autonomy ka matlab person apne healthcare decisions informed manner mein le sakta hai. Nurse accurate information aur respect provide karti hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Justice fairness hai. Nonmaleficence harm avoid karna hai. Fidelity commitments maintain karna hai.
+**A kyun galat hai:** Justice care aur resources ke fair allocation se related hai. Individual ki informed choice ko specifically autonomy protect karti hai.
+
+**B kyun galat hai:** Nonmaleficence mein nurse patient ko avoidable harm se bachati hai. Yeh safety ka principle hai, lekin treatment choose karne ka haq define nahi karta.
+
+**C kyun galat hai:** Fidelity ka matlab hai ki nurse apni professional commitments nibhaye. Yeh trust banata hai, lekin consent ya refusal ka principle nahi hai.
+
+**D kyun sahi hai:** Autonomy ka matlab hai ki patient apne treatment ke baare mein khud faisla kar sake. Jab patient relevant information samajhkar bina pressure ke decision leta hai, toh nurse uski choice ka respect karti hai, zaroori clarification deti hai aur decision document karti hai.
+
+**Exam clue:** Consent ya refusal ki baat ho, toh autonomy yaad rakho.
 
 </details>
 
-[Source topic bank: Patient education, ethics and culturally safe care, Q1](../MCQs/26-Patient-Education-Ethics-and-Culturally-Safe-Care-20-MCQs.md)
+[Source topic bank: Patient education, ethics and culturally safe care, Q1](../MCQs/26-Patient-Education-Ethics-and-Culturally-Safe-Care-20-MCQs.md#q1-which-ethical-principle-supports-a-competent-patients-right-to-accept-or-refuse-treatment)
 
 ### Q15. A patient reports burning, electric-shock pain after nerve injury. Which pain mechanism is most likely?
 
@@ -722,7 +762,7 @@ Nightingale ka maanna tha ki patient ke aas-paas ka environment recovery mein ma
 
 ### Q23. A patient is receiving an IV infusion and reports burning at the cannula site. The site is red and warm along the vein, without cool swelling. What should the nurse suspect?
 
-**Difficulty:** Difficult | **Priority:** High
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Legacy topic-bank reuse
 
 - **A.** Infiltration as the only possible complication
 - **B.** Phlebitis requiring assessment and appropriate line management
@@ -733,13 +773,21 @@ Nightingale ka maanna tha ki patient ke aas-paas ka environment recovery mein ma
 
 **Correct: B. Phlebitis requiring assessment and appropriate line management**
 
-Vein ke along redness, warmth aur tenderness inflammation suggest karte hain. Nurse infusion-site assessment aur management protocol follow karti hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Infiltration often cool swelling deti hai. New redness normal assume nahi karni chahiye. Local finding PE prove nahi karti.
+**A kyun galat hai:** Infiltration mein nonvesicant fluid vein se surrounding tissue mein leak hota hai. Cool swelling, tightness ya slow flow common clues hain. Yahan warm redness vein ke along hai, isliye phlebitis better fit hai, lekin nurse complete assessment se doosri complications bhi consider karti hai.
+
+**B kyun sahi hai:** Phlebitis ka matlab vein ki inflammation hai. Cannula wali vein ke along burning, warmth aur redness iski taraf ishara karte hain. Nurse infusion pause ya stop karti hai, site assess karti hai aur local protocol ke according line remove ya manage karti hai. Agar vesicant leakage ka doubt ho toh specific extravasation protocol follow karti hai, kyunki management alag ho sakti hai.
+
+**C kyun galat hai:** Local redness se pulmonary embolism diagnose nahi hota. PE ke liye breathlessness, chest pain ya circulatory findings aur appropriate clinical evaluation chahiye.
+
+**D kyun galat hai:** Cannula site par new burning, redness ya warmth normal maan kar ignore karna unsafe hai. Inflammation ya infection worsen ho sakti hai aur line reassessment chahiye.
+
+**Exam clue:** Vein ke along warm redness phlebitis suggest karti hai, jabki cool swelling infiltration ka common clue hai.
 
 </details>
 
-[Source topic bank: Integrated clinical prioritization and nursing judgment, Q3](../MCQs/30-Integrated-NORCET-Clinical-Prioritization-20-MCQs.md)
+[Source topic bank: Integrated clinical prioritization and nursing judgment, Q3](../MCQs/30-Integrated-NORCET-Clinical-Prioritization-20-MCQs.md#q3-a-patient-is-receiving-an-iv-infusion-and-reports-burning-at-the-cannula-site-the-site-is-red-and-warm-along-the-vein-without-cool-swelling-what-should-the-nurse-suspect)
 
 ### Q24. An indwelling catheter drainage bag is found above the level of the bladder. What should the nurse do?
 
@@ -847,7 +895,7 @@ Subcutaneous ya SC route mein medicine dermis ke neeche adipose tissue mein deli
 
 ### Q27. A patient with unilateral leg swelling develops sudden shortness of breath and pleuritic chest pain. Which action has highest priority?
 
-**Difficulty:** Difficult | **Priority:** High
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Legacy topic-bank reuse · **🟣 SGPGI Staff Nurse 28 Feb 2024 Shift 1 — related reported concept**
 
 - **A.** Complete the scheduled mobility assessment first
 - **B.** Emergency respiratory and circulatory assessment for possible pulmonary embolism
@@ -858,13 +906,21 @@ Subcutaneous ya SC route mein medicine dermis ke neeche adipose tissue mein deli
 
 **Correct: B. Emergency respiratory and circulatory assessment for possible pulmonary embolism**
 
-Leg clot lungs ki artery mein travel kar sakta hai. Sudden dyspnea aur chest pain emergency signs hain, isliye nurse immediate assessment aur help leti hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Massage aur routine tasks possible embolism care delay karte hain. Warm compress emergency treatment nahi hai.
+**A kyun galat hai:** Routine mobility assessment baad mein ho sakti hai. Naye chest pain aur dyspnea mein emergency care priority hai.
+
+**B kyun sahi hai:** Leg swelling ke saath achanak breathlessness aur saans lene par chest pain possible pulmonary embolism ke warning signs hain. Deep vein ke clot ka hissa lungs ki artery tak pahunch sakta hai. Nurse turant airway, breathing, circulation aur oxygenation assess karti hai aur emergency help activate karti hai.
+
+**C kyun galat hai:** Warm compress acute breathing problem ko treat nahi karta. Nurse ko pehle respiratory aur circulatory stability check karni chahiye.
+
+**D kyun galat hai:** Suspected DVT wale leg ki massage appropriate nahi hai. Isse emergency assessment delay hoti hai aur local tissue unnecessarily manipulate hota hai.
+
+**Exam clue:** Possible PE mein pehle breathing aur circulation assess karo.
 
 </details>
 
-[Source topic bank: Immobility complications and functional rehabilitation, Q2](../MCQs/29-Immobility-Complications-and-Functional-Rehabilitation-20-MCQs.md)
+[Source topic bank: Immobility complications and functional rehabilitation, Q2](../MCQs/29-Immobility-Complications-and-Functional-Rehabilitation-20-MCQs.md#q2-a-patient-with-unilateral-leg-swelling-develops-sudden-shortness-of-breath-and-pleuritic-chest-pain-which-action-has-highest-priority)
 
 ### Q28. A patient requires a controlled and relatively precise oxygen concentration. Which device is commonly selected?
 
@@ -915,16 +971,16 @@ FiO2 ka matlab inhaled gas mein oxygen ka fraction hai. Venturi mask oxygen jet 
 **Correct: B. The reading may be falsely elevated**
 
 <!-- job5-rationale -->
-Arm below heart level hone se measuring site par gravity ki wajah se hydrostatic pressure badhta hai. Unsupported arm ko hold karne mein muscle contraction bhi pressure increase kar sakti hai. Isliye heart-level supported arm ke comparison mein reading elevated aa sakti hai. Stable patient mein back supported, feet flat, arm relaxed aur cuff ka midpoint heart level par rakhkar BP repeat karo.
+Maan lo patient ki arm chair ke side mein neeche latak rahi hai aur nurse us position mein BP measure karti hai. Heart level se neeche measuring site par gravity ki wajah se hydrostatic pressure badh sakta hai. Agar patient arm ko khud hold kar raha hai, toh muscle contraction bhi reading affect kar sakti hai. Dono factors ki wajah se BP falsely elevated aa sakta hai. Stable patient mein back supported, feet flat aur arm relaxed rakho. Cuff ka midpoint heart level par support karke reading repeat karo.
 
 **Option-by-option reasoning**
 
-- **A:** below-heart position generally reading ko raise kar sakti hai, lower necessarily nahi.
-- **B:** hydrostatic pressure aur unsupported arm ka expected bias explain karta hai.
-- **C:** zero BP expected effect nahi hai.
-- **D:** position specifically BP ko affect karti hai, sirf oxygen saturation ko nahi.
+- **A:** Arm heart level se neeche hone par reading falsely high ho sakti hai. Isliye necessarily low reading aayegi, ye statement sahi nahi hai.
+- **B:** Hydrostatic pressure aur unsupported arm ki muscle activity reading ko falsely elevate kar sakti hain. Isliye B sahi hai.
+- **C:** Arm ki position se BP reading zero hona expected nahi hai. Aisi reading mile toh patient aur measurement technique ko assess karna chahiye.
+- **D:** Arm ki position BP measurement ki accuracy ko affect karti hai. Ye effect sirf pulse oximetry tak limited nahi hai.
 
-**Exam clue:** Arm low → BP high bias. Arm supported at heart level.
+**Exam clue:** BP measure karte waqt arm relaxed aur supported rakho aur cuff ko heart level par position karo.
 
 [Concept reference](https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/monitoring-your-blood-pressure-at-home/)
 <!-- /job5-rationale -->
@@ -988,16 +1044,16 @@ Dermis skin ki epidermis ke neeche wali layer hai. Stage 2 mein partial-thicknes
 **Correct: A. The patient reports burning pain on urination**
 
 <!-- job5-rationale -->
-Subjective data patient ka personal experience hai. Burning sensation nurse directly apne instruments se measure nahi kar sakti, lekin patient ki report important clinical evidence hai. Nurse onset, intensity aur associated urinary symptoms bhi pooch sakti hai. Urine test cause ko investigate kar sakta hai, par patient ki feeling ki category subjective hi rahegi.
+Subjective data woh information hai jo patient apne experience ke baare mein batata hai. Maan lo patient kehta hai ki urine pass karte waqt jalan hoti hai. Nurse is jalan ko khud patient ki tarah feel nahi kar sakti, lekin patient ki baat clinical assessment ke liye bahut important hai. Nurse pooch sakti hai ki jalan kab shuru hui, kitni zyada hai aur saath mein koi doosri urinary problem toh nahi hai. Urine test se cause investigate kiya ja sakta hai, lekin patient ne jo sensation batayi hai, woh subjective data hi rahega.
 
 **Option-by-option reasoning**
 
-- **A:** Burning patient khud report kar raha hai. Isi liye A subjective data hai.
-- **B:** Temperature thermometer se measure hota hai. Yeh objective data hai.
-- **C:** Urine output measured volume per time hai. Yeh objective data hai.
-- **D:** Visible distension examination mein observe ki ja sakti hai. Yeh objective finding hai.
+- **A:** Patient khud bata raha hai ki urine pass karte waqt burning pain hota hai. Ye uska personal experience hai, isliye A subjective data hai.
+- **B:** Nurse thermometer se 38.4°C temperature measure kar sakti hai. Kyunki ye measured value hai, isliye ye objective data hai.
+- **C:** Nurse ek specific time mein collect hue urine ko measure karke output record karti hai. Yahan 20 mL/hour measured finding hai, isliye ye objective data hai.
+- **D:** Nurse physical examination ke dauran abdomen ka phoolna dekh sakti hai. Ye observed finding hai, isliye ye objective data hai.
 
-**Exam clue:** Symptoms patient batata hai, signs examine ya measure kiye jaate hain.
+**Exam clue:** Patient apne symptoms batata hai. Nurse signs ko observe ya measure karti hai. Dono types ki information assessment mein important hoti hain.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -1222,7 +1278,7 @@ Sedative alertness, balance aur reaction time impair kar sakta hai. Confused pat
 
 ### Q38. What is the main goal of palliative care?
 
-**Difficulty:** Medium | **Priority:** Medium
+**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · Legacy topic-bank reuse
 
 - **A.** Avoid discussions about patient preferences
 - **B.** Improve quality of life by addressing symptoms and psychosocial needs alongside appropriate treatment
@@ -1233,13 +1289,21 @@ Sedative alertness, balance aur reaction time impair kar sakta hai. Confused pat
 
 **Correct: B. Improve quality of life by addressing symptoms and psychosocial needs alongside appropriate treatment**
 
-Palliative care serious illness mein pain, breathlessness aur emotional concerns address karti hai. Ye disease-directed treatment ke saath bhi start ho sakti hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Treatment stop karna mandatory nahi hai. Care sirf final hours tak limited nahi hai. Patient preferences central hain.
+**A kyun galat hai:** Patient ki wishes samajhna zaroori hai, kyunki unhi se care ke goals decide hote hain. Nurse discussion ko avoid nahi karti.
+
+**B kyun sahi hai:** Palliative care mein serious illness ke saath jee rahe patient ki takleef kam karne aur quality of life behtar banane par focus hota hai. Nurse pain, breathlessness, emotional aur spiritual needs assess karti hai aur team ke saath appropriate care arrange karti hai.
+
+**C kyun galat hai:** Palliative care shuru hone par har disease-directed treatment ko band karna zaroori nahi hai. Jo treatment patient ke goals aur clinical needs se match karta hai, woh jaari reh sakta hai.
+
+**D kyun galat hai:** Palliative care illness ke earlier phase mein bhi shuru ho sakti hai. Sirf final hours tak wait karne se patient ko pehle mil sakne wala symptom relief nahi milta.
+
+**Exam clue:** Palliative care aur disease-directed treatment ek saath chal sakte hain.
 
 </details>
 
-[Source topic bank: Loss, grief, palliative and end-of-life nursing, Q1](../MCQs/27-Loss-Grief-Palliative-and-End-of-Life-Care-20-MCQs.md)
+[Source topic bank: Loss, grief, palliative and end-of-life nursing, Q1](../MCQs/27-Loss-Grief-Palliative-and-End-of-Life-Care-20-MCQs.md#q1-what-is-the-main-goal-of-palliative-care)
 
 ### Q39. A patient reports several days without stool, severe abdominal pain, vomiting and distension. What should the nurse do?
 
@@ -1389,16 +1453,16 @@ Jab patient exhale karta hai, carbon dioxide wali gas mask ke andar temporarily 
 **Correct: C. The first clear repetitive tapping sound**
 
 <!-- job5-rationale -->
-Manual auscultatory BP mein cuff pressure temporarily arterial flow ko stop karta hai. Jab cuff pressure gradually decrease hota hai aur systolic pressure ke neeche pahunchta hai, intermittent flow ki wajah se first repetitive tapping sound sunai deti hai. Yeh Korotkoff phase I hai aur adult systolic pressure record kiya jaata hai. Phase V yani sounds disappear hona generally adult diastolic reading hai. Proper deflation aur trained technique important hai.
+Manual BP measurement mein cuff inflate karne se brachial artery mein blood flow temporarily stop ho sakta hai. Nurse cuff ko dheere-dheere deflate karti hai aur stethoscope se Korotkoff sounds sunti hai. Jab cuff pressure systolic pressure se neeche aata hai, toh intermittent blood flow ki wajah se pehli clear repeated tapping sound sunai deti hai. Ise Korotkoff phase I kehte hain aur routine adult measurement mein ye systolic BP ka marker hota hai. Phase V mein sounds disappear ho jaati hain aur generally ye adult diastolic BP represent karta hai. Accurate result ke liye trained technique aur proper deflation zaroori hain.
 
 **Option-by-option reasoning**
 
-- **A:** wrist palpation se systolic estimate possible hai lekin yeh Korotkoff sound nahi hai.
-- **B:** disappearance generally diastolic pressure indicate karti hai.
-- **C:** first repetitive tapping phase I hai, systolic pressure ka marker.
-- **D:** loudness alone systolic pressure identify nahi karti.
+- **A:** Wrist par radial pulse palpate karke systolic pressure ka approximate estimate liya ja sakta hai. Lekin ye stethoscope se suni gayi Korotkoff sound nahi hai.
+- **B:** Sounds ka disappearance usually Korotkoff phase V hai, jo adult diastolic pressure record karne ke liye use hota hai.
+- **C:** Pehli clear repetitive tapping sound Korotkoff phase I hai. Ye routine adult systolic pressure indicate karti hai, isliye C sahi hai.
+- **D:** Sabse loud sound ko systolic pressure nahi maante. Nurse ko pehli repeated sound identify karni chahiye.
 
-**Exam clue:** Korotkoff I = systolic, V = adult diastolic.
+**Exam clue:** Korotkoff phase I systolic BP batati hai aur phase V usually adult diastolic BP batati hai.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/15-7-blood-pressure)
 <!-- /job5-rationale -->
@@ -1430,16 +1494,16 @@ Manual auscultatory BP mein cuff pressure temporarily arterial flow ko stop kart
 **Correct: B. Check hearing aids, reduce background noise and face the patient clearly**
 
 <!-- job5-rationale -->
-Hearing loss communication barrier hai, automatically cognitive impairment nahi. Nurse patient ki preferred communication method pooche, hearing aid function check kare, noise reduce kare aur face visible rakhe. Normal clear voice aur suitable pace use kare. Written support ya interpreter patient ki need ke according arrange karo aur understanding verify karo.
+Hearing loss ki wajah se patient instructions sunne mein dikkat experience kar sakta hai. Isse automatically ye prove nahi hota ki uski memory ya thinking mein problem hai. Nurse patient se preferred communication method poochti hai, hearing aid ka function check karti hai, background noise kam karti hai aur patient ki taraf face karke clear voice mein appropriate speed se bolti hai. Patient ki zaroorat ke hisaab se written support ya suitable interpreter arrange kiya ja sakta hai. Nurse baad mein understanding bhi verify karti hai.
 
 **Option-by-option reasoning**
 
-- **A:** A face away karne se visual speech cues aur clarity kam hoti hai.
-- **B:** B sensory access improve karta hai, isliye first appropriate response hai.
-- **C:** C shouting speech distort kar sakti hai aur discomfort create kar sakti hai.
-- **D:** D hearing barrier ko dementia assume karna unsupported hai.
+- **A:** Patient se muh pherkar bolne se facial expression aur lip movement jaise visual cues kam milte hain. Isse instructions samajhna aur mushkil ho sakta hai.
+- **B:** Hearing aid check karna, noise kam karna aur face visible rakhna patient ko information receive karne mein madad karta hai. Isliye A first appropriate response hai.
+- **C:** Zor se chillane se words distorted lag sakte hain aur patient ko discomfort ho sakta hai. Clear normal voice aur suitable pace zyada helpful ho sakte hain.
+- **D:** Hearing difficulty ko dementia maan lena unsupported assumption hai. Pehle communication barrier ko address karna chahiye.
 
-**Exam clue:** First remove communication barriers, then assess understanding.
+**Exam clue:** Understanding assess karne se pehle communication ki rukawat ko identify aur address karo.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -1558,7 +1622,7 @@ Sedation se alertness, cough reflex aur swallowing coordination reduce ho sakti 
 
 ### Q48. Which response is most therapeutic when a newly bereaved person begins crying?
 
-**Difficulty:** Medium | **Priority:** Medium
+**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · Legacy topic-bank reuse
 
 - **A.** Remain present, acknowledge the loss and allow expression of grief
 - **B.** Tell the person to stop crying
@@ -1569,13 +1633,21 @@ Sedation se alertness, cough reflex aur swallowing coordination reduce ho sakti 
 
 **Correct: A. Remain present, acknowledge the loss and allow expression of grief**
 
-Grief natural response hai aur har person ka pattern different ho sakta hai. Nurse support aur listening provide karti hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Crying suppress karna, topic change aur rigid deadline feelings dismiss karte hain.
+**A kyun sahi hai:** Kisi apne ki death ke baad rona grief express karne ka natural tareeka ho sakta hai. Nurse shaant rehkar saath baithti hai, loss acknowledge karti hai aur person ko apni pace par bolne ya chup rehne deti hai.
+
+**B kyun galat hai:** Rona rokne ko kehne se person ko lag sakta hai ki uski feelings galat hain. Feelings ko respect karna zyada supportive hai.
+
+**C kyun galat hai:** Topic turant badalne se person ki baat adhuri reh jaati hai. Nurse ko sensitive listening ka mauka dena chahiye.
+
+**D kyun galat hai:** Grief khatam hone ki koi universal deadline nahi hoti. Ek hafte ki limit lagane se person apni feelings chhupane lag sakta hai.
+
+**Exam clue:** Therapeutic response mein loss acknowledge karo aur bina judgment ke suno.
 
 </details>
 
-[Source topic bank: Loss, grief, palliative and end-of-life nursing, Q3](../MCQs/27-Loss-Grief-Palliative-and-End-of-Life-Care-20-MCQs.md)
+[Source topic bank: Loss, grief, palliative and end-of-life nursing, Q3](../MCQs/27-Loss-Grief-Palliative-and-End-of-Life-Care-20-MCQs.md#q3-which-response-is-most-therapeutic-when-a-newly-bereaved-person-begins-crying)
 
 ### Q49. A patient remains silent after receiving difficult news. Which initial nursing response is appropriate?
 
@@ -1593,16 +1665,16 @@ Grief natural response hai aur har person ka pattern different ho sakta hai. Nur
 **Correct: A. Remain present quietly and allow time for the patient to respond**
 
 <!-- job5-rationale -->
-Difficult news ke baad silence patient ko information process karne aur emotion settle karne ka time de sakta hai. Therapeutic silence ka matlab nurse attentive presence maintain karti hai, patient ko abandon nahi karti. Patient ready ho toh gently invite karo ki woh apni feeling share kare. Distress ke saath acute safety concern ho toh promptly assess karo.
+Difficult news sunne ke baad patient ko baat samajhne aur apni feelings sambhalne mein samay lag sakta hai. Therapeutic silence ka matlab ye nahi hai ki nurse patient ko akela chhod deti hai. Nurse shaant aur attentive tareeke se paas rehti hai aur patient ko bolne ka samay deti hai. Jab patient ready ho, toh nurse gently usse apni feelings share karne ka mauka de sakti hai. Agar distress ke saath immediate safety concern ho, toh prompt assessment karna zaroori hai.
 
 **Option-by-option reasoning**
 
-- **A:** A quiet supportive presence aur adequate response time deta hai.
-- **B:** B crying ko suppress karta hai aur emotion expression discourage karta hai.
-- **C:** C pressure create karta hai jab patient ready nahi ho sakta.
-- **D:** D emotional concern se topic divert karta hai.
+- **A:** Shaant supportive presence se patient ko information process karne aur apni baat kehne ka samay milta hai. Isliye A sahi hai.
+- **B:** Rone se mana karne par patient apni feelings dabane ki koshish kar sakta hai. Nurse ko emotion express karne ke liye safe space dena chahiye.
+- **C:** Turant explanation maangne se patient par pressure pad sakta hai, jabki woh abhi bolne ke liye ready nahi hai.
+- **D:** Ward rules par baat shuru karne se patient ki emotional concern address nahi hoti. Pehle uski current need ko samajhna chahiye.
 
-**Exam clue:** Silence with presence is an active therapeutic technique.
+**Exam clue:** Therapeutic silence mein nurse present rehti hai aur patient ko response dene ka samay deti hai.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -1667,16 +1739,16 @@ Unconscious patient oral fluid ko safely swallow ya spit nahi kar sakta. Aspirat
 **Correct: A. When you say you feel weak, do you mean dizziness or difficulty moving your legs?**
 
 <!-- job5-rationale -->
-Clarification ka matlab ambiguous message ka exact meaning patient se verify karna hai. Weakness word dizziness, fatigue ya movement difficulty ke liye use ho sakta hai. Nurse options poochkar meaning clear karti hai aur patient ko other description ka chance bhi deti hai. Sudden focal weakness ya acute dizziness mein urgent clinical assessment bhi zaroori ho sakti hai.
+Clarification ka matlab hai patient ki baat ka actual meaning poochkar samajhna. Maan lo patient kehta hai ki use weakness feel ho rahi hai. Weakness se uska matlab chakkar, thakaan ya pair hilane mein difficulty ho sakta hai. Nurse gently poochti hai ki woh kya experience kar raha hai aur use apne words mein kuch aur describe karne ka mauka bhi deti hai. Agar sudden focal weakness ya acute dizziness jaise concerning symptoms hon, toh relevant urgent clinical assessment bhi zaroori ho sakti hai.
 
 **Option-by-option reasoning**
 
-- **A:** A unclear term ka meaning verify karne ki koshish karta hai.
-- **B:** B patient ki statement reject karta hai.
-- **C:** C unsolicited directive patient ki own perspective explore nahi karti.
-- **D:** D exact feeling know karne ka assumption hai, clarification nahi.
+- **A:** Weakness ka meaning poochkar nurse unclear message ko verify karne ki koshish kar rahi hai. Isliye D clarification ka example hai.
+- **B:** Patient ki statement ko reject karne se woh apni complaint explain karne mein hesitate kar sakta hai. Ye clarification nahi hai.
+- **C:** Patient ko apni advice follow karne ka directive dene se uski baat ka actual meaning explore nahi hota.
+- **D:** Nurse patient ki exact feeling jaanti hai, aisa claim karna assumption hai. Is response se unclear symptom ka meaning verify nahi hota.
 
-**Exam clue:** Clarify ambiguous words, never assume their meaning.
+**Exam clue:** Jab patient ka word unclear ho, toh uska meaning poochho. Apni taraf se assume mat karo.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -1783,16 +1855,16 @@ Chest compression mein sternum ko rhythmically press karke heart se blood flow s
 **Correct: D. Can you tell me what worries you most about the surgery?**
 
 <!-- job5-rationale -->
-Therapeutic communication ka purpose patient ko safe environment dena hai jahan woh apne concerns honestly share kar sake. Surgery ka fear pain, anesthesia, outcome ya family concern se related ho sakta hai. Open-ended question patient ko apne words mein main worry batane deta hai. Nurse phir specific information aur support de sakti hai. Pehle fear explore karo, phir reassure karne ki jagah factual explanation do.
+Therapeutic communication ka matlab hai patient se aise baat karna ki woh apni takleef aur concerns bina dar ke bata sake. Maan lo kal patient ka operation hai aur use dar lag raha hai. Ho sakta hai use anesthesia, pain, operation ke result ya family ki chinta ho. Agar nurse poochti hai ki sabse zyada kis baat ka dar hai, toh patient ko apne words mein jawab dene ka mauka milta hai. Isse nurse actual concern samajhkar relevant factual information aur support de sakti hai.
 
 **Option-by-option reasoning**
 
-- **A:** A patient ko batata hai ki uski feeling galat hai, jo judgmental hai.
-- **B:** B outcome ke baare mein unsupported reassurance deta hai.
-- **C:** C fear ko trivialize karta hai aur patient ko bolne se rokta hai.
-- **D:** D specific concern explore karta hai aur conversation open rakhta hai.
+- **A:** Patient ko ye kehna ki use dar nahi lagna chahiye, uski feeling par judgment dena hai. Nurse ko pehle samajhna chahiye ki patient kis baat se dara hua hai.
+- **B:** Bina evidence ye kehna ki chinta ki koi baat nahi hai, false reassurance ho sakta hai. Patient ki actual concern abhi samjhi bhi nahi gayi hai.
+- **C:** Sabhi patients ka operation hona is patient ke dar ko kam nahi karta. Is tarah jawab dene se patient ko lag sakta hai ki uski concern important nahi hai.
+- **D:** Ye open-ended question patient ko apni actual worry explain karne ka mauka deta hai. Nurse phir usi concern par support de sakti hai, isliye D sahi hai.
 
-**Exam clue:** Open-ended question = explore, not dismiss.
+**Exam clue:** Open-ended question patient ko apni baat khulkar batane deta hai. Uski feeling dismiss karne ke bajay reason samjho.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -2059,16 +2131,16 @@ Compression depth batati hai chest ko kitna neeche press karna hai. Average adul
 **Correct: A. Falsely high blood pressure**
 
 <!-- job5-rationale -->
-BP cuff ka inflatable bladder arm ke circumference ke hisaab se fit hona chahiye. Agar cuff chhota ya narrow hai, artery ko occlude karne ke liye device ko zyada pressure register karna pad sakta hai. Isse measured BP true BP se high aa sakta hai, jise undercuffing error kehte hain. Arm circumference measure karke manufacturer ki size range select karo, bare upper arm par cuff lagao aur correct position mein repeat karo. Ek wrong-size reading par chronic hypertension diagnose mat karo.
+BP cuff ke andar ek inflatable bladder hota hai jo upper arm ki artery par pressure apply karta hai. Agar patient ki arm ke comparison mein cuff bahut chhota hai, toh artery ko compress karne ke liye zyada cuff pressure ki zaroorat pad sakti hai. Isse machine actual BP se zyada reading dikha sakti hai. Ise undercuffing error kehte hain. Nurse arm circumference measure karti hai aur manufacturer ki recommended size range ke according cuff select karti hai. Stable patient mein correct cuff aur proper position ke saath reading repeat karni chahiye. Galat cuff se li gayi ek reading ke basis par chronic hypertension diagnose nahi karna chahiye.
 
 **Option-by-option reasoning**
 
-- **A:** undersized cuff falsely high BP de sakta hai.
-- **B:** cuff BP measure karta hai, respiratory rate nahi.
-- **C:** small cuff generally opposite direction mein error create karta hai. Too large cuff reading underestimate kar sakta hai, although effect device par depend karta hai.
-- **D:** cuff size measurement accuracy ko affect karti hai.
+- **A:** Undersized cuff ki wajah se measured BP actual pressure se zyada aa sakta hai. Isliye A sahi hai.
+- **B:** BP cuff arterial pressure measure karne ke liye use hota hai. Respiratory rate alag assessment hai, jisme breaths count ki jaati hain.
+- **C:** Bahut chhota cuff generally BP reading ko falsely high kar sakta hai. Bahut bada cuff reading underestimate kar sakta hai, lekin effect device aur fit par depend karta hai.
+- **D:** Cuff size ka measurement accuracy par effect ho sakta hai. Isliye patient ki arm circumference ke according suitable cuff choose karna important hai.
 
-**Exam clue:** Small cuff → high reading. Correct circumference → correct cuff.
+**Exam clue:** Chhota BP cuff falsely high reading de sakta hai. Arm circumference measure karke suitable cuff select karo.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/15-7-blood-pressure)
 <!-- /job5-rationale -->
@@ -2239,16 +2311,16 @@ Informed consent ka matlab sirf form par signature lena nahi hai. Patient ko sam
 **Correct: A. Count the apical pulse for a full minute and assess rhythm**
 
 <!-- job5-rationale -->
-Irregular radial pulse mein har heartbeat ka peripheral pulse wave equal strength se feel nahi ho sakta. Short count ko multiply karne par rhythm variation miss ho sakti hai. Stethoscope se apical heartbeats full 60 seconds count karo aur rhythm, symptoms aur other observations assess karo. New irregularity, dizziness, chest pain ya instability par timely clinical escalation karo. Rhythm ki exact diagnosis ke liye ECG ki zaroorat ho sakti hai.
+Irregular radial pulse ka matlab hai ki wrist par feel hone wali pulse beats evenly spaced nahi hain. Kuch cardiac contractions se peripheral pulse wave weak ya undetectable bhi ho sakti hai. Agar nurse sirf paanch seconds count karke rate multiply kare, toh irregular rhythm ka pattern miss ho sakta hai. Nurse stethoscope se apical heartbeats full 60 seconds count karti hai aur rhythm, symptoms aur relevant observations assess karti hai. Agar irregularity nayi hai ya chest pain, dizziness ya instability ke saath hai, toh timely clinical escalation zaroori hai. Exact electrical rhythm identify karne ke liye ECG evaluation ki zaroorat ho sakti hai.
 
 **Option-by-option reasoning**
 
-- **A:** full-minute apical count heart contractions ko directly assess karne mein help karta hai.
-- **B:** five-second sample irregular rhythm ka reliable minute estimate nahi deta.
-- **C:** old value current heart rate nahi batati.
-- **D:** respiratory rate alag vital sign hai aur heart rhythm replace nahi karti.
+- **A:** Full minute tak apical heart rate count karne aur rhythm assess karne se irregular beats ka better assessment mil sakta hai. Isliye A sahi hai.
+- **B:** Paanch seconds ka count irregular rhythm mein poore minute ki reliable representation nahi hai. Multiply karne par rate ka error badh sakta hai.
+- **C:** Previous shift ki value comparison ke liye useful ho sakti hai, lekin usse current heart rate confirm nahi hoti.
+- **D:** Respiratory rate se patient ki breathing ki frequency pata chalti hai. Ye heart rate aur rhythm assessment ko replace nahi karti.
 
-**Exam clue:** Irregular pulse → apical full minute, assess symptoms.
+**Exam clue:** Irregular pulse mein full-minute apical assessment consider karo aur patient ke symptoms aur rhythm bhi check karo.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/15-5-heart-rate)
 
@@ -2382,7 +2454,7 @@ Reaction ke baad bag aur administration tubing investigation mein important evid
 
 ### Q71. Four patients call simultaneously. Which needs assessment first?
 
-**Difficulty:** Difficult | **Priority:** High
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Legacy topic-bank reuse
 
 - **A.** A stable patient whose discharge teaching is due
 - **B.** A patient with sudden chest tightness, wheeze and facial swelling after an injection
@@ -2393,13 +2465,21 @@ Reaction ke baad bag aur administration tubing investigation mein important evid
 
 **Correct: B. A patient with sudden chest tightness, wheeze and facial swelling after an injection**
 
-Injection ke baad wheeze aur facial swelling anaphylaxis suggest kar sakte hain. Airway aur circulation compromise ka risk immediate priority banata hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Routine hygiene, teaching aur meal choice important hain lekin airway emergency ke baad address kiye ja sakte hain.
+**A kyun galat hai:** Discharge teaching patient ko ghar par safe care karne mein madad karti hai. Lekin stable patient ki teaching kuch samay ke liye postpone ya doosri qualified nurse ko handover ki ja sakti hai, kyunki doosre patient ki breathing ko immediate threat hai.
+
+**B kyun sahi hai:** Injection ke baad chest tightness, wheeze aur facial swelling ek severe allergic reaction, yaani anaphylaxis, ke signs ho sakte hain. Airway swell ho sakti hai aur circulation fail ho sakta hai. Nurse turant emergency help bulati hai, airway, breathing aur circulation assess karti hai aur protocol ke according IM adrenaline aur resuscitation support mein delay nahi karti.
+
+**C kyun galat hai:** Routine mouth care comfort aur infection prevention mein help karti hai. Stable patient ke liye yeh care airway emergency ke baad ya suitable assistance se ki ja sakti hai.
+
+**D kyun galat hai:** Lunch choose karne mein help dena bhi nursing care ka part hai. Lekin is request mein acute deterioration ka koi clue nahi hai, isliye emergency ko pehle handle karna chahiye.
+
+**Exam clue:** Sudden airway ya breathing problem ko stable routine tasks se pehle address karo.
 
 </details>
 
-[Source topic bank: Integrated clinical prioritization and nursing judgment, Q1](../MCQs/30-Integrated-NORCET-Clinical-Prioritization-20-MCQs.md)
+[Source topic bank: Integrated clinical prioritization and nursing judgment, Q1](../MCQs/30-Integrated-NORCET-Clinical-Prioritization-20-MCQs.md#q1-four-patients-call-simultaneously-which-needs-assessment-first)
 
 ### Q72. Which observation provides a baseline for monitoring transfusion reactions?
 
@@ -2590,16 +2670,16 @@ Rapid fresh bleeding aur rising pulse hemorrhage ke signs ho sakte hain. Blood l
 **Correct: B. Assessment**
 
 <!-- job5-rationale -->
-Dekho, ADPIE nursing process ke paanch steps hain: Assessment, Diagnosis, Planning, Implementation aur Evaluation. Assessment mein nurse patient ki baat sunti hai aur physical findings collect karti hai. Nausea ke saath vomiting, fluid intake, urine output aur vital signs check karne se dehydration ya deterioration ka risk samajh aata hai. Severe symptoms mein rapid assessment aur zaroori urgent care saath-saath chal sakti hai. Isliye B sahi hai.
+Dekho, ADPIE nursing process ke paanch steps hain. Inmein Assessment, Diagnosis, Planning, Implementation aur Evaluation aate hain. Assessment mein nurse patient ki baat sunti hai aur uski condition se related findings collect karti hai. Is question mein patient ne severe nausea, yaani ulti jaisa lagne ki problem, batayi hai. Lekin nurse ne abhi vital signs aur hydration check nahi ki hai. Woh vomiting, fluid intake, urine output aur vital signs assess karegi, taaki samajh sake ki dehydration ya condition kharab hone ka risk hai ya nahi. Agar severe symptoms hain, toh rapid assessment aur urgent care saath-saath chal sakti hain. Isliye B sahi hai.
 
 **Option-by-option reasoning**
 
-- **A:** Implementation ka matlab selected care ko karna hai. Bina patient ki zaroorat samjhe routine plan execute karna sahi nahi.
-- **B:** Assessment pehle hoti hai aur uske results ke basis par diagnosis aur plan banta hai.
-- **C:** Evaluation mein care ke baad result compare karte hain. Abhi koi result evaluate nahi karna hai.
-- **D:** Planning mein goals aur interventions decide hote hain. Abhi zaroori data hi missing hai.
+- **A:** Implementation ka matlab hai ki nurse planned care ko actually deti hai. Is situation mein routine care ka plan follow karne se pehle nurse ko patient ki current problem aur safety samajhni hai. Isliye implementation is question ka best answer nahi hai.
+- **B:** Assessment mein nurse patient se information leti hai aur examination ya measurements se zaroori findings collect karti hai. Yahan hydration aur vital signs abhi check nahi hue hain. Isliye assessment karna sahi step hai.
+- **C:** Evaluation mein nurse care dene ke baad actual result ko goal se compare karti hai. Is question mein abhi patient ki problem ka initial assessment bhi complete nahi hua hai. Isliye evaluation current step nahi hai.
+- **D:** Planning mein nurse patient ke liye goals aur suitable interventions decide karti hai. Lekin agar zaroori assessment data nahi hai, toh individualized plan banana mushkil hoga. Isliye planning se pehle assessment ki zaroorat hai.
 
-**Exam clue:** Assessment = data collection, evaluation = result checking.
+**Exam clue:** Jab question mein zaroori patient information abhi collect nahi hui ho, toh assessment ko consider karo. Jab care ke baad result check karna ho, toh evaluation hoti hai.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -3036,7 +3116,7 @@ Black tarry stool ke saath hypotension aur dizziness circulation compromise ka w
 
 ### Q90. Which procedure removes fluid from the pleural space for diagnosis or symptom relief?
 
-**Difficulty:** Medium | **Priority:** Medium
+**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · Legacy topic-bank reuse
 
 - **A.** Thoracentesis
 - **B.** Paracentesis of the abdomen
@@ -3047,13 +3127,21 @@ Black tarry stool ke saath hypotension aur dizziness circulation compromise ka w
 
 **Correct: A. Thoracentesis**
 
-Thoracentesis pleural space mein accumulated fluid sample ya remove karne ke liye use hoti hai. Procedure trained clinician aur monitoring ke saath hoti hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Paracentesis peritoneal fluid, LP CSF aur cystoscopy bladder visualization se related hain.
+**A kyun sahi hai:** Pleural space lungs aur chest wall ki lining ke beech potential space hai. Jab ismein fluid jama ho, toh trained clinician thoracentesis se sample le sakta hai ya symptoms ke liye fluid drain kar sakta hai. Nurse breathing, vital signs aur complications monitor karti hai.
+
+**B kyun galat hai:** Abdominal paracentesis peritoneal cavity ka fluid remove karti hai. Pleural space chest mein hota hai, abdomen mein nahi.
+
+**C kyun galat hai:** Lumbar puncture se cerebrospinal fluid sample liya jaata hai. Yeh pleural effusion drainage ka procedure nahi hai.
+
+**D kyun galat hai:** Cystoscopy mein scope se urethra aur bladder inspect kiye jaate hain. Iska pleural fluid remove karne se sambandh nahi hai.
+
+**Exam clue:** Thoracentesis chest ke pleural fluid ke liye aur paracentesis abdominal fluid ke liye hoti hai.
 
 </details>
 
-[Source topic bank: Diagnostic procedures and bedside monitoring, Q4](../MCQs/28-Diagnostic-Procedures-and-Bedside-Monitoring-20-MCQs.md)
+[Source topic bank: Diagnostic procedures and bedside monitoring, Q4](../MCQs/28-Diagnostic-Procedures-and-Bedside-Monitoring-20-MCQs.md#q4-which-procedure-removes-fluid-from-the-pleural-space-for-diagnosis-or-symptom-relief)
 
 ### Q91. Which practice is preferred if hair must be removed before an operation?
 
@@ -3239,16 +3327,16 @@ Patient ke paas injection seekhne ki physical ability hai, lekin use abhi sahi t
 **Correct: D. Respiratory rate of 28/min**
 
 <!-- job5-rationale -->
-Objective data woh finding hai jo examination, observation ya measurement se milti hai. Nurse chest movements count karke respiratory rate document karti hai. Resting adult mein 28/min generally raised rate hai, par age aur clinical context bhi dekhna hota hai. Is finding ki category objective hai, chahe underlying cause abhi pata na ho.
+Objective data woh finding hai jo nurse examination, observation ya measurement se collect kar sakti hai. Respiratory rate ka matlab hai ki patient ek minute mein kitni baar saans leta hai. Nurse chest movements count karke rate document karti hai. Resting adult mein 28 breaths per minute aam taur par raised rate hota hai, lekin patient ki age aur clinical condition bhi dekhni hoti hai. Nurse ko cause abhi pata na ho tab bhi measured respiratory rate objective finding hi hai. Isliye D sahi hai.
 
 **Option-by-option reasoning**
 
-- **A:** Anxiety ki patient report subjective hai. Observable tremor jaise signs objective ho sakte hain.
-- **B:** Itching ki feeling subjective hai. Visible scratch marks objective hote hain.
-- **C:** Dizziness ki report patient ka experience hai. Balance test alag objective finding ho sakta hai.
-- **D:** Rate ko count kiya ja sakta hai. D objective data hai.
+- **A:** Patient jab apni anxiety ke baare mein batata hai, toh woh subjective data hota hai. Agar nurse haathon ka tremor observe kare, toh woh objective finding ho sakti hai.
+- **B:** Patient ko wound mein khujli feel hona uska personal experience hai, isliye ye subjective data hai. Agar nurse skin par scratch marks dekhe, toh woh alag objective finding hogi.
+- **C:** Chakkar aana patient ka apna experience hai. Patient ki report subjective data hai. Agar nurse balance test karke koi abnormal finding observe karti hai, toh woh alag objective finding hogi.
+- **D:** Nurse patient ki breathing count karke respiratory rate measure kar sakti hai. Isliye 28/min objective data hai.
 
-**Exam clue:** Question mein reports, describes aur says jaise words subjective data ka clue dete hain.
+**Exam clue:** Jab patient apni feeling report karta hai, toh subjective data consider karo. Jab nurse koi finding observe ya measure karti hai, toh woh objective data ho sakti hai.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -3268,7 +3356,7 @@ Objective data woh finding hai jo examination, observation ya measurement se mil
 
 ### Q97. A patient with advanced illness says that maintaining alertness matters more than complete pain relief. What should the nurse do?
 
-**Difficulty:** Difficult | **Priority:** High
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Legacy topic-bank reuse
 
 - **A.** Explore this preference and communicate it for an individualized symptom plan
 - **B.** Withhold all comfort measures permanently
@@ -3279,17 +3367,25 @@ Objective data woh finding hai jo examination, observation ya measurement se mil
 
 **Correct: A. Explore this preference and communicate it for an individualized symptom plan**
 
-Patient ke goals symptom treatment guide karte hain. Nurse pain relief aur alertness ke balance par patient-team discussion facilitate karti hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Unwanted sedation aur complete withholding both inappropriate ho sakte hain. Goals individualized hote hain.
+**A kyun sahi hai:** Patient alert rehkar family se baat karna chahta ho sakta hai. Nurse pain aur sedation assess karti hai, preference document karti hai aur prescriber ke saath comfort aur alertness ka individualized balance discuss karti hai.
+
+**B kyun galat hai:** Saare comfort measures band karne se avoidable suffering ho sakti hai. Pain relief ke doosre options aur dose review abhi bhi possible hain.
+
+**C kyun galat hai:** Har patient ki priorities alag ho sakti hain. Nurse ko apna goal impose karne ki jagah patient ka informed preference samajhna chahiye.
+
+**D kyun galat hai:** Bina assessment ya authorized prescription ke sedating dose badhana unsafe hai. Isse patient ki consciousness aur breathing affect ho sakti hai.
+
+**Exam clue:** Symptom relief ka plan patient ki priorities ke according individualize karo.
 
 </details>
 
-[Source topic bank: Loss, grief, palliative and end-of-life nursing, Q2](../MCQs/27-Loss-Grief-Palliative-and-End-of-Life-Care-20-MCQs.md)
+[Source topic bank: Loss, grief, palliative and end-of-life nursing, Q2](../MCQs/27-Loss-Grief-Palliative-and-End-of-Life-Care-20-MCQs.md#q2-a-patient-with-advanced-illness-says-that-maintaining-alertness-matters-more-than-complete-pain-relief-what-should-the-nurse-do)
 
 ### Q98. When cerebrospinal fluid opening pressure is being measured, which patient position is generally needed for standard interpretation?
 
-**Difficulty:** Difficult | **Priority:** High
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Legacy topic-bank reuse
 
 - **A.** Standing
 - **B.** High Fowler sitting with legs dangling as the standard pressure position
@@ -3300,13 +3396,21 @@ Patient ke goals symptom treatment guide karte hain. Nurse pain relief aur alert
 
 **Correct: C. Relaxed lateral decubitus position according to procedure guidance**
 
-Opening pressure posture aur strain se affect ho sakti hai. Standard lateral decubitus positioning measurement interpretation improve karti hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Standing, sitting aur abdominal compression pressure alter kar sakte hain.
+**A kyun galat hai:** Standing mein pressure posture se affect hota hai aur patient safety bhi compromise ho sakti hai. Yeh routine opening pressure position nahi hai.
+
+**B kyun galat hai:** Sitting se hydrostatic pressure change hota hai. Isliye sitting reading ko standard lateral opening pressure ke reference se directly interpret nahi karna chahiye.
+
+**C kyun sahi hai:** CSF opening pressure ka matlab sample nikalne se pehle fluid ka pressure hai. Standard interpretation ke liye patient generally side par relaxed rehta hai aur unnecessary straining avoid karta hai. Clinician manometer aur positioning protocol follow karta hai.
+
+**D kyun galat hai:** Abdominal compression venous aur CSF pressure affect kar sakti hai. Yeh standard relaxed measurement condition nahi hai.
+
+**Exam clue:** Opening pressure ke liye relaxed lateral decubitus yaad rakho.
 
 </details>
 
-[Source topic bank: Diagnostic procedures and bedside monitoring, Q3](../MCQs/28-Diagnostic-Procedures-and-Bedside-Monitoring-20-MCQs.md)
+[Source topic bank: Diagnostic procedures and bedside monitoring, Q3](../MCQs/28-Diagnostic-Procedures-and-Bedside-Monitoring-20-MCQs.md#q3-when-cerebrospinal-fluid-opening-pressure-is-being-measured-which-patient-position-is-generally-needed-for-standard-interpretation)
 
 ### Q99. A reservoir mask bag collapses substantially during inspiration. Which nursing response is appropriate?
 
@@ -3341,7 +3445,7 @@ Reservoir bag patient ke inspiration ke liye oxygen-rich gas store karti hai. Ag
 
 ### Q100. A family member feels angry and sad at different times after a death. What explanation is accurate?
 
-**Difficulty:** Difficult | **Priority:** High
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Legacy topic-bank reuse · **🟣 NVS Staff Nurse, September 2019 — related reported concept**
 
 - **A.** Anger always proves a psychiatric disorder
 - **B.** All people must progress through grief stages in one exact order
@@ -3352,13 +3456,21 @@ Reservoir bag patient ke inspiration ke liye oxygen-rich gas store karti hai. Ag
 
 **Correct: C. Grief responses may fluctuate and need not follow a fixed sequence**
 
-Grief mein emotions change ho sakte hain aur fixed stage order necessary nahi hai. Nurse coping aur support needs assess karti hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Rigid stages universal nahi hain. Anger aur sadness normal grief mein possible hain, though severe persistent distress assessment maang sakta hai.
+**A kyun galat hai:** Anger akela psychiatric disorder ka proof nahi hai. Severe persistent distress, functioning ki dikkat ya safety concern ho toh further assessment zaroori hai.
+
+**B kyun galat hai:** Kübler-Ross model exam mein poochha ja sakta hai, lekin real life mein har person usi sequence se nahi guzarta. Model ko fixed clinical timetable nahi samajhna chahiye.
+
+**C kyun sahi hai:** Grief ke dauran sadness, anger aur doosre emotions badal sakte hain ya dobara aa sakte hain. Har person ka experience alag hota hai. Nurse coping, functioning aur safety needs assess karti hai.
+
+**D kyun galat hai:** Death ke baad sadness normal grief ka part ho sakti hai. Sirf sadness dekhkar disorder diagnose nahi karte.
+
+**Exam clue:** Grief stages ek possible model hain, compulsory sequence nahi.
 
 </details>
 
-[Source topic bank: Loss, grief, palliative and end-of-life nursing, Q4](../MCQs/27-Loss-Grief-Palliative-and-End-of-Life-Care-20-MCQs.md)
+[Source topic bank: Loss, grief, palliative and end-of-life nursing, Q4](../MCQs/27-Loss-Grief-Palliative-and-End-of-Life-Care-20-MCQs.md#q4-a-family-member-feels-angry-and-sad-at-different-times-after-a-death-what-explanation-is-accurate)
 
 ## Block 6
 
@@ -3529,7 +3641,7 @@ Stroke se swallowing muscles ka control affect ho sakta hai. Repeated cough aur 
 
 ### Q106. Which position is commonly used to facilitate lumbar puncture when appropriate?
 
-**Difficulty:** Medium | **Priority:** Medium
+**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · Legacy topic-bank reuse · **🟣 AIIMS NORCET 6 Prelims 2024 — related reported concept**
 
 - **A.** Flat prone with the neck forcefully extended
 - **B.** Lateral decubitus with suitable spinal flexion, or supported sitting as instructed
@@ -3540,17 +3652,25 @@ Stroke se swallowing muscles ka control affect ho sakta hai. Repeated cough aur 
 
 **Correct: B. Lateral decubitus with suitable spinal flexion, or supported sitting as instructed**
 
-Spinal flexion lumbar interspaces access karne mein help kar sakti hai. Nurse clinician instructions aur patient safety ke according position assist karti hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Unsupported standing aur forceful positioning unsafe hain. Trendelenburg universal LP position nahi hai.
+**A kyun galat hai:** Neck ko forcefully extend karne se discomfort aur injury ho sakti hai. Yeh lumbar interspaces ko safely access karne ki standard position nahi hai.
+
+**B kyun sahi hai:** Lateral decubitus mein patient side par leta hai aur suitable lumbar flexion se vertebrae ke beech access aasaan hota hai. Supported sitting bhi CSF collection ke liye use ho sakti hai. Nurse patient ko safely support karti hai aur clinician ke instructions follow karti hai.
+
+**C kyun galat hai:** Standing unsupported position mein patient stable nahi rahega aur fall ka risk ho sakta hai. Lumbar puncture ke liye controlled position chahiye.
+
+**D kyun galat hai:** Trendelenburg mein bed ka head neeche hota hai. Yeh har LP ke liye required position nahi hai aur clinical condition ke hisaab se unsuitable ho sakta hai.
+
+**Exam clue:** CSF collection aur opening pressure measurement ki positioning requirements ko alag yaad rakho.
 
 </details>
 
-[Source topic bank: Diagnostic procedures and bedside monitoring, Q2](../MCQs/28-Diagnostic-Procedures-and-Bedside-Monitoring-20-MCQs.md)
+[Source topic bank: Diagnostic procedures and bedside monitoring, Q2](../MCQs/28-Diagnostic-Procedures-and-Bedside-Monitoring-20-MCQs.md#q2-which-position-is-commonly-used-to-facilitate-lumbar-puncture-when-appropriate)
 
 ### Q107. Which patient should the nurse assess first after receiving handover?
 
-**Difficulty:** Difficult | **Priority:** High
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Legacy topic-bank reuse
 
 - **A.** A patient with longstanding unchanged mild constipation
 - **B.** A patient requesting a medication information leaflet
@@ -3561,13 +3681,21 @@ Spinal flexion lumbar interspaces access karne mein help kar sakti hai. Nurse cl
 
 **Correct: C. A patient with a new drop in consciousness and unequal pupils after a fall**
 
-New consciousness change aur unequal pupils intracranial injury ka warning sign ho sakte hain. Nurse urgent neurological aur ABC assessment karti hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Routine dressing, information aur unchanged constipation immediate neurological threat se lower priority hain.
+**A kyun galat hai:** Longstanding unchanged constipation ko assess aur manage karna chahiye, lekin is patient mein nayi acute deterioration nahi batayi gayi hai. Head injury ke warning signs zyada urgent hain.
+
+**B kyun galat hai:** Medication leaflet patient education ke liye useful hai. Is request mein immediate physiological threat nahi hai, isliye yeh emergency neurological assessment se pehle nahi aati.
+
+**C kyun sahi hai:** Fall ke baad consciousness girna aur pupils unequal hona brain injury, bleeding ya increased intracranial pressure ka warning sign ho sakta hai. Nurse patient ka airway, breathing aur circulation check karti hai, neurological observations leti hai aur emergency clinical review activate karti hai. Trauma precautions bhi condition ke according follow hoti hain.
+
+**D kyun galat hai:** Stable dressing change infection prevention aur wound healing ke liye important hai. Lekin jab acute neurological deterioration present ho, toh routine dressing ko safely postpone ya handover kar sakte hain.
+
+**Exam clue:** New consciousness change aur unequal pupils after head injury urgent assessment maangte hain.
 
 </details>
 
-[Source topic bank: Integrated clinical prioritization and nursing judgment, Q2](../MCQs/30-Integrated-NORCET-Clinical-Prioritization-20-MCQs.md)
+[Source topic bank: Integrated clinical prioritization and nursing judgment, Q2](../MCQs/30-Integrated-NORCET-Clinical-Prioritization-20-MCQs.md#q2-which-patient-should-the-nurse-assess-first-after-receiving-handover)
 
 ### Q108. What reduces blood culture contamination?
 
@@ -3639,7 +3767,7 @@ Sepsis infection ke response mein organ function disturb hone ki serious conditi
 
 ### Q110. During a medication round, a patient has a newly low blood pressure and is due for an antihypertensive. What is the safest first step?
 
-**Difficulty:** Difficult | **Priority:** High
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Legacy topic-bank reuse
 
 - **A.** Give an unprescribed stimulant to raise BP
 - **B.** Give the medication before checking the reading
@@ -3650,13 +3778,21 @@ Sepsis infection ke response mein organ function disturb hone ki serious conditi
 
 **Correct: D. Assess symptoms and current BP, review hold parameters and clarify the dose as needed**
 
-Low BP mein antihypertensive further hypotension cause kar sakti hai. Nurse current assessment aur authorized hold instructions verify karti hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Blind administration unsafe hai. Permanent cessation aur unapproved stimulant inappropriate hain.
+**A kyun galat hai:** Unprescribed stimulant dene se heart rate, BP ya drug interactions ki problem ho sakti hai. Nurse independently aisi medication start nahi karti.
+
+**B kyun galat hai:** BP reading verify kiye bina antihypertensive dene se hypotension worsen ho sakti hai. Nurse patient ki current condition aur authorized administration parameters check karti hai.
+
+**C kyun galat hai:** Ek low BP reading se har future dose permanently cancel karna justified nahi hai. Medicine plan cause, trend aur prescriber ke review se decide hota hai.
+
+**D kyun sahi hai:** Nurse BP dobara appropriate technique se measure karti hai aur dizziness, altered consciousness ya poor perfusion jaise symptoms assess karti hai. Hold parameters aur prescription check karke dose clarify karti hai. Agar patient unstable hai toh urgent assessment aur escalation pehle hoti hai.
+
+**Exam clue:** New hypotension mein routine medication se pehle patient assess karo aur authorized dose plan verify karo.
 
 </details>
 
-[Source topic bank: Integrated clinical prioritization and nursing judgment, Q4](../MCQs/30-Integrated-NORCET-Clinical-Prioritization-20-MCQs.md)
+[Source topic bank: Integrated clinical prioritization and nursing judgment, Q4](../MCQs/30-Integrated-NORCET-Clinical-Prioritization-20-MCQs.md#q4-during-a-medication-round-a-patient-has-a-newly-low-blood-pressure-and-is-due-for-an-antihypertensive-what-is-the-safest-first-step)
 
 ### Q111. A patient with impaired swallowing is about to receive a meal. Which position usually reduces aspiration risk when tolerated?
 
@@ -3797,7 +3933,7 @@ Hypothalamus brain ka temperature-control center hai. Fever mein inflammatory si
 
 ### Q115. Which principle is illustrated by avoiding an unnecessary invasive procedure that may injure a patient?
 
-**Difficulty:** Medium | **Priority:** Medium
+**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · Legacy topic-bank reuse · **🟣 AIIMS Jodhpur Nursing Officer, 10 December 2019 — related reported concept**
 
 - **A.** Justice alone
 - **B.** Nonmaleficence
@@ -3808,13 +3944,21 @@ Hypothalamus brain ka temperature-control center hai. Fever mein inflammatory si
 
 **Correct: B. Nonmaleficence**
 
-Nonmaleficence ka focus avoidable harm prevent karna hai. Unnecessary invasive procedure risk add kar sakti hai, isliye indication review important hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Justice fairness, fidelity promise aur veracity truthfulness describe karte hain.
+**A kyun galat hai:** Justice mein nurse patients ke saath fair treatment aur fair resource allocation support karti hai. Unnecessary injury ko avoid karna specifically nonmaleficence hai.
+
+**B kyun sahi hai:** Nonmaleficence ka matlab hai ki nurse avoidable harm ko roke. Bina clear indication ke invasive procedure se pain, bleeding ya infection ka risk badh sakta hai. Nurse indication clarify karti hai aur concern appropriate clinician ko batati hai.
+
+**C kyun galat hai:** Fidelity mein nurse apni commitments nibhati hai. Sirf commitment nibhane se procedure ka clinical benefit ya safety establish nahi hoti.
+
+**D kyun galat hai:** Veracity mein nurse procedure ke risks honestly samjhati hai. Lekin procedure se hone wale unnecessary harm ko rokna nonmaleficence hai.
+
+**Exam clue:** Do no harm ka clue mile, toh nonmaleficence yaad rakho.
 
 </details>
 
-[Source topic bank: Patient education, ethics and culturally safe care, Q3](../MCQs/26-Patient-Education-Ethics-and-Culturally-Safe-Care-20-MCQs.md)
+[Source topic bank: Patient education, ethics and culturally safe care, Q3](../MCQs/26-Patient-Education-Ethics-and-Culturally-Safe-Care-20-MCQs.md#q3-which-principle-is-illustrated-by-avoiding-an-unnecessary-invasive-procedure-that-may-injure-a-patient)
 
 ### Q116. A patient scheduled for anesthesia reports eating shortly before the procedure despite fasting instructions. What should the nurse do?
 
@@ -3854,7 +3998,7 @@ Anesthesia ke dauran airway protect karne wali reflexes kam ho sakti hain. Agar 
 
 ### Q117. Two patients need the same limited clinical resource. Which ethical principle guides fair allocation based on relevant criteria?
 
-**Difficulty:** Difficult | **Priority:** High
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Legacy topic-bank reuse · **🟣 RRB Nursing Superintendent, 29 April 2025 Shift III — related reported concept**
 
 - **A.** Personal convenience
 - **B.** Confidentiality alone
@@ -3865,17 +4009,25 @@ Anesthesia ke dauran airway protect karne wali reflexes kam ho sakti hain. Agar 
 
 **Correct: D. Justice**
 
-Justice resources aur care decisions mein fairness promote karti hai. Clinical need aur established criteria personal preference se zyada relevant hain.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Favoritism unfair hai. Confidentiality information protection hai. Convenience allocation ka sole criterion nahi hona chahiye.
+**A kyun galat hai:** Personal convenience staff ka kaam aasaan bana sakti hai, lekin sirf convenience ke basis par resource dene se patient ki actual need miss ho sakti hai.
+
+**B kyun galat hai:** Confidentiality patient ki sensitive information ko protect karti hai. Limited resource kisko diya jaye, iske liye fair clinical criteria chahiye.
+
+**C kyun galat hai:** Favoritism mein kisi patient ko personal pasand ya relationship ki wajah se preference milti hai. Yeh clinical need ko ignore kar sakta hai, isliye fair allocation ka basis nahi hai.
+
+**D kyun sahi hai:** Justice ka matlab hai ki resources fair aur relevant criteria ke basis par allocate hon. Team established clinical priorities, urgency aur applicable policy ko follow karti hai, na ki personal favoritism ko.
+
+**Exam clue:** Fair allocation hamesha identical treatment nahi hota, kyunki patients ki clinical needs alag ho sakti hain.
 
 </details>
 
-[Source topic bank: Patient education, ethics and culturally safe care, Q4](../MCQs/26-Patient-Education-Ethics-and-Culturally-Safe-Care-20-MCQs.md)
+[Source topic bank: Patient education, ethics and culturally safe care, Q4](../MCQs/26-Patient-Education-Ethics-and-Culturally-Safe-Care-20-MCQs.md#q4-two-patients-need-the-same-limited-clinical-resource-which-ethical-principle-guides-fair-allocation-based-on-relevant-criteria)
 
 ### Q118. Before a planned lumbar puncture, a patient develops new focal neurological deficits and declining consciousness. Which action is appropriate?
 
-**Difficulty:** Difficult | **Priority:** High
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Legacy topic-bank reuse
 
 - **A.** Ignore neurological changes
 - **B.** Proceed because the consent is signed
@@ -3886,13 +4038,21 @@ Justice resources aur care decisions mein fairness promote karti hai. Clinical n
 
 **Correct: C. Alert the clinician for urgent reassessment of procedure safety before proceeding**
 
-New neurological deterioration raised intracranial pressure ya other emergency ka clue ho sakti hai. Lumbar puncture suitability clinician ko urgently reassess karni chahiye.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Signed consent new contraindications remove nahi karta. Ignoring symptoms aur unsupported walking unsafe hain.
+**A kyun galat hai:** Neurological changes ignore karne se serious intracranial emergency miss ho sakti hai. LP se pehle safety reassessment zaroori hai.
+
+**B kyun galat hai:** Signed consent se nayi contraindication khatam nahi hoti. Procedure ka risk patient ki present condition ke according dobara assess hona chahiye.
+
+**C kyun sahi hai:** Naye focal neurological deficits ka matlab body ke kisi specific neurological function mein nayi dikkat hai. Consciousness girne ke saath yeh intracranial pathology ya pressure-related danger ka signal ho sakta hai. Nurse LP ki routine preparation rok kar ABC aur neurological status assess karti hai aur urgent clinician review arrange karti hai.
+
+**D kyun galat hai:** Declining consciousness mein patient ko akela chalane se fall aur injury ka risk hai. Safe supervised assessment aur transport plan chahiye.
+
+**Exam clue:** LP se pehle new focal deficit ya consciousness change ho toh urgent reassessment karo.
 
 </details>
 
-[Source topic bank: Diagnostic procedures and bedside monitoring, Q1](../MCQs/28-Diagnostic-Procedures-and-Bedside-Monitoring-20-MCQs.md)
+[Source topic bank: Diagnostic procedures and bedside monitoring, Q1](../MCQs/28-Diagnostic-Procedures-and-Bedside-Monitoring-20-MCQs.md#q1-before-a-planned-lumbar-puncture-a-patient-develops-new-focal-neurological-deficits-and-declining-consciousness-which-action-is-appropriate)
 
 ### Q119. Which device commonly provides low-flow supplemental oxygen while allowing a stable patient to speak and eat?
 

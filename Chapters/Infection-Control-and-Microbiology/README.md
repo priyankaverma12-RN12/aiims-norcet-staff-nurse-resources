@@ -1,5 +1,9 @@
 # Infection Control and Microbiology
 
+**Verified published inventory (29 November 2026 IST): 1,653 topic MCQs · 0 mock slots · 74 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46196214840) · [Browse all MCQ banks](MCQs/).
+
+The totals include all catalogued banks; earlier named practice packages and progress notes below are retained as historical records, not the overall inventory. Availability does not imply learner completion or independent clinical certification.
+
 **In progress, not studied.** All 30 of 30 defined topic groups now contain 40 new original MCQs each. Four earlier starter questions remain separately preserved. No full chapter mock is claimed yet.
 
 | Section | Open |

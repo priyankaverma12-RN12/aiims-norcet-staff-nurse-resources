@@ -51,7 +51,7 @@ with sync_playwright() as p:
             raise AssertionError("Published JSON does not exactly match deployment snapshot: "+filename)
         print("Published JSON exact readback:",filename,flush=True)
     # Compare public versioned assets with the exact checked-out deployment bytes.
-    asset_versions={"styles.css":"12.6","app.js":"12.6","progress.js":"12.2","routine.js":"12.6","study-ui.js":"12.4","quiz.js":"12.3","media.js":"11.9.2","favicon.svg":"1"}
+    asset_versions={"styles.css":"12.11-personal","app.js":"12.11-personal","titles.js":"11.4.1","progress.js":"12.2","routine.js":"12.11-personal","study-ui.js":"12.4","quiz.js":"12.7","media.js":"11.9.2","favicon.svg":"1"}
     for filename,version in asset_versions.items():
         response=api.get(urljoin(base,filename)+"?v="+version+"&build="+commit,headers={"Cache-Control":"no-cache"})
         assert response.ok and response.body()==(site/filename).read_bytes(), f"Published asset differs: {filename}"
@@ -67,18 +67,29 @@ with sync_playwright() as p:
             expect(page.locator("#status")).to_have_text(__import__("re").compile(r"^Live source"),timeout=30000)
         def fit():
             assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2"),"Horizontal overflow"
+        # PR76: dedicated routes retain existing local history and legacy Home panels.
+        personal = ctx.new_page()
+        personal.goto(base + "?saved=1")
+        expect(personal.locator("#saved-page")).to_be_visible(timeout=30000)
+        expect(personal.locator("#home")).to_be_hidden()
+        expect(personal.locator("#marks .empty-state")).to_be_visible()
+        personal.evaluate("localStorage.setItem('nursing-last','Chapters/Respiratory-System/README.md')")
+        personal.goto(base + "?resume=1")
+        expect(personal.locator("#resume-page")).to_be_visible(timeout=30000)
+        expect(personal.locator("#recent .recent-card").first).to_be_visible(timeout=30000)
+        assert personal.locator("#recent .recent-card").first.get_attribute("href").find("Respiratory-System") >= 0
+        personal.evaluate("localStorage.removeItem('nursing-last')")
+        personal.close()
         page.goto(base+"?build="+commit)
         expect(page.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
         expect(page.locator("#library")).to_be_hidden()
         expect(page.locator("#home #library")).to_have_count(0)
         expect(page.locator("#chapters .chapter")).to_have_count(0)
-        for panel_id in ("#home-activity-panel","#daily-panel"):
+        for panel_id in ("#performance-panel","#daily-panel"):
             expect(page.locator(panel_id)).to_have_attribute("open","")
         for panel_id in ("#recent-panel","#saved-panel"):
             expect(page.locator(panel_id)).not_to_have_attribute("open","")
-        expect(page.locator("#home #library-overview")).to_have_count(0)
-        expect(page.locator("#home-activity [data-period=today] strong")).to_have_text("0")
-        expect(page.locator("#home-activity .home-activity-card")).to_have_count(6)
+            expect(page.locator(panel_id+" > .study-panel-body")).to_be_hidden()
         expect(page.locator(".daily-help")).to_have_count(0)
         for filename,version in asset_versions.items():
             assert page.evaluate("""([name,version])=>[...document.querySelectorAll('script[src],link[rel=stylesheet],link[rel=icon]')].some(e=>{const u=new URL(e.src||e.href);return u.pathname.endsWith('/'+name)&&u.searchParams.get('v')===version})""",[filename,version]), f"Wrong live asset version: {filename}"
@@ -91,21 +102,48 @@ with sync_playwright() as p:
         expect(page.locator(".daily-total strong")).to_have_text("0 MCQs")
         expect(page.locator(".daily-goal-select select")).to_have_count(0)
         expect(page.locator("#home-link")).to_have_attribute("aria-current","page")
+        expect(page.locator("#library-overview")).to_be_hidden()
+        expect(page.locator("#home #library-overview")).to_have_count(0)
+        expect(page.locator("#performance-panel")).to_have_attribute("open","")
+        expect(page.locator(".performance-period")).to_have_count(3)
+        assert page.locator(".performance-period").evaluate_all("""cards=>{const labels=['Accuracy','Correct','Incorrect','Unanswered'];const rows=cards.map(c=>[...c.querySelectorAll('.period-badge')]);return cards.length===3&&rows.every(r=>r.map(x=>x.querySelector('.period-badge-label').textContent).join('|')===labels.join('|'))&&rows[0].every((x,i)=>rows.every(r=>Math.abs(r[i].getBoundingClientRect().top-x.getBoundingClientRect().top)<2&&Math.abs(r[i].getBoundingClientRect().height-x.getBoundingClientRect().height)<2&&getComputedStyle(r[i]).backgroundColor===getComputedStyle(x).backgroundColor))}""")
+        expect(page.locator(".performance-stat")).to_have_count(4)
+        expect(page.locator(".performance-stat[data-kind=accuracy] strong")).to_have_text("—")
         assert page.locator(".hero").bounding_box()["height"]<=(300 if width<600 else 240)
-        assert page.locator("#home-activity").bounding_box()["y"]<page.locator("#daily-study").bounding_box()["y"]
+        assert page.locator("#performance-panel").bounding_box()["y"]<page.locator("#daily-study").bounding_box()["y"]
         expect(page.locator(".daily-week-details")).to_have_attribute("open","")
         expect(page.locator(".study-day.today")).to_be_visible()
-        assert page.locator(".daily-count-breakdown").evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")==3
+        expect(page.locator(".week-highlights .week-highlight")).to_have_count(3)
+        expect(page.locator(".week-summary-title")).to_have_text("Last 7 days")
+        expect(page.locator(".week-summary-days")).to_contain_text("/ 7 days studied")
+        expect(page.locator(".week-summary-count")).to_contain_text("MCQs studied")
+        period_height=page.locator(".performance-periods").bounding_box()["height"]
+        print("V12.10 measured performance grid height:",period_height,page.locator(".performance-period").evaluate_all("els=>els.map(e=>({height:e.getBoundingClientRect().height,width:e.getBoundingClientRect().width,display:getComputedStyle(e).display,badges:[...e.querySelectorAll('.period-badge')].map(b=>({height:b.getBoundingClientRect().height,text:b.innerText}))}))"),flush=True)
+        assert period_height<=280, f"Performance grid height {period_height} exceeds 280px"
+        assert page.locator("#home-performance").evaluate("e=>!e.innerText.toLowerCase().includes('graded')")
+        assert page.locator(".daily-week-details").evaluate("e=>!e.innerText.toLowerCase().includes('graded') && e.scrollWidth<=e.clientWidth+2")
+        expect(page.locator(".study-day.no-activity .week-idle-label").first).to_be_visible()
+        expect(page.locator(".study-day.today .week-outcome")).to_have_count(4)
         page.locator(".daily-week-details>summary").click()
         expect(page.locator(".study-day.today")).to_be_hidden()
         page.locator(".daily-week-details>summary").click()
+        expect(page.locator(".study-day.today")).to_be_visible()
         print(f"V11.7 compact live overview and weekly disclosure passed at {width}x{height}.",flush=True)
-        expect(page.locator("#mcq-total")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",expected["totals"]["mcq"]))
+        totals=expected["totals"]
+        kinds=("mcq","mock","pyq","imported","embedded")
+        total_label=page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(totals[k] for k in kinds))
+        expect(page.locator("#home-question-total")).to_have_text(total_label+" available questions")
+        expect(page.locator("#home-question-breakdown")).to_be_visible()
+        for kind in kinds:
+            expect(page.locator("#home-question-count-"+kind)).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",totals[kind]))
         page.locator("#library-link").click()
-        expect(page.locator("#library .library-toolbar h1")).to_have_text("Chapters")
         expect(page.locator("#library #library-overview")).to_be_visible()
-        expect(page.locator("#library-overview")).to_have_attribute("open","")
+        expect(page.locator("#mcq-total")).to_have_text(total_label)
+        for kind in kinds:
+            expect(page.locator("#question-count-"+kind)).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",totals[kind]))
+        expect(page.locator("#question-breakdown")).to_be_visible()
         assert page.locator(".stats").bounding_box()["height"]<=(255 if width<600 else 110)
+        expect(page.locator("#library .library-toolbar h1")).to_have_text("Chapters")
         expect(page.locator("#chapters .chapter").first).to_be_visible(timeout=30000)
         expect(page.locator("#home")).to_be_hidden()
         expect(page.locator("#library-link")).to_have_attribute("aria-current","page")
@@ -114,6 +152,7 @@ with sync_playwright() as p:
         expect(page.locator("#chapters .chapter").first).to_be_visible(timeout=30000)
         expect(page.locator("#home")).to_be_hidden()
         assert "library=1" in page.url and not page.url.endswith("#library")
+        assert page.locator("#library .library-toolbar .panel-icon").evaluate_all("els=>els.every(e=>e.getBoundingClientRect().width>=44&&e.getBoundingClientRect().height>=44)")
         print(f"V12.5 live dedicated Library and expanded Home passed at {width}x{height}.",flush=True)
         if width<600:
             expect(page.locator("#library-filters")).to_be_hidden()
@@ -172,7 +211,6 @@ with sync_playwright() as p:
         expect(page.locator(".daily-progress-label strong")).to_have_text("44 / 50 MCQs",timeout=30000)
         expect(page.locator(".daily-count-breakdown")).to_contain_text("0 answered here")
         expect(page.locator(".daily-count-breakdown")).to_contain_text("44 more marked done")
-        expect(page.locator("#home-activity [data-period=today] strong")).to_have_text("0")
         expect(page.locator(".study-day.today strong")).to_have_text("44")
         expect(page.locator("#daily-study h2")).to_have_text("Almost there!")
         expect(page.locator(".daily-progress-label")).to_contain_text("6 remaining")
@@ -192,7 +230,6 @@ with sync_playwright() as p:
         expect(page.locator(".daily-progress-label strong")).to_have_text("44 / 50 MCQs",timeout=30000)
         expect(page.locator(".daily-count-breakdown")).to_contain_text("1 answered here")
         expect(page.locator(".daily-count-breakdown")).to_contain_text("43 more marked done")
-        expect(page.locator("#home-activity [data-period=today] strong")).to_have_text("1")
         # Mark/unmark from a recent card on the home screen must refresh the goal without navigation.
         if page.locator("#recent-panel").get_attribute("open") is None:
             page.locator("#recent-panel > summary").click()
@@ -479,6 +516,37 @@ with sync_playwright() as p:
         page.get_by_role("button",name="Submit test").click()
         page.get_by_role("button",name="Submit and see results").click()
         expect(page.locator(".quiz-bank-progress small")).to_contain_text("1 / 44 checked")
+        assert page.evaluate("(p)=>Object.values(loadRoutine().outcomes[localDay()][p]).some(v=>v==='correct'||v==='incorrect')",sample)
+        # All 44 were already checked today; a later partial submission must not erase earlier grades.
+        assert page.evaluate("(p)=>Object.values(loadRoutine().outcomes[localDay()][p]).filter(v=>v==='skipped').length",sample)==0
+        assert page.evaluate("()=>performanceStudyStats(loadRoutine()).daily.solved")==44
+        # Independent empty browser storage verifies a genuine first-time partial timed submission.
+        with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce") as fresh:
+            probe=fresh.new_page()
+            probe.goto(base+"?"+urlencode({"doc":sample,"build":commit}))
+            expect(probe.locator("#status")).to_have_text(__import__("re").compile(r"^Live source"),timeout=30000)
+            probe.get_by_role("button",name="Start timed practice").click()
+            probe.locator(".quiz-option input[value=B]").check()
+            probe.get_by_role("button",name="Submit test").click()
+            probe.get_by_role("button",name="Submit and see results").click()
+            assert probe.evaluate("()=>performanceStudyStats(loadRoutine()).daily.solved")==1
+            assert probe.evaluate("()=>performanceStudyStats(loadRoutine()).daily.unanswered")==43
+            probe.goto(base+"?build="+commit)
+            expect(probe.locator(".performance-period[data-period=daily] strong")).to_have_text("1")
+            expect(probe.locator(".performance-stat[data-kind=correct] strong")).to_have_text("1")
+            expect(probe.locator(".performance-stat[data-kind=incorrect] strong")).to_have_text("0")
+            expect(probe.locator(".performance-stat[data-kind=accuracy] strong")).to_have_text("100.0%")
+            expect(probe.locator(".performance-period[data-period=daily] .period-accuracy .period-badge-value")).to_have_text("100.0%")
+            expect(probe.locator(".performance-period[data-period=daily] .period-correct .period-badge-value")).to_have_text("1 / 1")
+            expect(probe.locator(".performance-period[data-period=daily] .period-skips .period-badge-sub")).to_have_text("97.7% skipped")
+            assert probe.locator(".performance-period").evaluate_all("""cards=>{const labels=['Accuracy','Correct','Incorrect','Unanswered'];const rows=cards.map(c=>[...c.querySelectorAll('.period-badge')]);return cards.length===3&&rows.every(r=>r.map(x=>x.querySelector('.period-badge-label').textContent).join('|')===labels.join('|'))&&rows[0].every((x,i)=>rows.every(r=>Math.abs(r[i].getBoundingClientRect().top-x.getBoundingClientRect().top)<2&&Math.abs(r[i].getBoundingClientRect().height-x.getBoundingClientRect().height)<2&&getComputedStyle(r[i]).backgroundColor===getComputedStyle(x).backgroundColor))}""")
+            expect(probe.locator(".performance-stat[data-kind=unanswered] small")).to_have_text("97.7% of solved + skipped")
+            expect(probe.locator(".performance-stat[data-kind=unanswered] strong")).to_have_text("43")
+            expect(probe.locator(".daily-week-details")).to_have_attribute("open","")
+            expect(probe.locator(".study-day.today .week-day-accuracy b")).to_have_text("100.0%")
+            expect(probe.locator(".study-day.today .week-outcome[data-kind=unanswered] b")).to_have_text("43")
+            assert probe.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
+        print(f"V12.7 published distinct daily answers, first-time skips and weighted accuracy passed at {width}x{height}.",flush=True)
         page.reload()
         expect(page.locator(".quiz-bank-progress small")).to_contain_text("1 / 44 checked",timeout=30000)
         # A wrong answer can be practised immediately, without waiting for the revision date.
@@ -567,6 +635,8 @@ with sync_playwright() as p:
         page.keyboard.press("Escape")
         expect(page.locator("#metrics-filter-panel")).to_be_hidden()
         expect(page.locator(".history-period")).to_have_count(3)
+        assert page.locator(".history-periods").evaluate("e=>{const r=[...e.children].map(c=>c.getBoundingClientRect());return r.length===3&&Math.max(...r.map(x=>x.top))-Math.min(...r.map(x=>x.top))<2&&Math.max(...r.map(x=>x.width))-Math.min(...r.map(x=>x.width))<2}")
+        print(f"V12.6 live alignment passed at {width}x{height}.",flush=True)
         print(f"V12.4 live Metrics filter and compact activity passed at {width}x{height}.",flush=True)
         fit()
         go({"progress":"1","chapter":"Respiratory-System"})
@@ -661,9 +731,7 @@ with sync_playwright() as p:
         page.locator("button[data-bookmark-stem]").first.click()
         expect(page.locator("button[data-bookmark-stem]").first).to_have_attribute("aria-pressed","true")
         other=ctx.new_page()
-        other.goto(base+"?build="+commit+"&saved=1")
-        expect(other.locator("#saved-page")).to_be_visible()
-        expect(other.locator("#home")).to_be_hidden()
+        other.goto(base+"?build="+commit+"#bookmarks")
         expect(other.locator("#marks .saved-practice-link").first).to_be_visible(timeout=30000)
         other.locator("#marks .saved-practice-link").first.click()
         expect(other.locator(".question-meta h3")).to_have_text("Question 1 / 1",timeout=30000)
@@ -675,10 +743,6 @@ with sync_playwright() as p:
         other.locator("button[data-bookmark-stem]").first.click()
         expect(page.locator("button[data-bookmark-stem]").first).to_have_attribute("aria-pressed","false")
         other.close()
-        go({"resume":"1"})
-        expect(page.locator("#resume-page #recent .recent-card").first).to_be_visible(timeout=30000)
-        expect(page.locator("#home")).to_be_hidden()
-        print(f"V12.6 live Saved and Resume routes passed at {width}x{height}.",flush=True)
         go({"doc":sample})
         ready()
         second=ctx.new_page()
@@ -706,5 +770,20 @@ with sync_playwright() as p:
 
         print(f"Automatic bank completion, cumulative coverage, remaining questions, reload, chapter tracker and reset passed at {width}x{height}.",flush=True)
         print(f"Published V8 UI {width}x{height}: chapter metrics, compact index, original source links, PYQ answers, reduced motion and responsive layout passed.",flush=True)
+        go({"doc":"Chapters/Respiratory-System/External-Practice-MCQs/"})
+        ready()
+        expect(page.locator("#reader-title")).to_have_text("External Practice Tests")
+        expect(page.locator(".file-card")).to_have_count(3)
+        fit()
+        go({"doc":"Chapters/Respiratory-System/External-Practice-MCQs/Respiratory-High-Yield-External-Test-03-30.md"})
+        ready()
+        expect(page.locator("#practice[data-scoreable=true]")).to_be_visible()
+        expect(page.locator("#practice")).to_contain_text("30 questions available for practice.")
+        fit()
+        go({"doc":"Chapters/Respiratory-System/External-Practice-MCQs/New-Heights-Academy-External-Test-02-50-Answer-Companion.md"})
+        ready()
+        expect(page.locator("#practice")).to_have_count(0)
+        fit()
+        print(f"Published external practice catalog and separate 30-question bank passed at {width}x{height}.",flush=True)
         ctx.close()
     browser.close()

@@ -8,7 +8,7 @@
 
 ### Q1. A patient reports using a traditional herbal product along with prescribed anticoagulants. What should the nurse do?
 
-**Difficulty:** Difficult | **Priority:** High
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Legacy topic-bank reuse
 
 - **A.** Ask about the actual product without judgment and arrange interaction review
 - **B.** Assume all herbal products are harmless
@@ -19,13 +19,21 @@
 
 **Correct: A. Ask about the actual product without judgment and arrange interaction review**
 
-Herbal products medicines ke effect ya bleeding risk change kar sakte hain. Respectful assessment aur pharmacist-clinician review safe plan mein help karte hain.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Concealment aur harmless assumption unsafe hain. Prescribed treatment independently stop nahi karna chahiye.
+**A kyun sahi hai:** Nurse bina judgment ke herbal product ka naam, ingredients, dose aur timing poochti hai aur exact anticoagulant verify karti hai. Kuch combinations bleeding risk badha sakte hain ya drug effect badal sakte hain. Nurse pharmacist aur prescriber se interaction review karwati hai aur bleeding symptoms ko promptly escalate karti hai.
+
+**B kyun galat hai:** Natural product ka label harmless hone ki guarantee nahi hai. Kuch supplements drug effect badal sakte hain, lekin actual risk particular product aur medicine par depend karta hai.
+
+**C kyun galat hai:** Herbal product ki information team se chhupane se medication history incomplete ho jaati hai. Isse possible interaction ya bleeding risk miss ho sakta hai.
+
+**D kyun galat hai:** Prescribed anticoagulant independently band karne se clot banne ka risk badh sakta hai. Nurse urgent concerns prescriber ko batati hai aur authorized orders ya safety protocol ke mutabik action leti hai.
+
+**Exam clue:** Herbal products bhi medication history ka hissa hain, aur interaction product-specific assess karna chahiye.
 
 </details>
 
-[Source topic bank: Patient education, ethics and culturally safe care, Q15](../MCQs/26-Patient-Education-Ethics-and-Culturally-Safe-Care-20-MCQs.md)
+[Source topic bank: Patient education, ethics and culturally safe care, Q15](../MCQs/26-Patient-Education-Ethics-and-Culturally-Safe-Care-20-MCQs.md#q15-a-patient-reports-using-a-traditional-herbal-product-along-with-prescribed-anticoagulants-what-should-the-nurse-do)
 
 ### Q2. A patient has stool leaking beneath the ostomy skin barrier and painful surrounding skin. What is the best intervention?
 
@@ -93,7 +101,7 @@ Enteral nutrition mein nutrients gastrointestinal tract yani stomach ya intestin
 
 ### Q4. A patient with new lower-limb weakness is being assessed for transfer ability. Which finding is most relevant?
 
-**Difficulty:** Difficult | **Priority:** High
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Legacy topic-bank reuse
 
 - **A.** Weight-bearing ability, balance, cognition and required assistance
 - **B.** Only height
@@ -104,13 +112,21 @@ Enteral nutrition mein nutrients gastrointestinal tract yani stomach ya intestin
 
 **Correct: A. Weight-bearing ability, balance, cognition and required assistance**
 
-Safe transfer patient ke actual strength, balance aur instructions follow karne ki ability par depend karta hai. Nurse device aur assistance level assess karti hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Height, diagnosis aur shoe color alone functional transfer safety establish nahi karte.
+**A kyun sahi hai:** Nurse check karti hai ki patient leg par kitna weight safely bear kar sakta hai, balance maintain kar sakta hai aur instructions samajh sakta hai ya nahi. Assessment aur restrictions se suitable transfer device aur staff assistance decide hoti hai.
+
+**B kyun galat hai:** Height equipment size choose karne mein kabhi relevant hai, lekin isse transfer ability akeli establish nahi hoti.
+
+**C kyun galat hai:** Diagnosis background batata hai, lekin same diagnosis wale patients ki functional ability alag ho sakti hai. Actual assessment chahiye.
+
+**D kyun galat hai:** Shoe colour transfer safety ka indicator nahi hai. Footwear ka fit aur slip resistance relevant ho sakte hain.
+
+**Exam clue:** Safe transfer ka decision actual function aur prescribed weight-bearing status par lo.
 
 </details>
 
-[Source topic bank: Immobility complications and functional rehabilitation, Q14](../MCQs/29-Immobility-Complications-and-Functional-Rehabilitation-20-MCQs.md)
+[Source topic bank: Immobility complications and functional rehabilitation, Q14](../MCQs/29-Immobility-Complications-and-Functional-Rehabilitation-20-MCQs.md#q14-a-patient-with-new-lower-limb-weakness-is-being-assessed-for-transfer-ability-which-finding-is-most-relevant)
 
 ### Q5. Which measurement helps monitor longer-term nutritional and fluid trends when obtained under consistent conditions?
 
@@ -145,7 +161,7 @@ Serial weight ka matlab same patient ka weight repeated times par record karna h
 
 ### Q6. Before an MRI, a patient reports an implanted device but does not know its type. What is the safest action?
 
-**Difficulty:** Difficult | **Priority:** High
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Legacy topic-bank reuse
 
 - **A.** Ask the patient to conceal the information
 - **B.** Remove the implant at bedside
@@ -156,13 +172,21 @@ Serial weight ka matlab same patient ka weight repeated times par record karna h
 
 **Correct: D. Stop routine preparation and verify MRI safety status with the imaging team**
 
-MRI magnetic field certain devices ke function ya safety affect kar sakti hai. Device type aur conditions qualified imaging team verify karti hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Universal compatibility assume nahi karni chahiye. Implant removal aur concealment unsafe hain.
+**A kyun galat hai:** Implant ki information chhupane se imaging team heating, device movement ya malfunction ka risk properly assess nahi kar paayegi.
+
+**B kyun galat hai:** Implant ko bedside par independently remove karna invasive aur unsafe ho sakta hai. Device management authorized specialist ka kaam hai.
+
+**C kyun galat hai:** Har modern implant MRI compatible nahi hota. Device-specific safety status aur scan conditions verify kiye bina proceed karna unsafe hai.
+
+**D kyun sahi hai:** MRI strong magnetic aur radiofrequency fields use karta hai. Unknown implant ko safe assume nahi karte. Nurse preparation rok kar device record ya implant card obtain karne mein madad karti hai aur imaging safety team se MR Safe ya MR Conditional status aur required conditions confirm karwati hai.
+
+**Exam clue:** Unknown implant status mein MRI routine preparation rok kar specialist verification lo.
 
 </details>
 
-[Source topic bank: Diagnostic procedures and bedside monitoring, Q13](../MCQs/28-Diagnostic-Procedures-and-Bedside-Monitoring-20-MCQs.md)
+[Source topic bank: Diagnostic procedures and bedside monitoring, Q13](../MCQs/28-Diagnostic-Procedures-and-Bedside-Monitoring-20-MCQs.md#q13-before-an-mri-a-patient-reports-an-implanted-device-but-does-not-know-its-type-what-is-the-safest-action)
 
 ### Q7. Which approach reduces the risk of wrong-site surgery?
 
@@ -412,7 +436,7 @@ Intermittent catheterization mein catheter ko required interval par bladder drai
 
 ### Q14. Why is regular skin inspection important under an orthosis or splint?
 
-**Difficulty:** Medium | **Priority:** Medium
+**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · Legacy topic-bank reuse
 
 - **A.** Skin underneath a device cannot become damaged
 - **B.** A splint prevents every pressure injury
@@ -423,13 +447,21 @@ Intermittent catheterization mein catheter ko required interval par bladder drai
 
 **Correct: C. The device can create pressure, friction and moisture-related skin injury**
 
-Splint ke contact areas mein localized pressure aur rubbing ho sakti hai. Skin checks early redness ya damage identify karne mein help karte hain.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Device pressure injury completely prevent nahi karti. Damage intact device ke neeche bhi possible hai.
+**A kyun galat hai:** Skin device ke neeche pressure aur moisture ke contact mein reh sakti hai. Device covered hone se damage impossible nahi hota.
+
+**B kyun galat hai:** Splint alignment maintain karne mein help kar sakta hai, lekin har pressure injury prevent nahi karta. Fit aur skin assessment important hain.
+
+**C kyun sahi hai:** Orthosis ya splint body part ko support karta hai, lekin contact areas mein pressure, friction ya moisture se injury ho sakti hai. Nurse prescribed wearing aur skin-check schedule follow karti hai aur persistent redness, pain ya damage report karti hai.
+
+**D kyun galat hai:** Device intact ho tab bhi pressure aur rubbing ho sakti hai. Inspection ko device tootne tak delay nahi karna chahiye.
+
+**Exam clue:** Support device ke contact areas bhi pressure injury risk mein aate hain.
 
 </details>
 
-[Source topic bank: Immobility complications and functional rehabilitation, Q15](../MCQs/29-Immobility-Complications-and-Functional-Rehabilitation-20-MCQs.md)
+[Source topic bank: Immobility complications and functional rehabilitation, Q15](../MCQs/29-Immobility-Complications-and-Functional-Rehabilitation-20-MCQs.md#q15-why-is-regular-skin-inspection-important-under-an-orthosis-or-splint)
 
 ### Q15. A patient has low platelet count and mucosal bleeding. Why may rectal temperature measurement be inappropriate?
 
@@ -914,16 +946,16 @@ Stroke ke baad weak ya flaccid arm mein shoulder stabilizing muscle activity kam
 **Correct: A. The patient**
 
 <!-- job5-rationale -->
-Primary source generally woh person hai jiske health experiences ke baare mein information collect ho rahi hai. Conscious patient jo reliably communicate kar sakta hai, symptoms, allergies aur history directly bata sakta hai. Agar communication ya cognition impaired hai, nurse appropriate interpreter, caregiver aur records se information supplement ya validate karti hai.
+Primary source woh direct source hai jisse patient ki health history milti hai. Agar conscious patient reliably communicate kar sakta hai, toh aam taur par patient khud apne symptoms, allergies, past illnesses aur medicines ke baare mein sabse direct information deta hai. Agar communication ya cognition mein dikkat ho, toh nurse appropriate interpreter, caregiver aur records ki madad se information supplement ya verify kar sakti hai.
 
 **Option-by-option reasoning**
 
-- **A:** Patient direct history de sakta hai. A correct hai.
-- **B:** Census sheet bed ya patient count batati hai, individual health history nahi.
-- **C:** Discharge summary previous clinical record hai. Yeh useful secondary source hai, sole primary source nahi.
-- **D:** Unfamiliar visitor patient ki history reliably nahi jaanta.
+- **A:** Patient apni health history directly bata sakta hai. Isliye reliably communicate karne wala patient aam taur par primary source hota hai aur A sahi hai.
+- **B:** Ward census sheet se ward mein beds ya patients ki sankhya pata chal sakti hai. Ye individual patient ki detailed health history nahi deti hai.
+- **C:** Previous discharge summary mein purani clinical information hoti hai. Ye useful secondary source hai, lekin patient ki current history ko sirf isi se replace nahi karna chahiye.
+- **D:** Jo visitor patient ko pehle se nahi jaanta, uske paas patient ki health history ke baare mein reliable direct information hone ki umeed nahi ki ja sakti.
 
-**Exam clue:** Primary source patient. Secondary sources family, records aur other team members ho sakte hain.
+**Exam clue:** Agar patient reliably communicate kar sakta hai, toh patient ko primary source samjho. Family, records aur team se milne wali information zaroorat ke hisaab se secondary sources hoti hai.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -955,16 +987,16 @@ Primary source generally woh person hai jiske health experiences ke baare mein i
 **Correct: D. Subjective**
 
 <!-- job5-rationale -->
-SOAP structured notes ka format hai. S subjective yani patient ke own symptoms aur experiences, O objective yani examination aur measured findings, A assessment yani available information ki clinical interpretation, P plan yani next care actions. Agar patient burning pain report kare toh S section mein source clearly attribute karo. Test result O mein aayega.
+SOAP clinical notes organize karne ka ek format hai. S ka matlab Subjective hai, jisme patient ki khud batayi hui symptoms aur experiences aate hain. O ka matlab Objective hai, jisme observed aur measured findings aati hain. A ka matlab Assessment hai, jisme available information ka clinical interpretation likha jaata hai. P ka matlab Plan hai, jisme aage ki care aur review steps bataye jaate hain. Maan lo patient burning pain report karta hai. Nurse S section mein clearly likhti hai ki ye patient ka report hai. Relevant examination finding ya test result O mein record kiya ja sakta hai.
 
 **Option-by-option reasoning**
 
-- **A:** A Objective observed ya measured findings record karta hai.
-- **B:** B Plan future interventions aur review describe karta hai.
-- **C:** C Assessment data ka interpretation hai.
-- **D:** D Subjective patient ka own report capture karta hai.
+- **A:** Objective section mein nurse observed findings aur measurements record karti hai. Patient ki apni pain ya symptom report subjective data hoti hai.
+- **B:** Plan mein aage kya care di jaayegi aur kab review hoga, ye bataya jaata hai. Patient ki symptom report is section ka main purpose nahi hai.
+- **C:** Assessment mein available data ka clinical meaning likha jaata hai. Ye sirf patient ke apne words record karne wala section nahi hai.
+- **D:** Subjective section patient ke personal symptoms aur experiences ko capture karta hai. Isliye D sahi hai.
 
-**Exam clue:** SOAP = Subjective, Objective, Assessment, Plan.
+**Exam clue:** SOAP ka full form Subjective, Objective, Assessment aur Plan hai. Patient ki khud batayi hui takleef ko Subjective section mein pehchaano.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -1046,7 +1078,7 @@ Suction catheter artificial airway ke andar space occupy karti hai. Agar cathete
 
 ### Q33. A patient with advanced disease develops new severe pain that is different from the usual symptoms. What should the nurse do?
 
-**Difficulty:** Difficult | **Priority:** High
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Legacy topic-bank reuse
 
 - **A.** Repeat all previous doses without checking timing
 - **B.** Avoid documenting because the patient is receiving palliation
@@ -1057,13 +1089,21 @@ Suction catheter artificial airway ke andar space occupy karti hai. Agar cathete
 
 **Correct: D. Assess promptly for new causes and seek appropriate review consistent with care goals**
 
-Palliative care mein new pain ko bhi assess karna important hai. Cause aur patient goals ke according treatment adjust ho sakta hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Pain ignore aur unapproved repeat doses harmful hain. Documentation care continuity support karti hai.
+**A kyun galat hai:** Previous doses bina timing, prescription aur response check kiye repeat karne se adverse effects ya overdose ho sakta hai. Nurse authorized medicine plan follow karti hai.
+
+**B kyun galat hai:** Documentation se next nurse aur team ko symptoms, intervention aur response pata chalta hai. Palliative status documentation ki responsibility khatam nahi karta.
+
+**C kyun galat hai:** Pain ko inevitable kehkar ignore karne se avoidable suffering aur new complication miss ho sakti hai. Palliation mein bhi assessment zaroori hai.
+
+**D kyun sahi hai:** New severe pain ko purane pain ka hissa maan lena unsafe hai. Nurse onset, site, severity, associated symptoms aur prior treatment response assess karti hai. Agreed goals ke hisaab se prompt clinical review arrange karke symptom relief aur new cause dono consider karti hai.
+
+**Exam clue:** New severe symptom ko promptly assess karo aur care goals ke according review lo.
 
 </details>
 
-[Source topic bank: Loss, grief, palliative and end-of-life nursing, Q15](../MCQs/27-Loss-Grief-Palliative-and-End-of-Life-Care-20-MCQs.md)
+[Source topic bank: Loss, grief, palliative and end-of-life nursing, Q15](../MCQs/27-Loss-Grief-Palliative-and-End-of-Life-Care-20-MCQs.md#q15-a-patient-with-advanced-disease-develops-new-severe-pain-that-is-different-from-the-usual-symptoms-what-should-the-nurse-do)
 
 ### Q34. Which position usually supports normal defecation for an ambulatory stable patient?
 
@@ -1185,16 +1225,16 @@ Wound pain ka increase, spreading warmth aur purulent drainage ek possible infec
 **Correct: A. Amplitude**
 
 <!-- job5-rationale -->
-Pulse amplitude arterial pulsation ki palpable strength hai. Yeh stroke volume, vascular tone aur arterial condition se influence ho sakti hai. Nurse rate yani beats/min, rhythm yani regularity, amplitude yani strength aur symmetry evaluate karti hai. Weak or bounding pulse ko local documented grading scale ke according record karo. Pulse strength alone exact blood pressure ya diagnosis prove nahi karti.
+Pulse amplitude ka matlab artery par feel hone wali pulsation ki strength hai. Maan lo nurse do patients ki pulse count karti hai aur dono ki rate 80/min hai. Ek ki pulse strong feel hoti hai aur doosre ki bahut weak. Rate same hone ke bawajood amplitude alag hai. Stroke volume, vascular tone aur arterial condition pulse strength ko affect kar sakte hain. Nurse rate, rhythm, amplitude aur symmetry alag-alag assess karti hai aur facility ki documented grading scale ke according finding record karti hai. Sirf amplitude se exact BP ya specific diagnosis confirm nahi hota.
 
 **Option-by-option reasoning**
 
-- **A:** amplitude palpated pulsation ki strength hai.
-- **B:** rate per minute beats count karta hai.
-- **C:** rhythm intervals ki regularity describe karta hai.
-- **D:** temperature thermal finding hai, pulse strength nahi.
+- **A:** Amplitude palpation ke waqt pulse ki strength describe karti hai. Isliye A sahi hai.
+- **B:** Rate ek minute mein beats ki sankhya batati hai. Same rate wale patients ki pulse strength alag ho sakti hai.
+- **C:** Rhythm se pata chalta hai ki beats ke beech intervals regular hain ya irregular. Ye pulse ki palpable strength nahi batati.
+- **D:** Temperature body ya skin ki thermal finding hai. Ye arterial pulsation ki strength ka term nahi hai.
 
-**Exam clue:** Rate = how many, rhythm = regularity, amplitude = strength.
+**Exam clue:** Rate batati hai ki beats kitni hain, rhythm batati hai ki beats kitni regular hain aur amplitude batati hai ki pulse kitni strong hai.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/15-5-heart-rate)
 <!-- /job5-rationale -->
@@ -1212,7 +1252,7 @@ Pulse amplitude arterial pulsation ki palpable strength hai. Yeh stroke volume, 
 
 ### Q38. A patient's glucose is low and the patient is confused and unable to swallow safely. Which action is correct?
 
-**Difficulty:** Difficult | **Priority:** High
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Legacy topic-bank reuse
 
 - **A.** Wait until a family member arrives to decide
 - **B.** Give the scheduled rapid-acting insulin
@@ -1223,13 +1263,21 @@ Pulse amplitude arterial pulsation ki palpable strength hai. Yeh stroke volume, 
 
 **Correct: D. Initiate urgent hypoglycemia protocol using an appropriate nonoral treatment route**
 
-Brain ko glucose continuously chahiye. Unsafe swallow mein oral treatment aspiration cause kar sakti hai. Nurse emergency protocol aur nonoral therapy as indicated use karti hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Juice unsafe ho sakta hai. Insulin glucose aur reduce karegi. Family ka wait treatment delay karta hai.
+**A kyun galat hai:** Family ko inform karna useful ho sakta hai, lekin severe hypoglycemia mein brain ko glucose ki kami se immediate harm ho sakta hai. Treatment delay nahi karna chahiye.
+
+**B kyun galat hai:** Rapid-acting insulin blood glucose aur kam karegi. Active hypoglycemia mein scheduled dose dene se pehle urgent treatment aur authorized medicine review chahiye.
+
+**C kyun galat hai:** Sweet juice alert patient ke liye useful ho sakta hai jo safely swallow kar sake. Yahan swallowing unsafe hai, isliye oral route appropriate nahi hai.
+
+**D kyun sahi hai:** Confused patient jo safely swallow nahi kar sakta, usko oral sugar dena aspiration risk badhata hai. Nurse urgent hypoglycemia protocol activate karti hai, appropriate route jaise IV glucose ya glucagon available access aur protocol ke according use karti hai, aur glucose aur consciousness dobara assess karti hai.
+
+**Exam clue:** Hypoglycemia mein oral treatment tabhi do jab patient safely swallow kar sake.
 
 </details>
 
-[Source topic bank: Integrated clinical prioritization and nursing judgment, Q13](../MCQs/30-Integrated-NORCET-Clinical-Prioritization-20-MCQs.md)
+[Source topic bank: Integrated clinical prioritization and nursing judgment, Q13](../MCQs/30-Integrated-NORCET-Clinical-Prioritization-20-MCQs.md#q13-a-patients-glucose-is-low-and-the-patient-is-confused-and-unable-to-swallow-safely-which-action-is-correct)
 
 ### Q39. Why should patients receive explicit warning signs and follow-up contact information at discharge?
 
@@ -1297,7 +1345,7 @@ Health literacy ka matlab health-related information ko samajh aur use kar paane
 
 ### Q41. Which sample collection method is used for a bedside capillary glucose measurement?
 
-**Difficulty:** Medium | **Priority:** Medium
+**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · Legacy topic-bank reuse
 
 - **A.** A suitable fingerstick or approved alternate site using a single-use lancet and meter protocol
 - **B.** Urine collection as a direct blood glucose measurement
@@ -1308,13 +1356,21 @@ Health literacy ka matlab health-related information ko samajh aur use kar paane
 
 **Correct: A. A suitable fingerstick or approved alternate site using a single-use lancet and meter protocol**
 
-Capillary glucose testing small blood sample use karti hai. Hand hygiene, device cleaning aur single-use lancet infection control support karte hain.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Shared lancet bloodborne exposure risk hai. Urine aur BP cuff direct blood glucose measure nahi karte.
+**A kyun sahi hai:** Capillary glucose test mein chhota blood sample meter aur compatible strip par test hota hai. Nurse hand hygiene, approved sampling site, single-use auto-disabling fingerstick device aur meter protocol follow karti hai. Shared meter ho toh approved cleaning aur disinfection bhi zaroori hai.
+
+**B kyun galat hai:** Urine glucose blood glucose ka direct current measurement nahi hai. Blood glucose aur renal threshold ke hisaab se urine result alag ho sakta hai.
+
+**C kyun galat hai:** Blood pressure cuff arterial pressure estimate karta hai. Ismein glucose measure karne ke liye blood sample ya glucose sensor nahi hota.
+
+**D kyun galat hai:** Used lancet share karne se bloodborne infection transmit ho sakta hai. Assisted testing mein single-use device ko reuse nahi karna chahiye.
+
+**Exam clue:** Assisted fingerstick glucose testing mein single-use device aur meter infection control zaroori hain.
 
 </details>
 
-[Source topic bank: Diagnostic procedures and bedside monitoring, Q15](../MCQs/28-Diagnostic-Procedures-and-Bedside-Monitoring-20-MCQs.md)
+[Source topic bank: Diagnostic procedures and bedside monitoring, Q15](../MCQs/28-Diagnostic-Procedures-and-Bedside-Monitoring-20-MCQs.md#q15-which-sample-collection-method-is-used-for-a-bedside-capillary-glucose-measurement)
 
 ### Q42. A nurse applies a replacement transdermal patch. Which check helps prevent an unintended excess dose?
 
@@ -1383,7 +1439,7 @@ Parenteral nutrition nutrients ko venous circulation ke through deliver karti ha
 
 ### Q44. A patient requests a religious dietary accommodation that appears compatible with treatment. What should the nurse do?
 
-**Difficulty:** Difficult | **Priority:** High
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Legacy topic-bank reuse
 
 - **A.** Secretly substitute a prohibited food
 - **B.** Assume every person from that religion has identical requirements
@@ -1394,13 +1450,21 @@ Parenteral nutrition nutrients ko venous circulation ke through deliver karti ha
 
 **Correct: D. Explore the preference and coordinate a clinically suitable meal plan**
 
-Culturally safe care patient ki own preferences poochti hai. Dietitian aur team ke saath medical needs aur beliefs accommodate karne ki koshish ki ja sakti hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Automatic rejection aur stereotypes individualized care reduce karte hain. Secret substitution trust violate karti hai.
+**A kyun galat hai:** Prohibited food secretly substitute karna patient ki informed preference aur trust violate karta hai. Clinical concern ho toh nurse openly discuss karti hai.
+
+**B kyun galat hai:** Religion ke basis par sab patients ki identical requirements assume karna stereotyping hai. Individualized care mein nurse patient se uski own needs poochti hai.
+
+**C kyun galat hai:** Assessment ke bina request reject karne se unnecessary distress ho sakta hai. Nurse pehle accommodation ki clinical suitability aur feasibility check karti hai.
+
+**D kyun sahi hai:** Nurse patient ki actual dietary preference poochti hai, kyunki ek hi religion ke sabhi log same practices follow nahi karte. Agar preference treatment ke saath compatible hai, toh nurse dietitian aur team ke saath suitable meal arrange karti hai. Safety concern ho toh alternatives discuss kiye jaate hain.
+
+**Exam clue:** Culture ke baare mein assumptions banane ke bajay patient se respectfully poochho aur safe options milkar decide karo.
 
 </details>
 
-[Source topic bank: Patient education, ethics and culturally safe care, Q13](../MCQs/26-Patient-Education-Ethics-and-Culturally-Safe-Care-20-MCQs.md)
+[Source topic bank: Patient education, ethics and culturally safe care, Q13](../MCQs/26-Patient-Education-Ethics-and-Culturally-Safe-Care-20-MCQs.md#q13-a-patient-requests-a-religious-dietary-accommodation-that-appears-compatible-with-treatment-what-should-the-nurse-do)
 
 ### Q45. A patient with peripheral neuropathy requests a heating pad. Which risk should the nurse recognize?
 
@@ -1483,16 +1547,16 @@ Electrical injury mein patient live source ke contact mein ho toh rescuer bhi cu
 **Correct: B. Assess and support airway and ventilation and activate urgent clinical help**
 
 <!-- job5-rationale -->
-Opioids brainstem respiratory drive depress kar sakte hain. RR 7/min aur difficult arousal severe respiratory depression ke warning signs hain. Priority airway patency aur effective ventilation assess aur support karna hai, urgent emergency help activate karo, further opioid administration rok kar facility protocol follow karo. Authorized naloxone aur ventilatory support as indicated arrange karo aur repeated monitoring karo kyunki respiratory depression recur ho sakti hai. Oxygen saturation normal dikhe tab bhi ventilation inadequate ho sakti hai.
+Opioid medicines brainstem ke respiratory drive ko depress kar sakti hain. Respiratory drive ka matlab body ka woh control hai jo breathing maintain karne mein help karta hai. Is patient ki respiratory rate 7/min hai aur use jagana difficult ho raha hai. Ye severe respiratory depression ke warning signs hain. Nurse ko immediately airway aur effective ventilation assess aur support karni chahiye, emergency help activate karni chahiye aur further opioid administration rok kar facility protocol follow karna chahiye. Indication aur authorization ke according ventilatory support aur naloxone management arrange kiya ja sakta hai. Repeated monitoring zaroori hai, kyunki respiratory depression dobara develop ho sakti hai. Oxygen saturation normal dikhne par bhi ventilation inadequate ho sakti hai.
 
 **Option-by-option reasoning**
 
-- **A:** reduced consciousness mein oral fluids aspiration risk badhate hain.
-- **B:** immediate airway, ventilation aur escalation life-threatening problem address karte hain.
-- **C:** additional opioid respiratory depression worsen kar sakta hai.
-- **D:** routine observation tak wait potentially fatal delay create karta hai.
+- **A:** Poorly responsive patient reliably swallow nahi kar sakta. Oral fluids dene se aspiration ka risk badh sakta hai.
+- **B:** Airway aur ventilation ko support karne aur urgent clinical help activate karne se immediate life-threatening concern address hoti hai. Isliye B sahi hai.
+- **C:** Additional opioid respiratory drive ko aur depress kar sakta hai. Current concerning signs mein further dose dena unsafe ho sakta hai.
+- **D:** Next routine observation tak wait karne se severe respiratory depression mein potentially fatal delay ho sakta hai. Prompt response zaroori hai.
 
-**Exam clue:** Opioid + slow breathing + poor arousal = airway/ventilation emergency.
+**Exam clue:** Opioid ke baad bahut slow breathing aur poor arousal ko airway aur ventilation emergency samjho. Immediate assessment aur escalation karo.
 
 [Concept reference](https://www.resus.org.uk/library/abcde-approach)
 <!-- /job5-rationale -->
@@ -1606,7 +1670,7 @@ Ileostomy small intestine ke ileum se banayi jaati hai. Distal colostomy mein st
 
 ### Q51. A patient scheduled for iodinated contrast imaging reports a previous severe contrast reaction. What should the nurse do?
 
-**Difficulty:** Difficult | **Priority:** High
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Legacy topic-bank reuse
 
 - **A.** Assume drinking water prevents all reactions
 - **B.** Give contrast without review if the patient is fasting
@@ -1617,13 +1681,21 @@ Ileostomy small intestine ke ileum se banayi jaati hai. Distal colostomy mein st
 
 **Correct: C. Notify the imaging team and verify the risk-management plan before contrast administration**
 
-Previous severe reaction future exposure ke liye important risk factor ho sakti hai. Imaging team alternative study ya precaution plan decide karti hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Fasting aur water reaction risk eliminate nahi karte. Allergy history preserve karni chahiye.
+**A kyun galat hai:** Hydration kuch situations mein useful ho sakti hai, lekin severe allergic-like contrast reaction prevent karne ki guarantee nahi hai.
+
+**B kyun galat hai:** Fasting se allergic-like contrast reaction ka risk eliminate nahi hota. Patient fasting ho tab bhi severe reaction history review karna chahiye.
+
+**C kyun sahi hai:** Previous severe iodinated contrast reaction repeat exposure ke liye important warning hai. Nurse exact reaction history document karti hai aur contrast dene se pehle radiology team ko notify karti hai. Authorized team alternative imaging, precautions ya emergency readiness ka plan decide karti hai.
+
+**D kyun galat hai:** Previous reaction ka record delete karne se important safety information lose ho jaati hai. Accurate reaction history imaging team ko risk plan banane mein help karti hai.
+
+**Exam clue:** Previous severe contrast reaction mein administration se pehle documented risk-management plan verify karo.
 
 </details>
 
-[Source topic bank: Diagnostic procedures and bedside monitoring, Q14](../MCQs/28-Diagnostic-Procedures-and-Bedside-Monitoring-20-MCQs.md)
+[Source topic bank: Diagnostic procedures and bedside monitoring, Q14](../MCQs/28-Diagnostic-Procedures-and-Bedside-Monitoring-20-MCQs.md#q14-a-patient-scheduled-for-iodinated-contrast-imaging-reports-a-previous-severe-contrast-reaction-what-should-the-nurse-do)
 
 ### Q52. An older postoperative patient snores loudly, has witnessed pauses in breathing and receives sedatives. Which concern deserves assessment?
 
@@ -1672,16 +1744,16 @@ Witnessed apnea ka matlab kisi ne breathing pause observe kiya hai. Loud snoring
 **Correct: D. Promptly assess for acute deterioration and escalate care**
 
 <!-- job5-rationale -->
-39.2°C fever ke saath new confusion aur hypotension systemic deterioration ka warning pattern hai. Infection ke context mein sepsis possible hai, lekin single combination se cause confirmed nahi hota. Nurse ABCDE rapid assessment kare, urgent clinical help activate kare, perfusion, oxygenation, consciousness aur other relevant findings assess kare. Facility sepsis ya emergency pathway follow karo. Antipyretic se fever kam ho sakta hai lekin shock ya underlying cause treat nahi hota.
+Patient ka temperature 39.2°C hai aur uske saath nayi confusion aur low BP bhi hai. Fever ek important finding hai, lekin confusion aur hypotension milkar serious systemic deterioration ka signal de sakte hain. Infection ke context mein sepsis possible hai, lekin sirf in findings se exact cause confirm nahi hota. Nurse rapid ABCDE assessment karti hai, urgent clinical help activate karti hai aur perfusion, oxygenation, consciousness aur relevant observations check karti hai. Facility ke emergency ya sepsis pathway ko follow karna chahiye. Fever kam karne wali medicine temperature reduce kar sakti hai, lekin usse underlying cause ya circulatory compromise automatically resolve nahi hota.
 
 **Option-by-option reasoning**
 
-- **A:** blanket aur delayed review time-sensitive care postpone karte hain.
-- **B:** sirf temperature treat karne se circulatory compromise miss ho sakta hai.
-- **C:** exercise ka normal response assume karna hypotension aur new confusion explain nahi karta.
-- **D:** acute deterioration recognize aur escalate karta hai.
+- **A:** Blanket dene aur next shift tak wait karne se time-sensitive clinical care delay ho sakti hai. Current concerning findings ko turant address karna chahiye.
+- **B:** Sirf temperature kam karne par focus karne se low BP aur possible poor perfusion miss ho sakti hai. Patient ko overall urgently assess karna chahiye.
+- **C:** Exercise ke baad kuch vital signs temporarily change ho sakte hain, lekin nayi confusion aur low BP ko normal exercise response assume karna safe nahi hai.
+- **D:** Prompt assessment aur escalation se serious deterioration ko identify karne aur timely care arrange karne mein help milti hai. Isliye D sahi hai.
 
-**Exam clue:** Fever plus hypotension plus new confusion = urgent assessment, not fever-only care.
+**Exam clue:** Fever ke saath hypotension aur nayi confusion milen toh poore patient ka urgent assessment karo, sirf fever number ka treatment nahi.
 
 [Concept reference](https://www.resus.org.uk/library/abcde-approach)
 <!-- /job5-rationale -->
@@ -1788,16 +1860,16 @@ Surgical asepsis ka goal sterile field aur critical supplies ko contamination se
 **Correct: B. Use a qualified interpreter and ask the patient to explain the schedule in their own words**
 
 <!-- job5-rationale -->
-Language barrier mein nod karna polite response ho sakta hai, understanding ka proof nahi. Qualified interpreter ke through medication timing aur dose clear karo. Phir patient ko apne words mein samjhane ko bolo ki medicine kab aur kaise lega. Agar confusion mile toh blame ki jagah explanation aur example badlo aur teach-back repeat karo. Isse nurse apni communication ki effectiveness check karti hai.
+Maan lo nurse medication schedule samjha rahi hai aur patient haan mein sir hila raha hai, lekin apne words mein schedule nahi bata paa raha hai. Sir hilana polite response ho sakta hai, isse understanding confirm nahi hoti. Qualified interpreter ki madad se nurse patient ki language mein medicine ki dose aur timing samjhati hai. Phir nurse patient se kehti hai ki woh apne words mein bataye ki medicine kab aur kaise lega. Is method ko teach-back kehte hain. Agar confusion milta hai, toh nurse patient ko blame nahi karti. Woh apni explanation ko aur clear banati hai aur teach-back dobara karti hai.
 
 **Option-by-option reasoning**
 
-- **A:** Nodding se comprehension confirm nahi hota.
-- **B:** Interpreter aur teach-back milkar language access aur understanding evaluate karte hain. B correct hai.
-- **C:** Unrelated visitor patient ki understanding establish nahi kar sakta. Privacy ka concern bhi hai.
-- **D:** Volume badhane se unfamiliar language samajh nahi aati.
+- **A:** Sir hilane se ye confirm nahi hota ki patient medicine ka schedule samajh gaya hai. Agar nurse assume kar le, toh medicine lene mein galti ka risk ho sakta hai.
+- **B:** Qualified interpreter language barrier kam karne mein madad karta hai aur teach-back se nurse dekh sakti hai ki patient actual schedule samjha hai ya nahi. Dono milkar understanding evaluate karte hain. Isliye B sahi hai.
+- **C:** Unrelated visitor patient ki understanding directly establish nahi kar sakta. Ismein privacy ka concern bhi ho sakta hai, isliye visitor par decision chhodna appropriate nahi hai.
+- **D:** Unfamiliar language mein wahi instructions zyada zor se bolne se language barrier solve nahi hota. Patient ko samajh aane wali language mein explanation chahiye.
 
-**Exam clue:** Teach-back patient ki exam nahi, teaching ki effectiveness ka check hai.
+**Exam clue:** Teach-back patient ki exam lene ka tareeka nahi hai. Isse nurse check karti hai ki usne baat kitni clear samjhai hai.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -1965,16 +2037,16 @@ Label aur request form laboratory ko batate hain ki specimen kis patient ka hai,
 **Correct: D. A nursing diagnosis describes human responses that nursing care can address**
 
 <!-- job5-rationale -->
-Medical diagnosis disease ya pathological condition identify karti hai. Nursing diagnosis patient ki actual ya potential human response ko describe karti hai, jaise impaired mobility ya ineffective airway clearance. Ek hi medical diagnosis wale do patients ki nursing needs alag ho sakti hain. Nurse assessment se relevant response identify karke goals aur interventions plan karti hai.
+Medical diagnosis se pata chalta hai ki patient ko kaunsi disease ya pathological condition hai. Nursing diagnosis mein focus is baat par hota hai ki patient us condition ko kaise experience kar raha hai, uski kya actual problem hai aur kis problem ka risk hai. Maan lo do patients ko pneumonia hai. Ek ko secretions clear karne mein difficulty ho sakti hai aur doosre ko movement ke waqt saans lene mein dikkat ho sakti hai. Medical diagnosis same hone par bhi nursing needs alag ho sakti hain. Nurse assessment se response identify karti hai aur uske hisaab se goals aur care plan banati hai.
 
 **Option-by-option reasoning**
 
-- **A:** Pathogen infection ka cause ho sakta hai. Nursing diagnosis hamesha pathogen name nahi karti.
-- **B:** Dono terms ka focus alag hai, isliye interchangeable nahi.
-- **C:** Intervention care action hai, medical diagnosis disease identification hai.
-- **D:** Human response aur nursing care par focus hai. D correct hai.
+- **A:** Pathogen kisi infection ka cause ho sakta hai. Nursing diagnosis ka purpose hamesha pathogen ka naam batana nahi hai, balki patient ki relevant response aur care needs identify karna hai.
+- **B:** Medical diagnosis aur nursing diagnosis dono patient care mein important hain, lekin dono ka focus alag hota hai. Isliye in terms ko hamesha ek doosre ki jagah use nahi kar sakte.
+- **C:** Nursing intervention woh action hai jo patient care ke liye kiya jaata hai. Medical diagnosis disease identify karti hai, isliye woh sirf nursing intervention nahi hai.
+- **D:** Nursing diagnosis patient ki actual ya potential response ko describe karti hai jise nursing care address kar sakti hai. Isliye B nursing diagnosis ka sahi distinction batata hai.
 
-**Exam clue:** Disease vs response yaad rakho. Pneumonia disease hai, airway clearance concern nursing focus ho sakta hai.
+**Exam clue:** Disease aur patient response ko alag samjho. Pneumonia medical diagnosis ho sakti hai, jabki ineffective airway clearance relevant nursing concern ho sakta hai.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -2292,7 +2364,7 @@ Continuous oxygen dependent patient ka transfer tab safely plan hota hai jab tra
 
 ### Q71. A patient becomes exhausted midway through a rehabilitation session. Which action is appropriate?
 
-**Difficulty:** Difficult | **Priority:** High
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Legacy topic-bank reuse
 
 - **A.** Increase exercise intensity immediately
 - **B.** Assess symptoms and vital status, provide rest and adapt the session
@@ -2303,13 +2375,21 @@ Continuous oxygen dependent patient ka transfer tab safely plan hota hai jab tra
 
 **Correct: B. Assess symptoms and vital status, provide rest and adapt the session**
 
-Fatigue normal exertion ya clinical deterioration se related ho sakti hai. Nurse symptoms assess karke safe intensity aur rest plan adjust karti hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Forced completion aur increased intensity risk badhate hain. False documentation inappropriate hai.
+**A kyun galat hai:** Exhausted patient mein intensity immediately badhana bina assessment unsafe hai. Pehle cause aur tolerance samajhna zaroori hai.
+
+**B kyun sahi hai:** Exhaustion expected exertion ya new deterioration ka sign ho sakti hai. Nurse session pause karke symptoms, breathing, pulse aur BP jaise findings assess karti hai. Rest deti hai aur red flags par urgent help leti hai. Further activity tolerance aur team plan ke according adjust hoti hai.
+
+**C kyun galat hai:** Agar patient session complete nahi kar paaya toh completed record karna inaccurate hai. Actual activity aur symptoms document karne chahiye.
+
+**D kyun galat hai:** Without rest session force karne se fatigue aur deterioration badh sakti hai. Safety target duration se zyada important hai.
+
+**Exam clue:** New exhaustion par pause, assessment aur individualized progression karo.
 
 </details>
 
-[Source topic bank: Immobility complications and functional rehabilitation, Q16](../MCQs/29-Immobility-Complications-and-Functional-Rehabilitation-20-MCQs.md)
+[Source topic bank: Immobility complications and functional rehabilitation, Q16](../MCQs/29-Immobility-Complications-and-Functional-Rehabilitation-20-MCQs.md#q16-a-patient-becomes-exhausted-midway-through-a-rehabilitation-session-which-action-is-appropriate)
 
 ### Q72. Which handling method is appropriate for arterial blood gas collection?
 
@@ -2550,7 +2630,7 @@ Wound culture ka goal suspected infection mein clinically relevant organisms ide
 
 ### Q79. A patient returns from a procedure with new oxygen requirements and a pending urgent laboratory test. What is the safest nursing action?
 
-**Difficulty:** Difficult | **Priority:** High
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Legacy topic-bank reuse
 
 - **A.** Transfer responsibility without communicating
 - **B.** Document that the pending result is normal
@@ -2561,13 +2641,21 @@ Wound culture ka goal suspected infection mein clinically relevant organisms ide
 
 **Correct: D. Reassess, verify current orders, and clarify who will follow up the pending result**
 
-Procedure ke baad clinical needs change ho sakti hain. Reassessment, order reconciliation aur explicit result ownership continuity protect karte hain.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Old plan outdated ho sakta hai. Unknown result ko normal likhna false hai. Poor handover delay cause kar sakta hai.
+**A kyun galat hai:** Responsibility transfer karte samay new oxygen need aur pending urgent test clearly communicate karna zaroori hai. Silent transfer se team ko risk ka pata nahi chalega.
+
+**B kyun galat hai:** Pending test ka result abhi unknown hai. Normal document karne se false reassurance milti hai aur abnormal result follow-up miss ho sakta hai.
+
+**C kyun galat hai:** Preprocedure care plan current deterioration aur new oxygen requirement address nahi kar sakta. Reassessment ke according plan update karna zaroori hai.
+
+**D kyun sahi hai:** Procedure ke baad patient ki condition pehle jaisi nahi ho sakti. Nurse airway, breathing, oxygen saturation aur current vital status reassess karti hai, new oxygen need ko appropriately escalate karti hai aur current orders verify karti hai. Pending urgent lab result ka follow-up kaun karega, yeh explicit handover mein confirm karti hai.
+
+**Exam clue:** Postprocedure change mein reassessment ke saath pending-result ownership clear rakho.
 
 </details>
 
-[Source topic bank: Integrated clinical prioritization and nursing judgment, Q16](../MCQs/30-Integrated-NORCET-Clinical-Prioritization-20-MCQs.md)
+[Source topic bank: Integrated clinical prioritization and nursing judgment, Q16](../MCQs/30-Integrated-NORCET-Clinical-Prioritization-20-MCQs.md#q16-a-patient-returns-from-a-procedure-with-new-oxygen-requirements-and-a-pending-urgent-laboratory-test-what-is-the-safest-nursing-action)
 
 ### Q80. During staple removal the wound edges begin to separate. What should happen?
 
@@ -2720,16 +2808,16 @@ Cold ear drops vestibular system, yani balance control karne wale inner-ear mech
 **Correct: D. Use an appropriate validated behavioral pain tool and clinical assessment**
 
 <!-- job5-rationale -->
-Pain personal sensory aur emotional experience hai. Patient verbally report nahi kar paa raha toh pain absent assume nahi karna hai. Communication ability pehle check karo, available self-report method use karo aur agar reliable self-report unavailable hai toh population-specific validated behavioral tool select karo, jaise critical-care patient mein CPOT ya suitable dementia context mein PAINAD. Facial expression, guarding, movement aur procedure context assess karo. Tool score ko clinical assessment aur intervention response ke saath interpret karo.
+Pain ek personal sensory aur emotional experience hai. Agar patient bol nahi paa raha hai, toh iska matlab ye nahi hai ki use pain nahi ho raha. Nurse pehle check karti hai ki patient kisi aur reliable method se self-report kar sakta hai ya nahi, jaise pointing ya suitable communication aid. Agar reliable self-report possible nahi hai, toh patient population ke according validated behavioral pain tool use kiya ja sakta hai. Critical care ke suitable patients mein CPOT aur relevant dementia context mein PAINAD examples hain. Nurse facial expression, guarding, movement aur possible painful procedure ka context assess karti hai. Tool ka result clinical assessment aur intervention ke baad response ke saath interpret karna chahiye.
 
 **Option-by-option reasoning**
 
-- **A:** temperature nonspecific hai aur pain intensity score nahi hai.
-- **B:** inability to speak pain absent prove nahi karti.
-- **C:** patient ko relief ya assessment ke bina wait karwana harm kar sakta hai.
-- **D:** validated behavioral assessment aur clinical context pain recognition support karte hain.
+- **A:** Temperature ek nonspecific vital sign hai. Ye patient ki pain intensity ka reliable standalone score nahi hai.
+- **B:** Bolne mein difficulty hone se pain absent prove nahi hota. Patient ki available communication aur behavior assess karna important hai.
+- **C:** Patient ke bolne ka wait karne se pain assessment aur relief delay ho sakte hain. Available suitable assessment methods use karne chahiye.
+- **D:** Appropriate validated behavioral tool aur clinical context se nurse nonverbal patient mein possible pain recognize kar sakti hai. Isliye D sahi hai.
 
-**Exam clue:** Nonverbal does not mean no pain. Use appropriate validated tool.
+**Exam clue:** Nonverbal patient ko pain-free assume mat karo. Reliable self-report possible na ho toh suitable validated behavioral tool aur clinical assessment use karo.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/books/NBK610831/)
 <!-- /job5-rationale -->
@@ -2824,16 +2912,16 @@ Route batata hai medicine body mein kis pathway se di jaayegi, jaise oral, IV ya
 **Correct: C. Please show me how you will use the inhaler at home**
 
 <!-- job5-rationale -->
-Teach-back mein nurse check karti hai ki uski explanation patient ko samajh aayi ya nahi. Inhaler jaise physical skill ke liye show-me ya return demonstration better check hai. Patient ko device-specific steps demonstrate karne do, incorrect step gently correct karo aur repeat demonstration lo. Isse nurse teaching improve kar sakti hai.
+Teach-back ka purpose ye check karna hai ki nurse ki explanation patient ko samajh aayi hai ya nahi. Inhaler use karna ek practical skill hai, isliye patient ko sirf instructions repeat karne ke bajay inhaler use karke dikhane ko kehna useful hai. Ise show-me ya return demonstration kehte hain. Nurse specific device ke steps observe karti hai. Agar koi step galat hai, toh nurse blame kiye bina dobara samjhati hai aur patient se phir practice karwati hai. Isse discharge se pehle pata chalta hai ki aur teaching ki zaroorat hai ya nahi.
 
 **Option-by-option reasoning**
 
-- **A:** A signature education comprehension establish nahi karta.
-- **B:** B exact words repeat karna safe technique demonstrate nahi karta.
-- **C:** C actual skill performance verify karta hai.
-- **D:** D yes-no question understanding ka reliable proof nahi.
+- **A:** Signature lene se ye establish nahi hota ki patient ne teaching samajh li hai ya skill safely perform kar sakta hai.
+- **B:** Instructions word-for-word repeat karna yaad karne ka evidence ho sakta hai, lekin inhaler ki actual technique sahi hai ya nahi, ye demonstrate nahi hota.
+- **C:** Patient jab inhaler use karke dikhata hai, toh nurse actual technique assess kar sakti hai. Isliye C practical skill ke liye best understanding check hai.
+- **D:** Do you understand poochne par patient haan bol sakta hai, chahe use technique clear na hui ho. Sirf yes-no response reliable proof nahi hai.
 
-**Exam clue:** Teach-back for understanding, show-me for practical skills.
+**Exam clue:** Teach-back mein understanding check karte hain. Practical skills ke liye show-me ya return demonstration use karke actual performance dekho.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -2851,7 +2939,7 @@ Teach-back mein nurse check karti hai ki uski explanation patient ko samajh aayi
 
 ### Q88. What is health literacy in the context of nursing education?
 
-**Difficulty:** Medium | **Priority:** Medium
+**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · Legacy topic-bank reuse
 
 - **A.** A measure of intelligence based on schooling alone
 - **B.** Ability to read the hospital name
@@ -2862,13 +2950,21 @@ Teach-back mein nurse check karti hai ki uski explanation patient ko samajh aayi
 
 **Correct: D. Ability to access, understand and use relevant health information**
 
-Health literacy practical health decisions aur services navigate karne se related hai. Nurse accessible information provide karke barriers reduce kar sakti hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Medical vocabulary aur schooling alone health literacy determine nahi karte. Hospital name reading limited task hai.
+**A kyun galat hai:** Schooling ka level health literacy ka perfect measure nahi hai. Highly educated patient ko bhi unfamiliar medicine ya complex medical instructions samajhne mein difficulty ho sakti hai.
+
+**B kyun galat hai:** Hospital ka naam padh lena limited reading task hai. Isse medicine instructions samajhna ya healthcare decisions lena confirm nahi hota.
+
+**C kyun galat hai:** Medical terminology recite karna practical understanding ka proof nahi hai. Patient ko ghar par kya karna hai aur kab help leni hai, yeh samajhna zyada important hai.
+
+**D kyun sahi hai:** Health literacy ka matlab hai relevant health information aur services tak pahunchna, unhe samajhna aur apne decisions mein use karna. Nurse simple words, suitable pictures aur teach-back se understanding support karti hai.
+
+**Exam clue:** Health literacy ko sirf reading ya schooling se mat jodo, kyunki goal information ko practical decisions mein use karna hai.
 
 </details>
 
-[Source topic bank: Patient education, ethics and culturally safe care, Q16](../MCQs/26-Patient-Education-Ethics-and-Culturally-Safe-Care-20-MCQs.md)
+[Source topic bank: Patient education, ethics and culturally safe care, Q16](../MCQs/26-Patient-Education-Ethics-and-Culturally-Safe-Care-20-MCQs.md#q16-what-is-health-literacy-in-the-context-of-nursing-education)
 
 ### Q89. A patient with a suspected basal skull fracture requires airway assessment. Which adjunct should not be inserted blindly through the nose?
 
@@ -2903,7 +2999,7 @@ Basal skull fracture mein skull ke base ki bone injured ho sakti hai. Nasopharyn
 
 ### Q90. Which action is appropriate after a patient's death once required verification and instructions are complete?
 
-**Difficulty:** Medium | **Priority:** Medium
+**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · Legacy topic-bank reuse
 
 - **A.** Provide respectful care of the body and follow identification, cultural and facility procedures
 - **B.** Ignore family preferences regardless of feasibility
@@ -2914,13 +3010,21 @@ Basal skull fracture mein skull ke base ki bone injured ho sakti hai. Nasopharyn
 
 **Correct: A. Provide respectful care of the body and follow identification, cultural and facility procedures**
 
-After-death care mein dignity, correct identity aur family-cultural needs maintain karni hoti hain. Facility aur legal requirements follow karna essential hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Identification removal aur belongings disposal errors cause kar sakte hain. Preferences appropriate limits mein respect honi chahiye.
+**A kyun sahi hai:** Required death verification aur instructions complete hone ke baad nurse body ko dignity se handle karti hai. Correct identification, infection precautions, belongings documentation aur cultural preferences ko facility policy ke according manage karti hai.
+
+**B kyun galat hai:** Family ki cultural ya religious preferences feasible aur lawful hon toh respect karni chahiye. Unsafe ya prohibited request ko nurse respectfully explain karti hai.
+
+**C kyun galat hai:** Belongings family ke liye important ho sakte hain. Unko record, secure aur policy ke hisaab se handover karna chahiye.
+
+**D kyun galat hai:** Identification tags bina authorization hatane se body ki identity confirm karna mushkil ho sakta hai. Nurse facility ki identification procedure follow karti hai.
+
+**Exam clue:** After-death care mein dignity, correct identification aur legal procedure zaroori hain.
 
 </details>
 
-[Source topic bank: Loss, grief, palliative and end-of-life nursing, Q16](../MCQs/27-Loss-Grief-Palliative-and-End-of-Life-Care-20-MCQs.md)
+[Source topic bank: Loss, grief, palliative and end-of-life nursing, Q16](../MCQs/27-Loss-Grief-Palliative-and-End-of-Life-Care-20-MCQs.md#q16-which-action-is-appropriate-after-a-patients-death-once-required-verification-and-instructions-are-complete)
 
 ### Q91. A patient with an ileostomy has markedly increased watery output and dizziness. Which concern is most important?
 
@@ -2955,7 +3059,7 @@ Ileostomy mein colon ka water aur sodium absorption bypass hota hai. Markedly wa
 
 ### Q92. A bedbound patient's sacral skin is intact but nonblanchable discoloration has appeared. Which plan is best?
 
-**Difficulty:** Difficult | **Priority:** High
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Legacy topic-bank reuse
 
 - **A.** Massage the affected skin vigorously
 - **B.** Relieve pressure, document the assessment and revise the individualized prevention plan
@@ -2966,13 +3070,21 @@ Ileostomy mein colon ka water aur sodium absorption bypass hota hai. Markedly wa
 
 **Correct: B. Relieve pressure, document the assessment and revise the individualized prevention plan**
 
-Intact nonblanchable change early pressure injury indicate kar sakti hai. Offloading aur prevention review further damage reduce karne mein help karte hain.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Massage tissue damage kar sakti hai. Open wound ka wait aur continued pressure unsafe hain.
+**A kyun galat hai:** Nonblanchable discoloration mein tissue pressure se already injured ho sakta hai. Vigorous massage se fragile tissue par additional damage ho sakta hai.
+
+**B kyun sahi hai:** Nurse sacral area par pressure relieve karti hai aur skin colour, warmth, firmness, pain aur moisture assess karti hai. Intact nonblanchable change early pressure injury ya deeper damage ka clue ho sakta hai, isliye correct classification assessment se hoti hai. Repositioning, support surface aur skin prevention plan individualize karke findings document karti hai.
+
+**C kyun galat hai:** Affected area par continued pressure tissue perfusion aur kam kar sakta hai. Tolerance test ke liye pressure maintain karna unsafe hai.
+
+**D kyun galat hai:** Pressure injury intact skin ke saath bhi start ho sakti hai. Open ulcer ka wait karne se prevention ka valuable mauka chhoot jaata hai.
+
+**Exam clue:** Nonblanchable skin change ko pressure relief ka early warning samjho, skin tootne ka wait mat karo.
 
 </details>
 
-[Source topic bank: Integrated clinical prioritization and nursing judgment, Q15](../MCQs/30-Integrated-NORCET-Clinical-Prioritization-20-MCQs.md)
+[Source topic bank: Integrated clinical prioritization and nursing judgment, Q15](../MCQs/30-Integrated-NORCET-Clinical-Prioritization-20-MCQs.md#q15-a-bedbound-patients-sacral-skin-is-intact-but-nonblanchable-discoloration-has-appeared-which-plan-is-best)
 
 ### Q93. A patient has a cold application over a poorly perfused limb. Which finding requires immediate reassessment?
 
@@ -3080,7 +3192,7 @@ ABG yani arterial blood gas sample mein cells collection ke baad bhi metabolism 
 
 ### Q96. A bedside glucose meter result is inconsistent with a symptomatic patient's condition. Which action is appropriate?
 
-**Difficulty:** Difficult | **Priority:** High
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Legacy topic-bank reuse
 
 - **A.** Delay all treatment until the next routine round
 - **B.** Assess the patient, repeat or confirm testing according to protocol and treat urgent symptoms appropriately
@@ -3091,13 +3203,21 @@ ABG yani arterial blood gas sample mein cells collection ke baad bhi metabolism 
 
 **Correct: B. Assess the patient, repeat or confirm testing according to protocol and treat urgent symptoms appropriately**
 
-Meter readings technique, perfusion aur strip issues se affect ho sakti hain. Symptoms ke saath repeat-confirmation aur urgent protocol-based management important hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Meter infallible nahi hai. Expired strips unreliable ho sakti hain. Delay harmful ho sakti hai.
+**A kyun galat hai:** Next round tak wait karna unsafe ho sakta hai, kyunki symptomatic glucose abnormality rapidly deteriorate kar sakti hai. Prompt assessment aur authorized treatment zaroori hai.
+
+**B kyun sahi hai:** Bedside meter result poor perfusion, sampling technique ya strip problem se affect ho sakta hai. Nurse patient ke symptoms aur immediate safety assess karti hai, protocol ke according fresh valid sample ya laboratory confirmation arrange karti hai aur urgent suspected hypoglycemia ka treatment unnecessary delay nahi karti.
+
+**C kyun galat hai:** Expired strip se result unreliable ho sakta hai. Repeat testing ke liye valid compatible strip aur correct technique chahiye.
+
+**D kyun galat hai:** Meter infallible nahi hai. Symptoms ignore karne se severe hypoglycemia ya doosri emergency miss ho sakti hai.
+
+**Exam clue:** Symptoms aur meter mismatch mein patient ko assess karo, reading confirm karo aur urgent care delay mat karo.
 
 </details>
 
-[Source topic bank: Diagnostic procedures and bedside monitoring, Q16](../MCQs/28-Diagnostic-Procedures-and-Bedside-Monitoring-20-MCQs.md)
+[Source topic bank: Diagnostic procedures and bedside monitoring, Q16](../MCQs/28-Diagnostic-Procedures-and-Bedside-Monitoring-20-MCQs.md#q16-a-bedside-glucose-meter-result-is-inconsistent-with-a-symptomatic-patients-condition-which-action-is-appropriate)
 
 ### Q97. An alert patient with a suspected limb fracture awaits emergency assessment. Which first aid principle is appropriate?
 
@@ -3230,7 +3350,7 @@ NPO ka matlab nil per os, yani oral intake restricted hai. Patient ko dry lips a
 
 ### Q101. A family asks why the dying patient is eating less. Which response is most appropriate?
 
-**Difficulty:** Difficult | **Priority:** High
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Legacy topic-bank reuse
 
 - **A.** Promise appetite will return within hours
 - **B.** Stop every oral comfort intervention automatically
@@ -3241,13 +3361,21 @@ NPO ka matlab nil per os, yani oral intake restricted hai. Patient ko dry lips a
 
 **Correct: D. Explain that appetite and swallowing may decline and discuss comfort-focused feeding and safety**
 
-Advanced illness mein appetite aur swallowing ability change ho sakti hain. Nurse patient goals aur aspiration risk ke hisaab se food-fluid options discuss karti hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Forced feeding discomfort aur aspiration badha sakti hai. Recovery guarantee nahi ki ja sakti. Comfort care continue honi chahiye.
+**A kyun galat hai:** Nurse appetite return hone ka exact time guarantee nahi kar sakti. Patient ki condition aur goals ke according realistic explanation deti hai.
+
+**B kyun galat hai:** Oral comfort automatically stop karna zaroori nahi hai. Safe mouth care aur preferred sips assessment ke hisaab se continue ho sakte hain.
+
+**C kyun galat hai:** Force feeding se discomfort, choking ya aspiration ho sakti hai. Purana calorie target har situation mein appropriate nahi hota.
+
+**D kyun sahi hai:** Dying phase mein appetite aur swallowing ability change ho sakti hain. Nurse family ko simple words mein samjhati hai ki goal comfort ho sakta hai. Patient ki wish, alertness aur aspiration risk dekhkar suitable feeding ya mouth care discuss karti hai.
+
+**Exam clue:** End-of-life feeding mein comfort, consent aur swallowing safety priority hain.
 
 </details>
 
-[Source topic bank: Loss, grief, palliative and end-of-life nursing, Q14](../MCQs/27-Loss-Grief-Palliative-and-End-of-Life-Care-20-MCQs.md)
+[Source topic bank: Loss, grief, palliative and end-of-life nursing, Q14](../MCQs/27-Loss-Grief-Palliative-and-End-of-Life-Care-20-MCQs.md#q14-a-family-asks-why-the-dying-patient-is-eating-less-which-response-is-most-appropriate)
 
 ### Q102. Which wound drainage is described as thin and clear to pale yellow?
 
@@ -3296,16 +3424,16 @@ Serous drainage thin watery fluid hoti hai jo clear ya light straw-yellow dikh s
 **Correct: C. Objective assessment findings, actions taken and notifications**
 
 <!-- job5-rationale -->
-Fall ke baad visible injury absent hone ka matlab injury exclude hona nahi hai. Nurse patient ki condition, pain, mobility, neurological findings aur fall circumstances protocol ke according assess kare. Required monitoring, interventions aur notifications clinical chart mein factually document karo. Separate incident reporting bhi local policy ke according complete karo.
+Patient gir gaya hai, lekin abhi koi injury visibly nahi dikh rahi hai. Iska matlab ye nahi hai ki injury definitely nahi hui. Nurse facility ke post-fall protocol ke according patient ki condition, pain, movement, relevant neurological findings aur fall ki circumstances assess karti hai. Jo actual findings mili hain, jo care di gayi hai, required monitoring aur kisko inform kiya gaya hai, unhe clinical chart mein record karti hai. Facility policy ke hisaab se separate incident report bhi complete ki jaati hai. Clinical record aur incident reporting ka purpose alag hai, isliye ek doosre ka substitute nahi hai.
 
 **Option-by-option reasoning**
 
-- **A:** A incident number clinical assessment ka substitute nahi hai.
-- **B:** B clinical event omit karta hai aur delayed injury miss ho sakti hai.
-- **C:** C objective findings, care aur notifications continuity support karte hain.
-- **D:** D colleague par speculation factual charting nahi hai.
+- **A:** Incident report number se patient ka actual assessment aur care details nahi milti hain. Clinical findings ko chart mein separately document karna chahiye.
+- **B:** Visible injury na hone par bhi fall ek clinically relevant event hai. Entry omit karne se later symptoms aur care ki timeline samajhna mushkil ho sakta hai.
+- **C:** Objective assessment, actual actions aur notifications record karne se next healthcare team patient ki condition aur follow-up needs samajh sakti hai. Isliye C sahi hai.
+- **D:** Bina evidence kisi colleague ko blame karna factual documentation nahi hai. Nurse ko jo actual information available hai wahi record karni chahiye.
 
-**Exam clue:** Clinical chart records care, incident system supports safety review.
+**Exam clue:** Clinical chart mein patient ki actual findings aur care likho. Separate incident system mein policy ke according safety review ke liye report karo.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -3399,7 +3527,7 @@ Anticoagulation clot formation affect karti hai. Appropriate direct pressure pun
 
 ### Q106. After a limb bandage is applied, the patient develops new pallor and tingling distal to it. Which assessment should be performed immediately?
 
-**Difficulty:** Difficult | **Priority:** High
+**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Legacy topic-bank reuse
 
 - **A.** Only the patient's temperature
 - **B.** Distal pulses, capillary refill, sensation and movement
@@ -3410,13 +3538,21 @@ Anticoagulation clot formation affect karti hai. Appropriate direct pressure pun
 
 **Correct: B. Distal pulses, capillary refill, sensation and movement**
 
-Distal pallor aur tingling perfusion ya nerve compromise suggest kar sakte hain. Neurovascular assessment urgent corrective action guide karti hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Temperature alone, medicine list aur brand distal circulation assess nahi karte.
+**A kyun galat hai:** Temperature measurement overall condition mein useful hai, lekin sirf body temperature se limb ka neurovascular status nahi pata chalta.
+
+**B kyun sahi hai:** Bandage ke distal side par pallor aur tingling blood flow ya nerve compression ke signs ho sakte hain. Nurse pulses, capillary refill, skin colour aur temperature, sensation, movement aur pain turant check karti hai. Harmful pressure ko protocol ke according relieve karke urgent clinical review leti hai, kyunki pulses present hone par bhi serious compartment problem possible hai.
+
+**C kyun galat hai:** Medication list bleeding risk ya disease context samajhne mein useful ho sakti hai. Lekin acute distal circulation aur sensation assessment ko replace nahi karti.
+
+**D kyun galat hai:** Bandage brand product information batata hai, lekin tissue perfusion ya nerve compression establish nahi karta. Actual limb assessment chahiye.
+
+**Exam clue:** New pallor, pain ya tingling distal to bandage mein neurovascular assessment aur pressure relief ko priority do.
 
 </details>
 
-[Source topic bank: Integrated clinical prioritization and nursing judgment, Q14](../MCQs/30-Integrated-NORCET-Clinical-Prioritization-20-MCQs.md)
+[Source topic bank: Integrated clinical prioritization and nursing judgment, Q14](../MCQs/30-Integrated-NORCET-Clinical-Prioritization-20-MCQs.md#q14-after-a-limb-bandage-is-applied-the-patient-develops-new-pallor-and-tingling-distal-to-it-which-assessment-should-be-performed-immediately)
 
 ### Q107. A patient receives an IV drug and immediately develops wheezing, hypotension and facial swelling. What is the priority?
 
@@ -3510,16 +3646,16 @@ High-alert infusion alarm blockage, battery, air detection, device failure ya pr
 **Correct: A. Acknowledge the frustration and explain what can be done next**
 
 <!-- job5-rationale -->
-Anger ke peeche pain, anxiety, unmet needs ya lack of information ho sakta hai. Nurse calm tone mein frustration acknowledge kare aur realistic next action explain kare. Actual waiting time uncertain ho toh honest communication do. Threatening behavior ho toh safe distance aur facility de-escalation policy follow karo. Respect maintain karte hue appropriate boundaries set karo.
+Jab patient lambe wait ki wajah se gussa ho, toh nurse ko pehle uski concern samajhne ki koshish karni chahiye. Gusse ke peeche pain, anxiety, unmet needs ya information na milne ki problem ho sakti hai. Nurse calm tone mein patient ki frustration acknowledge karti hai aur batati hai ki abhi practically kya action liya ja sakta hai. Agar waiting time confirm nahi hai, toh honest information deni chahiye. Agar behavior threatening ho jaata hai, toh nurse safety maintain karti hai aur facility ki de-escalation policy follow karti hai. Respect ke saath appropriate boundaries rakhna bhi zaroori hai. Agar threatening behavior ho, toh nurse safe distance maintain karti hai aur zaroorat ke hisaab se trained support leti hai.
 
 **Option-by-option reasoning**
 
-- **A:** A emotion acknowledge karta hai aur actionable next step deta hai.
-- **B:** B unsupported promise trust damage kar sakti hai.
-- **C:** C argument confrontation badha sakta hai.
-- **D:** D ignoring se patient ki concern unresolved rehti hai.
+- **A:** Frustration acknowledge karne se patient ko pata chalta hai ki uski baat suni gayi hai. Realistic next action batane se concern address hoti hai, isliye A sahi hai.
+- **B:** Aisa result promise karna jo nurse guarantee nahi kar sakti, baad mein patient ka trust kharab kar sakta hai. Realistic next step batana zyada appropriate hai.
+- **C:** Patient se argue karne par tension badh sakti hai. Uski actual concern samajhne aur safe solution discuss karne mein madad nahi milegi.
+- **D:** Patient ko ignore karne se wait ke peeche wali unmet need address nahi hoti. Calm communication aur relevant assessment useful ho sakte hain.
 
-**Exam clue:** Acknowledge emotion, explain realistic action.
+**Exam clue:** Patient ki emotion acknowledge karo aur jo next step actually possible hai, use clearly samjhao.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -3537,7 +3673,7 @@ Anger ke peeche pain, anxiety, unmet needs ya lack of information ho sakta hai. 
 
 ### Q110. Which assessment tool focuses on independence in activities such as feeding, bathing, transfers and toileting?
 
-**Difficulty:** Medium | **Priority:** Medium
+**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · Legacy topic-bank reuse
 
 - **A.** Apgar score
 - **B.** Glasgow Coma Scale as a complete ADL scale
@@ -3548,13 +3684,21 @@ Anger ke peeche pain, anxiety, unmet needs ya lack of information ho sakta hai. 
 
 **Correct: D. Barthel Index**
 
-Barthel Index daily activities aur mobility mein assistance level assess karne mein help karta hai. Rehabilitation progress track ki ja sakti hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Apgar newborn, Bishop cervix aur GCS consciousness assess karta hai.
+**A kyun galat hai:** Apgar newborn ki birth ke baad initial condition assess karta hai. Adult daily living independence ke liye yeh scale nahi hai.
+
+**B kyun galat hai:** Glasgow Coma Scale eye, verbal aur motor responses se consciousness assess karta hai. Yeh feeding, bathing aur toileting ka complete functional scale nahi hai.
+
+**C kyun galat hai:** Bishop score cervix ki readiness for labour induction assess karta hai. Iska rehabilitation independence se sambandh nahi hai.
+
+**D kyun sahi hai:** Barthel Index daily living activities jaise feeding, bathing, toilet use aur transfers mein patient ki independence ya assistance ki need assess karta hai. Same scoring version se serial assessment rehabilitation progress compare karne mein help karta hai.
+
+**Exam clue:** Barthel Index ko ADL aur mobility independence se yaad rakho.
 
 </details>
 
-[Source topic bank: Immobility complications and functional rehabilitation, Q13](../MCQs/29-Immobility-Complications-and-Functional-Rehabilitation-20-MCQs.md)
+[Source topic bank: Immobility complications and functional rehabilitation, Q13](../MCQs/29-Immobility-Complications-and-Functional-Rehabilitation-20-MCQs.md#q13-which-assessment-tool-focuses-on-independence-in-activities-such-as-feeding-bathing-transfers-and-toileting)
 
 ### Q111. A nurse identifies a new problem during evaluation. What is the most appropriate next step?
 
@@ -3573,16 +3717,16 @@ Barthel Index daily activities aur mobility mein assistance level assess karne m
 **Correct: D. Reassess and revise the diagnosis or care plan as indicated**
 
 <!-- job5-rationale -->
-Nursing process ek ongoing cycle hai. Evaluation mein naya problem milne par nurse relevant fresh data collect karti hai, urgency assess karti hai aur diagnosis ya plan ko findings ke hisaab se revise karti hai. Purane accurate observations record mein rehne chahiye. New findings ke liye immediate action bhi zaroori ho sakta hai.
+Nursing process ek continuous cycle hai. Evaluation mein nurse check karti hai ki planned care ke baad patient mein kya result hua. Agar is dauran nayi problem milti hai, toh nurse usse ignore nahi karti. Woh fresh assessment data collect karti hai, problem ki urgency samajhti hai aur findings ke hisaab se nursing diagnosis ya care plan revise karti hai. Accurate purani observations record mein rehni chahiye, kyunki unse patient ka clinical trend samajh aata hai. Agar nayi finding urgent hai, toh immediate action bhi zaroori ho sakta hai.
 
 **Option-by-option reasoning**
 
-- **A:** Evaluation last named step hai, lekin process khatam nahi hota.
-- **B:** Ineffective plan ko bina review continue karna patient ki needs address nahi karta.
-- **C:** Previous observations delete karne se clinical timeline aur record integrity damage hoti hai.
-- **D:** New data aur plan revision continuous nursing process ko reflect karte hain. D correct hai.
+- **A:** Evaluation ADPIE ka last named step hai, lekin patient ki care yahin khatam nahi hoti. Nayi problem ke liye reassessment zaroori hoti hai.
+- **B:** Agar plan effective nahi hai, toh use bina review ke continue karne se patient ki actual needs address nahi hongi. Nurse ko findings ke hisaab se plan adjust karna chahiye.
+- **C:** Purani accurate observations delete karne se patient ki condition ka timeline aur record ki integrity kharab ho sakti hai. Nayi finding ko purane record ke saath document karna chahiye.
+- **D:** Reassessment se nayi problem ke baare mein information milti hai. Us information ke hisaab se nurse diagnosis ya care plan revise kar sakti hai. Isliye D continuous nursing process ko sahi tarah describe karta hai.
 
-**Exam clue:** ADPIE cycle hai, straight line nahi.
+**Exam clue:** ADPIE ko ek cycle samjho. Evaluation mein nayi problem milne par assessment aur planning dobara shuru ho sakti hai.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -3631,7 +3775,7 @@ Oropharyngeal airway ya OPA mouth se pharynx tak airway patency support karne wa
 
 ### Q113. Which approach is appropriate when a patient prefers a same-gender caregiver for intimate hygiene?
 
-**Difficulty:** Medium | **Priority:** Medium
+**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · Legacy topic-bank reuse
 
 - **A.** Discuss the preference respectfully and accommodate when feasible while explaining urgent safety needs
 - **B.** Delay emergency lifesaving care solely for routine staffing preferences
@@ -3642,13 +3786,21 @@ Oropharyngeal airway ya OPA mouth se pharynx tak airway patency support karne wa
 
 **Correct: A. Discuss the preference respectfully and accommodate when feasible while explaining urgent safety needs**
 
-Intimate care mein privacy aur comfort important hain. Nurse feasible accommodation arrange karti hai aur urgent situation mein safety needs explain karti hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Mocking aur dismissal disrespectful hain. Emergency care inappropriate delay nahi honi chahiye.
+**A kyun sahi hai:** Intimate hygiene mein privacy aur dignity important hain. Nurse same-gender caregiver ki preference discuss karti hai aur feasible ho toh accommodation arrange karti hai. Urgent safety need mein patient ko reason aur options samjhakar applicable consent aur emergency policy follow karti hai.
+
+**B kyun galat hai:** Routine staff preference arrange karne ke liye urgent lifesaving assessment ya care ko unnecessarily delay karna unsafe ho sakta hai. Nurse feasible privacy measures aur consent safeguards ke saath safety needs address karti hai.
+
+**C kyun galat hai:** Request ka mazaak banane se patient humiliated feel kar sakta hai aur necessary care se bachne lag sakta hai. Nurse respectful professional behavior maintain karti hai.
+
+**D kyun galat hai:** Preference ko irrelevant maan lena patient-centered care nahi hai. Nurse individual ke cultural, personal ya trauma-related concerns ko bina assumption ke explore kar sakti hai.
+
+**Exam clue:** Routine intimate care mein dignity aur choice protect karo, aur emergency mein appropriate consent rules ke saath unnecessary delay se bacho.
 
 </details>
 
-[Source topic bank: Patient education, ethics and culturally safe care, Q14](../MCQs/26-Patient-Education-Ethics-and-Culturally-Safe-Care-20-MCQs.md)
+[Source topic bank: Patient education, ethics and culturally safe care, Q14](../MCQs/26-Patient-Education-Ethics-and-Culturally-Safe-Care-20-MCQs.md#q14-which-approach-is-appropriate-when-a-patient-prefers-a-same-gender-caregiver-for-intimate-hygiene)
 
 ### Q114. A patient with swallowing difficulty is given a meal tray containing food outside the prescribed texture plan. What should the nurse do?
 
@@ -3824,7 +3976,7 @@ Different sites aur devices temperature ko different tarike se estimate karte ha
 
 ### Q119. What is the purpose of advance care planning?
 
-**Difficulty:** Medium | **Priority:** Medium
+**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · Legacy topic-bank reuse
 
 - **A.** Guarantee an identical treatment plan for all patients
 - **B.** Discuss future care values and preferences before decisions become difficult
@@ -3835,13 +3987,21 @@ Different sites aur devices temperature ko different tarike se estimate karte ha
 
 **Correct: B. Discuss future care values and preferences before decisions become difficult**
 
-Advance care planning future decisions mein patient ke values guide karne mein help karti hai. Plan clinical situation aur applicable law ke according review ho sakta hai.
+<!-- job5-rationale -->
 
-**Baaki options kyun sahi nahi hain?** Universal plan aur automatic withdrawal iska purpose nahi hai. Current capacity still assess hoti hai.
+**A kyun galat hai:** Har patient ke beliefs, illness aur priorities alag hain. Ek identical plan sab par apply nahi hota.
+
+**B kyun sahi hai:** Advance care planning mein patient pehle discuss kar sakta hai ki future mein illness badhne par kaunsi care aur values uske liye important hongi. Nurse discussion aur documentation support karti hai. Plan present wishes, clinical condition aur applicable law ke according review hota hai.
+
+**C kyun galat hai:** Advance plan hone par bhi jab patient current decision le sakta hai, toh uski present choice aur capacity relevant hoti hai. Purana plan assessment replace nahi karta.
+
+**D kyun galat hai:** Advance care planning ka matlab treatment turant withdraw karna nahi hai. Yeh future decisions ke liye patient ke goals samajhne ka process hai.
+
+**Exam clue:** Advance care planning future preferences ka discussion hai, automatic withdrawal nahi.
 
 </details>
 
-[Source topic bank: Loss, grief, palliative and end-of-life nursing, Q13](../MCQs/27-Loss-Grief-Palliative-and-End-of-Life-Care-20-MCQs.md)
+[Source topic bank: Loss, grief, palliative and end-of-life nursing, Q13](../MCQs/27-Loss-Grief-Palliative-and-End-of-Life-Care-20-MCQs.md#q13-what-is-the-purpose-of-advance-care-planning)
 
 ### Q120. An order specifies 150 micrograms of a drug. Which value is equivalent in milligrams?
 

@@ -72,3 +72,66 @@ This rule applies to all chapters, manual sessions and publishing lanes and supe
 - For the dedicated balancing lane, begin at the first chapter in the existing curriculum index (Nursing Foundations), work topic by topic in order, temporarily defer claimed or overlapping scopes and revisit them before declaring completion. Count existing labels per meaningful topic as a brief incremental check, not a retrospective audit. Add only genuinely new Easy and Medium questions during the balancing phase, ordinarily 5–6 per deficient topic per pass and up to 100 per run. Allocate by actual deficits, not a fixed 50/50 split. Aim for 15–20 distinct originals per topic where appropriate (15 = 5/5/5, 18 = 6/6/6, 20 = 7/7/6). Seven of each is 21. Preserve larger existing banks and higher established targets, and add beyond the initial target where needed to correct imbalance. Do not delete, relabel without evidence, or duplicate existing questions to force ratios. Record outstanding deficits honestly, including topics needing Difficult items later.
 - All new complete 120-question chapter mocks must contain exactly 40 Easy, 40 Medium and 40 Difficult independently authored mock-exclusive questions. During Easy/Medium balancing, author only the deficient Easy/Medium portions and keep incomplete mocks staged, unless sufficient distinct Difficult mock-exclusive questions are already available for that same test. Never reuse topic-bank questions or other mocks. Preserve published mock identities, scoring, attempts and history. Balance legacy mocks through safe separately coordinated additions or successor tests rather than silently changing completed attempts.
 - Keep English stems and four English options, visible difficulty and priority, honest original-practice provenance, hidden correct answer, four individual full-sentence conversational Roman Hinglish rationales, exam clue and specific verified authoritative references. Retain dedicated MCQ-practice video evidence or explicitly record gaps. Compare new stems and substantive learning objectives against existing banks, concepts, mocks, PYQs and overlapping staged PRs. Check current claims and reserve exclusive scope before writing. Do not repeat historical audits in the content lane. Commit actual validated content in chapter-local packages, verify exact remote readbacks, distinguish staged from live, record counts by difficulty and next unfinished topic, and release only your own claim. Independent review and mandatory publication gates still apply.
+
+## Latest learner instruction — release-first publication (29 November 2026)
+
+This instruction supersedes earlier publication sequencing and optional independent-approval waiting rules in all repository guides, checkpoints and manual publishing lanes. The learner explicitly authorizes merging existing publication-ready PRs without waiting for a separate human approval that is not required by branch protection. Select the safest ready PR first and continue with other eligible PRs, prioritizing actual publication and visible MCQ inventory growth. Do not restart completed audits, repeat unchanged source or content reviews, or run broad retrospective audits as a prerequisite for a ready release. Record unresolved optional evidence/reviewer gaps honestly once; lack of optional independent review is not, by itself, a release blocker. Learner publication authorization is not independent clinical certification.
+
+Retain a concise release preflight: respect active ownership and scope; reconcile overlapping changes without deleting content or history; resolve known material clinical/key defects, unsafe guidance, duplicates that would inflate counts, broken links and incomplete scored mocks; require passing applicable CI and respect actual branch protection. Use targeted corrections only for concrete problems. A draft label alone is not a reason to wait if the actual content is ready. Preserve incomplete material outside scored inventory and distinguish practice, historical adaptations and original questions. Never invent approvals, clinical validation, counts or sources. Do not force merge failing or conflicting changes or disable tests. Superseded or redundant PRs must be reconciled or closed only after verifying their intended changes are already retained. Preserve current learner identities, personal performance, navigation, concurrent sessions and all five hourly automations. After each eligible content merge confirm successful production and automatically derived exact Home/Library total and five category counts plus README inventory. Report staged and live counts separately. Do not redo a completed production verification absent a new relevant deployment.
+
+
+## Latest learner instruction — continuous 120-question production (29 November 2026)
+
+This is the current learner-authorized forward production instruction. It supersedes conflicting earlier 100-question/one-third difficulty targets, content-lane sequencing, and optional approval waiting rules. Retain mandatory CI, branch protection, clinical correctness, provenance, active scope ownership, learner history, existing content and all five automations. Do not modify automation schedules or other owners' claims.
+
+> Continue actual HP Staff Nurse, HPRCA, AIIMS NORCET and All India Staff Nurse content production from the latest verified GitHub checkpoint.
+>
+> Select chapters with the least MCQs, Mock Tests and Previous-Year Questions.
+>
+> Research nursing books, MCQ websites, official examination papers, PDFs, answer keys and YouTube across all Indian states and Union Territories.
+>
+> Generate 120 genuinely distinct original MCQs per standard cycle: 45 Easy, 45 Medium and 30 Difficult. Difficult questions must not exceed NORCET Mains level.
+>
+> All questions and answer options must be in English only.
+>
+> All explanations must be in detailed, beginner-friendly Roman Hinglish using simple layman language. Explain all four options individually, the underlying concept, clinical importance, common examination confusion and memory tricks.
+>
+> Add actual examination name, year, shift and question number wherever verified. Distinguish officially verified PYQs, reported PYQs, adapted questions and original practice questions.
+>
+> For authentic PYQs, add the actual original examination paper or PDF link and official answer key directly inside the question explanation.
+>
+> If the official paper is unavailable, add the actual website, book, PDF or video source from which the question was obtained. Clearly label its provenance.
+>
+> Search YouTube for exact-question explanations, examination paper discussions, MCQ practice and related concept videos. Add verified video titles, channels, direct links and timestamps inside the individual question explanation.
+>
+> Continuously expand MCQs, distinct mock-exclusive questions and authentic available PYQs.
+>
+> Prevent exact, semantic and cross-category duplicates across the entire repository and active PRs.
+>
+> Populate the existing Notes & References section with properly formatted responsive tables containing academic references, original examination papers, answer keys, alternative question sources, YouTube explanations, practice videos, MCQ websites, revision notes, related mocks and PYQs.
+>
+> Follow the mandatory strategy:
+>
+> RESEARCH → GENERATE → DEDUPLICATE → VALIDATE ONCE → COMMIT → PUSH → PR → MERGE → DEPLOY → UPDATE COUNTS → REPEAT.
+>
+> Do not repeat completed audits, regenerate existing content, wait unnecessarily for optional approvals or accumulate unpublished drafts.
+>
+> I explicitly authorize eligible PR merges.
+>
+> Preserve clinical accuracy, required CI, existing content, learner history, concurrent sessions and all five automations.
+>
+> Verify actual Home, Library, MCQ, Mock Test, PYQ, chapter and GitHub README counts after every successful deployment.
+>
+> Continue selecting the least-covered chapters until all documented coverage goals are achieved.
+>
+> Perform actual work and provide the latest verified continuation checkpoint.
+
+Implementation: prioritize actual deployed chapter deficits while excluding active or staged overlapping scopes. Continue from prior validated partial batches, never pad a batch or fabricate citations, exact-question matches, historical evidence, video timestamps or deployment results. Use original wording for new practice and lawful source attribution for historical questions. Keep the original-only mock-exclusive pool separate from topic practice and PYQs. Distinguish a slot count from a unique-question count. The difficulty distribution is a learner-defined standard cycle, not an official exam quota. Preserve existing coverage goals and question identities. Where a reliable original paper, answer key or exact-question video is unavailable, explicitly record the missing evidence and supply verified relevant alternatives without claiming equivalence. Validate new or changed material once, with targeted fixes and mandatory CI, not repetitive historical audits. Report partial cycles and actual remaining counts honestly. No automatic claim of independent clinical certification.
+
+## Evidence-weighted coverage — reconciled PR69/70 (29 November 2026)
+
+The latest learner instruction in merged PR93 takes precedence: normal new-topic cycles are 120 distinct originals (45 Easy, 45 Medium, 30 Difficult), selecting the least-covered eligible chapters. The older 100-question and one-third normal-batch targets in PR69/70 are superseded. Retain the dedicated deficit-led balancing lane and existing original-only mock requirements insofar as consistent with the latest learner instruction; preserve learner identities, content and all five automations.
+
+- Twenty distinct originals per meaningful topic is a baseline for the priority-chapter initiative, not a cap. Preserve higher established targets. Allocate extra depth to genuine curriculum objectives and demonstrably high-yield topics without padding or duplicating questions.
+- For historical exam-frequency claims record exam, year/shift if verified, paper authority, direct source, item/page locator or verified timestamp, topic and count of unique observed items. Deduplicate mirrors and recalls, state the denominator of accessible papers or questions and the limits of the inspected sample. If frequency is not established, label priority as curriculum/clinical editorial judgment, not verified historical frequency.
+- Distinguish official verified PYQs, reported recall, source-based adaptations and original practice. Use verified question-level video mappings or explicit evidence gaps, retain authoritative clinical sources, and never invent metadata. Retain the latest release-first preflight and required CI without restarting completed audits or waiting for optional approval.

@@ -1,6 +1,8 @@
 # Neonatal and Newborn Nursing
 
-**Starter stage, not studied.** This chapter has 4 original questions. It is not complete yet.
+**Verified published inventory (29 November 2026 IST): 576 topic MCQs · 0 mock slots · 1 reported PYQ slot.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46198551485).
+
+Study expansion in progress; four original starter questions remain included in the topic count. Availability does not imply learner completion or independent clinical certification. [Browse all MCQ banks](MCQs/).
 
 | Section | Open |
 |---|---|
