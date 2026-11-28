@@ -350,6 +350,8 @@ with sync_playwright() as p:
         expect(theory_cards).to_have_count(len(theory))
         actual_theory=theory_cards.locator("a").evaluate_all("els=>els.map(e=>new URL(e.href).searchParams.get('doc'))")
         assert set(actual_theory)==set(theory)
+        if theory:
+            go({"doc":theory[0]})
             ready()
             if width<=600:
                 page.locator("#reader-panel-toggle-0").click()
