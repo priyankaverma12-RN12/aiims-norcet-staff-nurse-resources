@@ -1,10 +1,18 @@
 # Nutrition and Dietetics manual work claim
 
-State: CLAIMED
-Owner: nutrition-protein-20261128T2125Z
-Scope: PR35 isolated protein difficulty supplement, learner-requested incomplete original-only mock starter, and candidate-local evidence. No shared navigation, publication or other session changes.
-Claimed UTC: 2026-11-28T21:25:40Z
-Expiry UTC: 2026-11-28T21:55:40Z
+State: FREE
+Owner: none
+Scope: No active writer lease. Nutrition workstream reserved in draft PR35. Coordinate before candidate or navigation changes.
+
+## Latest released checkpoint — protein supplement and Mock 01 development
+
+Candidate head: ce75f504e63443768c8881be2f6a8c623815d607
+Prior owner: nutrition-protein-20261128T2125Z
+Draft PR: https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/pull/35
+
+952 topic-wise originals, 3808 individual rationales, 47 base banks and two six-item supplements, 30 guides and 30 SVGs. Six new Easy protein originals and 24 rationales at 96c33ed964776c5bb435e756fe748d51570e5b69. Mock 01 development draft 12 exclusive originals (6 Easy/6 Medium/0 Difficult), 48 rationales at e62f3dcc39c5ac3d890b9e8db82d17676ef62d66. Not a complete mock. Exact readbacks and key checks passed, 18 unique new stems, zero normalized matches against 240 prior relevant stems. Prior 946 originals and all legacy materials preserved. Three new Nutrition-local files only. Prior exact-head CI 46190434198 successful, final candidate CI 46191992293 queued. No independent clinical/regulatory approval, comprehensive semantic certification or PR7/8 navigation release. User requested merge after MCQ and mock additions. No merge because mock incomplete and publication gates not met. No changes to other jobs, learner history, website or five automations.
+
+Next prioritize completion of mock-exclusive 120 slots, remaining 34 Easy/34 Medium/40 Difficult, and genuine topic coverage deficits. Preserve existing content, complete mandatory independent and publication checks and verify live counts before claiming merge/deployment.
 
 ## Latest released checkpoint — foundational carbohydrate difficulty supplement
 
