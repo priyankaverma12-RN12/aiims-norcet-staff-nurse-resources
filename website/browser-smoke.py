@@ -145,7 +145,9 @@ try:
         expect(page.locator(".week-summary-title")).to_have_text("Last 7 days")
         expect(page.locator(".week-summary-days")).to_contain_text("/ 7 days studied")
         expect(page.locator(".week-summary-count")).to_contain_text("MCQs studied")
-        assert page.locator(".performance-periods").bounding_box()["height"]<=280
+        period_height=page.locator(".performance-periods").bounding_box()["height"]
+        print("V12.10 measured performance grid height:",period_height,page.locator(".performance-period").evaluate_all("els=>els.map(e=>({height:e.getBoundingClientRect().height,width:e.getBoundingClientRect().width,display:getComputedStyle(e).display,badges:[...e.querySelectorAll('.period-badge')].map(b=>({height:b.getBoundingClientRect().height,text:b.innerText}))}))"),flush=True)
+        assert period_height<=280, f"Performance grid height {period_height} exceeds 280px"
         assert page.locator("#home-performance").evaluate("e=>!e.innerText.toLowerCase().includes('graded')")
         assert page.locator(".daily-week-details").evaluate("e=>!e.innerText.toLowerCase().includes('graded') && e.scrollWidth<=e.clientWidth+2")
         expect(page.locator(".study-day.no-activity .week-idle-label").first).to_be_visible()
@@ -585,7 +587,9 @@ try:
                 expect(mobile.locator(".week-summary-title")).to_have_text("Last 7 days")
                 expect(mobile.locator(".week-summary-days")).to_contain_text("/ 7 days studied")
                 expect(mobile.locator(".week-summary-count")).to_contain_text("MCQs studied")
-                assert mobile.locator(".performance-periods").bounding_box()["height"]<=280
+                period_height=mobile.locator(".performance-periods").bounding_box()["height"]
+                print("V12.10 measured performance grid height:",period_height,mobile.locator(".performance-period").evaluate_all("els=>els.map(e=>({height:e.getBoundingClientRect().height,width:e.getBoundingClientRect().width,display:getComputedStyle(e).display,badges:[...e.querySelectorAll('.period-badge')].map(b=>({height:b.getBoundingClientRect().height,text:b.innerText}))}))"),flush=True)
+                assert period_height<=280, f"Performance grid height {period_height} exceeds 280px"
                 assert mobile.locator("#home-performance").evaluate("e=>!e.innerText.toLowerCase().includes('graded')")
                 assert mobile.locator(".daily-week-details").evaluate("e=>!e.innerText.toLowerCase().includes('graded') && e.scrollWidth<=e.clientWidth+2")
                 expect(mobile.locator(".study-day.no-activity .week-idle-label").first).to_be_visible()
