@@ -5,7 +5,7 @@ const DAILY_MCQ_GOAL=50;
 function localDay(d=new Date()){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')}
 function offsetDay(day,n){const d=new Date(day+'T12:00:00');d.setDate(d.getDate()+n);return localDay(d)}
 function emptyRoutine(){return {goal:DAILY_MCQ_GOAL,days:{},banks:{},outcomes:{}}}
-function loadRoutine(){try{const d=JSON.parse(localStorage.getItem(routineKey)||'null');if(d&&d.days&&d.banks&&typeof d.days==='object'&&typeof d.banks==='object'&&!Array.isArray(d.days)&&!Array.isArray(d.banks))return {...d,goal:DAILY_MCQ_GOAL}}catch{}return emptyRoutine()}
+function loadRoutine(){try{const d=JSON.parse(localStorage.getItem(routineKey)||'null');if(d&&d.days&&d.banks&&typeof d.days==='object'&&typeof d.banks==='object'&&!Array.isArray(d.days)&&!Array.isArray(d.banks))return recoverLegacyOutcomes({...d,goal:DAILY_MCQ_GOAL})}catch{}return emptyRoutine()}
 function saveRoutine(d){try{localStorage.setItem(routineKey,JSON.stringify({...d,goal:DAILY_MCQ_GOAL}));return true}catch{return false}}
 function practiceKey(q){let h=2166136261;const s=JSON.stringify([q.stem,q.options,q.key]);for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return (h>>>0).toString(16)+'-'+s.length}
 function routineCount(d,day=localDay()){return Object.values(d.days[day]||{}).reduce((n,ids)=>n+(Array.isArray(ids)?ids.length:0),0)}
@@ -46,8 +46,28 @@ function calendarStudyStats(d,marks,today=localDay()){
  }
  return {daily,weekly,monthly,months,monday,today};
 }
+// The legacy revision schedule encodes the last checked date: correct +3 days, wrong +1.
+// Recover only when the exact question also appears in the matching dated solved history.
+// Never project today's correctness backwards or invent skipped attempts.
+function recoverLegacyOutcomes(d){
+ if(!d.outcomes||typeof d.outcomes!=='object'||Array.isArray(d.outcomes))d.outcomes={};
+ for(const [path,bank] of Object.entries(d.banks||{})){
+  for(const [id,q] of Object.entries(bank?.questions||{})){
+   if(typeof q?.right!=='boolean'||typeof q.due!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(q.due))continue;
+   const due=new Date(q.due+'T12:00:00');if(!Number.isFinite(due.getTime())||localDay(due)!==q.due)continue;
+   const day=offsetDay(q.due,q.right?-3:-1),ids=d.days?.[day]?.[path];
+   if(!Array.isArray(ids)||!ids.includes(id)||typeof bank.last!=='string'||day>bank.last)continue;
+   const existing=d.outcomes[day]?.[path]?.[id];if(existing!==undefined)continue;
+   ((d.outcomes[day]||={})[path]||={})[id]=q.right?'correct':'incorrect';
+  }
+ }
+ return d
+}
+function outcomePercent(n,total){return total?(100*n/total).toFixed(1)+'%':'—'}
+function recordedAnswerLabel(v,n){return v.unknown&&!v.graded?'Not recorded':n.toLocaleString('en-IN')}
 // Outcomes use the same distinct-question-per-bank-per-day identity as solved counts.
 function performanceStudyStats(d,today=localDay()){
+ recoverLegacyOutcomes(d);
  const monday=offsetDay(today,-((new Date(today+'T12:00:00').getDay()+6)%7)),month=today.slice(0,7);
  const fresh=()=>({solved:0,correct:0,incorrect:0,unanswered:0,unknown:0,activeDays:0});
  const daily=fresh(),weekly=fresh(),monthly=fresh();
@@ -78,15 +98,15 @@ function mountHomePerformance(){
  let selected='daily';const periods=node('div',undefined,'performance-periods'),detail=node('div',undefined,'performance-detail'),heading=node('h3','Today','performance-heading'),results=node('div',undefined,'performance-results'),note=node('p',undefined,'performance-note'),activity=node('p',undefined,'performance-activity');
  detail.append(heading,results,note,activity);host.replaceChildren(periods,detail);
  const labels={daily:'Today',weekly:'This week',monthly:'This month'},buttons={};
- for(const [key,label] of Object.entries(labels)){const b=node('button',undefined,'performance-period');b.type='button';b.dataset.period=key;b.append(node('span',label),node('strong','0'),node('small','MCQs solved'));b.onclick=()=>{selected=key;render()};buttons[key]=b;periods.append(b)}
+ for(const [key,label] of Object.entries(labels)){const b=node('button',undefined,'performance-period');b.type='button';b.dataset.period=key;b.append(node('span',label),node('strong','0'),node('small','MCQs solved'),node('span','Accuracy —','period-accuracy'),node('small','No graded answers','period-correct'),node('small','Incorrect —','period-wrong'),node('small','Unanswered 0 recorded','period-skips'));b.onclick=()=>{selected=key;render()};buttons[key]=b;periods.append(b)}
  function render(){
   const stats=performanceStudyStats(loadRoutine()),v=stats[selected],fmt=n=>n.toLocaleString('en-IN');
-  for(const [key,b] of Object.entries(buttons)){b.setAttribute('aria-pressed',String(key===selected));b.querySelector('strong').textContent=fmt(stats[key].solved)}
+  for(const [key,b] of Object.entries(buttons)){b.setAttribute('aria-pressed',String(key===selected));const row=stats[key];b.querySelector('strong').textContent=fmt(row.solved);b.querySelector('.period-accuracy').textContent='Accuracy '+outcomePercent(row.correct,row.graded);b.querySelector('.period-correct').textContent=row.graded?fmt(row.correct)+' / '+fmt(row.graded)+' correct'+(row.unknown?' · partial':''):row.unknown?'Results not recorded':'No graded answers';b.querySelector('.period-wrong').textContent=row.graded?'Incorrect '+fmt(row.incorrect)+' · '+outcomePercent(row.incorrect,row.graded):'Incorrect —';b.querySelector('.period-skips').textContent='Unanswered '+fmt(row.unanswered)+' recorded'}
   heading.textContent=labels[selected]+' · Performance';results.replaceChildren();
-  for(const [label,value,kind,sub] of [['Accuracy',v.accuracy===null?'—':v.accuracy.toFixed(1)+'%','accuracy',fmt(v.correct)+' of '+fmt(v.graded)+' graded'],['Correct',fmt(v.correct),'correct',''],['Incorrect',fmt(v.incorrect),'incorrect',''],['Unanswered',fmt(v.unanswered),'unanswered','Submitted tests']]){
+  for(const [label,value,kind,sub] of [['Accuracy',outcomePercent(v.correct,v.graded),'accuracy',fmt(v.graded)+' of '+fmt(v.solved)+' solved graded'],['Correct',recordedAnswerLabel(v,v.correct),'correct',outcomePercent(v.correct,v.graded)+' of graded'],['Incorrect',recordedAnswerLabel(v,v.incorrect),'incorrect',outcomePercent(v.incorrect,v.graded)+' of graded'],['Unanswered',fmt(v.unanswered),'unanswered',outcomePercent(v.unanswered,v.solved+v.unanswered)+' of recorded slots']]){
    const card=node('div',undefined,'performance-stat');card.dataset.kind=kind;card.append(node('span',label),node('strong',value));if(sub)card.append(node('small',sub));results.append(card)
   }
-  note.textContent=(v.unknown?fmt(v.unknown)+' older solved '+(v.unknown===1?'question has':'questions have')+' no saved result. ':'')+'Accuracy excludes unanswered questions. Skipped counts are recorded from this update; repeat answers count once per bank per day.';
+  note.textContent=(v.unknown?fmt(v.unknown)+' older solved '+(v.unknown===1?'question has':'questions have')+' no saved result. ':'')+'Accuracy and correct/incorrect percentages use graded answers. Unanswered is recorded submitted-test skips only; older skips cannot be recovered. Repeated answers count once per bank per day.';
   activity.textContent=fmt(stats.weekly.activeDays)+' / 7 active study days this week';
  }
  document.addEventListener('study-progress-change',render);window.addEventListener('focus',render);document.addEventListener('visibilitychange',()=>{if(!document.hidden)render()});render();
@@ -104,7 +124,7 @@ function dailyGoalFeedback(count){
 function currentStudyMarks(){return typeof loadCompletion==='function'?loadCompletion():{}}
 
 function updateRoutine(d,p,items,answers,day=localDay(),submitted=false){
- const before=routineCount(d,day),bank=d.banks[p]||{questions:{},total:0,last:''};
+ recoverLegacyOutcomes(d);const before=routineCount(d,day),bank=d.banks[p]||{questions:{},total:0,last:''};
  const valid=new Set(items.map(practiceKey));for(const key of Object.keys(bank.questions))if(!valid.has(key))delete bank.questions[key];
  const ids=new Set(d.days[day]?.[p]||[]);let changed=false,answered=false;
  // Additive daily outcome history; old days and bank revision state are retained.
@@ -153,7 +173,7 @@ function drawRoutine(data){
   const accuracy=node('div',undefined,'week-day-accuracy');accuracy.append(node('b',v.accuracy===null?'—':v.accuracy.toFixed(1)+'%'),node('small','Accuracy'));
   const outcomes=node('div',undefined,'week-day-outcomes');
   for(const [kind,label,n] of [['solved','Solved',v.solved],['correct','Correct',v.correct],['incorrect','Incorrect',v.incorrect],['unanswered','Unanswered',v.unanswered]]){
-   const item=node('span',undefined,'week-outcome');item.dataset.kind=kind;item.append(node('b',fmt(n)),node('small',label));outcomes.append(item)
+   const item=node('span',undefined,'week-outcome');item.dataset.kind=kind;item.append(node('b',kind==='correct'||kind==='incorrect'?recordedAnswerLabel(v,n):fmt(n)),node('small',label));if(kind==='correct'||kind==='incorrect'||kind==='unanswered')item.append(node('small',outcomePercent(n,kind==='unanswered'?v.solved+v.unanswered:v.graded),'week-outcome-percent'));outcomes.append(item)
   }
   cell.append(date,volume,accuracy,outcomes);
   if(v.extra||v.unknown||v.topics){const foot=node('small',[v.extra?fmt(v.extra)+' marked done (extra)':null,v.unknown?fmt(v.unknown)+' older answers ungraded':null,v.topics?fmt(v.topics)+' topics marked done':null].filter(Boolean).join(' · '),'week-day-note');cell.append(foot)}
@@ -174,4 +194,4 @@ function drawRoutine(data){
  const mistakes=records.map(f=>({f,n:(f.questionKeys||[]).filter(k=>d.banks[f.path]?.questions?.[k]?.right===false).length})).filter(x=>x.n>0).sort((a,b)=>b.n-a.n);if(mistakes.length){const card=node('a',undefined,'daily-action mistakes-action');card.href=route(mistakes[0].f.path)+'&session=mistakes';card.append(node('strong','Learn from your mistakes'),node('span',knownTitle(mistakes[0].f.path)),node('small',mistakes[0].n+' questions to try again →'));actions.append(card)}
  const progressLink=node('a','View my chapter and topic progress →','daily-progress-link');progressLink.href='./?progress=1';panel.append(actions,weekly,progressLink);
 }
-if(typeof module!=='undefined')module.exports={localDay,offsetDay,emptyRoutine,routineCount,updateRoutine,bankProgress,quickItems,practiceKey,missedItems,dailyStudyStats,dailyGoalFeedback,DAILY_MCQ_GOAL,loadRoutine,saveRoutine,currentRevisionCount,calendarStudyStats,performanceStudyStats,rollingStudyStats};
+if(typeof module!=='undefined')module.exports={localDay,offsetDay,emptyRoutine,routineCount,updateRoutine,bankProgress,quickItems,practiceKey,missedItems,dailyStudyStats,dailyGoalFeedback,DAILY_MCQ_GOAL,loadRoutine,saveRoutine,currentRevisionCount,calendarStudyStats,performanceStudyStats,rollingStudyStats,recoverLegacyOutcomes,outcomePercent};
