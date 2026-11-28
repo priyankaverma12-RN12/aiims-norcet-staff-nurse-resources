@@ -1,10 +1,10 @@
 # Community Health Nursing manual chapter claim
 
-State: CLAIMED
-Owner: issue72-pr61-canonical-publication
-Scope: Publish only 70 existing canonical PR61 paths after PR62 allocation; no new authorship.
-Claimed UTC: 2026-11-28T23:02:55.159Z
-Expiry UTC: 2026-11-28T23:32:55.159Z
+State: FREE
+Owner: none
+Scope: none
+Claimed UTC: none
+Expiry UTC: none
 
 ## Verified Batch 01 checkpoint — 28 November 2026
 
