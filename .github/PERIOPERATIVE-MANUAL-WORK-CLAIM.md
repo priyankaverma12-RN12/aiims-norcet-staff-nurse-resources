@@ -1,10 +1,8 @@
 # Perioperative Nursing manual chapter claim
 
-State: CLAIMED
-Owner: issue72-pr58-reconcile-20261128T2224Z
-Scope: Reconcile 78 additive PR58 paths onto current main; no new authorship.
-Claimed UTC: 2026-11-28T22:24:00Z
-Expiry UTC: 2026-11-28T22:54:00Z
+State: FREE
+Owner: none
+Scope: No active write lease. PR58 isolated draft awaits validation.
 
 Last owner: perioperative-b05-20261128-1229Z
 Last checkpoint: 833f44d0f02fa67449ebfb007114cb7ee63e6d07
