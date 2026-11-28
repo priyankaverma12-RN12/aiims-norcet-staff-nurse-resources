@@ -1,10 +1,10 @@
 # Endocrine manual work claim
 
-State: CLAIMED
-Owner: publication-pr54-20261128T215012Z
-Scope: PR54 isolated exact 150-file Endocrine reconciliation to 9895cd307cf7d8b4eeae19b3a70b32b93541ad27 only. No shared navigation, clinical edits or merge before independent clearance.
-Claimed UTC: 2026-11-28T21:50:12Z
-Expiry UTC: 2026-11-28T22:20:12Z
+State: FREE
+Owner: none
+Scope: none
+Claimed UTC: none
+Expiry UTC: none
 
 Last owner: endocrine-b07-15d-20261128T2139Z
 Release: Batch 07 continued with 15D thyroidectomy-specific surveillance and voice recovery at 56c96da6b90f0d4a12eaf166f3dab9611a89b2e3. Five new files read back exactly. All 1619 previous branch blobs preserved. Remote reparse: 20 distinct normalized new stems, 80 separate Roman Hinglish rationales, 20 clues, 7 Easy/7 Medium/6 Difficult, five answer keys of each letter, zero structural/key defects.
