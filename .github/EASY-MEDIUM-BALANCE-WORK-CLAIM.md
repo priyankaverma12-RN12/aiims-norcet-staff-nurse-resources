@@ -1,10 +1,10 @@
 # Easy/Medium balancing lane claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: issue72-pr68-publication-46194687707
+Scope: Immediate additive publication of 24 existing IPC banks. No clinical or navigation edits.
+Claimed UTC: 2026-11-28T22:13:14.054Z
+Expiry UTC: 2026-11-28T22:43:14.054Z
 
 ## Verified Batch 01 checkpoint — 28 November 2026
 
