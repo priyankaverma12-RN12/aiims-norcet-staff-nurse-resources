@@ -1,10 +1,10 @@
 # Biochemistry and Pathology manual work claim
 
-State: FREE
-Owner: none
-Scope: Released Batch 06; PR42 reserved for chapter continuation.
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: issue72-pr42-publish-46199078688
+Scope: Publication only of existing 59 Biochemistry candidate paths.
+Claimed UTC: 2026-11-28T22:58:26.007Z
+Expiry UTC: 2026-11-28T23:28:26.007Z
 
 Baseline: four original starter slots, one separate reported HPSSC adaptation, zero full mocks. Target five topics x 20 originals per batch, then ten original-only 120-item mocks in pairs, then remaining sourced PYQs. Full independent audit and reconciliation required before merge.
 
