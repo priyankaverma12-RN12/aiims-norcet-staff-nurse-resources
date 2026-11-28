@@ -1,10 +1,10 @@
 # Navigation publication claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: issue72-pr7-final-publication-46201912054
+Scope: Merge reconciled documentation-only PR7 preserving published counts and links.
+Claimed UTC: 2026-11-28T23:34:26.000Z
+Expiry UTC: 2026-11-29T00:04:26.000Z
 
 PR7 documentation reconciliation 07ccf9d8d7919cfcb5fda88954a4de983f2c02fd verified as 24 updated chapter README paths, exact old historical archive and updated checkpoint, all other pinned main paths unchanged. Original root/UI/workflow proposals deferred with old head preserved as parent. No new questions. New CI required.
 
