@@ -15,11 +15,11 @@
 
 ## Manual chapter work claim
 
-State: CLAIMED
-Owner: community-pr62-b07-20261128T2118Z
-Scope: PR62 Batch07 only, non-destructive initial overlap allocation register and distinct community-level family planning logistics and services; no changes to PR61, shared navigation or learner data.
-Claimed UTC: 2026-11-28T21:18:00Z
-Expiry UTC: 2026-11-28T21:48:00Z
+State: FREE
+Owner: none
+Scope: none
+Claimed UTC: none
+Expiry UTC: none
 
 Latest candidate: [PR62 — Batch 01](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/pull/62), head `b6157733d7f4e1b0180e98569d35f47ddce7fb84`. Five banks, 100 original MCQs, 400 individual Roman Hinglish option rationales, 100 exam clues, 16 Easy, 55 Medium, 29 Difficult. All bank and candidate index exact remote readbacks passed, 100 distinct normalized stems, four options and aligned key per question. Not live. Preserve four existing originals and two reported adaptations. Resume actual remaining topic banks on the same candidate branch after exclusive ownership, then ten 120-question original-only mocks, then source-traced PYQs. Concept/visual, video and independent release checks remain pending. No repeat retrospective audit during content creation. Preserve other owners and five hourly schedules.
 
@@ -91,3 +91,8 @@ PR62 verified head `f4dc9f228d410351c75aa6957fd1ede5c92c9cc8`. Three new topic b
 ## PR62 Batch 06 checkpoint — 28 November 2026
 
 PR62 verified head `6fb939a4301db7c09a6077d5869e06cc51e210a1`. Two new banks, 40 original MCQs, 160 individual Roman Hinglish rationales and 40 clues, 14 Easy/14 Medium/12 Difficult. Cumulative 436 staged originals, 1744 rationales, 436 clues, 20 base banks and six supplements, 133 Easy/175 Medium/128 Difficult. Both banks, three new-item refinements and index exact readbacks passed, 40 distinct normalized stems and clues, no matches against 140 relevant prior stems, zero structural/key errors, ten keys per letter. Git comparison shows only two new banks and index append, zero deletions. PR61 preserved at `760510aafdeed4a8aa25bc29e5f1551247988da3`; coordination comments 7242496960 and 7243533042. Official JAS guideline text and page screenshot retrieved; agency mandates researched and linked; actual local grants not certified. Full cross-branch semantic comparison, independent clinical/difficulty calibration, specific historical and video evidence, concepts/visuals, navigation and CI gates pending. No live credit. Next screen remaining meaningful community programme gaps and reconcile initial overlapping allocations before curriculum certification and original-only mocks. Preserve five hourly automations and learner history. Released owner community-pr62-b06-20261128T1802Z.
+
+
+## PR62 Batch 07 checkpoint — 28 November 2026 UTC
+
+PR62 verified head `0c1e9d5bad97e8c429d3f84c9445c92ceba684ae`. Added 20 family planning programme and commodity security originals, 80 individual Roman Hinglish rationales and 20 clues (7 Easy/7 Medium/6 Difficult). Cumulative 456 staged originals, 1824 rationales, 456 clues, 21 base banks and six supplements, 140 Easy/182 Medium/134 Difficult. Exact new bank, overlap register and index readbacks passed; 20 distinct stems and clues, zero structural/key errors or exact matches against 46 relevant adjacent stems. Git comparison confirms two new files and index append only, zero deletions. Initial overlap register compares 80 PR62 initial stems to 100 PR61 initial stems, proposes PR61 canonical for shared objectives, 62 PR62 alternate practice and 18 distinct candidates pending independent disposition. All originals retained. PR61 unchanged at `760510aafdeed4a8aa25bc29e5f1551247988da3`; new handoff comment 7245953524 requests acknowledgement and independent review. NHM MPV guideline text and screenshot retrieved, FP-LMIS manual text retrieved but screenshot failed; overview full open failed, search excerpt used. Full adjacent semantic/clinical/difficulty and specific source/video, curriculum, concepts/visuals, navigation and CI gates remain pending. No combined unique credit, mock or live addition. Next seek independent disposition on register, screen remaining curriculum gaps and create mocks only after certification. Preserve all five hourly automations and learner history. Released owner community-pr62-b07-20261128T2118Z.
