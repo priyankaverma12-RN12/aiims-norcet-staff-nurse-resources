@@ -1,0 +1,3 @@
+# Endocrine Batch 07 — 15D candidate checkpoint
+
+Parent febdd91b5da3e0abf15dfe1f5132096107b2cf2a, prior CI 46192364501 successful. New 15D adds 20 original candidates, 7 Easy, 7 Medium, 6 Difficult, 80 separate rationales, 20 clues, one concept, one SVG, one evidence register. Cumulative 680 staged originals, 2720 rationales, 680 clues, 34 banks/concepts/SVGs/registers. Batch 07 80/100, up to 20 further only if distinct gap verified. No live or mock credit. Independent clinical, semantic, comprehensive curriculum, source/video, rendering, navigation, current-main and exact-head CI gates remain open. No prior files edited. Mocks only after topic coverage certified.
