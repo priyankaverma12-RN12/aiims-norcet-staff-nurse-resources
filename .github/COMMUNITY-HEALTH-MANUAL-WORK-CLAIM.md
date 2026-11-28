@@ -1,10 +1,10 @@
 # Community Health Nursing manual chapter claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: issue72-community-overlap-isolation
+Scope: Preserve and isolate four unpublished PR62 overlapping banks; no new questions or live content edits.
+Claimed UTC: 2026-11-28T22:56:47.021Z
+Expiry UTC: 2026-11-28T23:26:47.021Z
 
 ## Verified Batch 01 checkpoint — 28 November 2026
 
