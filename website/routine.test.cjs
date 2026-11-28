@@ -69,3 +69,26 @@ assert.equal(calendarStudyStats(historical,{},'2027-01-01').weekly.answered,1);a
 assert.equal(Object.keys(historical.days).length,6);
 assert.equal(calendarStudyStats(emptyRoutine(),{},'2027-01-01').monthly.answered,0);
 console.log('Calendar activity, retained multi-year history, Monday boundaries, manual deduplication and future-date exclusion passed.');
+
+const {performanceStudyStats,practiceKey}=require('./routine.js');
+const perf=emptyRoutine(),monday='2026-11-23';
+updateRoutine(perf,p,items,{'0':'B','1':'A'},monday,true);
+updateRoutine(perf,p,items,{'0':'A','1':'B','2':'B'},day);
+updateRoutine(perf,p,items,{'0':'B'},day);
+updateRoutine(perf,p,items,{'0':'B','1':'B','2':'B'},day,true);
+updateRoutine(perf,other,items,{},day,true);
+perf.days[day][theory]=['legacy-id','legacy-id'];
+updateRoutine(perf,p,items,{'0':'A'},'2026-12-01',true);
+const stats=performanceStudyStats(perf,day);
+assert.deepEqual(stats.daily,{solved:4,correct:3,incorrect:0,unanswered:13,unknown:1,activeDays:1,graded:3,accuracy:100});
+assert.equal(stats.weekly.solved,6);assert.equal(stats.weekly.correct,4);assert.equal(stats.weekly.incorrect,1);assert.equal(stats.weekly.accuracy,80);assert.equal(stats.weekly.unanswered,19);
+assert.equal(stats.monthly.activeDays,2);
+assert.equal(performanceStudyStats(emptyRoutine(),day).daily.accuracy,null);
+const old={goal:50,days:{[day]:{[p]:[practiceKey(items[0])]}},banks:{}};
+assert.equal(performanceStudyStats(old,day).daily.unknown,1);
+assert.equal(performanceStudyStats(old,day).daily.accuracy,null);
+updateRoutine(old,p,items,{'0':'A'},day);
+assert.equal(performanceStudyStats(old,day).daily.incorrect,1);
+assert.equal(performanceStudyStats(old,day).daily.solved,1);
+assert.equal(performanceStudyStats(old,day).daily.unanswered,0);
+console.log('V12.7 exact daily outcomes, legacy unknowns, skip-only tests, repeated answers and period accuracy passed.');
