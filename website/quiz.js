@@ -94,7 +94,7 @@ function mountQuiz(md,path,content,render,route){
  function showSetup(){delete root.dataset.learning;stopTimer();started=false;finished=false;selected={};at=0;body.replaceChildren();controls.replaceChildren();state.textContent='';state.classList.remove('result-announcement');state.setAttribute('aria-live','off');intro.hidden=false;config.hidden=false;actions.hidden=false;content.hidden=false;setView('setup');drawStartActions()}
  function showResults(reason='submitted',focus=true,celebrate=false){
   stopTimer();for(const dialog of root.querySelectorAll('dialog[open]'))dialog.close();started=true;finished=true;submitReason=reason;intro.hidden=true;config.hidden=true;actions.hidden=true;content.hidden=true;body.replaceChildren();controls.replaceChildren();setView('results');
-  const s=resultMetrics(bank.items,selected,penalty);const saved=persist();const daily=celebrate&&typeof recordRoutine==='function'?recordRoutine(path,bank.items,selected):null;
+  const s=resultMetrics(bank.items,selected,penalty);const saved=persist();const daily=celebrate&&typeof recordRoutine==='function'?recordRoutine(path,bank.items,selected,true):null;
   state.textContent='Result: '+s.correct+' correct · '+s.wrong+' incorrect · '+s.skipped+' skipped · Score '+s.score.toFixed(2)+' / '+s.total;
   state.classList.add('result-announcement');state.setAttribute('aria-live','polite');
   const hero=el('div',undefined,'result-hero'),copy=el('div',undefined,'result-copy'),check=el('span','✓','result-check');check.setAttribute('aria-hidden','true');copy.append(check,el('p','ATTEMPT COMPLETE','result-kicker'));
