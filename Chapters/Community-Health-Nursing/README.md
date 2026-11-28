@@ -15,11 +15,11 @@
 
 ## Manual chapter work claim
 
-State: CLAIMED
-Owner: community-pr62-b09-20261128T2130Z
-Scope: PR62 Batch09 National Health Policy 2017 targets and implementation, no shared navigation, PR61 or learner data changes.
-Claimed UTC: 2026-11-28T21:30:00Z
-Expiry UTC: 2026-11-28T22:00:00Z
+State: FREE
+Owner: none
+Scope: none
+Claimed UTC: none
+Expiry UTC: none
 
 Latest candidate: [PR62 — Batch 01](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/pull/62), head `b6157733d7f4e1b0180e98569d35f47ddce7fb84`. Five banks, 100 original MCQs, 400 individual Roman Hinglish option rationales, 100 exam clues, 16 Easy, 55 Medium, 29 Difficult. All bank and candidate index exact remote readbacks passed, 100 distinct normalized stems, four options and aligned key per question. Not live. Preserve four existing originals and two reported adaptations. Resume actual remaining topic banks on the same candidate branch after exclusive ownership, then ten 120-question original-only mocks, then source-traced PYQs. Concept/visual, video and independent release checks remain pending. No repeat retrospective audit during content creation. Preserve other owners and five hourly schedules.
 
@@ -101,3 +101,8 @@ PR62 verified head `0c1e9d5bad97e8c429d3f84c9445c92ceba684ae`. Added 20 family p
 ## PR62 Batch 08 checkpoint — 28 November 2026 UTC
 
 PR62 verified head `575a7e3c9f8418c4506a70909f699d269e69f310`. Added 20 IPHS 2022 facility planning and manpower originals, 80 individual Roman Hinglish rationales, 20 clues, 7 Easy/7 Medium/6 Difficult. Cumulative 476 staged originals, 1904 rationales, 476 clues, 22 base banks and six supplements, 147 Easy/189 Medium/140 Difficult. New bank and index exact readbacks passed; 20 distinct stems and clues, zero structural/key errors or exact matches against 126 adjacent stems. Git comparison confirms one new bank and index append, zero deletions. PR61 preserved at `760510aafdeed4a8aa25bc29e5f1551247988da3`. Coordination 7245953524 and 7246009849; independent disposition of 62 alternate and 18 distinct candidates not found, unchanged allocation register retained. INC management curriculum specifies IPHS; NHM IPHS Volumes I/II/IV text and infrastructure guidance retrieved, Volume I screenshot passed, II/IV screenshot attempts failed. Independent semantic/clinical/difficulty and question-specific historical/video, concepts/visuals, coverage, navigation and CI remain pending. No combined unique credit, mocks or live additions. Next screen national health policy, planning cycles and alternative/institutional services as meaningful residual curriculum gaps, obtain independent overlap approval and certify coverage before exclusive mocks. Preserve learner history and five hourly automations. Released owner community-pr62-b08-20261128T2123Z.
+
+
+## PR62 Batch 09 checkpoint — 28 November 2026 UTC
+
+PR62 verified head `f540bbfa068e553964efde813c036022290bb2e3`. Added 20 National Health Policy 2017 targets and implementation originals, 80 individual Roman Hinglish rationales and 20 clues (7 Easy/7 Medium/6 Difficult). Cumulative 496 staged originals, 1984 rationales, 496 clues, 23 base banks and six supplements, 154 Easy/196 Medium/146 Difficult. New bank and index exact readbacks passed, 20 distinct stems and clues, zero structural/key errors and zero exact matches against 120 relevant adjacent stems; five keys per letter. Git comparison confirms one new bank and index append, zero deletions. PR61 preserved at `760510aafdeed4a8aa25bc29e5f1551247988da3`; handoffs 7246009849 and 7246101233; independent disposition of 62 alternate and 18 distinct candidates outstanding, prior register retained without repeating comparison. MoHFW original policy text and page 5 screenshot verified; alternate mirror failed, PIB excerpts used. Historical targets not claimed as achieved. Independent difficulty calibration, broader clinical/semantic, item-specific historical and video evidence, concepts/visuals, curriculum certification, CI and navigation gates pending. No combined unique count, mocks or live addition. Next screen remaining planning cycles, SDG health targets and institutional/alternative services, obtain independent overlap disposition and certify coverage before exclusive mocks. Preserve all five hourly automations and learner history. Released owner community-pr62-b09-20261128T2130Z.
