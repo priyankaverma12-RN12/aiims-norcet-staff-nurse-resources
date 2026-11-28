@@ -6,14 +6,13 @@ Scope: none
 Claimed UTC: none
 Expiry UTC: none
 
-Last owner: endocrine-b05-20261128-1216Z
-Release: Batch 05 completed staging and exact readbacks on 2026-11-28.
+Last owner: endocrine-b07-15a-20261128T1627Z
+Release: Batch 07 partial 15A completed. Initial package 9bdb8ab43da49c5db7ccfbe523050a732a54f305 exact five-file readback. Corrective Q14 distinct liver-safety objective and concept/evidence update at d83c6506d35f7faec4b2da60f6d96b41924b4ec9, exact three-file readback. All 1449 previous branch blobs preserved. Remote reparse 20 distinct new stems, 80 rationales, 20 clues, 7 Easy/7 Medium/6 Difficult, 5 of each key, zero key/structural defects.
 Draft PR: #54
-Verified checkpoint: baa85c4f053bc8c3245ec884f7d8bbbd708f420b
-Content head: 6cba6b685853b38b29f0f9221f2d326cb2679623
-Checkpoint: Chapters/Endocrine-System/Batch-05-Candidate-Checkpoint.md
-Inventory: 500 staged originals; 2000 individual Roman Hinglish rationales; 500 exam clues; 25 banks; 25 concepts; 25 SVGs; 25 evidence registers.
-Batch 05: 100 originals (29 Easy, 36 Medium, 35 Difficult), 400 rationales. Existing 400 preserved.
-Prior CI 46143424805 succeeded. New exact-head CI: 46144827945: pending/pending.
-No publication or live/mock/PYQ credit. Independent clinical, source, semantic, INC, difficulty/language, video, visual rendering, navigation, latest-main reconciliation and CI gates remain open.
-Next: fresh isolated claim and adjacent coverage screening; prioritize genuinely uncovered diabetes complications, hypoglycemia prevention, pituitary water balance or other verified gaps. Follow PR59 content-first; preserve existing banks, other sessions, learner history and five hourly automations.
+Verified checkpoint: d83c6506d35f7faec4b2da60f6d96b41924b4ec9
+Content head: d83c6506d35f7faec4b2da60f6d96b41924b4ec9
+Checkpoint: Chapters/Endocrine-System/Batch-07-15A-Candidate-Checkpoint.md
+Inventory: 620 staged originals, 2480 individual Roman Hinglish rationales, 620 clues, 31 banks, 31 concepts, 31 SVGs, 31 evidence registers.
+Batch 07: 20/100 staged, 80 further target subject to verified coverage gaps.
+Prior CI 46163812608 passed. New exact-head CI: 46165468704 pending/null.
+No live/mock/PYQ credit. Indexed clinical sources and bounded curriculum mapping, selected legacy and adjacent draft screening completed. Full semantic, independent clinical/difficulty/language, comprehensive curriculum, source/video, rendering, navigation and latest-main reconciliation gates remain open. Next: screen distinct diabetes sick-day prevention, residual calcium/vitamin D differential or other uncovered competencies before authoring. Mocks only after certified topic coverage. Preserve all other sessions, learner history and five hourly automations.

@@ -4,6 +4,30 @@ State: FREE
 Owner: none
 Scope: No active writer lease. Nutrition workstream reserved in draft PR35. Coordinate before candidate or navigation changes.
 
+## Latest released checkpoint — foundational carbohydrate difficulty supplement
+
+Candidate head: 5f48b1a2052f2bbec72d0caeb08f659402c2f8f4
+Draft PR: https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/pull/35
+Prior owner: nutrition-carbohydrate-balance-20261128T1736Z
+
+Added six distinct Easy carbohydrate originals and 24 individual Roman Hinglish rationales under merged PR67, bank f9f1c526c23b8b8715402b568d13c62837717a9b blob 300b5029764fea30e43c513a34c9ebbe67151833. Exact remote readback, 6 aligned keys, 24 English options and rationales, 6 clues/evidence rows and closed answer blocks. Direct FAO dietary carbohydrate composition text verified. Zero normalized exact matches against 140 relevant prior Nutrition and Biochemistry stems. Carbohydrate topic now 6 Easy/16 Medium/4 Difficult, partial balancing. Prior 940 originals and all prior assets preserved; exact candidate delta two added Nutrition-local files, supplement and review. PR description verified.
+
+Staged inventory: 946 original MCQs, 3784 rationales, 47 base banks plus one six-item supplement, 30 guides and 30 SVGs. Four legacy originals and one reported adaptation separately preserved. 10C transfer already completed, not regenerated. Exact 10C review-head CI 46169077259 job 141053123293 failed mobile Progress-filter minimum 44px assertion at website/browser-smoke.py line 726; unit tests and catalog generation passed. Shared website issue to coordinate, not a demonstrated Nutrition-content failure. New exact-head CI 46171473790 pending at inspection. Full independent clinical/dietetic/regulatory and semantic review, INC depth, flagged 07D/07E corrections, AMB 2026, dedicated videos, PR7/8 release, latest-main reconciliation and integration gates remain outstanding. No merge or live/mock/PYQ credit. No other job, website, learner history or automation edits.
+
+Next: continue distinct foundational Easy/Medium deficit supplements for 01B proteins and 01C fats or genuine uncovered INC topics, after relevant adjacent-bank screening. Do not regenerate 10C or the six new 01A questions. Complete mandatory independent and integration gates before publication, and certify topic coverage before original-exclusive mocks and authenticated PYQs.
+
+## Latest released checkpoint — 10C diarrhoea dietary care
+
+Candidate head: b65a6f0a1a2aca63f7355b24ee0748b019d797f3
+Draft PR: https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/pull/35
+Prior owner: nutrition-10c-transfer-20261128T1641Z
+
+Transferred prepared 10C bank, 20 originals (7 Easy/7 Medium/6 Difficult), 80 individual Roman Hinglish rationales, 20 exam clues and evidence rows, 20 aligned correct keys with five per option letter. Bank c1f2f01dc1c41d4c3d3ddaaedbe523621eb1d0f8 blob 2e6996172c7fbe372b3952b4aa392f955cc06a95. Guide 8593c6844f85b36106957b544805e82c79e0a2bc; SVG 52057043f5bcd2b1ed054e83694a7dcc5c3fc2c8 identical to locally rendered Git blob ea1da2f44c5e5ae286ecdcf6b1a689dbcfb2a881. All intended content readbacks passed. Bank and guide transfer status, punctuation and source notes updated. Zero normalized exact matches against 260 relevant prior Nutrition/GI/Child Health/Communicable stems. Four Nutrition-local additions only, all existing content preserved. Review and PR description verified.
+
+Staged inventory: 940 original MCQs, 3760 individual rationales, 47 banks, 30 guides, 30 SVGs; four legacy originals and one adaptation separately preserved. Guide-head CI 46166817744 passed. No final review-head workflow returned when checked. Independent clinical/dietetic/pharmacy/regulatory, comprehensive semantic, full INC depth, AMB 2026 retrieval, flagged corrective clusters, specific item videos and PR7/8 release remain outstanding. No production merge, live/mock/PYQ credit, other workstream, website, learner history or automation changes.
+
+Next: screen genuine residual INC gaps and difficulty deficits under current approved content-first rules. Prioritize distinct new questions and necessary targeted corrections. Do not regenerate 10C or other completed banks. Complete mandatory independent and integration gates before publication. Certify topic coverage before original-exclusive mocks and authenticated topic-mapped PYQs.
+
 ## Latest released checkpoint — 10B adult underweight and oral nutrition rehabilitation
 
 Candidate head: 5c5a892f0dbeac845d2625116b65f3f1892665cd

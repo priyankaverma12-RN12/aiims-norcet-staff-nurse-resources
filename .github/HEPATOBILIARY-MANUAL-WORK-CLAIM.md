@@ -1,10 +1,10 @@
 # Hepatobiliary and Pancreatic System manual chapter claim
 
-State: FREE
-Owner: none
-Scope: No active lease. Chapter candidate reserved in draft PR60. Coordinate before editing candidate or navigation.
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: hepatobiliary-b16-balance-20261128T211032Z
+Scope: PR60 isolated residual difficulty supplements 34B–37B only, no previous bank, shared navigation or other claim edits.
+Claimed UTC: 2026-11-28T21:10:32Z
+Expiry UTC: 2026-11-28T21:40:32Z
 
 ## Released checkpoint — 28 November 2026
 
@@ -66,3 +66,11 @@ Candidate head 9ff9fffc2bd6c993f365af01c0d8793a0b718772. Added 39 Easy originals
 ## Batch 13 partial released checkpoint — 28 November 2026
 
 Candidate head 88db351d6545995752dbdfb0646f7679bda432f8. Added 30 Easy originals across five supplements 24A–28A, 120 separate Roman Hinglish rationales and 30 clues. All five banks, pre-release distractor/key refinements and appended inventory exact readbacks passed. 30 distinct normalized new stems, 120 options and rationales, aligned answer keys and closed details. A/B/C/D 8/8/7/7. Targeted corresponding prior-bank exact comparison against 100 stems, no matches. Previous 71 question files preserved. Cumulative 1,109 staged originals, 4,436 rationales, 1,109 clues, 47 base banks plus 29 supplements (76 question files), six prior guides and one SVG. Difficulty 302 Easy/438 Medium/369 Difficult. No live credit, new mocks or PYQs. Remaining full independent clinical/distractor/semantic, curriculum, source/video, guide/diagram, bounded preflight, PR29/7/8, latest-main and CI publication gates. Historical search leads not authenticated, priority remains editorial. PR69/70 handoff pending. Continue topic 29 onward for genuine Easy/Medium deficits and remaining verified gaps, then balanced original-only mocks after topic coverage is certified. Partial 30/100, do not regenerate. Preserve other claims, learner history and five hourly schedules.
+
+## Batch 14 partial released checkpoint — 28 November 2026
+
+Candidate head 47bd4fb2848593e264d1156f5647b59a59cf3c27. Added 30 Easy originals in 29A–33A, 120 individual rationales and 30 clues. Exact five new bank, SBP Q4 corrective and inventory readbacks passed; 30 distinct normalized stems, zero exact matches against 100 corresponding prior stems; 120 options/rationales, aligned keys, closed details. Cumulative 1,139 staged originals, 4,556 rationales, 1,139 clues, 47 base banks plus 34 supplements (81 files), six guides and one SVG. Difficulty 332 Easy/438 Medium/369 Difficult. Previous 76 question files preserved. No live credit, mock or PYQ. Dedicated deficit balancing remains partial; resume topic 34 onward under PR67. Independent clinical/semantic/distractor, source/video, concepts/diagrams, curriculum, preflight and PR29/7/8 latest-main CI gates outstanding. No policy edits, other claim changes, learner history or schedule changes. Released only own claim.
+
+## Batch 15 partial released checkpoint — 28 November 2026
+
+Candidate head 77ac2b78bb3026fd5913e355c7958a38574f5f19. Added 24 Easy originals in 34A–37A, 96 individual rationales and 24 clues. Exact four bank writes, two corrections and inventory readbacks passed. Final 24 distinct stems, zero exact matches against 132 targeted prior stems, 96 options/rationales, 24 aligned keys and closed details. Cumulative 1,163 staged originals, 4,652 rationales, 1,163 clues, 47 base banks plus 38 supplements (85 question files), six guides and one SVG. Difficulty 356 Easy/438 Medium/369 Difficult. Previous 81 question files preserved. Topics 38–47 already approximately balanced. First forward deficit pass complete, residual topic deficits and genuine curriculum gaps remain; no certification or mocks yet. Continue targeted deficit-based authorship, then curriculum certification and original-exclusive balanced mocks under PR67. Independent clinical/semantic/distractor, source/video, concepts/diagrams, preflight, navigation, reconciliation and CI gates pending. No live credit, mock, PYQ, policy changes, other claim changes or learner history/schedule changes. Released only own claim.
