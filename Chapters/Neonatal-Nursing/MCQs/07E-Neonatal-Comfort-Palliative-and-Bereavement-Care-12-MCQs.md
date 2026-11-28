@@ -4,27 +4,27 @@
 
 [Chapter](../README.md) · [Concepts](../Concepts/07E-Neonatal-Comfort-Palliative-and-Bereavement-Care.md) · [Evidence](../Previous-Year-Questions/07E-Neonatal-Comfort-Palliative-and-Bereavement-Care-Evidence.md)
 
-### Q01. What is the main purpose of neonatal palliative care when a baby has a life-limiting condition?
+### Q01. A life-limiting fetal condition is diagnosed before delivery. When may a perinatal palliative care service first become involved?
 
 **Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original practice
 
-- **A.** Discontinue all nursing care once cure is unlikely
-- **B.** Maintain intensive interventions regardless of the baby's condition and agreed goals
-- **C.** Promote the infant's comfort and quality of life while supporting the family
-- **D.** Provide emotional support only after the infant dies
+- **A.** Only after an unsuccessful course of neonatal intensive care
+- **B.** Only after the newborn has died
+- **C.** During pregnancy, following the diagnosis and family-centred assessment
+- **D.** Only after the baby's first outpatient visit
 
 <details><summary>✅ Correct answer and detailed explanation</summary>
 
-**Correct answer: C. Promote the infant's comfort and quality of life while supporting the family**
+**Correct answer: C. During pregnancy, following the diagnosis and family-centred assessment**
 
-- **A — Incorrect:** Cure unlikely hone se nursing care ki zaroorat end nahi hoti. Comfort aur assessment continue hote hain.
-- **B — Incorrect:** Interventions ke benefits aur burdens agreed goals ke saath review hote hain. Har intensive intervention automatically beneficial nahi hoti.
-- **C — Correct:** Palliative care baby ke pain aur discomfort ko reduce karti hai aur family ko decision aur care mein support karti hai. Yeh active individualized clinical care hai.
-- **D — Incorrect:** Family support diagnosis se bereavement tak continue ho sakti hai. Sirf death ke baad shuru nahi hoti.
+- **A — Incorrect:** Intensive care ka unsuccessful hona prerequisite nahi hai. Antenatal planning delivery ke time family aur neonatal team ko prepare kar sakti hai.
+- **B — Incorrect:** Bereavement support death ke baad continue ho sakta hai, lekin palliative care usse pehle diagnosis ke time bhi shuru ho sakti hai.
+- **C — Correct:** Life-limiting fetal condition diagnose hone par antenatal palliative support offer kiya ja sakta hai. Family ke saath birth plan, expected clinical needs aur comfort priorities discuss ki ja sakti hain.
+- **D — Incorrect:** Outpatient visit tak wait karne se delivery aur immediate newborn period ke care-planning opportunities miss ho sakti hain.
 
-**Exam clue:** Palliative care is active comfort-focused care.
+**Exam clue:** Perinatal palliative care may begin before birth.
 
-**Reference:** [Clinical source](https://newborn-health-standards.org/standards/standards-english/ethical-decisions/palliative-care/) · [Concepts](../Concepts/07E-Neonatal-Comfort-Palliative-and-Bereavement-Care.md)
+**Reference:** [European neonatal standards](https://newborn-health-standards.org/standards/standards-english/ethical-decisions/palliative-care/) · [Concepts](../Concepts/07E-Neonatal-Comfort-Palliative-and-Bereavement-Care.md)
 
 **YouTube MCQ practice:** Individual coverage verification pending.
 
