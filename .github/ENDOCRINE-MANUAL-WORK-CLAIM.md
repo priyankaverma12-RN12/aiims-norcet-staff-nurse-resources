@@ -1,10 +1,10 @@
 # Endocrine manual work claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: publication-pr54-reconcile-20261128T211827Z
+Scope: isolated PR54 exact 135-file reconciliation to verified production base only; no clinical changes, navigation edits or live merge.
+Claimed UTC: 2026-11-28T21:18:27Z
+Expiry UTC: 2026-11-28T21:48:27Z
 
 Last owner: endocrine-b07-15a-20261128T1627Z
 Release: Batch 07 partial 15A completed. Initial package 9bdb8ab43da49c5db7ccfbe523050a732a54f305 exact five-file readback. Corrective Q14 distinct liver-safety objective and concept/evidence update at d83c6506d35f7faec4b2da60f6d96b41924b4ec9, exact three-file readback. All 1449 previous branch blobs preserved. Remote reparse 20 distinct new stems, 80 rationales, 20 clues, 7 Easy/7 Medium/6 Difficult, 5 of each key, zero key/structural defects.
