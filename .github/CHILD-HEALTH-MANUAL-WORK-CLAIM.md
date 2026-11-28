@@ -1,10 +1,10 @@
 # Child Health Nursing manual chapter claim
 
-State: FREE
-Owner: none
-Scope: Reserved continuation of draft PR45; no active writer
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: issue72-pr45-publish-46196952617
+Scope: Publication only of existing 60 Child Health candidate paths.
+Claimed UTC: 2026-11-28T22:43:21.753Z
+Expiry UTC: 2026-11-28T23:13:21.753Z
 
 ## Verified checkpoint — Batch 07 targeted correction
 
