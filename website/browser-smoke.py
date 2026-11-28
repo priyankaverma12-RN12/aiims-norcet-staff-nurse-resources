@@ -853,6 +853,24 @@ try:
             audit=browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce")
             audit.route("https://raw.githubusercontent.com/**/main/Chapters/**",pinned_chapter_source)
             audit_page=audit.new_page()
+            audit_page.goto(base,wait_until="domcontentloaded")
+            ready(audit_page)
+            expect(audit_page.locator("#home-inventory")).to_be_visible()
+            inv_kinds=("mcq","mock","pyq","imported","embedded")
+            inv_totals=inventory["totals"]
+            expected_total=audit_page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(inv_totals[k] for k in inv_kinds))
+            expect(audit_page.locator("#home-inventory-total")).to_have_text(expected_total)
+            for kind in inv_kinds:
+                expect(audit_page.locator("#home-question-count-"+kind)).to_have_text(audit_page.evaluate("(n)=>n.toLocaleString('en-IN')",inv_totals[kind]))
+            expect(audit_page.locator("#home-question-breakdown")).to_be_visible()
+            no_overflow(audit_page)
+            audit_page.locator("#library-link").click()
+            expect(audit_page.locator("#library #library-overview")).to_be_visible()
+            expect(audit_page.locator("#mcq-total")).to_have_text(expected_total)
+            for kind in inv_kinds:
+                expect(audit_page.locator("#question-count-"+kind)).to_have_text(audit_page.evaluate("(n)=>n.toLocaleString('en-IN')",inv_totals[kind]))
+            no_overflow(audit_page)
+            print(f"Home and Library five-category inventory exact at {width}x{height}: {expected_total}",flush=True)
             for chapter_record in inventory["chapters"]:
                 chapter_path="Chapters/"+chapter_record["id"]+"/README.md"
                 audit_page.goto(base+"?"+urlencode({"doc":chapter_path}),wait_until="domcontentloaded")
