@@ -1,6 +1,8 @@
 # Pharmacology
 
-**Topic expansion, incomplete curriculum.** This release candidate contains 144 original topic MCQ slots (140 new originals and four preserved starters). Production counts are confirmed by the dynamic Study Hub after deployment.
+**Verified published inventory (29 November 2026 IST): 144 topic MCQs · 0 mock slots · 4 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46199489078).
+
+Study expansion in progress; availability does not imply learner completion or full curriculum certification. [Browse all MCQ banks](MCQs/).
 
 | Section | Open |
 |---|---|
