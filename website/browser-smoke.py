@@ -669,6 +669,8 @@ try:
             no_overflow(mobile)
             mobile.clock.fast_forward(61000)
             expect(mobile.locator(".quiz-panel [role=status]")).to_contain_text("44 skipped")
+            assert mobile.evaluate("()=>performanceStudyStats(loadRoutine()).daily.unanswered")==44
+            assert mobile.evaluate("()=>performanceStudyStats(loadRoutine()).daily.solved")==0
             expect(mobile.locator(".result-heading")).to_be_visible()
             expect(mobile.locator(".result-score")).to_contain_text("0.0%")
             if width<=600:
