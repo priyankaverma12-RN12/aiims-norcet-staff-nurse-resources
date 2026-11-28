@@ -1,10 +1,10 @@
 # Hepatobiliary and Pancreatic System manual chapter claim
 
-State: CLAIMED
-Owner: hepatobiliary-b17-20261128T211821Z
-Scope: PR60 isolated hereditary pancreatitis and congenital bile duct cyst nursing banks only, excluding neonatal jaundice and existing pancreatic intervention objectives. No navigation or other claim edits.
-Claimed UTC: 2026-11-28T21:18:21Z
-Expiry UTC: 2026-11-28T21:48:21Z
+State: FREE
+Owner: none
+Scope: No active lease. Chapter candidate reserved in draft PR60. Coordinate before editing candidate or navigation.
+Claimed UTC: none
+Expiry UTC: none
 
 ## Released checkpoint — 28 November 2026
 
@@ -78,3 +78,7 @@ Candidate head 77ac2b78bb3026fd5913e355c7958a38574f5f19. Added 24 Easy originals
 ## Batch 16 partial released checkpoint — 29 November 2026 IST
 
 Candidate head b640c88d8270221f915c1bb5f0a115f44d549d58. Added 17 distinct residual Easy originals, 68 individual Roman Hinglish rationales and 17 clues across 06B/07B/34B/35B/36B/37B. All six bank and inventory writes exactly read back. Final parser 17 distinct stems, zero normalized exact matches against 156 targeted earlier stems, 68 options/rationales, 17 aligned keys and closed details. Cumulative 1,180 staged originals, 4,720 rationales, 1,180 clues, 47 base banks plus 44 supplements (91 question files), six guides and one SVG. Difficulty 373 Easy/438 Medium/369 Difficult. Earlier 85 question files preserved. No padding or new-topic 99 batch claimed. No live credit, mock or PYQ. Continue bounded genuine gap checks and deficit authorship, reconcile individual INC objectives and sibling allocations (including hereditary pancreatitis, congenital biliary and hepatic trauma where distinct). Coverage certification still pending, no mocks before it. Independent clinical/semantic/distractor, local source/protocol/video, concepts/diagrams, preflight, navigation, latest-main and CI gates pending. No other claims, policy, learner history or schedule changes. Released only own claim.
+
+## Batch 17 released checkpoint — 29 November 2026 IST
+
+Candidate head 9825e4c48ed1eb78c52645db31aae478be8fc3c4. Added 99 originals exactly 33 Easy/33 Medium/33 Difficult across five new banks (hereditary pancreatitis, congenital biliary cysts, adult hepatic trauma, hydatid cysts and gallbladder polyps), 396 individual rationales and 99 clues. Five initial bank writes, three intra-batch objective corrections and inventory exact readbacks passed. Final parser 99 distinct normalized stems, 396 options/rationales, 99 aligned keys and closed details, no structural errors. Zero exact matches against 200 targeted earlier base-bank stems. Previous 91 question files unchanged. Cumulative 1,279 staged originals, 5,116 rationales, 1,279 clues, 52 base banks and 44 supplements (96 question files), six guides and one SVG. Difficulty 406 Easy/471 Medium/402 Difficult. No live credit, mock or PYQ. Bilirubin disorders deferred pending sibling scope clarification. Next bounded INC curriculum reconciliation and remaining genuine gap/deficit checks, then original-exclusive mocks only after meaningful topic coverage certification. Independent clinical/semantic/distractor, source/video, concepts/diagrams, preflight, navigation, latest-main reconciliation and CI gates pending. Other claims, learner history and five hourly schedules preserved. Released only own claim.

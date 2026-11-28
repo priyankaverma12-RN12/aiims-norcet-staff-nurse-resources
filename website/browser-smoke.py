@@ -83,7 +83,7 @@ try:
         expect(page.locator("#library")).to_be_hidden()
         expect(page.locator("#home #library")).to_have_count(0)
         expect(cards).to_have_count(0)
-        for panel_id in ("#library-overview","#daily-panel","#recent-panel","#saved-panel"):
+        for panel_id in ("#performance-panel","#daily-panel","#recent-panel","#saved-panel"):
             expect(page.locator(panel_id)).to_have_attribute("open","")
         count = int(page.locator("#chapter-total").text_content())
         assert count >= 35, f"Expected at least 35 chapters, found {count}"
@@ -100,17 +100,41 @@ try:
         assert page.evaluate("""()=>{const holder=document.createElement('div');holder.innerHTML=DOMPurify.sanitize('<details><summary>Answer</summary><p>Safe text</p></details><script>unsafe</script><img src=x onerror=unsafe>',{ADD_TAGS:['details','summary'],FORBID_TAGS:['style','iframe','form'],FORBID_ATTR:['style','srcset']});return !!holder.querySelector('details summary')&&!holder.querySelector('script,[onerror]')}""")
         assert page.locator(".topbar").evaluate("e=>getComputedStyle(e).position")== "sticky"
         # V11.2: actual computed layout, keyboard focus and daily milestone grid.
-        expect(page.locator("#library-overview")).to_have_attribute("open","")
-        assert page.locator(".stats>.stat").count()==7
-        assert page.locator(".stats").evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")==7
-        assert page.locator(".stats").bounding_box()["height"]<=110
+        expect(page.locator("#home #library-overview")).to_have_count(0)
+        expect(page.locator("#home-question-total")).to_contain_text("available questions")
+        expect(page.locator("#library-overview")).to_be_hidden()
+        expect(page.locator("#performance-panel")).to_have_attribute("open","")
+        expect(page.locator(".performance-period")).to_have_count(3)
+        expect(page.locator(".performance-stat[data-kind=accuracy] strong")).to_have_text("—")
+        page.evaluate("""()=>{const d=emptyRoutine(),q=[{id:'1',stem:'Fixture A',options:['A','B','C','D'],key:'A'},{id:'2',stem:'Fixture B',options:['A','B','C','D'],key:'B'},{id:'3',stem:'Fixture C',options:['A','B','C','D'],key:'C'}];updateRoutine(d,'fixture',q,{1:'A',2:'A'},localDay(),true);saveRoutine(d);document.dispatchEvent(new CustomEvent('study-progress-change'))}""")
+        expect(page.locator(".performance-period[data-period=daily] strong")).to_have_text("2")
+        expect(page.locator(".performance-stat[data-kind=accuracy] strong")).to_have_text("50.0%")
+        expect(page.locator(".performance-stat[data-kind=correct] strong")).to_have_text("1")
+        expect(page.locator(".performance-stat[data-kind=incorrect] strong")).to_have_text("1")
+        expect(page.locator(".performance-stat[data-kind=unanswered] strong")).to_have_text("1")
+        expect(page.locator(".performance-period[data-period=daily] .period-accuracy")).to_have_text("Accuracy 50.0%")
+        expect(page.locator(".performance-period[data-period=daily] .period-correct")).to_have_text("1 / 2 correct")
+        expect(page.locator(".performance-stat[data-kind=incorrect] small")).to_have_text("50.0% of graded")
+        expect(page.locator(".performance-stat[data-kind=unanswered] small")).to_have_text("33.3% of recorded slots")
+        page.evaluate("()=>{const d=loadRoutine();delete d.outcomes;saveRoutine(d);document.dispatchEvent(new CustomEvent('study-progress-change'))}")
+        expect(page.locator(".performance-period[data-period=daily] .period-accuracy")).to_have_text("Accuracy 50.0%")
+        page.locator(".performance-period[data-period=weekly]").click()
+        expect(page.locator(".performance-heading")).to_contain_text("This week")
+        page.locator(".performance-period[data-period=monthly]").click()
+        expect(page.locator(".performance-heading")).to_contain_text("This month")
+        page.evaluate("()=>{localStorage.removeItem(routineKey);document.dispatchEvent(new CustomEvent('study-progress-change'))}")
+        expect(page.locator(".performance-period[data-period=daily] strong")).to_have_text("0")
         assert page.locator(".hero").bounding_box()["height"]<=240
-        assert page.locator(".stats").bounding_box()["y"]<page.locator("#daily-study").bounding_box()["y"]
-        expect(page.locator(".daily-week-details")).not_to_have_attribute("open","")
+        assert page.locator("#performance-panel").bounding_box()["y"]<page.locator("#daily-study").bounding_box()["y"]
+        expect(page.locator(".daily-week-details")).to_have_attribute("open","")
+        expect(page.locator(".study-day.today")).to_be_visible()
+        expect(page.locator(".week-highlights .week-highlight")).to_have_count(3)
+        expect(page.locator(".study-day.today .week-outcome")).to_have_count(4)
+        page.locator(".daily-week-details>summary").click()
+        expect(page.locator(".study-day.today")).to_be_hidden()
         page.locator(".daily-week-details>summary").click()
         expect(page.locator(".study-day.today")).to_be_visible()
-        page.locator(".daily-week-details>summary").click()
-        print("V11.7 compact desktop overview dimensions:",page.locator(".hero").bounding_box()["height"],page.locator(".stats").bounding_box()["height"],flush=True)
+        print("V11.7 compact desktop overview dimensions:",page.locator(".hero").bounding_box()["height"],page.locator("#performance-panel").bounding_box()["height"],flush=True)
         assert page.locator(".daily-milestones").evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")==4
         page.keyboard.press("Tab")
         page.locator("#library-link").focus()
@@ -123,6 +147,16 @@ try:
         expect(page.locator("#library-link")).to_have_attribute("aria-current","page")
         assert __import__("urllib.parse",fromlist=["parse_qs"]).parse_qs(__import__("urllib.parse",fromlist=["urlsplit"]).urlsplit(page.url).query)["library"]==["1"]
         expect(cards).to_have_count(count,timeout=30000)
+        expect(page.locator("#library #library-overview")).to_be_visible()
+        totals=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))["totals"]
+        kinds=("mcq","mock","pyq","imported","embedded")
+        expect(page.locator("#mcq-total")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(totals[k] for k in kinds)))
+        for kind in kinds:
+            expect(page.locator("#question-count-"+kind)).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",totals[kind]))
+        expect(page.locator("#question-breakdown")).to_be_visible()
+        assert page.locator(".stats>.stat").count()==7
+        assert page.locator(".stats").evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")==7
+        assert page.locator(".stats").bounding_box()["height"]<=110
         assert page.locator(".chapter-group").count() >= 8
         page.goto(base+"#library")
         expect(cards).to_have_count(count,timeout=30000)
@@ -131,7 +165,7 @@ try:
         page.locator("#home-link").click()
         expect(page.locator("#home")).to_be_visible()
         expect(page.locator("#library")).to_be_hidden()
-        for panel_id in ("#library-overview","#daily-panel","#recent-panel","#saved-panel"):
+        for panel_id in ("#performance-panel","#daily-panel","#recent-panel","#saved-panel"):
             expect(page.locator(panel_id)).to_have_attribute("open","")
         page.locator("#library-link").click()
         expect(cards).to_have_count(count,timeout=30000)
@@ -498,29 +532,33 @@ try:
             expect(mobile.locator("#library")).to_be_hidden()
             expect(mobile.locator("#home #library")).to_have_count(0)
             expect(mobile.locator("#chapters .chapter")).to_have_count(0)
-            for panel_id in ("#library-overview","#daily-panel","#recent-panel","#saved-panel"):
+            for panel_id in ("#performance-panel","#daily-panel","#recent-panel","#saved-panel"):
                 expect(mobile.locator(panel_id)).to_have_attribute("open","")
             no_overflow(mobile)
             if width<=600:
-                expect(mobile.locator("#library-overview")).to_have_attribute("open","")
-                expect(mobile.locator("#chapter-total")).to_be_visible()
-                assert mobile.locator(".stats").evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")==6
-                assert mobile.locator(".stats").bounding_box()["height"]<=255
+                expect(mobile.locator("#library-overview")).to_be_hidden()
+                expect(mobile.locator("#performance-panel")).to_have_attribute("open","")
+                expect(mobile.locator(".performance-period")).to_have_count(3)
+                expect(mobile.locator(".performance-stat")).to_have_count(4)
                 print(f"V11.7 measured narrow hero at {width}: {mobile.locator('.hero').bounding_box()['height']:.1f}px",flush=True)
                 assert mobile.locator(".hero").bounding_box()["height"]<=300
                 assert mobile.locator(".hero-actions .cta").bounding_box()["height"]>=43
                 assert mobile.locator(".hero-secondary").bounding_box()["height"]>=43
-                assert mobile.locator(".stats").bounding_box()["y"]<mobile.locator("#daily-study").bounding_box()["y"]
+                assert mobile.locator("#performance-panel").bounding_box()["y"]<mobile.locator("#daily-study").bounding_box()["y"]
                 assert mobile.locator(".daily-milestones").evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")==2
-                expect(mobile.locator(".daily-week-details")).not_to_have_attribute("open","")
+                expect(mobile.locator(".daily-week-details")).to_have_attribute("open","")
+                expect(mobile.locator(".study-day.today")).to_be_visible()
+                expect(mobile.locator(".week-highlights .week-highlight")).to_have_count(3)
+                expect(mobile.locator(".study-day.today .week-outcome")).to_have_count(4)
+                mobile.locator(".daily-week-details>summary").tap()
+                expect(mobile.locator(".study-day.today")).to_be_hidden()
                 mobile.locator(".daily-week-details>summary").tap()
                 expect(mobile.locator(".study-day.today")).to_be_visible()
-                mobile.locator(".daily-week-details>summary").tap()
-                mobile.locator("#library-overview>summary").tap()
-                expect(mobile.locator("#chapter-total")).not_to_be_visible()
-                mobile.locator("#library-overview>summary").tap()
-                expect(mobile.locator("#chapter-total")).to_be_visible()
-                print(f"V11.7 compact mobile {width}: hero {mobile.locator('.hero').bounding_box()['height']:.0f}px, inventory {mobile.locator('.stats').bounding_box()['height']:.0f}px.",flush=True)
+                mobile.locator("#performance-panel>summary").tap()
+                expect(mobile.locator("#home-performance")).not_to_be_visible()
+                mobile.locator("#performance-panel>summary").tap()
+                expect(mobile.locator("#home-performance")).to_be_visible()
+                print(f"V11.7 compact mobile {width}: hero {mobile.locator('.hero').bounding_box()['height']:.0f}px, inventory {mobile.locator('#performance-panel').bounding_box()['height']:.0f}px.",flush=True)
                 expect(mobile.locator("#nav-more")).not_to_have_attribute("open","")
                 mobile.locator("#nav-more>summary").tap()
                 expect(mobile.locator("#saved-link")).to_be_visible()
@@ -545,6 +583,9 @@ try:
             mobile.locator("#library-link").tap()
             expect(mobile.locator("#chapters .chapter").first).to_be_visible(timeout=30000)
             expect(mobile.locator("#home")).to_be_hidden()
+            expect(mobile.locator("#library #library-overview")).to_be_visible()
+            if width<=600:
+                assert mobile.locator(".stats").bounding_box()["height"]<=255
             expect(mobile.locator("#library-link")).to_have_attribute("aria-current","page")
             assert "?library=1" in mobile.url
             if width<=600:
@@ -649,6 +690,8 @@ try:
             no_overflow(mobile)
             mobile.clock.fast_forward(61000)
             expect(mobile.locator(".quiz-panel [role=status]")).to_contain_text("44 skipped")
+            assert mobile.evaluate("()=>performanceStudyStats(loadRoutine()).daily.unanswered")==44
+            assert mobile.evaluate("()=>performanceStudyStats(loadRoutine()).daily.solved")==0
             expect(mobile.locator(".result-heading")).to_be_visible()
             expect(mobile.locator(".result-score")).to_contain_text("0.0%")
             if width<=600:
