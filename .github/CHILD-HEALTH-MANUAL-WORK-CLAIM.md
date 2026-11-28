@@ -1,10 +1,10 @@
 # Child Health Nursing manual chapter claim
 
-State: FREE
-Owner: none
-Scope: Reserved continuation of draft PR45; no active writer
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: issue72-pr45-reconcile-20261128T2231Z
+Scope: Reconcile exact 60 additive Child Health files onto latest main.
+Claimed UTC: 2026-11-28T22:31:00Z
+Expiry UTC: 2026-11-28T23:01:00Z
 
 ## Verified checkpoint — Batch 07 targeted correction
 
