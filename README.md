@@ -12,18 +12,18 @@
 
 ## 📊 Verified question inventory
 
-**18,877 available question slots · 15,537 topic MCQs · 36 chapters**
+**19,449 available question slots · 16,109 topic MCQs · 36 chapters**
 
 | Question category | Published slots |
 |---|---:|
-| Topic MCQs | 15,537 |
+| Topic MCQs | 16,109 |
 | Mock questions | 2,730 |
 | Reported PYQs | 440 |
 | Imported MCQs | 90 |
 | Embedded MCQs | 80 |
-| **Total** | **18,877** |
+| **Total** | **19,449** |
 
-Verified snapshot: 29 November 2026 (IST), [successful production deployment](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46198094235). Slots may repeat across categories; this is not a unique-question count. Reported PYQs are not all authenticated official questions. For the latest dynamic inventory, open the [Nursing Study Hub](https://priyankaverma12-rn12.github.io/aiims-norcet-staff-nurse-resources/).
+Verified snapshot: 29 November 2026 (IST), [successful production deployment](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46198551485). Slots may repeat across categories; this is not a unique-question count. Reported PYQs are not all authenticated official questions. For the latest dynamic inventory, open the [Nursing Study Hub](https://priyankaverma12-rn12.github.io/aiims-norcet-staff-nurse-resources/).
 
 > Ye hamari step-by-step nursing preparation ka repo hai. **Study-ready material bhi publish kiya ja sakta hai jab learner explicitly poora syllabus taiyar karne ko bole.** Medical words English mein, explanation simple Hindi-English mein.
 
