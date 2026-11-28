@@ -65,12 +65,12 @@
 
 - **A.** Open tray contaminated material ko safely contain nahi karti.
 - **B.** Food basket biomedical laboratory waste processing ke liye suitable nahi hai.
-- **C.** Live ya attenuated vaccine waste laboratory waste group mein aata hai. Schedule I autoclave-safe bags ya containers specify karta hai aur approved pretreatment follow karna chahiye.
+- **C.** Live ya attenuated vaccine waste laboratory waste group mein aata hai. 2018 amendment ke baad Schedule I, yellow category (h), autoclave, microwave ya hydroclave ke liye suitable plastic bags ya containers specify karta hai. Diye gaye options mein C sahi hai, kyunki container validated autoclave process ke compatible hai. Facility apne approved on-site pretreatment method ke according suitable container select karti hai.
 - **D.** Municipal bag required laboratory waste pretreatment aur containment provide nahi karta.
 
-**Exam clue:** Live vaccine waste ko approved laboratory pretreatment pathway mein rakho.
+**Exam clue:** Live vaccine waste ke liye approved pretreatment method ke compatible container select karo.
 
-**Reference:** [CPCB, Bio-Medical Waste Management Rules 2016, Schedule I](https://cpcb.nic.in/uploads/Projects/Bio-Medical-Waste/Bio-medical_Waste_Management_Rules_2016.pdf).
+**Reference:** [Bio-Medical Waste Management Rules 2016, Schedule I](https://www.mpcb.gov.in/sites/default/files/biomedical-waste/BiomedicalWasteMangementRules201603032020.pdf) and [2018 amendment, G.S.R. 234(E), Schedule I yellow (h)](https://mpcb.gov.in/sites/default/files/biomedical-waste/BiomedicalWasteManagementRules2016Amended16032018.pdf).
 
 </details>
 
@@ -136,7 +136,7 @@
 **Correct answer: B. White translucent**
 
 - **A.** Red bag mein sharp needle rakhne se puncture hazard create hota hai.
-- **B.** Schedule I sharps mein used aur discarded unused needles bhi include karta hai. Inhe puncture-resistant designated white translucent container mein rakho.
+- **B.** Schedule I white translucent category mein needles aur doosre discarded metal sharps listed hain. Is discarded needle se puncture injury ho sakti hai, chahe needle use nahi hui ho. Isliye ise designated puncture-proof, leak-proof aur tamper-proof white translucent sharps container mein discard karo.
 - **C.** Yellow soiled waste bag needle puncture se adequate protection nahi deti.
 - **D.** Blue glass stream metal needle ke liye specified sharps pathway nahi hai.
 
@@ -148,4 +148,4 @@
 
 ## Candidate status
 
-Bounded related-bank stem and learning-task screen. Independent clinical and comprehensive semantic review, specific video evidence, navigation and CI pending. Indian rules checked in extracted original Gazette text, PDF visual retrieval failed and current consolidated amendment check pending. No live credit before integration.
+Bounded related-bank stem and learning-task screen. Independent clinical and comprehensive semantic review, specific video evidence, navigation and CI pending. Targeted Gazette and amendment evidence recorded in PR68 comment 7246078739. Original Gazette page images and available English amendment text were reviewed. Amendment page-image verification remains unavailable. Q3 and Q6 rationales clarified without changing stems, options, answer keys or difficulty labels. This is a targeted source correction, not independent clinical approval or a comprehensive consolidated legal review. No live credit before integration.
