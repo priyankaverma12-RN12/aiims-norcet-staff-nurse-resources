@@ -119,10 +119,14 @@ try:
         expect(page.locator(".performance-period[data-period=daily] strong")).to_have_text("0")
         assert page.locator(".hero").bounding_box()["height"]<=240
         assert page.locator("#performance-panel").bounding_box()["y"]<page.locator("#daily-study").bounding_box()["y"]
-        expect(page.locator(".daily-week-details")).not_to_have_attribute("open","")
+        expect(page.locator(".daily-week-details")).to_have_attribute("open","")
+        expect(page.locator(".study-day.today")).to_be_visible()
+        expect(page.locator(".week-highlights .week-highlight")).to_have_count(3)
+        expect(page.locator(".study-day.today .week-outcome")).to_have_count(4)
+        page.locator(".daily-week-details>summary").click()
+        expect(page.locator(".study-day.today")).to_be_hidden()
         page.locator(".daily-week-details>summary").click()
         expect(page.locator(".study-day.today")).to_be_visible()
-        page.locator(".daily-week-details>summary").click()
         print("V11.7 compact desktop overview dimensions:",page.locator(".hero").bounding_box()["height"],page.locator("#performance-panel").bounding_box()["height"],flush=True)
         assert page.locator(".daily-milestones").evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")==4
         page.keyboard.press("Tab")
@@ -529,10 +533,14 @@ try:
                 assert mobile.locator(".hero-secondary").bounding_box()["height"]>=43
                 assert mobile.locator("#performance-panel").bounding_box()["y"]<mobile.locator("#daily-study").bounding_box()["y"]
                 assert mobile.locator(".daily-milestones").evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")==2
-                expect(mobile.locator(".daily-week-details")).not_to_have_attribute("open","")
+                expect(mobile.locator(".daily-week-details")).to_have_attribute("open","")
+                expect(mobile.locator(".study-day.today")).to_be_visible()
+                expect(mobile.locator(".week-highlights .week-highlight")).to_have_count(3)
+                expect(mobile.locator(".study-day.today .week-outcome")).to_have_count(4)
+                mobile.locator(".daily-week-details>summary").tap()
+                expect(mobile.locator(".study-day.today")).to_be_hidden()
                 mobile.locator(".daily-week-details>summary").tap()
                 expect(mobile.locator(".study-day.today")).to_be_visible()
-                mobile.locator(".daily-week-details>summary").tap()
                 mobile.locator("#performance-panel>summary").tap()
                 expect(mobile.locator("#home-performance")).not_to_be_visible()
                 mobile.locator("#performance-panel>summary").tap()
