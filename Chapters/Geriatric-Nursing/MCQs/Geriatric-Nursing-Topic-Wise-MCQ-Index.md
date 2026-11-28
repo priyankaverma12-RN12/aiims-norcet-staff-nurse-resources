@@ -8,8 +8,8 @@ Yeh practice material abhi isolated review branch par hai. Isse live syllabus co
 | [02 Comprehensive Geriatric Assessment](02-Comprehensive-Geriatric-Assessment-20-MCQs.md) | 20 | 80 |
 | [03 Falls and Frailty](03-Falls-and-Frailty-20-MCQs.md) | 20 | 80 |
 | [04 Delirium and Dementia](04-Delirium-and-Dementia-20-MCQs.md) | 20 | 80 |
-| [05 Polypharmacy and Medication Safety](05-Polypharmacy-and-Medication-Safety-20-MCQs.md) | 20 | 80 |
-| **Total newly authored candidate questions** | **100** | **400** |
+| [05 Polypharmacy and Medication Safety](05-Polypharmacy-and-Medication-Safety-20-MCQs.md) | 19 | 76 |
+| **Current Batch 01 scored candidates** | **99** | **396** |
 
 [Four legacy starter questions](Geriatric-Nursing-Topic-Wise-Starter-MCQs.md) · [Chapter](../README.md) · [Topic coverage map](../Concepts/Geriatric-Nursing-Topic-Coverage-Map.md) · [Mock plan](../Mock-Tests/Geriatric-Nursing-Mock-Test-Plan.md) · [Historical research register](../Previous-Year-Questions/Geriatric-Nursing-Past-Paper-Research-Register.md)
 
@@ -55,7 +55,7 @@ Cumulative Batch 02: 60 originals, 240 rationales, three guides and three SVGs. 
 | [09 Caregiver support](09-Caregiver-Support-and-Care-Continuity-20-MCQs.md) | 20 | 80 | [Notes](../Concepts/Caregiver-Support-and-Care-Continuity.md) | [SVG](../Assets/caregiver-support-pathway.svg) |
 | [10 Community geriatric care and NPHCE](10-Community-Geriatric-Care-and-NPHCE-20-MCQs.md) | 20 | 80 | [Notes](../Concepts/Community-Geriatric-Care-and-NPHCE.md) | [SVG](../Assets/nphce-community-care-pathway.svg) |
 | **Batch 02** | **100** | **400** | **5** | **5** |
-| **Batch 01 + 02 staged originals** | **200** | **800** | | |
+| **Batch 01 + 02 current scored candidates** | **199** | **796** | | |
 
 Question bank head: `8bfee6a79be2b77c65a3fc588772ed3d21a808f5`. Four preserved legacy originals separate. No live credit, no mock or historical PYQ additions. Targeted comparison against Foundations mobility/rehabilitation, geriatric CGA, falls, dementia and community bank tasks completed for authoring. Independent clinical, distractor difficulty, complete semantic uniqueness, dedicated item video playback/mapping, full preflight and PR8 release remain pending. Batch 01 detailed concept gaps remain. Do not merge before review.
 
@@ -69,3 +69,8 @@ Batch 01 companion concepts: [Normal aging, CGA, falls and frailty](../Concepts/
 ## Corrective audit checkpoint — 28 November 2026
 
 [Question-level corrective review, source evidence, INC depth map and semantic flags](Geriatric-Corrective-Audit-Register-2026-11-28.md) at bank commit `d1a9bdbf31ffc2b53c1eb062407e67cd677450d9`. NPHCE Q1–20 and caregiver Q1–20 reviewed in a bounded AI clinical pass (160 rationales), 26 difficulty edits, 19 rationale improvements, 17 NPHCE answer positions changed before live publication. All 40 stems and 160 option texts retained, correct answer meaning and four rationale mappings maintained. 200 staged originals and 800 rationales unchanged, four legacy originals, seven concept guides and seven SVGs preserved. Full independent clinical/semantic review and source/video evidence remain pending. Exact normalized distinct 204, not exhaustive semantic certification. No live, mock or PYQ credit. PR8 coordination 7235643309 posted, release pending.
+
+
+## Publication disposition proposal — 29 November 2026
+
+Current proposed scored inventory: 199 original candidates and 796 individual option rationales (plus four unchanged published starters). All 200 previously authored stems and 800 rationales remain preserved across the scored banks and the [unscored Q16 reference](05-Q16-Shared-Medication-Review-Reference-Guide.md). Prior frozen audit counts above are historical, not current scored inventory. Retain the already-published Renal question identity; no new question, answer-key change or independent certification is claimed. This proposal is isolated for review before adoption into PR39. Shared navigation and independent release gates remain pending.

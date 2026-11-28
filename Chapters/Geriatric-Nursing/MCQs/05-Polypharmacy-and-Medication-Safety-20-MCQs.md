@@ -1,6 +1,8 @@
-# Geriatric Nursing — 05 Polypharmacy and Medication Safety: 20 original MCQs
+# Geriatric Nursing — 05 Polypharmacy and Medication Safety: 19 original MCQs
 
 **Candidate for review.** Yeh original exam-style practice hai, official PYQ nahi hai. Starter Q3 ka basic medication reconciliation task repeat nahi kiya gaya. Independent clinical aur repository-wide semantic review pending hai.
+
+**Publication review:** Q16 is preserved as an unscored [revision reference](05-Q16-Shared-Medication-Review-Reference-Guide.md). Q1–15 and Q17–20 retain their original labels; no replacement question was generated.
 
 [Chapter](../README.md) · [Topic map](../Concepts/Geriatric-Nursing-Topic-Coverage-Map.md)
 
@@ -374,31 +376,6 @@ Inhaler device ko activate karne aur medicine inhale karne ki physical ability e
 - **A.** Poor clinical response technique ya device mismatch se related ho sakta hai. Medicine failure conclude karne se pehle delivery assess karni chahiye.
 - **B.** Unverified dose doubling adverse effects cause kar sakti hai aur technique problem solve nahi karti. Prescribed dose aur safe device use review hona chahiye.
 - **D.** Inhaler devices ke handling aur inspiratory requirements different ho sakte hain. Device selection patient ki actual ability aur clinical indication par depend karti hai.
-
-**YouTube MCQ practice:** Verification pending for this specific question.
-
-</details>
-
-### Q16. An older patient admits skipping a prescribed medicine because the adverse effects interfere with valued daily activities. Which response is most appropriate?
-
-**Difficulty:** Medium | **Priority:** High | **Topic:** Intentional nonadherence | **Type:** Original practice
-
-- **A.** Label the patient uncooperative and repeat the same instruction more forcefully
-- **B.** Explore the concern without judgement and arrange shared review of benefits, harms and alternatives
-- **C.** Tell the patient that adverse effects cannot justify discussing treatment changes
-- **D.** Increase the dose to compensate for every skipped dose
-
-<details><summary>Answer aur easy explanation dekho</summary>
-
-**Correct: B. Explore the concern without judgement and arrange shared review of benefits, harms and alternatives**
-
-Patient ka experience aur goals medicine-taking decisions influence karte hain. Nonjudgmental discussion se adverse effects samajhkar clinician ke saath suitable alternatives ya adjustments consider kiye ja sakte hain.
-
-**Baaki options kyun galat hain?**
-
-- **A.** Blame karne se patient future concerns disclose nahi kar sakta. Open communication safety aur shared planning support karti hai.
-- **C.** Adverse effects treatment review ka valid reason ho sakte hain. Benefits aur harms patient ke priorities ke saath weigh karne chahiye.
-- **D.** Skipped dose compensate karne ke liye indiscriminate dose increase overdose risk create kar sakta hai. Drug-specific advice aur verified plan chahiye.
 
 **YouTube MCQ practice:** Verification pending for this specific question.
 
