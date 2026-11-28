@@ -66,6 +66,13 @@ function performanceStudyStats(d,today=localDay()){
  for(const row of [daily,weekly,monthly]){row.graded=row.correct+row.incorrect;row.accuracy=row.graded?100*row.correct/row.graded:null}
  return {daily,weekly,monthly};
 }
+function rollingStudyStats(d,marks,today=localDay()){
+ const days=Array.from({length:7},(_,i)=>{const day=offsetDay(today,i-6),study=dailyStudyStats(d,marks,day),performance=performanceStudyStats(d,day).daily;return {...performance,day,studied:study.total,extra:study.extra,topics:study.topics}});
+ const total={studied:0,solved:0,correct:0,incorrect:0,unanswered:0,unknown:0,graded:0,activeDays:0,goalDays:0};
+ for(const v of days){for(const key of ['studied','solved','correct','incorrect','unanswered','unknown','graded'])total[key]+=v[key];total.activeDays+=Number(v.studied>0||v.topics>0);total.goalDays+=Number(v.studied>=DAILY_MCQ_GOAL)}
+ total.accuracy=total.graded?100*total.correct/total.graded:null;
+ return {days,total};
+}
 function mountHomePerformance(){
  const host=document.getElementById('home-performance');if(!host||host.dataset.mounted)return;host.dataset.mounted='true';
  let selected='daily';const periods=node('div',undefined,'performance-periods'),detail=node('div',undefined,'performance-detail'),heading=node('h3','Today','performance-heading'),results=node('div',undefined,'performance-results'),note=node('p',undefined,'performance-note'),activity=node('p',undefined,'performance-activity');
@@ -120,7 +127,7 @@ function currentRevisionCount(record,d,day=localDay()){const saved=d.banks[recor
 function topicLabel(p){const s=bankProgress(loadRoutine(),p);if(!s.checked)return '';return s.due?s.due+' due for revision':s.checked+' / '+s.total+' practised'}
 function studyLabel(p){const label=topicLabel(p);if(!label)return null;return node('span',label,'personal-topic-label')}
 function drawRoutine(data){
- const panel=document.getElementById('daily-study');if(!panel)return;const weeklyWasOpen=panel.querySelector('.daily-week-details')?.open||false,previousGoal=panel.dataset.goalReached;panel.replaceChildren();
+ const panel=document.getElementById('daily-study');if(!panel)return;const weeklyWasOpen=panel.querySelector('.daily-week-details')?.open??true,previousGoal=panel.dataset.goalReached;panel.replaceChildren();
  const d=loadRoutine(),marks=currentStudyMarks(),today=localDay(),daily=dailyStudyStats(d,marks,today),count=daily.total,goal=DAILY_MCQ_GOAL,completed=count>=goal,feedback=dailyGoalFeedback(count);
  const header=node('div',undefined,'daily-header'),heading=node('div');heading.append(node('p','YOUR DAILY STUDY','kicker'),node('h2',feedback.title),node('p',new Date(today+'T12:00:00').toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'}),'daily-calendar-date'),node('p',feedback.message,'muted daily-encouragement'));
  const compactCount=document.getElementById('daily-panel-count');if(compactCount)compactCount.textContent=count+' / '+goal;
@@ -131,7 +138,29 @@ function drawRoutine(data){
  const milestone=node('div',undefined,'daily-milestones');for(const n of [10,25,40,50]){const step=node('span',(count>=n?'✓ ':'')+n+' MCQs','daily-milestone');step.dataset.reached=String(count>=n);milestone.append(step)}stats.append(milestone);
  const status=node('p',feedback.percent+'% of daily goal'+(completed?' · Goal completed':''),'daily-goal-status');status.dataset.level=feedback.level;stats.append(status);
  const detail=node('div',undefined,'daily-count-breakdown');detail.append(node('span',daily.answered.toLocaleString('en-IN')+' answered here'),node('span',daily.extra.toLocaleString('en-IN')+' more marked done'));if(daily.topics)detail.append(node('span',daily.topics+' '+(daily.topics===1?'topic':'topics')+' marked done today'));stats.append(detail);panel.append(stats);
- const weekly=node('details',undefined,'daily-week-details');weekly.open=weeklyWasOpen;const week=node('div',undefined,'study-week');for(let i=6;i>=0;i--){const day=offsetDay(today,-i),n=dailyStudyStats(d,marks,day).total,cell=node('div',undefined,'study-day'+(n?' active':'')+(i===0?' today':''));cell.setAttribute('aria-label',day+': '+n+' questions studied');cell.append(node('span',new Date(day+'T12:00:00').toLocaleDateString('en-IN',{weekday:'short'})),node('span',new Date(day+'T12:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short'}),'study-day-date'),node('strong',n?String(n):'—'));week.append(cell)}const weekStats=Array.from({length:7},(_,i)=>dailyStudyStats(d,marks,offsetDay(today,-i))),days=weekStats.filter(x=>x.total>0||x.topics>0).length;const weeklyTotal=weekStats.reduce((n,x)=>n+x.total,0).toLocaleString('en-IN');weekly.append(node('summary','Last 7 days · '+weeklyTotal+' MCQs · '+days+' active '+(days===1?'day':'days'),'daily-week-total'),week,node('p',days?('You studied on '+days+' of the last 7 days. Every study day counts!'):'Start with five questions today.','study-week-note'));
+ const weekly=node('details',undefined,'daily-week-details');weekly.open=weeklyWasOpen;
+ const history=rollingStudyStats(d,marks,today),fmt=n=>n.toLocaleString('en-IN'),week=node('div',undefined,'study-week'),tot=history.total;
+ weekly.append(node('summary','Last 7 days · '+fmt(tot.studied)+' MCQs · '+tot.activeDays+' active '+(tot.activeDays===1?'day':'days'),'daily-week-total'));
+ const highlights=node('div',undefined,'week-highlights');
+ for(const [label,value,sub,kind] of [['Solved',fmt(tot.solved),'Distinct daily answers','solved'],['Accuracy',tot.accuracy===null?'—':tot.accuracy.toFixed(1)+'%',fmt(tot.correct)+' / '+fmt(tot.graded)+' graded','accuracy'],['Goal reached',tot.goalDays+' / 7','Days at 50 MCQs','goal']]){
+  const tile=node('div',undefined,'week-highlight');tile.dataset.kind=kind;tile.append(node('span',label),node('b',value),node('small',sub));highlights.append(tile)
+ }
+ weekly.append(highlights);
+ for(const v of history.days){
+  const cell=node('div',undefined,'study-day'+(v.studied||v.topics?' active':'')+(v.day===today?' today':''));cell.dataset.day=v.day;
+  const date=node('div',undefined,'week-day-label');date.append(node('span',v.day===today?'Today':new Date(v.day+'T12:00:00').toLocaleDateString('en-IN',{weekday:'short'})),node('span',new Date(v.day+'T12:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short'}),'study-day-date'));
+  const volume=node('div',undefined,'week-day-volume');volume.append(node('strong',v.studied?fmt(v.studied):'—'),node('small','studied'));
+  const accuracy=node('div',undefined,'week-day-accuracy');accuracy.append(node('b',v.accuracy===null?'—':v.accuracy.toFixed(1)+'%'),node('small','Accuracy'));
+  const outcomes=node('div',undefined,'week-day-outcomes');
+  for(const [kind,label,n] of [['solved','Solved',v.solved],['correct','Correct',v.correct],['incorrect','Incorrect',v.incorrect],['unanswered','Unanswered',v.unanswered]]){
+   const item=node('span',undefined,'week-outcome');item.dataset.kind=kind;item.append(node('b',fmt(n)),node('small',label));outcomes.append(item)
+  }
+  cell.append(date,volume,accuracy,outcomes);
+  if(v.extra||v.unknown||v.topics){const foot=node('small',[v.extra?fmt(v.extra)+' marked done (extra)':null,v.unknown?fmt(v.unknown)+' older answers ungraded':null,v.topics?fmt(v.topics)+' topics marked done':null].filter(Boolean).join(' · '),'week-day-note');cell.append(foot)}
+  week.append(cell)
+ }
+ weekly.append(week,node('p','Accuracy uses recorded graded answers only. Unanswered counts include submitted tests; older results may be unavailable. Studied includes manual completion.','study-week-note'));
+
  const records=(data?.chapters||[]).flatMap(c=>c.records).filter(f=>f.scoreable>0&&!data.resources?.[f.path]?.draft);
  const allowed=new Map(records.map(f=>[f.path,f]));const recent=getRecent().find(x=>allowed.has(x.path)&&allowed.get(x.path).category!=='mock');
  const unfinished=f=>f.category!=='mock'&&(!marks[f.path]||marks[f.path].mode==='pending')&&(!f.questionKeys?.length||f.questionKeys.some(k=>!Object.hasOwn(d.banks[f.path]?.questions||{},k)));const recentBank=recent&&allowed.get(recent.path);const next=(recentBank&&unfinished(recentBank)?recentBank.path:null)||records.find(f=>f.path.includes('/Nursing-Foundations/MCQs/')&&unfinished(f))?.path||records.find(unfinished)?.path||recent?.path||records[0]?.path;
@@ -145,4 +174,4 @@ function drawRoutine(data){
  const mistakes=records.map(f=>({f,n:(f.questionKeys||[]).filter(k=>d.banks[f.path]?.questions?.[k]?.right===false).length})).filter(x=>x.n>0).sort((a,b)=>b.n-a.n);if(mistakes.length){const card=node('a',undefined,'daily-action mistakes-action');card.href=route(mistakes[0].f.path)+'&session=mistakes';card.append(node('strong','Learn from your mistakes'),node('span',knownTitle(mistakes[0].f.path)),node('small',mistakes[0].n+' questions to try again →'));actions.append(card)}
  const progressLink=node('a','View my chapter and topic progress →','daily-progress-link');progressLink.href='./?progress=1';panel.append(actions,weekly,progressLink);
 }
-if(typeof module!=='undefined')module.exports={localDay,offsetDay,emptyRoutine,routineCount,updateRoutine,bankProgress,quickItems,practiceKey,missedItems,dailyStudyStats,dailyGoalFeedback,DAILY_MCQ_GOAL,loadRoutine,saveRoutine,currentRevisionCount,calendarStudyStats,performanceStudyStats};
+if(typeof module!=='undefined')module.exports={localDay,offsetDay,emptyRoutine,routineCount,updateRoutine,bankProgress,quickItems,practiceKey,missedItems,dailyStudyStats,dailyGoalFeedback,DAILY_MCQ_GOAL,loadRoutine,saveRoutine,currentRevisionCount,calendarStudyStats,performanceStudyStats,rollingStudyStats};
