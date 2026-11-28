@@ -2,12 +2,23 @@
 
 **404 published original MCQs** (400 from PR49 and 4 legacy starters). One reported PYQ is separate. No completed chapter mock is published yet. Study completion and full curriculum certification are not claimed. Verified by [production deployment 46196912491](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46196912491).
 
-| Section | Open |
-|---|---|
-| Concepts and topic coverage | [Topic map](Concepts/Emergency-and-Critical-Care-Nursing-Topic-Coverage-Map.md) |
-| Topic-wise original questions | [404 original MCQs](#published-topic-banks) |
-| Chapter-only mocks | [Mock plan](Mock-Tests/Emergency-and-Critical-Care-Nursing-Mock-Test-Plan.md) |
-| Previous Year Questions | [Research register](Previous-Year-Questions/Emergency-and-Critical-Care-Nursing-Past-Paper-Research-Register.md) |
+## Study resources
+
+### Concepts and topic coverage
+
+- [Topic map](Concepts/Emergency-and-Critical-Care-Nursing-Topic-Coverage-Map.md)
+
+### Topic-wise original questions
+
+- [404 original MCQs](#published-topic-banks)
+
+### Chapter-only mocks
+
+- [Mock plan](Mock-Tests/Emergency-and-Critical-Care-Nursing-Mock-Test-Plan.md)
+
+### Previous Year Questions
+
+- [Research register](Previous-Year-Questions/Emergency-and-Critical-Care-Nursing-Past-Paper-Research-Register.md)
 
 ## Published topic banks
 

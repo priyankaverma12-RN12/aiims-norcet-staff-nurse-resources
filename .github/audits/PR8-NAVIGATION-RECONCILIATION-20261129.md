@@ -6,29 +6,15 @@ Applied 133 original chapter formatting blobs whose current main content exactly
 
 ## Deferred paths
 
-- `Chapters/Biochemistry-and-Pathology/README.md`
-- `Chapters/Child-Health-Nursing/README.md`
-- `Chapters/Communicable-and-Tropical-Diseases/README.md`
-- `Chapters/Community-Health-Nursing/README.md`
-- `Chapters/Emergency-and-Critical-Care-Nursing/README.md`
 - `Chapters/Endocrine-System/README.md`
-- `Chapters/Geriatric-Nursing/README.md`
 - `Chapters/Gynecological-and-Reproductive-Nursing/README.md`
-- `Chapters/Hepatobiliary-and-Pancreatic-System/README.md`
 - `Chapters/Infection-Control-and-Microbiology/README.md`
-- `Chapters/Integumentary-System-and-Burns/README.md`
 - `Chapters/Mental-Health-Nursing/Concepts/Mental-Health-Nursing-Topic-Coverage-Map.md`
 - `Chapters/Mental-Health-Nursing/Previous-Year-Questions/Mental-Health-Nursing-Past-Paper-Research-Register.md`
-- `Chapters/Musculoskeletal-System/README.md`
-- `Chapters/Neonatal-Nursing/README.md`
-- `Chapters/Nutrition-and-Dietetics/README.md`
 - `Chapters/Obstetric-and-Midwifery-Nursing/Concepts/Obstetric-and-Midwifery-Nursing-Topic-Coverage-Map.md`
 - `Chapters/Obstetric-and-Midwifery-Nursing/Previous-Year-Questions/Obstetric-and-Midwifery-Nursing-Past-Paper-Research-Register.md`
 - `Chapters/Obstetric-and-Midwifery-Nursing/README.md`
-- `Chapters/Oncology-and-Palliative-Care/README.md`
-- `Chapters/Perioperative-Nursing/README.md`
 - `Chapters/Pharmacology/Mock-Tests/Pharmacology-Mock-Test-Plan.md`
-- `Chapters/Pharmacology/README.md`
 - `Chapters/Renal-and-Urinary-System/Concepts/Renal-and-Urinary-System-Topic-Coverage-Map.md`
 - `Chapters/Renal-and-Urinary-System/Previous-Year-Questions/Renal-and-Urinary-System-Past-Paper-Research-Register.md`
 - `Chapters/Renal-and-Urinary-System/README.md`
@@ -38,3 +24,7 @@ Applied 133 original chapter formatting blobs whose current main content exactly
 - `README-History.md`
 - `website/navigation-audit.py`
 - `website/navigation-smoke.py`
+
+## Second reconciliation pass
+
+Reformatted 14 current-main chapter resource tables into PR8 heading-and-list navigation. All ordered links and surrounding current-main content, including verified inventory, were preserved. Total reconciled original paths: 147; remaining 18. No changes to question files or website code.
