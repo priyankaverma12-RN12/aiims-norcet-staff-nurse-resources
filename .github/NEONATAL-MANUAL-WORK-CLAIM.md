@@ -1,10 +1,10 @@
 # Neonatal Nursing manual chapter claim
 
-State: CLAIMED
-Owner: issue72-pr57-publish-46196621929
-Scope: Publication only of existing 135 Neonatal candidate paths.
-Claimed UTC: 2026-11-28T22:48:03.216Z
-Expiry UTC: 2026-11-28T23:18:03.216Z
+State: FREE
+Owner: none
+Scope: none
+Claimed UTC: none
+Expiry UTC: none
 
 ## Verified released checkpoint — 2026-11-28
 
