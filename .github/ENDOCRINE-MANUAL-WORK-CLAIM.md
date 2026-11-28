@@ -1,10 +1,10 @@
 # Endocrine manual work claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: endocrine-b07-15b-20261128T2125Z
+Scope: PR54 isolated 15B adult outpatient diabetes sick-day preparedness candidate only, preserve reconciled base and existing 620 originals. No navigation or prior bank edits.
+Claimed UTC: 2026-11-28T21:25:00Z
+Expiry UTC: 2026-11-28T21:55:00Z
 
 Last owner: endocrine-b07-15a-20261128T1627Z
 Release: Batch 07 partial 15A completed. Initial package 9bdb8ab43da49c5db7ccfbe523050a732a54f305 exact five-file readback. Corrective Q14 distinct liver-safety objective and concept/evidence update at d83c6506d35f7faec4b2da60f6d96b41924b4ec9, exact three-file readback. All 1449 previous branch blobs preserved. Remote reparse 20 distinct new stems, 80 rationales, 20 clues, 7 Easy/7 Medium/6 Difficult, 5 of each key, zero key/structural defects.
