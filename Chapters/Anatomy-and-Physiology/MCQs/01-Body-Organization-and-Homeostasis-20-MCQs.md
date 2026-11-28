@@ -15,6 +15,7 @@ The following links are supplementary study and exam-practice resources, not ori
 | Textbook – anatomical terminology | [OpenStax A&P 2e §1.6](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology) | Directional terms, planes, cavities and regional terms |
 | Video lesson | [RegisteredNurseRN – anatomical position and directional terms](https://www.youtube.com/watch?v=OyaPCwMMOig) | Anatomical position and terminology revision |
 | Video lesson | [RegisteredNurseRN – directional terms and body planes](https://www.youtube.com/watch?v=-6zD6em2oGk) | Body planes and regional terms |
+| MCQ practice video | [Learn Medicine Asap – Anatomical language revision MCQs](https://www.youtube.com/watch?v=w4_a41p403I) | 15 practice MCQs on terminology, planes, regions and organization according to the published description; not an official PYQ. |
 | Official Staff Nurse exam archive | [Kerala PSC 045/2024 – OMR paper listing](https://www.keralapsc.gov.in/index.php/staff-nurse-grade-ii-junior-male-nurse) | 29 April 2024; full exam practice, not verified as a topic-level match |
 | Official final answer key (PDF) | [Kerala PSC 045/2024](https://www.keralapsc.gov.in/sites/default/files/2024-06/045_2024.pdf) | Use the corresponding booklet version; no individual question mapping asserted |
 | Official NORCET information | [AIIMS NORCET portal](https://www.aiimsexams.ac.in/landingpage/courses/advertisement/66ab7926ebb3815a4b707804) | Exam information only, not a question paper |

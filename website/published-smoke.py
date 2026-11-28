@@ -51,7 +51,7 @@ with sync_playwright() as p:
             raise AssertionError("Published JSON does not exactly match deployment snapshot: "+filename)
         print("Published JSON exact readback:",filename,flush=True)
     # Compare public versioned assets with the exact checked-out deployment bytes.
-    asset_versions={"styles.css":"12.11-personal","app.js":"12.11-personal","titles.js":"11.4.1","progress.js":"12.11","routine.js":"12.11-personal","study-ui.js":"12.11","quiz.js":"12.7","media.js":"11.9.2","favicon.svg":"1"}
+    asset_versions={"styles.css":"12.12-practice","app.js":"12.12-practice","titles.js":"11.4.1","progress.js":"12.11","routine.js":"12.11-personal","study-ui.js":"12.11","quiz.js":"12.12-practice","media.js":"11.9.2","favicon.svg":"1"}
     for filename,version in asset_versions.items():
         response=api.get(urljoin(base,filename)+"?v="+version+"&build="+commit,headers={"Cache-Control":"no-cache"})
         assert response.ok and response.body()==(site/filename).read_bytes(), f"Published asset differs: {filename}"
@@ -424,6 +424,10 @@ with sync_playwright() as p:
         ready()
         expect(page.locator("#content h1").first).to_have_text("Day 1 — Respiratory Anatomy & Physiology")
         expect(page.locator(".practice-topic")).to_have_text("Day 1 — Respiratory Anatomy & Physiology")
+        expect(page.locator(".quiz-config input[type=checkbox]")).to_be_checked()
+        expect(page.locator(".mobile-bank-context")).not_to_have_attribute("open","")
+        expect(page.locator(".bank-supporting-references")).not_to_have_attribute("open","")
+        expect(page.locator(".bank-practice-table tr[data-reference-kind=\"MCQ practice video\"]").first).to_be_attached()
         page.get_by_role("button",name="Learn with instant feedback").click()
         page.locator("input[name=learn-choice][value=B]").check()
         page.get_by_role("button",name="Check answer").click()
