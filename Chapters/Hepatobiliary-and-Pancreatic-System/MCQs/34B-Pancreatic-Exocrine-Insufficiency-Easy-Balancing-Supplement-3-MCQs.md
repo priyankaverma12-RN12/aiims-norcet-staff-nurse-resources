@@ -1,4 +1,4 @@
-# Pancreatic Exocrine Insufficiency — Easy Balancing Supplement — 3 Original MCQs
+# Pancreatic Enzyme Replacement Safety and Monitoring — Easy Balancing Supplement — 3 Original MCQs
 
 **Study-ready draft, not studied.** Original NORCET / HPRCA / PGIMER practice. No live or historical question credit.
 
