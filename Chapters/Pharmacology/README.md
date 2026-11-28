@@ -1,6 +1,6 @@
 # Pharmacology
 
-**Starter stage, not studied.** This chapter has 4 original questions. It is not complete yet.
+**Topic expansion, incomplete curriculum.** This release candidate contains 144 original topic MCQ slots (140 new originals and four preserved starters). Production counts are confirmed by the dynamic Study Hub after deployment.
 
 | Section | Open |
 |---|---|
@@ -10,3 +10,21 @@
 | Previous Year Questions | [Research register](Previous-Year-Questions/Pharmacology-Past-Paper-Research-Register.md) |
 
 [Full syllabus index](../NORCET-Full-Chapter-Index.md) · [Repository home](../../README.md)
+
+
+## Topic expansion
+
+- [Pharmacokinetics foundations — 20 original MCQs](MCQs/01-Pharmacokinetics-Foundations-20-MCQs.md)
+- [Detailed Roman Hinglish concepts and original diagram](Concepts/01-Pharmacokinetics-Foundations.md)
+- [Reported RRB pharmacokinetics practice](Previous-Year-Questions/01-Pharmacokinetics-Reported-Evidence.md)
+- [Candidate progress and evidence gaps](MCQs/Pharmacology-Priority-Ten-Candidate-Checkpoint.md)
+
+- [Absorption and bioavailability — 20 original MCQs](MCQs/02-Absorption-and-Bioavailability-20-MCQs.md)
+- [Absorption concepts and diagram](Concepts/02-Absorption-and-Bioavailability.md)
+- [Absorption historical and video evidence gaps](Previous-Year-Questions/02-Absorption-and-Bioavailability-Evidence.md)
+
+- [Drug distribution and protein binding — 20 MCQs](MCQs/03-Drug-Distribution-and-Protein-Binding-20-MCQs.md)
+- [Drug metabolism — 20 MCQs](MCQs/04-Drug-Metabolism-20-MCQs.md)
+- [Drug excretion — 20 MCQs](MCQs/05-Drug-Excretion-20-MCQs.md)
+- [Half-life, steady state and therapeutic drug monitoring — 20 MCQs](MCQs/06-Half-Life-Steady-State-and-Therapeutic-Drug-Monitoring-20-MCQs.md)
+- [Pharmacodynamics and receptors — 20 MCQs](MCQs/07-Pharmacodynamics-and-Receptors-20-MCQs.md)
