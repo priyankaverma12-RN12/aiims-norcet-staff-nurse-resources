@@ -1,5 +1,9 @@
 # 🩺 Renal and Urinary System — NORCET and Staff Nurse
 
+**Verified published inventory (29 November 2026 IST): 1,382 topic MCQs · 0 mock slots · 32 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46196214840) · [Browse all MCQ banks](MCQs/).
+
+The totals include all catalogued banks; earlier named practice packages and progress notes below are retained as historical records, not the overall inventory. Availability does not imply learner completion or independent clinical certification.
+
 **Study-ready expansion in progress, not studied.** Easy Roman Hinglish theory · English questions · hidden option-by-option explanations · original diagrams.
 
 ![Original urinary tract and kidney anatomy schematic](Assets/renal-urinary-tract-and-kidney.svg)
