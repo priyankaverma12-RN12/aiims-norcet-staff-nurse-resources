@@ -1,10 +1,10 @@
 # Biochemistry and Pathology manual work claim
 
-State: FREE
-Owner: none
-Scope: Released Batch 06; PR42 reserved for chapter continuation.
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: issue72-pr42-release-reconciliation
+Scope: Reconcile existing 59 additive PR42 files only; no new questions.
+Claimed UTC: 2026-11-28T22:55:15.550Z
+Expiry UTC: 2026-11-28T23:25:15.550Z
 
 Baseline: four original starter slots, one separate reported HPSSC adaptation, zero full mocks. Target five topics x 20 originals per batch, then ten original-only 120-item mocks in pairs, then remaining sourced PYQs. Full independent audit and reconciliation required before merge.
 
