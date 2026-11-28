@@ -100,3 +100,17 @@ assert.equal(rolling.days[6].solved,4);assert.equal(rolling.days[6].studied,54);
 assert.equal(rolling.total.solved,6);assert.equal(rolling.total.studied,56);assert.equal(rolling.total.accuracy,80);assert.equal(rolling.total.activeDays,2);assert.equal(rolling.total.goalDays,1);
 assert.equal(rollingStudyStats(emptyRoutine(),{},day).total.accuracy,null);
 console.log('V12.7 rolling seven-day history, weighted accuracy, manual credits and active/goal days passed.');
+
+const {recoverLegacyOutcomes,outcomePercent}=require('./routine.js');
+const legacy=emptyRoutine();updateRoutine(legacy,p,items,{'0':'B','1':'A','2':'B'},day);
+updateRoutine(legacy,p,items,{'2':'A'},offsetDay(day,1));
+delete legacy.outcomes;
+// The last revision entry for question 2 now points to tomorrow, not today's earlier check.
+const recovered=performanceStudyStats(legacy,day);
+assert.equal(recovered.daily.solved,3);assert.equal(recovered.daily.correct,1);assert.equal(recovered.daily.incorrect,1);assert.equal(recovered.daily.unknown,1);assert.equal(recovered.daily.accuracy,50);
+assert.equal(recovered.weekly.correct,1);assert.equal(recovered.weekly.incorrect,1);
+assert.equal(outcomePercent(1,3),'33.3%');assert.equal(outcomePercent(0,0),'—');
+const missing=emptyRoutine();missing.days[day]={[p]:['missing']};missing.banks[p]={last:day,questions:{missing:{right:true,due:'2026-12-04'}}};
+assert.equal(performanceStudyStats(missing,day).daily.unknown,1);
+const beforeDays=JSON.stringify(legacy.days),beforeBanks=JSON.stringify(legacy.banks);recoverLegacyOutcomes(legacy);assert.equal(JSON.stringify(legacy.days),beforeDays);assert.equal(JSON.stringify(legacy.banks),beforeBanks);
+console.log('V12.8 legacy dated grade recovery, no false historical attribution and percentages passed.');
