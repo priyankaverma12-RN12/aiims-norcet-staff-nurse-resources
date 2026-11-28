@@ -1,10 +1,8 @@
 # Nutrition and Dietetics manual work claim
 
-State: CLAIMED
-Owner: nutrition-pr35-index-20261128T2218Z
-Scope: One candidate-only consolidated question-bank navigation index; preserve all banks and incomplete mock draft; no shared navigation or clinical approval.
-Claimed UTC: 2026-11-28T22:18:50Z
-Expiry UTC: 2026-11-28T22:48:50Z
+State: FREE
+Owner: none
+Scope: No active writer lease. Nutrition workstream reserved in draft PR35. Coordinate before candidate or navigation changes.
 
 ## Latest released checkpoint — protein supplement and Mock 01 development
 
