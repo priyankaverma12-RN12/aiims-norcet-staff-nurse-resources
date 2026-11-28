@@ -13,11 +13,11 @@
 
 ## Manual chapter work claim
 
-State: CLAIMED
-Owner: issue72-pr66-publish-46144981426
-Scope: Immediate additive PR66 publication only; no clinical edits.
-Claimed UTC: 2026-11-28T21:26:37.210Z
-Expiry UTC: 2026-11-28T21:56:37.210Z
+State: FREE
+Owner: none
+Scope: none
+Claimed UTC: none
+Expiry UTC: none
 
 ## Candidate checkpoint — 28 November 2026
 
