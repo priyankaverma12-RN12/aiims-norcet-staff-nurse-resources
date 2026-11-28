@@ -58,4 +58,4 @@ Pehle anatomy diagram aur notes padho. Phir 30 questions solve karo. Answer dekh
 
 [Full syllabus index](../NORCET-Full-Chapter-Index.md) · [Repository home](../../README.md)
 
-<!-- Manual Renal scope claim: CLAIMED. Owner: renal-pr63-integration-20261128T213034Z. Claimed UTC: 2026-11-28T21:30:34Z. Expiry UTC: 2026-11-28T22:00:34Z. Scope: PR63 candidate chapter README and topic map integration only; preserve 748 staged originals, 634 published originals, merged PR52, independent release requirement and learner history. -->
+<!-- Manual Renal scope claim: FREE. Owner: none. Released after isolated PR63 candidate publication navigation index checkpoint fcd3abd49c6e1c2cf806dfcf7314d3b6ba1712ad. All 748 staged originals, 2992 rationales, 43 banks and prior checkpoint a734b801a989e93745ff8e57a76ba99d25ff2e6b preserved. Merged PR52 main inventory remains 634 originals, 23 diagrams and 30 reported adaptations. Expected eligible PR63 integrated original count 1382. PR8 scoped navigation release requested in 7246125845; independent clinical/semantic and remaining publication gates pending. No live count changes, learner history or schedule edits. -->
