@@ -127,17 +127,16 @@ function mountMobileReader(){
 }
 // Collapse only the original pre-question material, retaining its exact nodes and anchors.
 function compactMobileBank(content,p){
- if(!/\/(MCQs|Mock-Tests|Previous-Year-Questions|External-Practice-MCQs)\//.test(p)||p.endsWith('/')||/\/README\.md$/i.test(p))return;
+ if(p.endsWith('/')||/\/README\.md$/i.test(p)||(!/\/(MCQs|Mock-Tests|Previous-Year-Questions|External-Practice-MCQs)\//.test(p)&&!progressCatalog?.some(r=>r.path===p&&r.slots>0)))return;
  const children=[...content.children],first=children.find(e=>e.matches('.pyq-card')||(/^H[2-6]$/.test(e.tagName)&&/^(?:Q(?:uestion)?\s*)?\d+[.):]\s+/i.test(e.textContent.trim())));
- if(!first)return;
- const prefix=children.slice(0,children.indexOf(first)),details=node('details',undefined,'mobile-bank-context');
+ const prefix=first?children.slice(0,children.indexOf(first)):[],details=node('details',undefined,'mobile-bank-context');
  details.append(node('summary','Source notes, videos and topic context'));
  const table=node('table',undefined,'bank-reference-table'),thead=node('thead'),hr=node('tr');for(const label of ['Reference type','Source / link']){const th=node('th',label);th.scope='col';hr.append(th)}thead.append(hr);table.append(thead);const tbody=node('tbody'),seen=new Set();
  function add(href,label,type){let url;try{url=new URL(href,location.href);if(!['https:','http:'].includes(url.protocol)||seen.has(url.href))return}catch{return}seen.add(url.href);const row=node('tr'),link=node('a',label||url.hostname);link.href=url.href;link.target='_blank';link.rel='noopener noreferrer';const cell=node('td');cell.append(link);row.append(node('td',type),cell);tbody.append(row)}
  add(git+encodeRepoPath(p),'Original question bank on GitHub','Original study material');
  for(const link of content.querySelectorAll('a[href]')){const href=link.getAttribute('href');if(!href||href.startsWith('#')||href.startsWith('?doc='))continue;let u;try{u=new URL(href,location.href)}catch{continue}if(u.origin===location.origin)continue;const label=link.textContent.trim(),descriptor=label+' '+u.href;const type=/(?:youtube\.com|youtu\.be)/i.test(u.hostname)?'Video':/answer\s*key/i.test(descriptor)?'Answer key':/\.pdf(?:$|[?#])/i.test(u.href)?'PDF':/norcet|staff\s*nurse|hprca|exam|question\s*paper/i.test(descriptor)?'Exam / practice source':'Source / topic reference';add(u.href,label,type)}
  table.append(tbody);details.append(node('p','Links are taken from the original study material. A link alone does not establish official PYQ provenance.','muted'),table,...prefix);
- first.before(details);content.classList.add('compact-mobile-bank');
+ if(first)first.before(details);else content.prepend(details);content.classList.add('compact-mobile-bank');
 }
 function mountPageWelcome(){
  const header=document.querySelector('.topbar'),locationBar=$('reading-position')?.closest('.reading-location');
