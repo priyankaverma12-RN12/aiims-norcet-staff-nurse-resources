@@ -1,6 +1,8 @@
 # Biochemistry and General Pathology
 
-**Starter stage, not studied.** This chapter has 4 original questions. It is not complete yet.
+**Verified published inventory (29 November 2026 IST): 544 topic MCQs · 0 mock slots · 1 reported PYQ slot.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46199489078).
+
+Study expansion in progress; availability does not imply learner completion or full curriculum certification. [Browse all MCQ banks](MCQs/).
 
 | Section | Open |
 |---|---|
