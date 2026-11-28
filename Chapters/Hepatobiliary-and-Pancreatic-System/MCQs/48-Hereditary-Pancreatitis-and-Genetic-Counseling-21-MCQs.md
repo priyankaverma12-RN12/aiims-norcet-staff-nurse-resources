@@ -351,26 +351,26 @@
 
 </details>
 
-### Q16. An asymptomatic adult carries a familial pathogenic PRSS1 variant. Which counseling distinction is supported by GeneReviews?
+### Q16. A patient with chronic pancreatitis associated with the SPINK1 p.N34S variant has no additional recognized pancreatic cancer surveillance indication. Under the international 2020 chronic pancreatitis consensus, what distinction should be explained?
 
 **Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original practice
 
-- **A.** The person has active acute pancreatitis regardless of symptoms
-- **B.** Genetic risk warrants counseling and follow-up but the result alone does not establish symptomatic pancreatitis
-- **C.** Normal symptoms prove the laboratory result false
-- **D.** The person has no future disease risk because attacks have not occurred
+- **A.** Every pancreatitis susceptibility variant automatically meets the PRSS1 cancer surveillance indication
+- **B.** The variant proves a pancreatic cancer diagnosis
+- **C.** SPINK1 p.N34S alone was not considered sufficient to justify surveillance under that consensus
+- **D.** Genetic risk assessment can replace evaluation of new concerning symptoms
 
 <details><summary>Answer aur explanation dekho</summary>
 
-**Correct: B. Genetic risk warrants counseling and follow-up but the result alone does not establish symptomatic pancreatitis**
+**Correct: C. SPINK1 p.N34S alone was not considered sufficient to justify surveillance under that consensus**
 
 **Option-wise explanation:**
-- **A (Galat):** Acute pancreatitis ki clinical criteria separately establish hoti hain.
-- **B (Sahi):** Reduced penetrance ki wajah se carrier asymptomatic reh sakta hai. Clinical pancreatitis diagnose karne ke liye clinical findings chahiye. Risk-based follow-up discuss hota hai.
-- **C (Galat):** Symptoms absent hone se DNA result automatically false nahi hota.
-- **D (Galat):** Future risk ko symptoms absent hone se eliminate nahi kar sakte.
+- **A (Galat):** Different pancreatitis-associated variants ka cancer risk same nahi hota. PRSS1-specific recommendation har susceptibility variant par automatically apply nahi hoti.
+- **B (Galat):** SPINK1 variant pancreatic cancer ka diagnostic test nahi hai. Cancer assessment clinical aur imaging findings se hoti hai.
+- **C (Sahi):** International 2020 consensus mein SPINK1 p.N34S-associated chronic pancreatitis ka risk surveillance justify karne ke liye sufficient nahi maana gaya. Other personal aur familial indications separately assess hote hain.
+- **D (Galat):** Genetic risk category chahe jo bhi ho, new symptoms ka clinical assessment important rehta hai.
 
-**Exam clue:** Genotype and current disease status are separate.
+**Exam clue:** The 2020 consensus distinguishes PRSS1 hereditary disease from SPINK1 p.N34S-associated pancreatitis.
 
 </details>
 
