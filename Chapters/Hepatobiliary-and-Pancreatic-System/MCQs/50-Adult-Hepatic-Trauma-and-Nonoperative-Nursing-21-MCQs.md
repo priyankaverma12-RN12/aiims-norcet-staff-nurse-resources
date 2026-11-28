@@ -236,26 +236,26 @@
 
 </details>
 
-### Q11. A stable adult with a liver hematoma asks why immediate surgery is not always needed. Which explanation is appropriate?
+### Q11. During monitored recovery from a liver laceration, a patient's aminotransferases increase substantially after an initially improving trend. Which liver-specific complication deserves clinical reassessment?
 
 **Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice
 
-- **A.** Many stable isolated injuries can heal with monitored nonoperative management when no other injury requires surgery
-- **B.** Every hematoma requires an immediate laparotomy
-- **C.** Stability means no medical observation is necessary
-- **D.** All hepatic hematomas require permanent external drainage
+- **A.** New uncomplicated chronic iron deficiency as the only explanation
+- **B.** Possible ischemic injury to the hepatic parenchyma
+- **C.** A stable gallbladder cholesterol polyp as the definite cause
+- **D.** Expected permanent absence of hepatic blood flow in every healing injury
 
 <details><summary>Answer aur explanation dekho</summary>
 
-**Correct: A. Many stable isolated injuries can heal with monitored nonoperative management when no other injury requires surgery**
+**Correct: B. Possible ischemic injury to the hepatic parenchyma**
 
 **Option-wise explanation:**
-- **A (Sahi):** Stable patients mein spontaneous healing possible hai. Appropriate facilities aur close monitoring ke saath surgery avoid kar sakte hain.
-- **B (Galat):** Hematoma alone universal operation indication nahi hai.
-- **C (Galat):** Monitoring still necessary hai because deterioration possible hai.
-- **D (Galat):** External drainage har hematoma ka treatment nahi hai.
+- **A (Galat):** Iron deficiency hemoglobin affect karti hai, lekin post-traumatic aminotransferase rise ko automatically explain nahi karti.
+- **B (Sahi):** WSES guidance ke according liver trauma ke baad increasing aminotransferases intrahepatic tissue ischemia ka clue ho sakti hain. Nurse trend aur clinical findings report karti hai taaki team cause assess kar sake.
+- **C (Galat):** Cholesterol polyp usually benign gallbladder lesion hai. Isko acute liver enzyme rise ka confirmed cause nahi maan sakte.
+- **D (Galat):** Healing injury mein permanent complete hepatic blood flow absence expected nahi hai. Vascular compromise concern ka reason hai.
 
-**Exam clue:** Physiology and associated injuries guide management.
+**Exam clue:** A new aminotransferase rise after liver trauma can warrant assessment of hepatic perfusion.
 
 </details>
 
