@@ -176,27 +176,29 @@
 
 </details>
 
-### Q8. Continuous urine leakage causes vulvar skin maceration. Best nursing care?
+### Q8. A woman with an unrepaired vesicovaginal fistula has continuous urine leakage and painful, soggy vulvar skin. There is no surgical incision. Which nursing plan specifically prevents incontinence-associated dermatitis while specialist fistula care is arranged?
 
-**Priority:** High · **Difficulty:** Medium · **Evidence:** Original practice
+**Priority:** High · **Difficulty:** Medium · **Evidence:** Original practice, not PYQ
 
-- **A.** Scrub vigorously
-- **B.** Restrict fluids without orders
-- **C.** Ignore wet pads
-- **D.** Gentle cleansing, barrier protection and frequent dry changes
+- **A.** Scrub the vulva with strong soap after each leak to remove all moisture
+- **B.** Restrict oral fluids without a clinical order so urine stops forming
+- **C.** Leave a saturated pad in place until the next scheduled dressing round
+- **D.** Gently cleanse exposed skin, pat dry, use a suitable skin barrier and change wet continence products promptly
 
 <details><summary>Answer and detailed A–D Hinglish rationales</summary>
 
-**Correct: D. Gentle cleansing, barrier protection and frequent dry changes**
+**Correct: D. Gently cleanse exposed skin, pat dry, use a suitable skin barrier and change wet continence products promptly**
 
-**Correct kyun?** Gentle cleaning aur dry protection skin preserve karte hain.
+**Correct kyun?** Vesicovaginal fistula ka matlab bladder aur vagina ke beech ek abnormal rasta hai. Is wajah se urine baar-baar vulvar skin par lag sakta hai. Jab skin lagataar geeli rahe, toh uski protective layer kamzor ho jaati hai. Is problem ko incontinence-associated dermatitis kehte hain. Nurse ko gentle cleansing, skin ko softly dry karna, suitable barrier lagana aur wet pad jaldi change karna chahiye. Ye care fistula ko band nahi karti, lekin repair tak skin damage kam kar sakti hai.
 
-- **A. Scrub vigorously:** Scrubbing barrier damage karta hai.
-- **B. Restrict fluids without orders:** Unnecessary fluid restriction dehydration kar sakti hai.
-- **C. Ignore wet pads:** Wet pads skin breakdown badhate hain.
-- **D. Gentle cleansing, barrier protection and frequent dry changes:** Gentle cleaning aur dry protection skin preserve karte hain.
+- **A. Scrub the vulva with strong soap after each leak to remove all moisture:** Strong soap aur zor se ragadne par skin ki protective layer aur damage ho sakti hai. Patient ko gentle, non-irritating cleanser chahiye, scrubbing nahi.
+- **B. Restrict oral fluids without a clinical order so urine stops forming:** Bina medical indication paani rokna dehydration aur dusri complications badha sakta hai. Fistula leakage ka anatomical cause fluid restriction se theek nahi hota.
+- **C. Leave a saturated pad in place until the next scheduled dressing round:** Geela pad urine ko skin ke contact mein rakhta hai. Isse maceration aur pain badh sakte hain. Pad ko timely change karna zaroori hai.
+- **D. Gently cleanse exposed skin, pat dry, use a suitable skin barrier and change wet continence products promptly:** Is plan mein urine exposure kam karna aur skin barrier protect karna dono included hain. Yeh generic surgical wound asepsis se alag, continuous leakage ke liye specific nursing intervention hai.
 
-**Nursing application:** Patient ki privacy rakho, leakage pattern aur infection red flags assess karo, catheter patency monitor karo, specialist ko timely report karo.
+**Nursing application:** Privacy ke saath vulvar skin assess karo, redness ya broken skin document karo, gentle cleanser aur suitable protective product use karo. Patient ko pad changes aur specialist follow-up samjhao. Worsening skin breakdown, infection signs ya severe pain ho toh timely escalate karo.
+
+**Clinical references:** [Wounds International 2026 IAD practice statement](https://woundsinternational.com/wp-content/uploads/2026/04/SOL26_BPS_IAD_WINT_WEB-v2.pdf) and [NHS skin-care pathway](https://www.dbth.nhs.uk/wp-content/uploads/2024/01/Skin-Care-Pathway-for-Incontinence-Associated-Dermatitis-IAD-v3-2024.pdf). **YouTube MCQ evidence:** Specific question-solving coverage not verified.
 
 </details>
 
@@ -250,51 +252,55 @@
 
 ## Part 3 — Q11–Q15
 
-### Q11. After repair, urine bag stays empty and suprapubic pain increases. First action?
+### Q11. On postoperative day two after vesicovaginal fistula repair, the urine drainage bag is hanging from the bed rail above bladder level and the catheter tubing is pulled taut when the patient turns. What should the nurse do?
 
-**Priority:** High · **Difficulty:** Medium · **Evidence:** Original practice
+**Priority:** Very High · **Difficulty:** Medium · **Evidence:** Original practice, not PYQ
 
-- **A.** Wait overnight
-- **B.** Remove catheter without orders
-- **C.** Check tubing and escalate possible blockage promptly
-- **D.** Ask patient to strain
+- **A.** Clamp the catheter for several hours to train the bladder
+- **B.** Reposition the bag below bladder level without touching the floor and secure the tubing to prevent traction on the repair
+- **C.** Disconnect the closed drainage tubing at every turn to reduce pulling
+- **D.** Remove the catheter immediately because the patient can move in bed
 
 <details><summary>Answer and detailed A–D Hinglish rationales</summary>
 
-**Correct: C. Check tubing and escalate possible blockage promptly**
+**Correct: B. Reposition the bag below bladder level without touching the floor and secure the tubing to prevent traction on the repair**
 
-**Correct kyun?** Kink, position aur output check karke urgent report karo.
+**Correct kyun?** Fistula repair ke baad continuous free urine drainage healing ke liye important hai. Bag bladder se neeche aur floor se upar rakhna reflux aur contamination ka risk kam karta hai. Tubing mein slack aur securement se catheter pull nahi hota. Nurse ordered catheter duration aur local protocol follow karti hai.
 
-- **A. Wait overnight:** Delay bladder overdistension risk badhata hai.
-- **B. Remove catheter without orders:** Unauthorized removal repair harm kar sakta hai.
-- **C. Check tubing and escalate possible blockage promptly:** Kink, position aur output check karke urgent report karo.
-- **D. Ask patient to strain:** Straining pressure badhata hai.
+- **A. Clamp the catheter for several hours to train the bladder:** Unprescribed clamping bladder filling aur repair par pressure badha sakti hai. Fistula repair mein ordered free drainage preserve karna zaroori hai.
+- **B. Reposition the bag below bladder level without touching the floor and secure the tubing to prevent traction on the repair:** Yeh gravity drainage maintain karta hai, closed system ko preserve karta hai aur catheter traction reduce karta hai.
+- **C. Disconnect the closed drainage tubing at every turn to reduce pulling:** Repeated disconnection contamination aur catheter-associated infection ka risk badhata hai. Securement aur safe bag position better hain.
+- **D. Remove the catheter immediately because the patient can move in bed:** Catheter removal repair surgeon ke plan ke according hoti hai. Mobility alone catheter remove karne ka reason nahi hai.
 
-**Nursing application:** Patient ki privacy rakho, leakage pattern aur infection red flags assess karo, catheter patency monitor karo, specialist ko timely report karo.
+**Nursing application:** Urine output aur catheter patency assess karo. Bag ka position aur tubing ka securement har transfer aur turning ke baad check karo. Pain, obstruction ya accidental dislodgement urgently report karo.
+
+**Clinical references:** [CDC CAUTI prevention guideline](https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html), [WHO simple obstetric fistula catheter duration](https://www.who.int/publications/i/item/9789241550192). **Question-level PYQ/video:** Not verified.
 
 </details>
 
-### Q12. Fever, flank pain and dysuria in a fistula patient raise concern for?
+### Q12. A woman awaiting fistula repair develops a temperature of 39°C, shaking chills, new right costovertebral-angle tenderness and painful urination. Which complication requires prompt clinical escalation rather than routine pelvic wound care?
 
-**Priority:** High · **Difficulty:** Medium · **Evidence:** Original practice
+**Priority:** Very High · **Difficulty:** Difficult · **Evidence:** Original practice, not PYQ
 
-- **A.** Normal ovulation
-- **B.** Seasonal allergy
-- **C.** Mastalgia
-- **D.** Urinary tract infection including pyelonephritis
+- **A.** Uncomplicated vulvar contact dermatitis without systemic illness
+- **B.** Normal ovulatory pain that requires only reassurance
+- **C.** A superficial postoperative incision infection despite no recent incision
+- **D.** Possible acute pyelonephritis with risk of systemic infection
 
 <details><summary>Answer and detailed A–D Hinglish rationales</summary>
 
-**Correct: D. Urinary tract infection including pyelonephritis**
+**Correct: D. Possible acute pyelonephritis with risk of systemic infection**
 
-**Correct kyun?** Infection upper urinary tract tak pahunch sakti hai.
+**Correct kyun?** Pyelonephritis ka matlab kidney mein infection hai. Patient ko tez fever, kapkapi, ek taraf peeth ya flank mein pain aur urine pass karte waqt jalan ho rahi hai. Costovertebral-angle tenderness ka matlab kidney ke paas peeth mein touch karne par dard hona hai. Ye symptoms lower urinary infection se aage kidney involvement ka concern badhate hain. Nurse ko vital signs aur deterioration assess karke turant clinician ko inform karna chahiye. Delay hone par sepsis ka risk ho sakta hai.
 
-- **A. Normal ovulation:** Ovulation fever flank pain explain nahi karti.
-- **B. Seasonal allergy:** Allergy urinary symptoms explain nahi karti.
-- **C. Mastalgia:** Mastalgia breast pain hai.
-- **D. Urinary tract infection including pyelonephritis:** Infection upper urinary tract tak pahunch sakti hai.
+- **A. Uncomplicated vulvar contact dermatitis without systemic illness:** Contact dermatitis mein local itching ya burning ho sakti hai. Lekin high fever, chills aur kidney-area tenderness simple skin irritation ko explain nahi karte.
+- **B. Normal ovulatory pain that requires only reassurance:** Ovulation ke aas-paas mild lower abdominal pain ho sakta hai. High fever, painful urination aur flank tenderness ko normal ovulation samajhna unsafe hai.
+- **C. A superficial postoperative incision infection despite no recent incision:** Surgical site infection incision ke aas-paas redness, warmth, pain ya discharge se related ho sakta hai. Is patient mein recent incision hi nahi hai aur kidney-area symptoms dominant hain. Isliye generic pelvic wound care answer nahi hai.
+- **D. Possible acute pyelonephritis with risk of systemic infection:** Fever, chills, dysuria aur costovertebral tenderness ka combination upper urinary tract infection ka important clue hai. Diagnosis confirm karne ke liye clinician assessment, urine testing aur zarurat ke hisaab se further tests chahiye.
 
-**Nursing application:** Patient ki privacy rakho, leakage pattern aur infection red flags assess karo, catheter patency monitor karo, specialist ko timely report karo.
+**Nursing application:** Temperature, pulse, blood pressure, respiratory rate, mental status aur urine output assess karo. Prompt medical escalation karo aur ordered urine samples, treatment aur monitoring arrange karne mein help karo. Confusion, low blood pressure ya worsening breathing sepsis ke red flags ho sakte hain.
+
+**Clinical reference:** [NIDDK kidney infection symptoms and causes](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-infection-pyelonephritis/symptoms-causes%20). **YouTube MCQ evidence:** Specific question-solving coverage not verified.
 
 </details>
 
@@ -372,27 +378,29 @@
 
 ## Part 4 — Q16–Q20
 
-### Q16. A patient feels ashamed and socially isolated because of fistula leakage. Nurse should?
+### Q16. After a successful obstetric fistula repair, a woman says her family still refuses to welcome her home because of past urine leakage. Which discharge intervention best addresses a fistula-specific rehabilitation need?
 
-**Priority:** High · **Difficulty:** Difficult · **Evidence:** Original practice
+**Priority:** Very High · **Difficulty:** Medium · **Evidence:** Original practice, not PYQ
 
-- **A.** Blame the patient
-- **B.** Say isolation is permanent
-- **C.** Avoid emotional discussion
-- **D.** Offer respectful psychosocial support and specialist referral
+- **A.** Promise that surgery alone automatically restores family acceptance
+- **B.** Send her home without asking about safety, support or her preferences
+- **C.** Tell her to conceal all follow-up appointments from the care team
+- **D.** With her consent, involve a social worker or trained counselor to plan safe community reintegration and appropriate peer or family support
 
 <details><summary>Answer and detailed A–D Hinglish rationales</summary>
 
-**Correct: D. Offer respectful psychosocial support and specialist referral**
+**Correct: D. With her consent, involve a social worker or trained counselor to plan safe community reintegration and appropriate peer or family support**
 
-**Correct kyun?** Support aur repair referral patient-centered care hai.
+**Correct kyun?** Fistula repair ke baad urine leakage kam ya band ho sakti hai, lekin stigma aur family se alag rehne ki problem surgery ke baad bhi chal sakti hai. Isliye nurse patient ki permission lekar social worker, counselor aur available support group se milwa sakti hai. Patient ki safety, choice aur confidentiality sabse important hain.
 
-- **A. Blame the patient:** Blame patient ki dignity harm karta hai.
-- **B. Say isolation is permanent:** Treatment aur rehabilitation possible hain.
-- **C. Avoid emotional discussion:** Distress assess karna essential hai.
-- **D. Offer respectful psychosocial support and specialist referral:** Support aur repair referral patient-centered care hai.
+- **A. Promise that surgery alone automatically restores family acceptance:** Surgery se physical fistula repair hota hai. Family ka behavior aur social stigma turant change hona guaranteed nahi hai. False promise patient ko disappointed kar sakta hai.
+- **B. Send her home without asking about safety, support or her preferences:** Discharge se pehle home situation, support aur patient ki wishes samajhna zaroori hai. Unsafe return ya social isolation ko ignore nahi karna chahiye.
+- **C. Tell her to conceal all follow-up appointments from the care team:** Follow-up aur care coordination recovery ke liye important hain. Patient ki privacy maintain karte hue uske saath safe plan banana chahiye.
+- **D. With her consent, involve a social worker or trained counselor to plan safe community reintegration and appropriate peer or family support:** WHO obstetric fistula guidance rehabilitation mein counseling, family reintegration aur peer support ka role batati hai. Ye question general empathy se aage practical discharge planning test karta hai.
 
-**Nursing application:** Patient ki privacy rakho, leakage pattern aur infection red flags assess karo, catheter patency monitor karo, specialist ko timely report karo.
+**Nursing application:** Patient se private mein poochho ki ghar wapas jaana safe hai ya nahi. Agar woh agree kare toh trained counselor aur social worker ke saath follow-up, peer support aur community reintegration ka plan banao. Family ko involve karna patient ki permission aur safety par depend karta hai.
+
+**Clinical source:** [WHO Obstetric Fistula guiding principles for social reintegration](https://iris.who.int/bitstream/handle/10665/43343/9241593679_eng.pdf?sequence=1). **Question-level PYQ/video evidence:** Not verified.
 
 </details>
 
