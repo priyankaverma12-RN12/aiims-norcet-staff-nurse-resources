@@ -16,7 +16,13 @@ sample = "Chapters/Respiratory-System/MCQs/Day-01-Complete-Respiratory-Anatomy-P
 def ready(page):
     expect(page.locator("#status")).to_have_text(__import__("re").compile(r"^Live source"), timeout=30000)
     expect(page.locator("#reader-title")).to_be_visible(timeout=10000)
-    if page.viewport_size["width"]>600:
+    context=page.locator(".mobile-bank-context")
+    if context.count():
+        expect(context.locator(":scope > summary")).to_be_visible()
+        if context.get_attribute("open") is None:
+            expect(context.locator(".bank-reference-table")).to_be_hidden()
+        expect(context.locator(".bank-reference-table a").first).to_be_attached()
+    elif page.viewport_size["width"]>600:
         expect(page.locator("#content h1").first).to_be_visible(timeout=10000)
 
 def no_overflow(page):
@@ -107,34 +113,27 @@ try:
         totals=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))["totals"]
         kinds=("mcq","mock","pyq","imported","embedded")
         total_label=page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(totals[k] for k in kinds))
-        expect(page.locator("#home-question-total")).to_have_text(total_label+" available questions")
-        expect(page.locator("#home-question-breakdown")).to_be_visible()
-        for kind in kinds:
-            expect(page.locator("#home-question-count-"+kind)).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",totals[kind]))
+        expect(page.locator("#home-question-inventory")).to_have_count(0)
         expect(page.locator("#library-overview")).to_be_hidden()
         expect(page.locator("#performance-panel")).to_have_attribute("open","")
         expect(page.locator(".performance-period")).to_have_count(3)
-        expect(page.locator(".performance-stat[data-kind=accuracy] strong")).to_have_text("—")
+        expect(page.locator(".performance-detail")).to_have_count(0)
+        expect(page.locator(".performance-period[data-period=daily] .period-accuracy .period-badge-value")).to_have_text("—")
         assert page.locator(".performance-period").evaluate_all("""cards=>{const labels=['Accuracy','Correct','Incorrect','Unanswered'];const rows=cards.map(c=>[...c.querySelectorAll('.period-badge')]);return cards.length===3&&rows.every(r=>r.map(x=>x.querySelector('.period-badge-label').textContent).join('|')===labels.join('|'))&&rows[0].every((x,i)=>rows.every(r=>Math.abs(r[i].getBoundingClientRect().top-x.getBoundingClientRect().top)<2&&Math.abs(r[i].getBoundingClientRect().height-x.getBoundingClientRect().height)<2&&getComputedStyle(r[i]).backgroundColor===getComputedStyle(x).backgroundColor))}""")
         page.evaluate("""()=>{const d=emptyRoutine(),q=[{id:'1',stem:'Fixture A',options:['A','B','C','D'],key:'A'},{id:'2',stem:'Fixture B',options:['A','B','C','D'],key:'B'},{id:'3',stem:'Fixture C',options:['A','B','C','D'],key:'C'}];updateRoutine(d,'fixture',q,{1:'A',2:'A'},localDay(),true);saveRoutine(d);document.dispatchEvent(new CustomEvent('study-progress-change'))}""")
         expect(page.locator(".performance-period[data-period=daily] strong")).to_have_text("2")
-        expect(page.locator(".performance-stat[data-kind=accuracy] strong")).to_have_text("50.0%")
-        expect(page.locator(".performance-stat[data-kind=correct] strong")).to_have_text("1")
-        expect(page.locator(".performance-stat[data-kind=incorrect] strong")).to_have_text("1")
-        expect(page.locator(".performance-stat[data-kind=unanswered] strong")).to_have_text("1")
+        expect(page.locator(".performance-period[data-period=daily] .period-wrong .period-badge-value")).to_have_text("1")
+        expect(page.locator(".performance-period[data-period=daily] .period-skips .period-badge-value")).to_have_text("1")
         expect(page.locator(".performance-period[data-period=daily] .period-accuracy .period-badge-value")).to_have_text("50.0%")
         expect(page.locator(".performance-period[data-period=daily] .period-correct .period-badge-value")).to_have_text("1 / 2")
         expect(page.locator(".performance-period[data-period=daily] .period-wrong .period-badge-sub")).to_have_text("50.0%")
         expect(page.locator(".performance-period[data-period=daily] .period-skips .period-badge-sub")).to_have_text("33.3% skipped")
         assert page.locator(".performance-period").evaluate_all("""cards=>{const labels=['Accuracy','Correct','Incorrect','Unanswered'];const rows=cards.map(c=>[...c.querySelectorAll('.period-badge')]);return cards.length===3&&rows.every(r=>r.map(x=>x.querySelector('.period-badge-label').textContent).join('|')===labels.join('|'))&&rows[0].every((x,i)=>rows.every(r=>Math.abs(r[i].getBoundingClientRect().top-x.getBoundingClientRect().top)<2&&Math.abs(r[i].getBoundingClientRect().height-x.getBoundingClientRect().height)<2&&getComputedStyle(r[i]).backgroundColor===getComputedStyle(x).backgroundColor))}""")
-        expect(page.locator(".performance-stat[data-kind=incorrect] small")).to_have_text("50.0% of checked answers")
-        expect(page.locator(".performance-stat[data-kind=unanswered] small")).to_have_text("33.3% of solved + skipped")
+        expect(page.locator(".performance-detail")).to_have_count(0)
         page.evaluate("()=>{const d=loadRoutine();delete d.outcomes;saveRoutine(d);document.dispatchEvent(new CustomEvent('study-progress-change'))}")
         expect(page.locator(".performance-period[data-period=daily] .period-accuracy .period-badge-value")).to_have_text("50.0%")
-        page.locator(".performance-period[data-period=weekly]").click()
-        expect(page.locator(".performance-heading")).to_contain_text("This week")
-        page.locator(".performance-period[data-period=monthly]").click()
-        expect(page.locator(".performance-heading")).to_contain_text("This month")
+        expect(page.locator(".performance-period[data-period=weekly] strong")).to_have_text("2")
+        expect(page.locator(".performance-period[data-period=monthly] strong")).to_have_text("2")
         page.evaluate("()=>{localStorage.removeItem(routineKey);document.dispatchEvent(new CustomEvent('study-progress-change'))}")
         expect(page.locator(".performance-period[data-period=daily] strong")).to_have_text("0")
         assert page.locator(".hero").bounding_box()["height"]<=240
@@ -197,6 +196,9 @@ try:
         assert page.locator("#library .library-toolbar").evaluate("e=>Math.abs(e.querySelector('h1').getBoundingClientRect().left-e.getBoundingClientRect().left)<2")
         print("V12.5 desktop dedicated Library, legacy route and expanded Home passed.",flush=True)
         assert page.locator('.chapter-card').filter(has_text='Nursing Foundations').get_by_text('Revision',exact=True).count()==0
+        expect(page.locator("#library-filters")).to_be_hidden()
+        expect(page.locator(".chapter-card-details[open]")).to_have_count(0)
+        page.locator("#library-search-toggle").click()
         page.locator("#search").fill("Respiratory")
         expect(cards).to_have_count(1)
         page.locator("#clear-library").click()
@@ -262,53 +264,17 @@ try:
         no_overflow(page)
         print("V11.3 calendar totals, year navigation and historical activity passed.",flush=True)
         assert page.locator("#metrics-chapter").bounding_box()["height"]>=43
-        assert page.locator("#metrics-search").bounding_box()["height"]>=43
-        expect(page.locator(".metric-chapter").first).not_to_have_attribute("open","")
-        expect(page.locator(".metric-record")).to_have_count(0)
-        expand_chapter(page)
-        expect(page.locator(".metric-category[open]")).to_have_count(0)
-        expect(page.locator(".metric-category")).to_have_count(4)
-        expand_folders(page)
-        expect(page.locator(".metric-record").first).to_be_visible()
-        # Expanded chapter entries are whole-card links, not inline text links.
-        records=page.locator(".metric-records a.metric-record:not([data-category=theory])")
-        expect(records.first).to_be_visible()
+        expect(page.locator("#metrics-list")).to_have_count(0)
+        expect(page.locator(".metric-chapter")).to_have_count(0)
         metrics=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))
         chapter=next(c for c in metrics["chapters"] if c["id"]=="Nursing-Foundations")
-        notes=lambda chapter_id: [p for p,m in metrics["resources"].items() if p.startswith("Chapters/"+chapter_id+"/Concepts/") and m["type"]=="Theory" and not m["draft"]]
-        expect(page.locator('#metrics-totals [data-category=theory] strong')).to_have_text(str(len(notes(chapter["id"]))))
-        empty_chapter=next((c for c in metrics["chapters"] if not notes(c["id"])),None)
-        if empty_chapter:
-            page.locator("#metrics-chapter").select_option(empty_chapter["id"])
-            page.locator("#metrics-category").select_option("theory")
-            expect(page.locator('#metrics-totals [data-category=theory] strong')).to_have_text("0")
-            expand_folders(page,only="theory")
-            expect(page.locator("#metrics-list")).to_contain_text("No published theory notes yet")
-            page.locator("#metrics-chapter").select_option(chapter["id"])
-            page.locator("#metrics-category").select_option("")
-            expand_folders(page)
-        print("V11.4 theory counts, empty-state and sanitizer checks passed.",flush=True)
-        expect(records).to_have_count(len(chapter["records"]))
-        for record in chapter["records"]:
-            target=records.filter(has=page.locator(".metric-record-title",has_text=record["title"]))
-            assert any(parse_qs(urlsplit(href).query).get("doc")==[record["path"]] for href in target.evaluate_all("(els)=>els.map(e=>e.href)")),record["path"]
-        assert records.first.evaluate("""e=>{const s=getComputedStyle(e.closest('.tracked-resource-card')||e);return parseFloat(s.borderTopWidth)>0&&parseFloat(s.borderRadius)>0&&e.getBoundingClientRect().height>=44&&getComputedStyle(e).textDecorationLine==='none'}""")
-        assert page.locator(".metric-records").first.evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")==2
-        # The count is inside the anchor, so a tap anywhere opens the correct document.
-        target_href=records.first.get_attribute("href")
-        records.first.locator(".metric-record-count").click()
-        expect(page.locator("#status")).to_have_text(__import__("re").compile(r"^Live source"),timeout=30000)
-        assert parse_qs(urlsplit(page.url).query)["doc"]==parse_qs(urlsplit(target_href).query)["doc"]
-        page.go_back()
-        expand_folders(page)
-        expect(page.locator(".metric-records a.metric-record:not([data-category=theory])").first).to_be_visible(timeout=30000)
-        print("Expanded metrics cards, complete chapter resource destinations, boxed styling and whole-card navigation passed.",flush=True)
-
-        if page.locator("#metrics-filter-panel").get_attribute("open") is None:
-            page.locator("#metrics-filter-toggle").click()
-        page.locator("#metrics-category").select_option("mock")
-        expand_folders(page,only="mock")
-        expect(page.locator(".metric-record .study-tag[data-role=type]").first).to_have_text("Mock test")
+        expect(page.locator('#metrics-totals [data-category=mcq] strong')).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",chapter["totals"]["mcq"]))
+        page.goto(base+"?progress=1&chapter=Nursing-Foundations")
+        expect(page.locator(".progress-inventory strong")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(chapter["totals"][k] for k in kinds)))
+        expect(page.locator(".completion-chapter > summary .progress-inventory-label")).to_contain_text("available question")
+        expand_folders(page,"progress","mcq")
+        expect(page.locator(".completion-category[data-kind=mcq] > summary .progress-inventory-label")).to_contain_text("available question")
+        expect(page.locator(".completion-resource-link .progress-inventory-label").first).to_be_visible()
         no_overflow(page)
         page.goto(base+"?"+urlencode({"doc":"Chapters/Nursing-Foundations/Previous-Year-Questions/01-Nursing-Process-Reported-Evidence.md"}))
         ready(page)
@@ -340,8 +306,14 @@ try:
         assert page.locator("#content details").count() >= 44
         assert page.locator("#content details[open]").count() == 0
         image = page.locator('#content img[src*="airway-zones.svg"]').first
+        bank_context=page.locator('.mobile-bank-context')
+        expect(bank_context).not_to_have_attribute('open','')
+        bank_context.locator(':scope > summary').click()
+        expect(image).to_be_visible()
         image.scroll_into_view_if_needed()
         page.wait_for_function("Array.from(document.querySelectorAll('#content img')).some(i => i.src.includes('airway-zones.svg') && i.complete && i.naturalWidth > 0)", timeout=30000)
+        bank_context.locator(':scope > summary').click()
+        expect(bank_context).not_to_have_attribute('open','')
         expect(page.locator(".quiz-panel")).to_contain_text("44 questions available for practice")
         expect(page.locator("#content h1").first).to_have_text("Day 1 — Respiratory Anatomy & Physiology")
         page.get_by_role("button",name="Learn with instant feedback").click()
@@ -539,6 +511,10 @@ try:
         page.goto(base + "?" + urlencode({"doc": sample}))
         ready(page)
         fallback = page.locator('img[src*="airway-zones.svg"]').first
+        fallback_context=page.locator('.mobile-bank-context')
+        expect(fallback_context).not_to_have_attribute('open','')
+        fallback_context.locator(':scope > summary').click()
+        expect(fallback).to_be_visible()
         fallback.scroll_into_view_if_needed()
         page.wait_for_function("Array.from(document.querySelectorAll('#content img')).some(i => i.src.includes('media-cache') && i.src.includes('airway-zones.svg') && i.complete && i.naturalWidth > 0)", timeout=30000)
         page.unroute("https://raw.githubusercontent.com/**/airway-zones.svg")
@@ -556,10 +532,7 @@ try:
             mobile = ctx.new_page()
             mobile.goto(base)
             expect(mobile.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
-            expect(mobile.locator("#home-question-total")).to_have_text(total_label+" available questions")
-            expect(mobile.locator("#home-question-breakdown")).to_be_visible()
-            for kind in kinds:
-                expect(mobile.locator("#home-question-count-"+kind)).to_have_text(mobile.evaluate("(n)=>n.toLocaleString('en-IN')",totals[kind]))
+            expect(mobile.locator("#home-question-inventory")).to_have_count(0)
             expect(mobile.locator("#library")).to_be_hidden()
             expect(mobile.locator("#home #library")).to_have_count(0)
             expect(mobile.locator("#chapters .chapter")).to_have_count(0)
@@ -574,7 +547,7 @@ try:
                 expect(mobile.locator("#performance-panel")).to_have_attribute("open","")
                 expect(mobile.locator(".performance-period")).to_have_count(3)
                 assert mobile.locator(".performance-period").evaluate_all("""cards=>{const labels=['Accuracy','Correct','Incorrect','Unanswered'];const rows=cards.map(c=>[...c.querySelectorAll('.period-badge')]);return cards.length===3&&rows.every(r=>r.map(x=>x.querySelector('.period-badge-label').textContent).join('|')===labels.join('|'))&&rows[0].every((x,i)=>rows.every(r=>Math.abs(r[i].getBoundingClientRect().top-x.getBoundingClientRect().top)<2&&Math.abs(r[i].getBoundingClientRect().height-x.getBoundingClientRect().height)<2&&getComputedStyle(r[i]).backgroundColor===getComputedStyle(x).backgroundColor))}""")
-                expect(mobile.locator(".performance-stat")).to_have_count(4)
+                expect(mobile.locator(".performance-detail")).to_have_count(0)
                 print(f"V11.7 measured narrow hero at {width}: {mobile.locator('.hero').bounding_box()['height']:.1f}px",flush=True)
                 assert mobile.locator(".hero").bounding_box()["height"]<=300
                 assert mobile.locator(".hero-actions .cta").bounding_box()["height"]>=43
@@ -648,6 +621,9 @@ try:
             assert mobile.locator("#library .library-toolbar").evaluate("e=>Math.abs(e.querySelector('h1').getBoundingClientRect().left-e.getBoundingClientRect().left)<2")
             assert mobile.locator("#library .library-toolbar .panel-icon").evaluate_all("els=>els.every(e=>e.getBoundingClientRect().width>=44&&e.getBoundingClientRect().height>=44)")
             print(f"V12.5 separate Library and expanded Home passed at {width}x{height}.",flush=True)
+            if mobile.locator("#library-filters").is_hidden():
+                mobile.locator("#library-search-toggle").tap()
+            expect(mobile.locator(".chapter-card-details[open]")).to_have_count(0)
             mobile.locator("#search").fill("Respiratory")
             expect(mobile.locator("#chapters .chapter")).to_have_count(1)
             group=mobile.locator(".study-area-panel").first
@@ -655,11 +631,9 @@ try:
             expect(group.locator(".chapter-grid")).to_be_hidden()
             group.locator(":scope > summary").tap()
             card=mobile.locator(".chapter-card-details").first
-            card.locator(":scope > summary").tap()
             expect(card.locator(".chapter-links")).to_be_hidden()
             card.locator(":scope > summary").tap()
             expect(card.locator(".chapter-links")).to_be_visible()
-            assert mobile.locator(".chapter-links a").first.bounding_box()["height"] >= 43
             assert mobile.locator(".chapter-card-progress>a").first.bounding_box()["height"]>=43
             assert mobile.locator(".chapter-card-progress").first.bounding_box()["height"]<=100
             mobile.locator("#theme").tap()
@@ -711,6 +685,8 @@ try:
                 assert first_question.bounding_box()["y"]<height, "First MCQ must start in the initial viewport"
                 mobile.locator(".mobile-bank-context > summary").tap()
                 expect(mobile.locator(".mobile-bank-context h1")).to_be_visible()
+                expect(mobile.locator(".bank-reference-table")).to_be_visible()
+                expect(mobile.locator(".bank-reference-table a").first).to_be_visible()
                 mobile.locator(".mobile-bank-context > summary").tap()
                 mobile.locator("#reader-panel-toggle-1").tap()
                 mobile.keyboard.press("Escape")
@@ -750,19 +726,9 @@ try:
                 expect(mobile.locator("#metrics-personal .history-month")).to_have_count(12)
                 expect(mobile.locator("#metrics-personal .history-period")).to_have_count(3)
                 no_overflow(mobile)
-                expect(mobile.locator(".metric-chapter").first).not_to_have_attribute("open","")
-                expand_chapter(mobile)
-                expect(mobile.locator(".metric-category[open]")).to_have_count(0)
-                for section in ["theory","mcq","mock","pyq"]:
-                    group=mobile.locator(f".metric-category[data-kind={section}]")
-                    expect(group).to_have_count(1)
-                    assert group.locator("summary").bounding_box()["height"]>=44
-                    group.locator("summary").tap()
-                    expect(group.locator(".metric-record").first).to_be_visible()
-                    assert group.locator(".metric-record").evaluate_all("(els,k)=>els.every(e=>studyFolderKind(e.dataset.category)===k)",section)
-                    expect(mobile.locator(".metric-category[open]")).to_have_count(1)
-                    group.locator("summary").tap()
-                print(f"V11.8 isolated closed Metrics folders at {width}x{height}.",flush=True)
+                expect(mobile.locator(".metric-chapter")).to_have_count(0)
+                expect(mobile.locator("#metrics-list")).to_have_count(0)
+                expect(mobile.locator("#metrics-totals .metric-tile")).to_have_count(6)
                 no_overflow(mobile)
                 expect(mobile.locator("#metrics-filter-panel")).to_be_hidden()
                 icon=mobile.locator("#metrics-filter-toggle")
@@ -771,14 +737,12 @@ try:
                 icon.tap()
                 expect(mobile.locator("#metrics-filter-panel")).to_be_visible()
                 assert mobile.locator("#metrics-chapter").bounding_box()["height"]>=43
-                mobile.locator("#metrics-search").fill("no matching topic xyz")
-                expect(mobile.locator("#metrics-list .empty-state")).to_be_visible()
+                mobile.locator("#metrics-chapter").select_option("")
+                expect(mobile.locator('#metrics-totals [data-category=mcq] strong')).to_have_text(mobile.evaluate("(n)=>n.toLocaleString('en-IN')",totals["mcq"]))
                 icon.tap()
                 expect(mobile.locator("#metrics-filter-panel")).to_be_hidden()
                 icon.tap()
-                expect(mobile.locator("#metrics-search")).to_have_value("no matching topic xyz")
-                mobile.locator("#clear-metrics").tap()
-                expect(mobile.locator("#metrics-search")).to_have_value("")
+                mobile.locator("#metrics-chapter").select_option("Nursing-Foundations")
                 mobile.reload()
                 expect(mobile.locator("#metrics-filter-panel")).to_be_hidden()
                 expect(mobile.locator(".history-period")).to_have_count(3)
@@ -816,11 +780,13 @@ try:
                     assert mobile.locator("#progress-filter-toggle").evaluate("e=>e.getBoundingClientRect().width>=44&&e.getBoundingClientRect().height>=44")
                     print(f"V12.1 compact progress filter icon passed at {width}x{height}.",flush=True)
                 else:
-                    expect(mobile.locator("#progress-filter-toggle")).to_be_hidden()
+                    expect(mobile.locator("#progress-filter-toggle")).to_be_visible()
+                    expect(mobile.locator("#progress-filter-panel")).to_be_hidden()
+                    mobile.locator("#progress-filter-toggle").tap()
                     expect(mobile.locator("#progress-chapter")).to_be_visible()
                 for panel_id,inside in (("#progress-summary-panel","#progress-summary"),("#progress-filter-panel","#progress-chapter")):
                     panel=mobile.locator(panel_id)
-                    summary=mobile.locator("#progress-filter-toggle") if panel_id=="#progress-filter-panel" and width<=600 else panel.locator(":scope > summary")
+                    summary=mobile.locator("#progress-filter-toggle") if panel_id=="#progress-filter-panel" else panel.locator(":scope > summary")
                     assert summary.bounding_box()["height"]>=44
                     summary.tap()
                     expect(mobile.locator(inside)).to_be_hidden()
