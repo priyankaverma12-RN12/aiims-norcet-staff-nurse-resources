@@ -2,12 +2,12 @@
 
 State: FREE
 Owner: none
-Scope: none; resume existing PR115 after final reconciled-tree CI.
+Scope: none; PR115 merged, verify production and synchronize counts only.
 Claimed UTC: none
 Expiry UTC: none
 
-Last owner: gi-pr115-release-manual-20261129T053920Z
-Last checkpoint: a2b4258f9ef44e7ea2a9a23ccaf2d3579da5fb43 (ready PR115, final reconciled CI 46230756579)
+Last owner: gi-pr115-final-merge-20261129T055817Z
+Last checkpoint: fe06af24ef44e5a139fb9588f53eb60a193c6b7a (merged PR115, production 46232464146)
 Draft PR: #115 (gi-cycle02-validation-20261129)
 
 Released after 100 newly authored candidate MCQs across five topics and 400 option rationales; exact readback of all 20 new content files and checkpoint passed. Aggregate 100 distinct normalized stems and answer/rationale mapping verified. Two Nutrition candidate overlaps corrected. Five concept guides, five SVGs and five evidence registers. Existing main baseline four original starters and two reported adaptations (one currently unindexed); zero full mocks. No live inventory credit. Resume existing draft with isolated ownership, do not duplicate. Complete full bounded preflight, independent clinical/semantic/distractor review and difficulty calibration, question-level source/video verification, PR7/8/29 navigation/scope coordination, CI and rendered validation before safe integration. Other jobs and schedules untouched.
@@ -31,3 +31,8 @@ Own final publication lease released. Initial CI 46227528165 SUCCESS. Q57 and Q1
 ## PR115 release-only continuation
 
 Released own claim after guarded non-force reconciliation to a2b4258f9ef44e7ea2a9a23ccaf2d3579da5fb43, with main 6595d87716ee2a4ff65ad0093d38a6f84e6b299a as second parent. Exactly seven intended GI blobs unchanged; previous CI 46228525814 SUCCESS. PR115 marked ready and mergeable. Actual new CI 46230756579/job141245786839 running at last check. No merge or new scored credit yet. Resume final CI and disjoint main reconciliation; do not regenerate or repeat audits. Verify deployment and exact counts, expected 23191 slots/19849 topic/GI224 absent concurrent additions. Preserve concurrent claims, drafts, learner history and five automations.
+
+
+## PR115 final merge checkpoint
+
+Final candidate CI 46230756579/job141245786839 SUCCESS. PR115 merged at fe06af24ef44e5a139fb9588f53eb60a193c6b7a; all seven candidate file blobs verified identical to tested head a2b4258f9ef44e7ea2a9a23ccaf2d3579da5fb43. Premerge-to-merge diff exactly seven GI files; tested-head-to-merge diff only disjoint claims and Informatics drafts. Reconciliation 46232464179 SUCCESS. Production 46232464146/job141251089381 running at checkpoint. No regeneration or repeated audits; no learner history, workflow or automation changes. Next only verify production (or successful successor) and synchronize root and GI README to actual metrics. Expected 23191 slots/19849 topic/GI224 absent concurrent additions. No repeat merge.
