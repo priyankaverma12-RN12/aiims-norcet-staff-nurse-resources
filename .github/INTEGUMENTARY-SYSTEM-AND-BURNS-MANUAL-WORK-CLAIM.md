@@ -1,5 +1,17 @@
 # Integumentary System and Burns manual chapter claim
 
+State: CLAIMED
+Owner: skin-cycle03-pr123-release-20261129
+Scope: existing PR123 final reconciliation and release only; preserve five archives, all other owners and history.
+Claimed UTC: 2026-11-29T16:02:47.864Z
+Expiry UTC: 2026-11-29T16:32:47.864Z
+
+CI 46271086006/job141371922033 SUCCESS. Production 46280168886/job141400708532 SUCCESS, 23795 slots/20453 topic/Skin184.
+
+Prior checkpoint:
+
+# Integumentary System and Burns manual chapter claim
+
 State: FREE
 Owner: none
 Scope: Cycle 03 existing PR123 continuation; no active write lease.
