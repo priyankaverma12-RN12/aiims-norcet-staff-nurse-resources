@@ -1,10 +1,10 @@
 # Psychology and Sociology — manual work claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: psychology-cycle-perception-2026-11-29T00:46:45.345Z
+Scope: PR102 existing cycle, new sensation/perception/attention bank only; preserve original 32 and all other scopes. No live credit until build/deploy.
+Claimed UTC: 2026-11-29T00:46:45.345Z
+Expiry UTC: 2026-11-29T01:31:45.348Z
 
 Verified production 46205896970: 22,231 slots, 18,889 topic MCQs, Psychology and Sociology 4 topic/0 mock/0 PYQ. Next standard cycle 45 Easy/45 Medium/30 Difficult. No live credit before verified deployment.
 
