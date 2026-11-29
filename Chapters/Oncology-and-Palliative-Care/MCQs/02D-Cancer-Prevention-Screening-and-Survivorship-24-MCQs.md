@@ -91,30 +91,30 @@
 
 </details>
 
-### Q4. Which workplace exposure is classically associated with mesothelioma?
+### Q4. An IARC Group 1 classification indicates what about an exposure?
 
-**Question ID:** OPC-C01-D-04 | **Difficulty:** Easy | **Topic:** Occupational prevention | **Priority:** High | **Provenance:** Original practice
+**Question ID:** OPC-C01-D-04 | **Difficulty:** Easy | **Topic:** Carcinogen classification | **Priority:** High | **Provenance:** Original practice
 
-- **A.** Cotton cloth
-- **B.** Distilled water
-- **C.** Asbestos fibers
-- **D.** Sterile saline
+- **A.** All Group 1 exposures have identical risk magnitude
+- **B.** Every exposed person will develop cancer
+- **C.** Sufficient evidence that it can cause cancer in humans
+- **D.** Exposure is safe at any dose
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct: C. Asbestos fibers**
+**Correct: C. Sufficient evidence that it can cause cancer in humans**
 
-- **A (Incorrect).** Cotton cloth mesothelioma ka classical occupational carcinogen nahi hai.
+- **A (Incorrect).** Same evidence category ka matlab same risk size nahi hota.
 
-- **B (Incorrect).** Distilled water se asbestos-related cancer risk nahi hota.
+- **B (Incorrect).** Cancer development dose, duration aur other factors par depend kar sakta hai; universal outcome guarantee nahi.
 
-- **C (Correct).** Asbestos fibers inhalation ke baad pleural disease aur mesothelioma ka risk badhate hain.
+- **C (Correct).** Group 1 human carcinogenicity ke evidence ko describe karta hai, individual absolute risk ko nahi.
 
-- **D (Incorrect).** Sterile saline routine medical fluid hai, asbestos fiber nahi.
+- **D (Incorrect).** Established hazard ko all doses par safe declare nahi kar sakte.
 
-**Exam clue:** Asbestos — mesothelioma.
+**Exam clue:** Evidence of hazard is not an individual risk prediction.
 
-**Clinical reference:** [NCI clinical reference](https://www.cancer.gov/about-cancer/causes-prevention/hp-prevention-overview-pdq).
+**Clinical reference:** [Clinical guidance](https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/carcinogens).
 
 **Exam evidence:** Original practice; no authenticated matching official paper/key established. Exact question-specific video and timestamp not verified.
 
@@ -381,30 +381,30 @@
 
 </details>
 
-### Q14. A young adult is due to start potentially gonadotoxic chemotherapy and wants biological children in the future. What should the nurse prioritize?
+### Q14. A patient considering fertility preservation before cancer treatment asks how oocyte freezing differs from embryo freezing. Which explanation is accurate?
 
-**Question ID:** OPC-C01-D-14 | **Difficulty:** Medium | **Topic:** Fertility referral timing | **Priority:** High | **Provenance:** Original practice
+**Question ID:** OPC-C01-D-14 | **Difficulty:** Medium | **Topic:** Oocyte and embryo preservation | **Priority:** High | **Provenance:** Original practice
 
-- **A.** Guarantee fertility recovery after treatment
-- **B.** Wait until infertility is confirmed after chemotherapy
-- **C.** Prompt fertility counseling and specialist referral before treatment when feasible
-- **D.** Advise the patient to delay cancer therapy independently
+- **A.** Oocyte freezing means freezing only sperm
+- **B.** Both methods require embryos to exist before egg retrieval
+- **C.** Oocyte freezing stores unfertilized eggs; embryo freezing stores fertilized embryos
+- **D.** Embryo freezing stores only unfertilized eggs
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct: C. Prompt fertility counseling and specialist referral before treatment when feasible**
+**Correct: C. Oocyte freezing stores unfertilized eggs; embryo freezing stores fertilized embryos**
 
-- **A (Incorrect).** Fertility recovery predict ya guarantee nahi ki ja sakti.
+- **A (Incorrect).** Oocyte female germ cell hai, sperm nahi.
 
-- **B (Incorrect).** Treatment ke baad preservation options limited ho sakte hain; wait unnecessary loss karwa sakta hai.
+- **B (Incorrect).** Egg retrieval oocyte aur embryo methods ka step ho sakta hai; pre-existing embryos zaroori nahi.
 
-- **C (Correct).** Treatment se pehle options discuss karne ka best chance hota hai; oncology aur fertility teams urgency coordinate karte hain.
+- **C (Correct).** Oocyte cryopreservation unfertilized eggs ko store karti hai; embryo cryopreservation fertilization ke baad embryos store karti hai. Suitability specialist assess karta hai.
 
-- **D (Incorrect).** Cancer treatment delay ka decision patient akela na kare; multidisciplinary planning zaroori hai.
+- **D (Incorrect).** Embryo fertilization ke baad develop hota hai, unfertilized egg nahi.
 
-**Exam clue:** Refer early; coordinate treatment urgency.
+**Exam clue:** Oocyte = unfertilized egg; embryo = after fertilization.
 
-**Clinical reference:** [NCI clinical reference](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/fertility-preservation).
+**Clinical reference:** [Clinical guidance](https://www.cancer.gov/about-cancer/treatment/side-effects/fertility-women).
 
 **Exam evidence:** Original practice; no authenticated matching official paper/key established. Exact question-specific video and timestamp not verified.
 

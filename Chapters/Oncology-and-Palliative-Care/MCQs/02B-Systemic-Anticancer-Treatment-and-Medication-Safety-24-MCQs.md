@@ -407,34 +407,32 @@
 
 </details>
 
-### Q14. A medication safety check finds a vincristine order incorrectly specifying the intrathecal route. Which action is mandatory?
+### Q14. After an anticancer extravasation has been stopped and urgent assessment arranged, why must the nurse verify the exact drug before choosing a compress?
 
-**Question ID:** OPC-C01-B-14 | **Difficulty:** Medium | **Topic:** Vincristine route safety | **Priority:** High | **Provenance:** Original practice
+**Question ID:** OPC-C01-B-14 | **Difficulty:** Medium | **Topic:** Extravasation protocol specificity | **Priority:** High | **Provenance:** Original practice
 
-- **A.** Do not administer; immediately escalate the route error for correction
-- **B.** Administer slowly using the written route
-- **C.** Dilute the drug further and proceed
-- **D.** Ask the patient to choose the route
+- **A.** Thermal measures differ by drug and the wrong measure may worsen tissue injury
+- **B.** Every vesicant requires the same cold compress
+- **C.** All anticancer agents require continuous heating
+- **D.** Compress selection depends only on the patient's age
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct: A. Do not administer; immediately escalate the route error for correction**
+**Correct: A. Thermal measures differ by drug and the wrong measure may worsen tissue injury**
 
-- **A (Correct).** Vincristine IV-only drug hai. Intrathecal route mismatch serious medication error hai; drug hold, urgent escalation and corrected authorized order needed hain. Only trained staff approved procedure follow karein.
+- **A (Correct).** Extravasated agent ke hisaab se warm ya cold compress aur antidote protocol differ karte hain. Exact drug verify karke approved procedure follow karein.
 
-- **B (Incorrect).** Vincristine intrathecal administration can be fatal. Written incorrect order follow karna safe nahi.
+- **B (Incorrect).** Universal cold rule galat hai; kuch drugs ke liye warmth indicated ho sakti hai.
 
-- **C (Incorrect).** Dilution wrong-route danger remove nahi karti. Correct route essential hai.
+- **C (Incorrect).** Universal heat rule bhi unsafe hai; drug-specific guidance follow hoti hai.
 
-- **D (Incorrect).** Route clinical prescribing and safety standard se determine hota hai, patient preference se unsafe route acceptable nahi.
+- **D (Incorrect).** Age important clinical context ho sakti hai, lekin compress choice ka primary basis extravasated agent hai.
 
-**Exam clue:** Vincristine: intravenous only; never intrathecal.
+**Exam clue:** Use agent-specific extravasation guidance.
 
-**Clinical reference:** [Source for this objective](https://www.eviq.org.au/clinical-resources/administration-of-anti-cancer-drugs/5-safe-administration-of-anti-cancer-drugs).
+**Clinical reference:** [Clinical guidance](https://www.eviq.org.au/clinical-resources/extravasation/1002-quicklink-summary-table-treatments-for-extr).
 
-**Related practice video:** [Oncology Nursing Mcq | Oncology Mcqs for All Nursing Exam | Nursing mcq 2026](https://www.youtube.com/watch?v=28tgWXx-KlU) — indexed title and topic description; exact question, playback, timestamp not authenticated.
-
-**Exam evidence:** Original practice; no matching authenticated official paper/key established.
+**Exam evidence:** Original practice; no authenticated matching official paper/key established. Exact question-specific video and timestamp not verified.
 
 </details>
 

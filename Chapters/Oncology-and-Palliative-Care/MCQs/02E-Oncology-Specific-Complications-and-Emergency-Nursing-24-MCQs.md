@@ -120,59 +120,59 @@
 
 </details>
 
-### Q5. Which prescribed drug reduces the formation of new uric acid by inhibiting xanthine oxidase during tumor lysis prophylaxis?
+### Q5. Which anticancer drug is particularly associated with pulmonary toxicity requiring respiratory surveillance?
 
-**Question ID:** OPC-C01-E-05 | **Difficulty:** Easy | **Topic:** Tumor lysis prevention pharmacology | **Priority:** High | **Provenance:** Original practice
+**Question ID:** OPC-C01-E-05 | **Difficulty:** Easy | **Topic:** Bleomycin toxicity | **Priority:** High | **Provenance:** Original practice
 
-- **A.** Allopurinol
-- **B.** Furosemide
-- **C.** Loperamide
-- **D.** Diphenhydramine
+- **A.** Bleomycin
+- **B.** Mesna
+- **C.** Ondansetron
+- **D.** Filgrastim
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct: A. Allopurinol**
+**Correct: A. Bleomycin**
 
-- **A (Correct).** Allopurinol xanthine oxidase inhibit karke new uric acid formation kam karta hai; existing uric acid ko directly break nahi karta.
+- **A (Correct).** Bleomycin lung inflammation aur fibrosis se associated hai; respiratory symptoms promptly report aur assess karein.
 
-- **B (Incorrect).** Furosemide diuretic hai; xanthine oxidase inhibitor nahi.
+- **B (Incorrect).** Mesna urinary tract protection ke liye use hota hai; bleomycin-type pulmonary toxicity iska characteristic concern nahi.
 
-- **C (Incorrect).** Loperamide bowel motility reduce karta hai, urate formation nahi.
+- **C (Incorrect).** Ondansetron antiemetic hai, bleomycin nahi.
 
-- **D (Incorrect).** Diphenhydramine antihistamine hai, urate pathway drug nahi.
+- **D (Incorrect).** Filgrastim neutrophil recovery support karta hai; sawal characteristic pulmonary toxicity ka hai.
 
-**Exam clue:** Allopurinol prevents new uric acid formation.
+**Exam clue:** Bleomycin — pulmonary toxicity.
 
-**Clinical reference:** [Clinical guidance](https://www.eviq.org.au/clinical-resources/side-effect-and-toxicity-management/prophylaxis-and-treatment/108-prevention-of-tumour-lysis-syndrome).
+**Clinical reference:** [Clinical guidance](https://www.eviq.org.au/clinical-resources/side-effect-and-toxicity-management/respiratory/1792-pulmonary-toxicity-associated-with-anti-cance).
 
 **Exam evidence:** Original practice; no authenticated matching official paper/key established. Exact question-specific video and timestamp not verified.
 
 </details>
 
-### Q6. Which electrolyte elevation in tumor lysis syndrome is particularly dangerous because it can cause cardiac arrhythmias?
+### Q6. Abdominal cramping, sweating and salivation shortly after irinotecan administration suggest which syndrome?
 
-**Question ID:** OPC-C01-E-06 | **Difficulty:** Easy | **Topic:** Tumor lysis electrolyte risk | **Priority:** High | **Provenance:** Original practice
+**Question ID:** OPC-C01-E-06 | **Difficulty:** Easy | **Topic:** Irinotecan acute cholinergic symptoms | **Priority:** High | **Provenance:** Original practice
 
-- **A.** Potassium
-- **B.** Chloride alone
-- **C.** Bicarbonate
-- **D.** Magnesium in the normal range
+- **A.** Acute cholinergic syndrome
+- **B.** Nephrotic syndrome
+- **C.** Superior vena cava obstruction
+- **D.** Hand-foot syndrome
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct: A. Potassium**
+**Correct: A. Acute cholinergic syndrome**
 
-- **A (Correct).** Cell breakdown se intracellular potassium release hota hai; hyperkalemia cardiac conduction disturb karke fatal arrhythmia cause kar sakta hai.
+- **A (Correct).** Irinotecan acute cholinergic effects mein cramping, diaphoresis aur salivation ho sakte hain; infusion team ko promptly notify karein.
 
-- **B (Incorrect).** Chloride change TLS ka key arrhythmogenic finding nahi hai.
+- **B (Incorrect).** Nephrotic syndrome heavy proteinuria aur edema se linked hai, acute cholinergic cluster nahi.
 
-- **C (Incorrect).** Bicarbonate elevation typical cell-lysis arrhythmogenic abnormality nahi.
+- **C (Incorrect).** SVCO upper body venous obstruction hai, sweating-salivation cluster ka characteristic explanation nahi.
 
-- **D (Incorrect).** Normal magnesium ko dangerous elevation nahi bol sakte.
+- **D (Incorrect).** Hand-foot syndrome palm-sole skin toxicity hai.
 
-**Exam clue:** TLS hyperkalemia threatens cardiac rhythm.
+**Exam clue:** Early irinotecan symptoms may be cholinergic.
 
-**Clinical reference:** [Clinical guidance](https://www.eviq.org.au/clinical-resources/side-effect-and-toxicity-management/prophylaxis-and-treatment/108-prevention-of-tumour-lysis-syndrome).
+**Clinical reference:** [Clinical guidance](https://www.eviq.org.au/medical-oncology/upper-gastrointestinal/gastric-and-oesophageal-metastatic/1705-gastric-and-oesophageal-metastatic-irino).
 
 **Exam evidence:** Original practice; no authenticated matching official paper/key established. Exact question-specific video and timestamp not verified.
 
@@ -236,59 +236,59 @@
 
 </details>
 
-### Q9. Which investigation is recommended urgently for suspected metastatic spinal cord compression when feasible?
+### Q9. Which enzyme deficiency can markedly increase toxicity from standard fluoropyrimidine doses?
 
-**Question ID:** OPC-C01-E-09 | **Difficulty:** Easy | **Topic:** Spinal emergency | **Priority:** High | **Provenance:** Original practice
+**Question ID:** OPC-C01-E-09 | **Difficulty:** Easy | **Topic:** Fluoropyrimidine metabolism | **Priority:** High | **Provenance:** Original practice
 
-- **A.** An isolated stool examination
-- **B.** Routine dental radiograph
-- **C.** Screening mammography alone
-- **D.** MRI of the spine
+- **A.** Pepsin deficiency
+- **B.** Lactase deficiency alone
+- **C.** Salivary amylase deficiency
+- **D.** Dihydropyrimidine dehydrogenase deficiency
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct: D. MRI of the spine**
+**Correct: D. Dihydropyrimidine dehydrogenase deficiency**
 
-- **A (Incorrect).** Stool examination spinal anatomy nahi dikhata.
+- **A (Incorrect).** Pepsin gastric protein digestion karta hai, DPD ka substitute nahi.
 
-- **B (Incorrect).** Dental X-ray spinal canal assess nahi karta.
+- **B (Incorrect).** Lactase lactose digest karta hai, fluoropyrimidine clearance ka key enzyme nahi.
 
-- **C (Incorrect).** Mammography breast imaging hai, cord compression evaluation nahi.
+- **C (Incorrect).** Amylase starch breakdown karta hai, 5-FU catabolism nahi.
 
-- **D (Correct).** MRI spinal metastases, cord compression aur level assess karne ke liye preferred urgent imaging hai; local emergency pathway activate karein.
+- **D (Correct).** DPD fluoropyrimidine catabolism mein important hai; low activity se severe toxicity risk badhta hai. Testing aur dosing local protocol se guide hoti hai.
 
-**Exam clue:** Suspected MSCC requires urgent spinal imaging.
+**Exam clue:** DPD deficiency increases fluoropyrimidine toxicity risk.
 
-**Clinical reference:** [Clinical guidance](https://www.nice.org.uk/guidance/ng234/chapter/recommendations).
+**Clinical reference:** [Clinical guidance](https://www.eviq.org.au/clinical-resources/side-effect-and-toxicity-management/prophylaxis-and-treatment/1744-dihydropyrimidine-dehydrogenase-dpd-enzyme).
 
 **Exam evidence:** Original practice; no authenticated matching official paper/key established. Exact question-specific video and timestamp not verified.
 
 </details>
 
-### Q10. A patient with known spinal metastases develops severe movement-related back pain and possible instability. What should the nurse do while arranging urgent assessment?
+### Q10. A patient receiving bevacizumab has a major surgical wound that has not healed. What should the nurse prioritize before the next planned infusion?
 
-**Question ID:** OPC-C01-E-10 | **Difficulty:** Medium | **Topic:** Spinal stability | **Priority:** High | **Provenance:** Original practice
+**Question ID:** OPC-C01-E-10 | **Difficulty:** Medium | **Topic:** Antiangiogenic wound healing | **Priority:** High | **Provenance:** Original practice
 
-- **A.** Massage the painful vertebral area forcefully
-- **B.** Ask the patient to perform repeated trunk flexion
-- **C.** Avoid unsupported mobilization and follow the spinal stability and immobilization pathway
-- **D.** Encourage independent stair climbing
+- **A.** Remove all wound dressings permanently
+- **B.** Assume antiangiogenic therapy speeds every wound's healing
+- **C.** Report the unhealed wound for treatment-timing review by the oncology and surgical teams
+- **D.** Give the scheduled infusion without documenting the wound
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct: C. Avoid unsupported mobilization and follow the spinal stability and immobilization pathway**
+**Correct: C. Report the unhealed wound for treatment-timing review by the oncology and surgical teams**
 
-- **A (Incorrect).** Forceful massage stability establish nahi karta aur injury risk ho sakta hai.
+- **A (Incorrect).** Dressings remove karna prescribed wound-care plan replace nahi karta.
 
-- **B (Incorrect).** Repeated flexion unstable spine par stress daal sakta hai.
+- **B (Incorrect).** Angiogenesis inhibition wound healing accelerate karne ki guarantee nahi.
 
-- **C (Correct).** Suspected instability mein unsafe movement neurologic harm badha sakta hai; urgent expert assessment aur prescribed safe positioning zaroori hai.
+- **C (Correct).** Bevacizumab angiogenesis inhibit karta hai aur healing impair kar sakta hai; timing aur restart decision teams wound status dekhkar leti hain.
 
-- **D (Incorrect).** Independent stairs assessment se pehle unsafe ho sakte hain.
+- **D (Incorrect).** Unhealed wound significant safety information hai; document aur clarify karna zaroori hai.
 
-**Exam clue:** Protect spinal stability while arranging urgent review.
+**Exam clue:** Anti-VEGF therapy may impair wound healing.
 
-**Clinical reference:** [Clinical guidance](https://www.nice.org.uk/guidance/ng234/chapter/recommendations).
+**Clinical reference:** [Clinical guidance](https://www.eviq.org.au/medical-oncology/respiratory/non-small-cell-lung-cancer-advanced-metastatic/4439-nsclc-locally-advanced-or-metastatic-carboplatin-pemetrexed-atezo).
 
 **Exam evidence:** Original practice; no authenticated matching official paper/key established. Exact question-specific video and timestamp not verified.
 
@@ -526,59 +526,59 @@
 
 </details>
 
-### Q19. Before treating a patient with a highly proliferative, bulky malignancy and impaired renal function, which planning action is most important?
+### Q19. A verified treatment record shows a previous cumulative doxorubicin exposure of 180 mg/m². The next prescribed cycle contains 50 mg/m². If administered as planned, what cumulative exposure should be recorded for specialist safety review?
 
-**Question ID:** OPC-C01-E-19 | **Difficulty:** Difficult | **Topic:** Tumor lysis risk stratification | **Priority:** High | **Provenance:** Original practice
+**Question ID:** OPC-C01-E-19 | **Difficulty:** Difficult | **Topic:** Anthracycline lifetime exposure | **Priority:** High | **Provenance:** Original practice
 
-- **A.** Wait for symptomatic renal failure before assessing risk
-- **B.** Arrange risk-stratified tumor lysis prophylaxis and close biochemical monitoring before therapy
-- **C.** Give all patients identical unrestricted fluids irrespective of cardiac status
-- **D.** Monitor only hemoglobin after the first cycle
+- **A.** 130 mg/m²
+- **B.** 230 mg/m²
+- **C.** 50 mg/m²
+- **D.** 9000 mg/m²
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct: B. Arrange risk-stratified tumor lysis prophylaxis and close biochemical monitoring before therapy**
+**Correct: B. 230 mg/m²**
 
-- **A (Incorrect).** Symptoms ka wait prevention ka opportunity lose kar sakta hai.
+- **A (Incorrect).** Previous exposure subtract nahi karte; lifetime cumulative dose mein new administered dose add hoti hai.
 
-- **B (Correct).** Large tumor burden, rapid cell turnover aur renal impairment TLS risk increase karte hain; therapy se pehle risk plan, ordered prophylaxis aur electrolyte/urate/renal monitoring chahiye.
+- **B (Correct).** 180 + 50 = 230 mg/m². Cumulative exposure record accurate hona chahiye; safe administration decision cardiac risk aur protocol review par depend karta hai.
 
-- **C (Incorrect).** Hydration individual renal/cardiac status ke hisaab se prescribe hoti hai; unrestricted fluid unsafe ho sakta hai.
+- **C (Incorrect).** 50 sirf proposed current cycle dose hai, total lifetime exposure nahi.
 
-- **D (Incorrect).** Hemoglobin alone potassium, phosphate, uric acid aur renal injury miss karega.
+- **D (Incorrect).** Dose values multiply karna incorrect hai; same units mein addition appropriate hai.
 
-**Exam clue:** Anticipate TLS before cytoreduction.
+**Exam clue:** Cumulative exposure = prior exposure + newly administered dose.
 
-**Clinical reference:** [Clinical guidance](https://www.eviq.org.au/clinical-resources/side-effect-and-toxicity-management/prophylaxis-and-treatment/108-prevention-of-tumour-lysis-syndrome).
+**Clinical reference:** [Clinical guidance](https://www.eviq.org.au/clinical-resources/side-effect-and-toxicity-management/cardiovascular/4444-cardiovascular-toxicity-associated-with-anti).
 
 **Exam evidence:** Original practice; no authenticated matching official paper/key established. Exact question-specific video and timestamp not verified.
 
 </details>
 
-### Q20. A high-risk tumor lysis patient has confirmed glucose-6-phosphate dehydrogenase deficiency. Which prescribed urate-lowering drug requires urgent clarification because of hemolysis risk?
+### Q20. During a fluorouracil infusion, a patient develops new central chest pressure. Which nursing action best addresses the possible treatment-related emergency?
 
-**Question ID:** OPC-C01-E-20 | **Difficulty:** Difficult | **Topic:** Rasburicase safety | **Priority:** High | **Provenance:** Original practice
+**Question ID:** OPC-C01-E-20 | **Difficulty:** Difficult | **Topic:** Fluoropyrimidine cardiac warning | **Priority:** High | **Provenance:** Original practice
 
-- **A.** Ondansetron
-- **B.** Allopurinol
-- **C.** Rasburicase
-- **D.** A standard saline infusion
+- **A.** Treat it as proven reflux without assessment
+- **B.** Continue the infusion until chest pressure has lasted an hour
+- **C.** Stop the infusion and initiate urgent cardiac assessment according to the emergency protocol
+- **D.** Document only the next planned chemotherapy date
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct: C. Rasburicase**
+**Correct: C. Stop the infusion and initiate urgent cardiac assessment according to the emergency protocol**
 
-- **A (Incorrect).** Ondansetron nausea control karta hai; urate oxidase nahi.
+- **A (Incorrect).** Reflux differential ho sakta hai, but assessment bina cardiac event exclude nahi hota.
 
-- **B (Incorrect).** Allopurinol alag mechanism se urate formation reduce karta hai; rasburicase-specific G6PD contraindication is par apply nahi hoti, though own precautions hain.
+- **B (Incorrect).** Chest pressure potentially time-critical hai; continuing and delaying assessment unsafe hai.
 
-- **C (Correct).** Rasburicase G6PD deficiency mein contraindicated hai; hydrogen peroxide formation hemolysis aur methemoglobinemia cause kar sakti hai. Administer karne se pehle clarify karein.
+- **C (Correct).** Fluoropyrimidines cardiac ischemia/vasospasm aur other cardiac toxicity se associated hain; infusion stop aur urgent cardiac assessment zaroori hai. Acute coronary syndrome bhi exclude karna hoga.
 
-- **D (Incorrect).** Saline urate-lowering enzyme nahi hai; hydration safety separately assess hoti hai.
+- **D (Incorrect).** Next treatment date immediate ABC, ECG aur escalation needs address nahi karti.
 
-**Exam clue:** Rasburicase is contraindicated in G6PD deficiency.
+**Exam clue:** New chest pain during fluoropyrimidine treatment needs emergency review.
 
-**Clinical reference:** [Clinical guidance](https://www.eviq.org.au/clinical-resources/side-effect-and-toxicity-management/prophylaxis-and-treatment/108-prevention-of-tumour-lysis-syndrome).
+**Clinical reference:** [Clinical guidance](https://www.eviq.org.au/clinical-resources/side-effect-and-toxicity-management/cardiovascular/4444-cardiovascular-toxicity-associated-with-anti).
 
 **Exam evidence:** Original practice; no authenticated matching official paper/key established. Exact question-specific video and timestamp not verified.
 
