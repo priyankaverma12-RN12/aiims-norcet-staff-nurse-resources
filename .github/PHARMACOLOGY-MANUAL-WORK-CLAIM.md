@@ -2,7 +2,7 @@
 
 State: CLAIMED
 Owner: pharmacology-cycle02-bank10-20261129T1045Z
-Scope: remaining Cycle02 Pharmacology draft banks only; preserve Bank08/09 and all live files.
+Scope: Cycle02 Pharmacology candidate integration and required CI; preserve all five original draft files, existing live MCQs and learner history.
 Claimed UTC: 2026-11-29T10:45:00Z
 Expiry UTC: End of current execution; explicit release
 
