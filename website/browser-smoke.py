@@ -135,6 +135,8 @@ def verify_video_folders(page):
     expect(resource.locator(".completion-resource-meta [data-role=status]")).to_be_visible()
     expect(resource.locator(".completion-resource-title .progress-inventory-label")).to_be_visible()
     expect(card.locator(":scope > summary [data-kind=priority-most]")).to_be_visible()
+    expect(card.locator(":scope > summary [data-role=priority]")).to_have_text("Most important")
+    assert page.evaluate("""()=>Object.keys(chapterStudyPriority).length===36&&Object.values(priorityNames).sort().join("|")==="Basic|Important|Most important|Very important" """)
     assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
     # Reset the filter-driven lazy view after inspecting the mixed folder.
     # Subsequent tests must still verify genuinely unopened resource groups.
