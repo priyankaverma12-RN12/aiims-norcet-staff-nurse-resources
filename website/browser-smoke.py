@@ -20,8 +20,9 @@ def ready(page):
     if context.count():
         expect(context.locator(":scope > summary")).to_be_visible()
         if context.get_attribute("open") is None:
-            expect(context.locator(".bank-reference-table")).to_be_hidden()
-        expect(context.locator(".bank-reference-table a").first).to_be_attached()
+            expect(context.locator(".bank-practice-table")).to_be_hidden()
+        expect(page.locator(".bank-supporting-references")).not_to_have_attribute("open","")
+        expect(page.locator(".bank-support-table a").first).to_be_attached()
     elif page.viewport_size["width"]>600:
         expect(page.locator("#content h1").first).to_be_visible(timeout=10000)
 
@@ -314,6 +315,7 @@ try:
         ready(page)
         expect(page.locator("#content .difficulty-label[data-level=easy]").first).to_be_visible()
         expect(page.locator("#content .difficulty-label .difficulty-icon").first).to_have_attribute("aria-hidden","true")
+        expect(page.locator(".quiz-config input[type=checkbox]")).to_be_checked()
         expect(page.get_by_role("button",name="Start timed practice")).to_have_attribute("data-ui-icon","timer")
         assert page.get_by_role("button",name="Start timed practice").bounding_box()["height"]>=44
         assert page.locator("#content details").count() >= 44
@@ -322,6 +324,11 @@ try:
         bank_context=page.locator('.mobile-bank-context')
         expect(bank_context).not_to_have_attribute('open','')
         bank_context.locator(':scope > summary').click()
+        expect(bank_context.locator(".bank-practice-table")).to_be_visible()
+        expect(bank_context.locator('.bank-practice-table tr[data-reference-kind="MCQ practice video"]').first).to_be_visible()
+        expect(bank_context.locator('.bank-practice-table tr[data-reference-kind="Textbook / reference"]')).to_have_count(0)
+        expect(page.locator(".bank-supporting-references")).not_to_have_attribute("open","")
+        assert page.locator(".bank-supporting-references").evaluate("e=>e===e.parentElement.lastElementChild")
         expect(image).to_be_visible()
         image.scroll_into_view_if_needed()
         page.wait_for_function("Array.from(document.querySelectorAll('#content img')).some(i => i.src.includes('airway-zones.svg') && i.complete && i.naturalWidth > 0)", timeout=30000)
@@ -409,11 +416,12 @@ try:
         expect(page.get_by_role("button",name="Review saved result")).to_be_visible()
         print("Submit dialog, score percentage, source-exact answer review, review filters, pagination and saved result reload passed.",flush=True)
         # A second attempt checks the incorrect-answer review and negative net score.
-        page.locator(".quiz-config input[type=checkbox]").check()
+        expect(page.locator(".quiz-config input[type=checkbox]")).to_be_checked()
         page.once("dialog", lambda dialog: dialog.accept())
         page.get_by_role("button",name="Start timed practice").click()
         page.locator(".quiz-option input[value=A]").check()
         page.get_by_role("button",name="Save & exit").click()
+        page.locator(".quiz-config input[type=checkbox]").uncheck()
         page.get_by_role("button",name="Resume saved attempt").click()
         expect(page.locator(".quiz-option input[value=A]")).to_be_checked()
         page.get_by_role("button",name="Submit test").click()
@@ -698,8 +706,10 @@ try:
                 assert first_question.bounding_box()["y"]<height, "First MCQ must start in the initial viewport"
                 mobile.locator(".mobile-bank-context > summary").tap()
                 expect(mobile.locator(".mobile-bank-context h1")).to_be_visible()
-                expect(mobile.locator(".bank-reference-table")).to_be_visible()
-                expect(mobile.locator(".bank-reference-table a").first).to_be_visible()
+                expect(mobile.locator(".bank-practice-table")).to_be_visible()
+                expect(mobile.locator(".bank-practice-table a").first).to_be_visible()
+                expect(mobile.locator(".bank-support-table")).to_be_hidden()
+                assert mobile.locator(".bank-supporting-references").evaluate("e=>e===e.parentElement.lastElementChild")
                 mobile.locator(".mobile-bank-context > summary").tap()
                 mobile.locator("#reader-panel-toggle-1").tap()
                 mobile.keyboard.press("Escape")

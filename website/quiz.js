@@ -73,7 +73,7 @@ function mountQuiz(md,path,content,render,route){
  const config=el('div',undefined,'quiz-config');
  const minutes=el('input');minutes.type='number';minutes.min='1';minutes.max='300';minutes.value=String(Number(md.match(/(?:Suggested time|Time limit)\s*:\s*(\d+)\s*minutes/i)?.[1]||Math.min(bank.items.length,135)));
  const timeLabel=el('label','Timer minutes ');timeLabel.append(minutes);
- const neg=el('input');neg.type='checkbox';neg.checked=/[−–-]\s*1\s*\/\s*3/.test(md);const negLabel=el('label',' Deduct ⅓ for incorrect answers');negLabel.prepend(neg);config.append(timeLabel,negLabel);root.append(config);
+ const neg=el('input');neg.type='checkbox';neg.checked=true;const negLabel=el('label',' Deduct ⅓ for incorrect answers');negLabel.prepend(neg);config.append(timeLabel,negLabel);root.append(config);
  const actions=el('div',undefined,'practice-start-actions');root.append(actions);
  const state=el('p');state.setAttribute('role','status');state.setAttribute('aria-live','off');root.append(state);
  const body=el('div',undefined,'practice-body');root.append(body);
