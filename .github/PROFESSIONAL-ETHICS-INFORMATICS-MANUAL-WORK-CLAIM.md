@@ -2,7 +2,7 @@
 
 State: CLAIMED
 Owner: manual-informatics-cycle02-ai-analytics-bank12
-Scope: Cycle 02 Bank12 AI governance and Bank13 spreadsheet analytics draft only; preserve prior banks and historical versions.
+Scope: Cycle 02 Banks12–14 AI, spreadsheet analytics, ABDM and data protection draft and validation scope; preserve earlier banks and historical versions.
 Claimed UTC: 2026-11-29T07:02:46.841Z
 Expiry UTC: 2026-11-29T07:32:46.841Z
 
