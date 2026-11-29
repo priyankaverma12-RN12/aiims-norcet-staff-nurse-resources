@@ -1,10 +1,10 @@
 # Gastrointestinal System manual chapter claim
 
-State: FREE
-Owner: none
-Scope: none; resume existing PR115 after final reconciled-tree CI.
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: gi-pr115-final-merge-20261129T055817Z
+Scope: PR115 final merge and production verification only.
+Claimed UTC: 2026-11-29T05:58:17Z
+Expiry UTC: 2026-11-29T06:28:17Z
 
 Last owner: gi-pr115-release-manual-20261129T053920Z
 Last checkpoint: a2b4258f9ef44e7ea2a9a23ccaf2d3579da5fb43 (ready PR115, final reconciled CI 46230756579)
