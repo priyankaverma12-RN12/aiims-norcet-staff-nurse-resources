@@ -1,10 +1,10 @@
 # Immunology, Allergy and Rheumatology chapter claim
 
-State: CLAIMED
-Owner: master-immunology-ra-bank01-20261129T1427Z
-Scope: isolated Drafts/Immunology-Allergy-and-Rheumatology/Cycle-03-Bank01-Rheumatoid-Arthritis-Candidates.md only. No scored files, shared navigation or other claims.
-Claimed UTC: 2026-11-29T14:27:00Z
-Expiry UTC: 2026-11-29T14:57:00Z
+State: FREE
+Owner: none
+Scope: none
+Claimed UTC: none
+Expiry UTC: none
 
 Preflight: Main chapter README and MCQs directory contain four preserved starter questions, no full mocks and only a past-paper research register. No matching open PR, branch or chapter-specific claim was returned. Other existing scopes and learner history are protected. All candidate work is separate from production until required reviews and integration.
 
@@ -37,3 +37,8 @@ PR77 merged 23dd2571ad5f4a19da16e53d8f8990fddeaca26a, 103 live confirmed by Issu
 ## Cycle 02 merged checkpoint — 29 November 2026
 
 Released own scope after PR110 actual guarded merge dfa3a72a1fe336800fb7efd8d191221ffe2afe70. Exact corrected head 893ff697d42e99f46f7c812d3faeebc59b8f2e71; hosted regression 46223400608 and post-merge reconciliation 46223658314 SUCCESS. Five banks, 120 original questions, 45/45/30, 480 rationales. Q37/Q58/Q82/Q117 targeted corrections and navigation retained. Production 46223658299 in progress at release; actual website counts and README snapshots still require successful published inventory verification. No regeneration, duplicate PRs, learner history or automation edits. Preserve disjoint active owners and drafts.
+
+
+## Cycle 03 Bank01 checkpoint — 29 November 2026
+
+Actual isolated non-scored draft commit `1aa41f96518beeb92b60edc4d4215e79fe2c3760`, blob `125c2a81a4437703be632b7228410d818c4a1bc2`, exact remote readback verified. Path `Drafts/Immunology-Allergy-and-Rheumatology/Cycle-03-Bank01-Rheumatoid-Arthritis-Candidates.md`. 24 originals, IDs IMR-B03-001–024, 9 Easy/9 Medium/6 Difficult, 96 individually aligned Roman Hinglish option rationales, 24 closed details and keys 6 each A/B/C/D. Structural validation no defects. New-only bounded screen of all 223 published Immunology headings (5352 pairs) and 168 related Musculoskeletal headings (4032 pairs), 9384 total, zero normalized exact and zero filtered Jaccard >=.25 with at least 3 common words. Not exhaustive semantic clearance. Avoided previously published RA referral, anti-CCP, methotrexate, live vaccine, septic joint and treat-to-target objectives. Before integration, target review Q2/Q3 morphology distinction, Q5/Q14 location vs protection, Q6/Q20 anatomy vs airway precautions, Q7/Q19 tool definition vs limitation, answer-position predictability and distractor plausibility; do not repeat unchanged structural/comparison checks. NICE NG100, Merck Professional and ACR 2022 guideline indexed. Kerala PSC Staff Nurse Grade II Medical Education, 19 Dec 2021, 132/2021, booklet A p8 Q46 Felty association, official final key B verified from both PDF page images. Reference-only until cross-category allocation, do not author same objective as original. Level Up RN related RA lecture indexed and mixed RRB practice video 08:46 general arthritis question marker, no exact playback/item mapping claimed. No scored PYQ or mock. Remaining 96 originals (36 Easy/36 Medium/24 Difficult), 384 rationales. Next select distinct Immunology objectives after reading earlier banks, draft Bank02, then complete 120 cycle and run actual integrated candidate build/CI. Existing chapter inventory 223 topics/0 mock/0 reported PYQ stays unchanged; selection provisional among retrieved eligible chapters, lower Fluids history-safe corrections and Geriatric active mock scope deferred. Global exhaustive inventory/claims audit not certified. PR119 head 0b474f89ac1d331166b8be1c95597c7f873825d7 CI46270833633 SUCCESS, PR121 latest corrected head 8324098ab8feaee2df6b098f50fbb2246724eb60 CI46272616144 SUCCESS, both open; keep candidates and no public Pages enablement or visibility change. Production blocker PR120 comment7257040783 unchanged. Latest built main inventory23551/20209 not live. No actual build of new partial draft or publication attempted. Preserve all other claims, drafts, learner history and five automations. Own scope released.
