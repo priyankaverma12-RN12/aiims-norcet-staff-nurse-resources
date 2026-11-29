@@ -598,30 +598,30 @@ Cycle 02, Bank 10. Original unattempted HP Staff Nurse / HPRCA / AIIMS NORCET pr
 
 </details>
 
-### Q117. A patient receiving azathioprine for autoimmune disease is prescribed allopurinol by another clinician. Which safety issue is most important?
+### Q117. An adult with recurrent gout and stage 4 chronic kidney disease has never taken urate-lowering therapy. The prescription proposes starting allopurinol at a high daily dose. Under the ACR 2020 gout guideline, what should the nurse clarify before the first dose?
 
-**Question ID:** IAR-B02-117 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Thiopurine interaction | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** IAR-B02-117 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Renal function and initial allopurinol dose | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Azathioprine prevents allopurinol absorption
-- **B.** Allopurinol can inhibit thiopurine metabolism and increase myelosuppression risk unless treatment is specifically adjusted
-- **C.** The medicines cancel each other's adverse effects
-- **D.** The combination eliminates blood-count monitoring
+- **A.** Kidney disease means allopurinol is prohibited at every dose
+- **B.** The initial dose should be reviewed for a low starting dose appropriate to kidney function, with subsequent clinician-directed titration
+- **C.** A high initial dose is always safer because it removes every crystal immediately
+- **D.** The patient should independently select a dose based on the intensity of joint pain
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Allopurinol can inhibit thiopurine metabolism and increase myelosuppression risk unless treatment is specifically adjusted**
+**Correct answer: B. The initial dose should be reviewed for a low starting dose appropriate to kidney function, with subsequent clinician-directed titration**
 
-**A. Incorrect:** Azathioprine allopurinol absorption ko completely prevent nahi karta. Relevant concern metabolism interaction hai.
+**A. Incorrect:** Chronic kidney disease hone ka matlab yeh nahi hai ki allopurinol har dose par prohibited hai. ACR guideline moderate se severe CKD mein bhi is medicine ko preferred first-line urate-lowering option maanta hai. Individual renal function aur safety review zaroori hai.
 
-**B. Correct:** Allopurinol xanthine oxidase inhibit karta hai, jo thiopurine metabolism mein involved hai. Exposure aur bone marrow suppression badh sakte hain. Prescriber se specialist dose adjustment aur monitoring verify karo.
+**B. Correct:** ACR low starting dose recommend karta hai, aam taur par 100 mg/day ya usse kam aur CKD mein isse bhi kam dose ki zaroorat ho sakti hai. High initial dose se adverse reaction aur flare ka risk badh sakta hai. Nurse first dose se pehle kidney function aur prescribed starting dose ko prescriber ya pharmacist se clarify karti hai. Baad mein clinician serum urate aur tolerance ke basis par dose titrate karta hai.
 
-**C. Incorrect:** Interaction adverse effects cancel nahi karti. Infection, bleeding aur cytopenia ka risk serious ho sakta hai.
+**C. Incorrect:** Crystal deposits ek high dose se turant dissolve nahi hote. Rapid urate changes se flare bhi aa sakta hai. High starting dose ko automatically safer nahi maana jaata.
 
-**D. Incorrect:** Blood-count monitoring important rehti hai, especially specialist combination therapy mein. Nurse khud doses adjust nahi karti.
+**D. Incorrect:** Allopurinol acute pain ki rescue medicine nahi hai. Patient pain ke hisaab se khud dose select ya change nahi karta. Treatment plan prescriber decide karta hai.
 
-**Exam clue:** Allopurinol and thiopurines require specialist review.
+**Exam clue:** CKD does not automatically exclude allopurinol, but initial dose safety requires review.
 
-**Clinical reference:** [DailyMed — Allopurinol](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f6f7642b-5046-47d6-b259-0c9f8aed3b34).
+**Clinical reference:** [ACR 2020 gout guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC10563586/).
 
 **YouTube MCQ practice:** Related gout practice lead in Notes & References. Exact-question coverage and timestamps not authenticated.
 
