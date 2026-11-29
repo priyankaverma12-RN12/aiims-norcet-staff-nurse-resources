@@ -41,3 +41,61 @@ pH kam hai, isliye blood acidic hai. Bicarbonate kam hai aur CO2 bhi kam hai. Ma
 
 - [Chapter](../README.md)
 - [MCQs](../MCQs/Fluids-Electrolytes-and-Acid-Base-Topic-Wise-Starter-MCQs.md)
+
+## Notes & References — Batch 01
+
+Actual examination source evidence is distinguished from concept/practice resources. None of the 120 new original practice questions is asserted to be an authentic PYQ. Open only applicable resources. Textbook and clinical references support learning; videos are related practice, not independently verified exact question solutions.
+
+### Examination evidence and paper research
+
+| Examination / resource | Evidence status | Link |
+|---|---|---|
+| HPRCA Assistant Staff Nurse post code 25026 | Official final-answer-key notice dated 29 May 2026; paper-to-question linkage pending | [Official notices](https://hprca.hp.gov.in/homepage?id=2) |
+| HPRCA 4–5 May 2026 paper collection | Third-party paper research lead, no official item claim | [Paper collection](https://himexam.com/hprca-hamirpur-staff-nurse-post-code-25026-question-paper-held-on-04-05-may-2026/) |
+| HPRCA 5 May 2026 shift 3 | Third-party indexed paper lead; Q54 reported, not authenticated | [Source lead](https://rojgarbee.com/himachal-pradesh/staff-nurse/old-question-papers/25026-shift-3-05-may-2026) |
+| AIIMS NORCET | Official notices; no question-level appearance claim | [Official examination portal](https://www.aiimsexams.ac.in/) |
+
+### Concept and MCQ practice videos
+
+| Video title / channel | Topic | Relationship | Watch |
+|---|---|---|---|
+| Fluid Electrolytes Imbalance MCQ Sessions — VS Nursing Academy | Fluids and electrolytes | Related practice, not an exact-question claim | [Watch](https://www.youtube.com/watch?v=LViv18WFbfs) |
+| Fluid Electrolytes Imbalance MCQ Sessions #02 — VS Nursing Academy | Electrolyte revision | Related practice, not an exact-question claim | [Watch](https://www.youtube.com/watch?v=K55DcDIdgo8) |
+| 115 MCQ Fundamental of Nursing — Ambition Nursing Classes | ABG practice | Indexed topic relationship, exact question not verified | [Watch](https://www.youtube.com/watch?v=G_2-0P9EfAg) |
+
+### Related internal and external practice
+
+| Resource | Questions / status | Open |
+|---|---|---|
+| Fluid assessment and balance | 24 originals | [Practice](../MCQs/01-Fluid-Assessment-and-Balance-24-MCQs.md) |
+| Electrolyte assessment and management | 32 originals | [Practice](../MCQs/02-Electrolyte-Assessment-and-Management-32-MCQs.md) |
+| ABG sampling and interpretation | 32 originals | [Practice](../MCQs/03-ABG-Sampling-and-Interpretation-32-MCQs.md) |
+| Fluid therapy and acid-base application | 32 originals | [Practice](../MCQs/04-Fluid-Therapy-and-Acid-Base-Application-32-MCQs.md) |
+| Starter practice | 4 existing | [Practice](../MCQs/Fluids-Electrolytes-and-Acid-Base-Topic-Wise-Starter-MCQs.md) |
+| Chapter mock plan | Planned, no new completed mock | [Read plan](../Mock-Tests/Fluids-Electrolytes-and-Acid-Base-Mock-Test-Plan.md) |
+| Past-paper research register | No authenticated additions | [Research](../Previous-Year-Questions/Fluids-Electrolytes-and-Acid-Base-Past-Paper-Research-Register.md) |
+| The Nursing Key electrolyte quiz | External practice, not copied into originals | [Practice](https://www.thenursingkey.in/2021/07/topic-wise-quiz-1-electrolytes.html) |
+
+### Quick revision
+
+| Concept | Simple Roman Hinglish explanation | Exam clue |
+|---|---|---|
+| Osmolality and tonicity | Osmolality water ke kilogram ke hisab se particles count karti hai. Tonicity membrane ke across effective water shift ko describe karti hai. | Particle count aur cell-volume effect alag ho sakte hain. |
+| Sodium and volume | Serum sodium ek concentration hai. Normal sodium hone par bhi water aur salt dono lose ho sakte hain. | Normal Na does not exclude volume depletion. |
+| Potassium safety | High aur low potassium dono heart rhythm ko affect kar sakte hain. Lab result, ECG aur renal function ko saath interpret karo. | Critical results promptly escalate karo. |
+| ABG | pH, bicarbonate aur PaCO2 ko ek saath interpret karo. Oxygenation aur ventilation alag concepts hain. | Normal pH mixed disorder ko exclude nahi karta. |
+| Compensation | Expected compensation ka range primary disturbance ke according calculate karo; mismatch second process suggest kar sakta hai. | Formula teaching guide hai, clinical assessment replace nahi karti. |
+
+<details><summary>Academic and clinical references</summary>
+
+| Source | Learning topic | Reference |
+|---|---|---|
+| OpenStax Fundamentals of Nursing | Fluid and electrolyte balance | [Read](https://openstax.org/books/fundamentals-nursing/pages/20-1-fluid-and-electrolyte-balances) |
+| OpenStax Clinical Nursing Skills | Nursing fluid assessment | [Read](https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes) |
+| OpenStax Medical-Surgical Nursing | Electrolyte imbalance | [Read](https://openstax.org/books/medical-surgical-nursing/pages/10-3-electrolyte-imbalance) |
+| NICE CG174 | Adult IV fluid therapy | [Read](https://www.nice.org.uk/guidance/cg174/chapter/recommendations) |
+| Merck Manual Professional | Fluid volume assessment | [Read](https://www.merckmanuals.com/professional/nephrology/fluid-metabolism/overview-of-disorders-of-fluid-volume) |
+| Merck Manual Professional | Acid-base regulation | [Read](https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-regulation) |
+| Merck Manual Professional | Expected compensation | [Read](https://www.merckmanuals.com/professional/multimedia/table/primary-changes-and-compensations-in-simple-acid-base-disorders) |
+
+</details>
