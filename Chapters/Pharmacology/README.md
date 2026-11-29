@@ -1,6 +1,6 @@
 # Pharmacology
 
-**Verified published inventory (29 November 2026 IST): 144 topic MCQs · 0 mock slots · 4 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46199489078).
+**Verified published inventory (29 November 2026 IST): 264 topic MCQs · 0 mock slots · 4 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46275331306).
 
 Study expansion in progress; availability does not imply learner completion or full curriculum certification. [Browse all MCQ banks](MCQs/).
 
@@ -34,7 +34,7 @@ Study expansion in progress; availability does not imply learner completion or f
 
 ## Cycle 02 — drug classes and medication safety
 
-120 additional original practice questions in five banks. The verified inventory header will be reconciled after successful production verification.
+120 additional original practice questions in five banks. These questions are included in the verified published inventory above.
 
 - [Autonomic Drug Actions and Safety — 24 MCQs](MCQs/08-Autonomic-Drug-Actions-and-Safety-24-MCQs.md)
 - [Antibacterial Drug Classes and Safety — 24 MCQs](MCQs/09-Antibacterial-Drug-Classes-and-Safety-24-MCQs.md)

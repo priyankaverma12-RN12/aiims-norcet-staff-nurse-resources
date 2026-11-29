@@ -1,8 +1,8 @@
 # Oncology and Palliative Care
 
-**Verified published inventory (29 November 2026 IST): 164 topic MCQs · 0 mock slots · 0 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46215646975).
+**Verified published inventory (29 November 2026 IST): 284 topic MCQs · 0 mock slots · 0 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46275024284).
 
-Cycle 03 candidate expansion adds 120 new originals (45 Easy, 45 Medium, 30 Difficult) with 480 individual option explanations. The prospective chapter count is 284 only after verified deployment.
+Cycle 03 published expansion adds 120 new originals (45 Easy, 45 Medium, 30 Difficult) with 480 individual option explanations. The chapter count of 284 is verified in production.
 
 Study expansion in progress; four original starter questions remain included in the topic count. Availability does not imply learner completion or independent clinical certification. [Browse all MCQ banks](MCQs/).
 
