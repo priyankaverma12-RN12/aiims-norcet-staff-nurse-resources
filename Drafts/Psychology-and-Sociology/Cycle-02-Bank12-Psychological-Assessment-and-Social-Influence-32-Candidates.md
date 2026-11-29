@@ -126,34 +126,34 @@
 
 </details>
 
-### Q5. On a commonly used deviation IQ scale with a mean of 100, approximately 68% of normally distributed reference scores fall between 85 and 115. What is the standard deviation of this scale?
+### Q5. Which name identifies Lewis Terman's American adaptation of the early Binet-Simon intelligence scale?
 
-**Question ID:** PSY-C02-093 | **Difficulty:** Easy | **Priority:** High | **Topic:** IQ reference dispersion | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** PSY-C02-093 | **Difficulty:** Easy | **Priority:** High | **Topic:** History of intelligence assessment | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** 15 points
-- **B.** 100 points
-- **C.** 50 points
-- **D.** 1 point
+- **A.** Stanford-Binet Intelligence Scale
+- **B.** Wechsler Adult Intelligence Scale
+- **C.** Rorschach Inkblot Test
+- **D.** Social Readjustment Rating Scale
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. 15 points**
+**Correct answer: A. Stanford-Binet Intelligence Scale**
 
-**A. Correct:** Normal distribution mein approximately 68% scores mean ke one standard deviation dono taraf hote hain. Yahan 115 minus 100 ya 100 minus 85 = 15 points hai. Har test ke actual norms confirm karna zaroori hai.
+**A. Correct:** Lewis Terman ne Binet-Simon intelligence scale ko American context ke liye adapt kiya tha. Is revision ko Stanford-Binet scale ke naam se jaana gaya. Historical test aur uski modern revisions ko alag samajhna chahiye, kyunki current administration aur scoring edition ke manual ke according hoti hai.
 
-**B. Incorrect:** 100 reference mean hai, spread nahi hai. Mean aur standard deviation ko alag yaad rakho.
+**B. Incorrect:** WAIS David Wechsler ke adult intelligence assessment instruments ki family hai. Yeh Terman ki Binet-Simon revision ka naam nahi hai.
 
-**C. Incorrect:** 50 percentile rank ke midpoint ko represent kar sakta hai. Given scale ki standard deviation nahi hai.
+**C. Incorrect:** Rorschach ek historical projective personality assessment technique hai jo inkblot responses use karti hai. Binet-Simon intelligence scale ki American adaptation nahi hai.
 
-**D. Incorrect:** 1 standard normal z-score scale ka standard deviation hota hai. Yahan IQ units use ho rahe hain.
+**D. Incorrect:** Social Readjustment Rating Scale life events ki adjustment demands estimate karti hai. Iska purpose intelligence assessment nahi hai.
 
-**Exam clue:** Mean 100, SD 15 on this scale.
+**Exam clue:** Binet-Simon → Terman's American adaptation → Stanford-Binet.
 
-**Academic reference:** [OpenStax Psychology 2e](https://openstax.org/books/psychology-2e/pages/7-5-measures-of-intelligence). [APA ethics code, assessment principles](https://www.apa.org/ethics/code/index?item=9) (professional guidance, not Indian statutory law).
+**Academic reference:** [OpenStax Psychology 2e, Measures of Intelligence](https://openstax.org/books/psychology-2e/pages/7-5-measures-of-intelligence).
 
-**Exam evidence:** Original practice. INC Applied Psychology Unit VIII and related social-behavior curriculum support the scope. No authenticated exact recruitment item.
+**Exam evidence:** Original practice, no authenticated exact recruitment item.
 
-**Related video:** [Psychological assessment and tests MCQ — Applied Psychology for Nurses](https://www.youtube.com/watch?v=fVUxKvf_3aE), indexed topic practice. Exact question coverage and timestamps unverified.
+**Related video:** [Psychological assessment and tests MCQ — Applied Psychology for Nurses](https://www.youtube.com/watch?v=fVUxKvf_3aE), indexed topic practice. Exact coverage and timestamp unverified.
 
 </details>
 
