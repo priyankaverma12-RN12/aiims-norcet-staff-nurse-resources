@@ -299,30 +299,27 @@
 
 </details>
 
-### Q60. A patient with PTSD is about to undergo a necessary examination and asks that the nurse explain each step before touching them. What is the best response?
+### Q60. A person with subthreshold trauma-related symptoms presents two weeks after a distressing event, has no immediate safety concern and is managing daily activities. Which follow-up approach is consistent with NICE active monitoring guidance?
 
 **ID:** MH-C02-060 · **Difficulty:** Medium · **Priority:** HIGH YIELD · Original nursing exam practice
 
-- **A.** Refuse because the examination sequence is standard
-- **B.** Ask the patient to describe their entire trauma before any examination
-- **C.** Tell the patient that requesting explanations will invalidate the examination
-- **D.** Agree to explain and obtain permission at each feasible step while maintaining clinical safety
+- **A.** Arrange follow-up within one month and advise earlier help if symptoms worsen
+- **B.** Diagnose chronic PTSD solely because the event occurred
+- **C.** Offer compulsory psychologically focused debriefing immediately
+- **D.** Discharge permanently without explaining how to seek further help
 
 <details><summary>Answer aur easy explanation dekho</summary>
 
-**Correct answer: D. Agree to explain and obtain permission at each feasible step while maintaining clinical safety**
+**Correct answer: A. Arrange follow-up within one month and advise earlier help if symptoms worsen**
 
-- **A.** Standard sequence hone ke bawajood communication patient ki needs ke according adjust ho sakti hai. Explanation se examination necessarily compromise nahi hota.
+- **A.** NICE recent trauma ke baad subthreshold symptoms mein active monitoring consider karti hai. Follow-up arrange karne se emerging difficulties identify ho sakti hain aur worsening symptoms mein patient earlier help le sakta hai.
+- **B.** Trauma exposure alone PTSD diagnosis establish nahi karta. Symptom pattern, duration aur functional impact assess karne hote hain.
+- **C.** Routine psychologically focused debriefing PTSD prevention ke liye recommended nahi hai. Supportive care aur indicated clinical referral more appropriate hain.
+- **D.** Active monitoring ka matlab person ko bina follow-up leave karna nahi hai. Clear contact aur planned reassessment useful hote hain.
 
-- **B.** Entire trauma history examination se pehle share karna required nahi hai. Patient ko unnecessary disclosure ke liye pressure nahi dena chahiye.
+**Exam clue:** Active monitoring mein planned follow-up aur earlier return advice dono hote hain.
 
-- **C.** Explanations examination ko invalid nahi banati. Informed cooperation aur patient comfort improve ho sakte hain.
-
-- **D.** Stepwise explanation se predictability aur control ka sense improve ho sakta hai. Nurse consent aur clinical urgency ke hisaab se examination ko safely adapt karegi.
-
-**Exam clue:** Trauma-informed examinations mein stepwise explanation aur consent useful hain.
-
-[NICE PTSD guideline](https://www.nice.org.uk/guidance/ng116/chapter/Recommendations) · [Open RN trauma nursing](https://www.ncbi.nlm.nih.gov/books/NBK590028/) · [Related general MHN MCQ video](https://www.youtube.com/watch?v=Le8EPPiEMNk) (indexed description only, exact item mapping and timestamp pending).
+[NICE PTSD guideline](https://www.nice.org.uk/guidance/ng116/chapter/Recommendations) · **YouTube practice:** exact mapping pending.
 
 </details>
 
