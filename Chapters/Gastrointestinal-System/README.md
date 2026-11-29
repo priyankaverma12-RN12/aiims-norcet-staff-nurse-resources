@@ -1,6 +1,6 @@
 # Gastrointestinal System
 
-**Verified published inventory (29 November 2026 IST): 104 topic MCQs · 0 mock slots · 2 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46200797734).
+**Verified published inventory (29 November 2026 IST): 224 topic MCQs · 0 mock slots · 2 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46232464146).
 
 Study expansion in progress; no learner completion or independent clinical certification claimed.
 
@@ -29,4 +29,4 @@ Study expansion in progress; no learner completion or independent clinical certi
 - [09 Adult Anorectal Disorders 24 MCQs](MCQs/09-Adult-Anorectal-Disorders-24-MCQs.md)
 - [10 Esophageal Motility and Achalasia 24 MCQs](MCQs/10-Esophageal-Motility-and-Achalasia-24-MCQs.md)
 
-Cycle 02 adds 120 original candidate questions across five topics. Projected chapter total after verified deployment: 224 topic MCQs. The verified inventory above remains unchanged until deployment is confirmed.
+Cycle 02 adds 120 original practice questions across five topics (45 Easy, 45 Medium, 30 Difficult), with 480 individual Roman Hinglish option rationales. All 224 topic MCQs are confirmed in production.
