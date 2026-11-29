@@ -2,6 +2,27 @@
 
 **Original practice | Medium/Difficult | Unattempted.** Not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary study and examination practice. All 20 existing questions remain original practice. Kerala PSC 222/2023 booklet A Q4 was checked against the official paper and final-key text; visual page retrieval failed. Kerala PSC 52/2023/OL Q38 and Q47 were visually verified on official final-key PDF pages 5–6. Links describe related concepts, not original authorship. No official NORCET item was authenticated. Video titles, descriptions and publisher chapter markers were checked, not complete playback. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Exam evidence – official Staff Nurse question paper | [Kerala PSC Staff Nurse Grade II – Health Services, 222/2023, 9 November 2023, booklet A, Q4](https://www.keralapsc.gov.in/sites/default/files/2023-11/222_2023_a.pdf) | Printed page 3: Q4 tests the hormone peaking at ovulation; related to bank Q16 on GnRH and LH. Concept relationship, not original authorship. |
+| Official final answer key PDF | [Kerala PSC 222/2023 final key, booklet A](https://www.keralapsc.gov.in/sites/default/files/2023-12/222_2023_slsx.pdf) | Q4 C (LH). Official paper and key text checked; visual retrieval failed. |
+| Exam evidence – official Staff Nurse final answer key PDF | [Kerala PSC Staff Nurse Grade II (SR for SC/ST), 52/2023/OL, 21 March 2023, alpha code A, Q38 and Q47](https://www.keralapsc.gov.in/sites/default/files/2023-03/final_answer_key_3.pdf) | PDF pages 5–6 visually verified: Q38 D (vitamin D acts like a steroid hormone), related to bank Q18; Q47 D (myxoedema), clinical application related to bank Q1. Neither establishes original authorship. |
+| Concept video | [Nursing Wallah – Introduction of Endocrine System, NORCET 6 / DSSSB](https://www.youtube.com/watch?v=l3sSmqUJpz0) | Introductory endocrine gland functions, metabolic regulation and stress response; publisher description checked. |
+| MCQ practice video | [Nursing Wallah – Introduction and Thyroid Gland, NORCET 10 Countdown](https://www.youtube.com/watch?v=BalA29k0tuM) | Published chapter markers: 01:27 primary hypothyroidism (Q1), 23:05 vitamin D activation (Q18), 50:49 GH metabolic effects (Q15), 1:48:07 iodine deficiency (Q7). Selected segments only; no authenticated PYQ attribution. |
+| MCQ practice video | [Endocrine System Anatomy and Physiology MCQs with Answers – Nursing Officer 2026](https://www.youtube.com/watch?v=whltxf4Hf7U) | Publisher describes questions on pituitary, thyroid and glucose-regulating hormones; not authenticated exam PYQs. |
+| Practice questions | [OpenStax chapter 17 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/17-review-questions) | Publisher Q28 inhibin (bank Q17), Q31 insulin and glucose transport (bank Q10); not official PYQs. |
+| Practice questions | [OpenStax chapter 17 interactive link questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/17-interactive-link-questions) | Publisher practice on hormone signalling and adrenal energy mobilization. |
+| Textbook | [OpenStax 17.2 Hormones](https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones) | Hormone receptors and negative feedback, including glucocorticoid regulation. |
+| Textbook | [OpenStax 17.3 Pituitary gland and hypothalamus](https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus) | TSH, ACTH, GH and gonadotropin regulation. |
+| Textbook | [OpenStax 17.4 Thyroid gland](https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland) | Thyroid hormone synthesis, iodine and metabolic effects. |
+| Textbook | [OpenStax 17.6 Adrenal glands](https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands) | Cortisol and catecholamine effects and adrenal feedback. |
+| Textbook | [OpenStax 17.9 Endocrine pancreas](https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas) | Insulin, glucagon and pancreatic delta-cell physiology. |
+| Textbook | [OpenStax 24.5 Metabolic states of the body](https://openstax.org/books/anatomy-and-physiology-2e/pages/24-5-metabolic-states-of-the-body) | Fed and fasting metabolism, ketone formation and hormonal regulation. |
+
 ### Q1. A person develops low free T4 with high TSH. Which level of dysfunction is most consistent with this feedback pattern?
 
 **Difficulty:** Difficult | **Priority:** High
