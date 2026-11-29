@@ -1,5 +1,17 @@
 # Integumentary System and Burns manual chapter claim
 
+State: FREE
+Owner: none
+Scope: PR123 merged; production verification and exact README synchronization only.
+Claimed UTC: none
+Expiry UTC: none
+
+Final CI46271086006/job141371922033 SUCCESS. Actual PR123 merge32a3c5913e49ce5aeb911e8e7b98781f281dc162, all seven intended paths and exact candidate blobs verified. PR checkpoint 7258610533. Incremental 36480 pairs against 304 intervening question headings zero exact or threshold, prior35040 comparisons reused. No regeneration or repeat merge. Production run for merge/successor not yet retrieved. Last actual production46280168886/job141400708532 SUCCESS 23795 slots/20453 topic/Skin184. Expected23915/20573/Skin304 absent concurrent changes. No count edits until actual production verified. Preserve all five archives,40 held questions, concurrent work, learner history and five automations.
+
+Prior checkpoint:
+
+# Integumentary System and Burns manual chapter claim
+
 State: CLAIMED
 Owner: skin-cycle03-pr123-release-20261129
 Scope: existing PR123 final reconciliation and release only; preserve five archives, all other owners and history.
