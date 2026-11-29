@@ -1,10 +1,10 @@
 # Oncology and Palliative Care — manual work claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: oncology-cycle03-myeloma-bank04
+Scope: Oncology Cycle 03 Bank04 myeloma-specific draft only.
+Claimed UTC: current execution
+Expiry UTC: End of current execution; explicit release
 
 Baseline production 46209877729/job 141180972078 SUCCESS: 22471 slots, 19129 topic MCQs; Oncology44, zero mock/PYQ. No open overlapping PR at selection. No live credit before deployment. Preserve learner history and five automations.
 
