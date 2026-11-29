@@ -2,7 +2,7 @@
 
 State: FREE
 Owner: none
-Scope: Existing PR119 reconciled candidate CI and validated release only.
+Scope: PR119 merged; actual deployment and exact inventory verification remaining.
 Claimed UTC: none
 Expiry UTC: none
 Released after candidate PR119 and regression dispatch; resume existing PR only.
@@ -29,3 +29,8 @@ Original CI 46255729994 SUCCESS. Corrected candidate 51a0fffa92b294096ee60dceabf
 
 ## Repaired-main reconciliation checkpoint — 29 Nov 2026
 PR119 actual head 0b474f89ac1d331166b8be1c95597c7f873825d7, tree b5704f51ff1f2456f5f7d74c4acf1398fff00def, parents old 51a0fffa92b294096ee60dceabf3768eb25156c3 and main acd042f6bcc4440de8b365a21d21ea062601080e. All seven candidate blobs exactly overlaid on repaired main, 2684 original main blobs retained except intended README replacement, 2690 total blobs, zero unintended mode/blob changes, no conflicts. Normal expected-head fast-forward only. 120 originals, 480 rationales preserved, no question edits. Fresh CI [{"id":46270833633,"status":"in_progress","conclusion":null}]. Production repair 46270540634 not yet verified at reconciliation. Do not merge until actual successful production and exact-head CI plus remaining material eligibility checks. No new scored credit. Own claim released.
+
+
+## Guarded production release — 29 November 2026
+
+Pages recovered, actual deployment46270540634 latest job141381234314 SUCCESS, successor46274665596/job141383096696 SUCCESS, 23551 slots/20209 topic confirmed exact published metrics. PR121 merged separately, deploy46275024284/job141384265405 running at last check. PR119 exact tested head0b474f89ac1d331166b8be1c95597c7f873825d7 CI46270833633 SUCCESS, raw PR mergeable true/clean, no overlapping base paths. Actual expected-head merge961265ee48011b02538e72ea4786ed04963d6bc1, first parent f4cc3f713bd0feca88a51c0b96d674cdcba31f67 and second parent exact tested head. Seven intended Pharmacology blobs matched byte identity, no other path changed. Actual deployment46275331306 pending and reconciliation46275331335 running. No new questions, preserve prior drafts/history and five automations. Verify successful actual production and sync exact inventory, no repeat merge. Own claim released.

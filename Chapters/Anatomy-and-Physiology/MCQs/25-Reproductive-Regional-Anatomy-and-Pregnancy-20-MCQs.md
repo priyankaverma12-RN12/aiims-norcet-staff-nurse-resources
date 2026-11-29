@@ -2,6 +2,29 @@
 
 **Original practice | Medium/Difficult | Unattempted.** Not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary study and examination practice. All 20 existing questions remain original practice. Official Kerala PSC 52/2023/OL header and Q76–Q77 were visually checked on PDF pages 1 and 9. Kerala PSC 132/2021 Q71–Q72 were verified against official paper and final-key text; page image retrieval failed. These links document related concepts, not original authorship. No official NORCET item was authenticated. Video titles, indexed descriptions and available chapter markers were checked, not full playback. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Exam evidence – official Staff Nurse final answer key PDF | [Kerala PSC Staff Nurse Grade II (SR for SC/ST), 52/2023/OL, 21 March 2023, alpha code A, Q76–Q77](https://www.keralapsc.gov.in/sites/default/files/2023-03/final_answer_key_3.pdf#page=9) | Official header and PDF page 9 visually verified: Q76 D (sacrocotyloid diameter, historical exam key; related pelvic inlet anatomy, bank Q4); Q77 C (increased haematocrit is the exception to normal pregnancy blood changes), related to bank Q13–Q14. Not original question provenance. |
+| Exam evidence – official Staff Nurse question paper | [Kerala PSC Staff Nurse Grade II, 132/2021, 19 December 2021, booklet A, Q71–Q72](https://www.keralapsc.gov.in/sites/default/files/2021-12/staff_nurse_gr_ii__qp.pdf#page=11) | Printed page 11: Q71 uterine asymmetry at lateral implantation; Q72 milk ejection, contrasts with milk production in bank Q20. |
+| Official final answer key PDF | [Kerala PSC 132/2021 final key, booklet A](https://www.keralapsc.gov.in/sites/default/files/2022-01/132_2021.pdf) | Q71 C (Piskacek sign), Q72 C (oxytocin). Official paper and final-key text checked; page images unavailable. |
+| Concept video | [Physiological Changes During Pregnancy Part 1 – Midwifery and Gynaecological Nursing, NORCET 6](https://www.youtube.com/watch?v=rtAynJv1kd0) | Nursing exam concept lecture; indexed title verified. |
+| Concept video | [Aarogyam Prime – NORCET 11 Pelvis Explained](https://www.youtube.com/watch?v=cbbWaUFauxQ) | Published chapter marker 1:19:59 diagonal conjugate (bank Q4); publisher's exam attribution is not independently authenticated. |
+| MCQ practice video | [NORCET 10 Countdown – Physiological Changes During Pregnancy](https://www.youtube.com/watch?v=1rUuZ7EtVFE) | Exam-oriented pregnancy physiology revision per publisher title and description, not authenticated PYQs. |
+| MCQ practice video | [JINC E-NURSING – NORCET 10 and other nursing exams, Akki Sir #999](https://www.youtube.com/watch?v=e1j6apaPdJE) | Published marker 03:15 clinical pelvimetry; mixed-topic practice, not official PYQs. |
+| Practice questions | [OpenStax chapter 28 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/28-review-questions) | Publisher exercises on amnion and neonatal circulation (bank Q17–Q19), not official exam questions. |
+| Practice questions | [OpenStax Maternal Newborn Nursing chapter 10 check your understanding](https://openstax.org/books/maternal-newborn-nursing/pages/10-check-your-understanding-questions) | Publisher questions on pregnancy-related reproductive and other physiological changes. |
+| Textbook | [OpenStax 27.1 Testicular reproductive system](https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system) | Prostate secretions and scrotal temperature regulation. |
+| Textbook | [OpenStax 27.2 Ovarian reproductive system](https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system) | Uterine anatomy, ovarian cycle and cervical changes. |
+| Textbook | [OpenStax 28.4 Changes during pregnancy, labor and birth](https://openstax.org/books/anatomy-and-physiology-2e/pages/28-4-changes-during-pregnancy-labor-and-birth) | Maternal adaptations and labor physiology. |
+| Textbook | [OpenStax 28.5 Adjustments of the infant at birth](https://openstax.org/books/anatomy-and-physiology-2e/pages/28-5-adjustments-of-the-infant-at-birth-and-postnatal-stages) | Neonatal circulatory changes and closure of fetal shunts. |
+| Textbook | [OpenStax 28.6 Lactation](https://openstax.org/books/anatomy-and-physiology-2e/pages/28-6-lactation) | Postpartum hormonal changes and milk production. |
+| Textbook | [OpenStax Maternal Newborn Nursing 10.1 Physiologic changes due to pregnancy](https://openstax.org/books/maternal-newborn-nursing/pages/10-1-physiologic-changes-due-to-pregnancy) | Maternal circulatory, hematological and respiratory adaptations. |
+| Textbook | [OpenStax Maternal Newborn Nursing 11.1 First prenatal visit](https://openstax.org/books/maternal-newborn-nursing/pages/11-1-first-prenatal-visit) | Clinical pelvic anatomy and diagonal conjugate assessment. |
+
 ### Q1. Which portion of the uterus lies above the openings of the uterine tubes?
 
 **Difficulty:** Medium | **Priority:** Medium
