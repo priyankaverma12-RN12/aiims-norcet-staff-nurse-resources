@@ -2,6 +2,25 @@
 
 **Original practice | Medium/Difficult | Unattempted.** Not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary study and examination practice. All 20 existing questions remain original practice. Kerala PSC 021/2021 booklet A Q3 was checked in the official paper and final-key text; visual page retrieval was attempted but unavailable. This is related physiology evidence, not original authorship. No official NORCET item was authenticated. Video titles, indexed descriptions and the available publisher chapter marker were checked, not complete playback. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Exam evidence – official Staff Nurse question paper | [Kerala PSC Staff Nurse Grade II – Health Services, 021/2021, 30 January 2021, booklet A, Q3](https://www.keralapsc.gov.in/sites/default/files/2021-02/st-q.pdf) | Printed page 3: Q3 tests gastrin effects on gastric secretion and motility; complements bank Q18 on intestinal feedback slowing gastric emptying. Related physiology, not original question authorship. |
+| Official final answer key PDF | [Kerala PSC 021/2021 final key, booklet A](https://keralapsc.gov.in/sites/default/files/2021-03/ANSW.pdf) | Q3 C (stimulation of gastric secretion and motility). Official final key table and question paper text verified. Page image retrieval was attempted but failed. |
+| Concept video | [Nursing Wallah – Digestive System Anatomy and Physiology Part 1, NORCET 9](https://www.youtube.com/watch?v=cCYNguRGVi0) | Exam-oriented anatomy and physiology lecture according to indexed title and description. |
+| MCQ practice video | [Nursing Wallah – NORCET 10 Digestive Countdown](https://www.youtube.com/watch?v=UIeDEjRQPrA) | Published chapter marker 02:28 on stomach capacity and muscle layers. Mixed digestive system concepts and MCQ revision; no independently authenticated PYQ attribution. |
+| MCQ practice video | [Kerala PSC / AIIMS Staff Nurse Exam Preparation – GI System MCQs Class 02](https://www.youtube.com/watch?v=CbPJzMEqhrM) | GI system practice intended for nursing recruitment exams; indexed description checked. Not official previous-year question evidence. |
+| Practice questions | [OpenStax chapter 23 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/23-review-questions) | Publisher questions on digestive organs and regional anatomy; not official exam PYQs. |
+| Practice questions | [OpenStax chapter 23 critical thinking questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/23-critical-thinking-questions) | Includes a segmentation and peristalsis exercise, related to bank Q16. |
+| Textbook | [OpenStax 23.1 Overview of the digestive system](https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system) | Alimentary canal wall, enteric nerve supply and peritoneal folds. |
+| Textbook | [OpenStax 23.2 Digestive system processes and regulation](https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation) | Propulsion, segmentation, GI neural and hormonal regulation. |
+| Textbook | [OpenStax 23.3 Mouth, pharynx and esophagus](https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus) | Salivary glands, swallowing stages and esophageal anatomy. |
+| Textbook | [OpenStax 23.4 The stomach](https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach) | Gastric regions, pylorus, motility and feedback from fatty chyme. |
+| Textbook | [OpenStax 23.5 Small and large intestines](https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines) | Intestinal regions, ileocecal valve, segmentation and defecation. |
+
 ### Q1. Which salivary gland is located anterior and inferior to the external ear and drains through Stensen duct?
 
 **Difficulty:** Medium | **Priority:** Medium
