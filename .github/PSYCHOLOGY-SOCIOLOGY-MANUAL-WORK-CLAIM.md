@@ -2,7 +2,7 @@
 
 State: CLAIMED
 Owner: psychology-cycle-perception-2026-11-29T00:46:45.345Z
-Scope: PR102 existing cycle, new sensation/perception/attention bank only; preserve original 32 and all other scopes. No live credit until build/deploy.
+Scope: PR102 existing cycle, continue remaining distinct learning, motivation/emotion, personality and social institutions objectives, preserve original 48 and all other scopes. No live credit until build/deploy.
 Claimed UTC: 2026-11-29T00:46:45.345Z
 Expiry UTC: 2026-11-29T01:31:45.348Z
 
