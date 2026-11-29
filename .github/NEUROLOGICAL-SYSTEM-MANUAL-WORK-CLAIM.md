@@ -2,7 +2,7 @@
 
 State: CLAIMED
 Owner: neurological-cycle02-bank04-20261129T1034Z
-Scope: Draft Bank04 NLG-B02-073–096 only, atypical parkinsonian syndromes. Preserve Banks01–03 and other owners.
+Scope: Draft Banks04–05 NLG-B02-073–120 only; preserve Banks01–03, existing learners and other owners.
 Claimed UTC: 2026-11-29T10:34:00Z
 Expiry UTC: End of current execution; explicit release
 
