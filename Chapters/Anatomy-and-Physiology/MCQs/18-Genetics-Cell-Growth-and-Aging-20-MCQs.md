@@ -2,6 +2,25 @@
 
 **Original practice | Medium/Difficult | Unattempted.** These are not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary study and exam practice. All 20 existing questions remain original practice. Kerala PSC 021/2021 booklet A Q68 was checked against official question-paper and final-key text; screenshots were attempted but unavailable. The relationship is conceptual, not original authorship. No official NORCET question provenance was authenticated in this batch. Video titles and descriptions were checked, not complete playback. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Exam evidence – official Staff Nurse question paper | [Kerala PSC Staff Nurse Grade II Health Services, 021/2021, 30 January 2021, booklet A, Q68](https://www.keralapsc.gov.in/sites/default/files/2021-02/st-q.pdf) | Printed page 11: 47,XXY karyotype identifies Klinefelter syndrome; same tested concept as bank Q8, not established authorship. Official paper text checked; screenshot retrieval failed. |
+| Official final answer key PDF | [Kerala PSC 021/2021 final key, booklet A](https://www.keralapsc.gov.in/sites/default/files/2021-03/ANSW.pdf) | Q68 C (Klinefelter syndrome). Official final-key table text checked; visual retrieval failed. |
+| Concept video | [BSN Tutor – Genetic disorders and chromosomal abnormalities](https://www.youtube.com/watch?v=pg71GG3tjuw) | Publisher describes Down, Turner and Klinefelter syndromes; relevant to bank Q6–Q8. Full playback not checked. |
+| MCQ practice video | [Aarogyam Infinity – Pediatrics and Child Health Nursing, NORCET 10, Part 17](https://www.youtube.com/watch?v=iJ9965gK4Qg) | Publisher chapter markers include 06:50 autosomal recessive inheritance and 15:52 X-linked recessive case study; relevant to Q9–Q11. Exam-style practice, not authenticated PYQs. |
+| MCQ practice video | [VOOGLY – Pedigree Analysis with MCQs for Nursing and NORCET](https://www.youtube.com/watch?v=_IRFh1WgmYc) | Publisher describes inheritance patterns and MCQs; not authenticated PYQs. |
+| Practice questions | [OpenStax chapter 3 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/3-review-questions) | Publisher practice on genetic material, protein synthesis and cell division. |
+| Practice questions | [OpenStax chapter 28 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/28-review-questions) | Publisher Q11 ectoderm and CNS (related to bank Q18), Q28 autosomal dominant inheritance, Q30 recessive inheritance; not official exam PYQs. |
+| Practice questions | [OpenStax chapter 4 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-review-questions) | Publisher practice on tissues and aging. |
+| Textbook | [OpenStax 3.4 Protein synthesis](https://openstax.org/books/anatomy-and-physiology-2e/pages/3-4-protein-synthesis) | DNA coding, transcription and translation. |
+| Textbook | [OpenStax 3.5 Cell growth and division](https://openstax.org/books/anatomy-and-physiology-2e/pages/3-5-cell-growth-and-division) | Cell cycle and regulation. |
+| Textbook | [OpenStax 28.7 Patterns of inheritance](https://openstax.org/books/anatomy-and-physiology-2e/pages/28-7-patterns-of-inheritance) | Inheritance patterns, chromosomal disorders and nondisjunction. |
+| Textbook | [OpenStax 4.6 Tissue injury and aging](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-6-tissue-injury-and-aging) | Cellular and tissue aging. |
+
 ### Q1. How many chromosomes are normally present in a diploid human somatic cell?
 
 **Difficulty:** Medium | **Priority:** Medium

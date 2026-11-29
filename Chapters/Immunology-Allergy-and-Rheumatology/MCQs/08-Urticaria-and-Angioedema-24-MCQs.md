@@ -276,32 +276,32 @@ No authenticated exact PYQ or exact-question video claimed.
 
 </details>
 
-### Q58. A patient reports recurrent itchy plaques. Which diary detail best helps distinguish ordinary transient wheals from persistent urticaria-like lesions?
+### Q58. A patient with chronic spontaneous urticaria completes a UAS7 diary. Which daily observations are combined in this disease-activity score?
 
-**Question ID:** IAR-B02-058 | **Difficulty:** Medium | **Priority:** High | **Topic:** Individual wheal duration | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** IAR-B02-058 | **Difficulty:** Medium | **Priority:** High | **Topic:** UAS7 disease-activity measurement | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** The total number of unrelated appointments
-- **B.** The brand of the patient's watch
-- **C.** How long the same individual lesion remains in one location
-- **D.** The time spent reading a newspaper
+- **A.** Body temperature and respiratory rate
+- **B.** Duration of sleep and daily fluid intake
+- **C.** Number of wheals and severity of itching
+- **D.** Number of angioedema attacks and severity of joint pain
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. How long the same individual lesion remains in one location**
+**Correct answer: C. Number of wheals and severity of itching**
 
-**A. Incorrect:** Appointment count se lesion duration establish nahi hoti. Direct symptom timing useful hai.
+**A. Incorrect:** Temperature aur respiratory rate general clinical assessment ke liye important hain. UAS7 mein ye dono specified components nahi hain.
 
-**B. Incorrect:** Watch brand diagnostic information nahi deta, lekin onset aur resolution ka time record karna useful hai.
+**B. Incorrect:** Sleep disturbance quality of life par effect dikhati hai, lekin UAS7 ka direct component nahi hai. Fluid intake bhi is score mein include nahi hota.
 
-**C. Correct:** Ordinary individual wheal usually 24 hours se kam rehta hai. Same lesion ki duration aur residual mark document karne se alternate diagnosis consider karne mein help milti hai.
+**C. Correct:** UAS7 mein har din wheals ki sankhya aur itching ki severity ko alag 0 se 3 score dete hain. Dono daily scores ko saat consecutive din ke liye add karte hain, jiska maximum 42 hai. Nurse patient ko regular diary maintain karne mein help karti hai aur treatment review ke liye trend share karti hai.
 
-**D. Incorrect:** Reading time rash ki persistence nahi measure karta. Individual lesion ka course note karo.
+**D. Incorrect:** Angioedema ke liye separate Angioedema Activity Score use ho sakta hai. Joint pain aur angioedema count UAS7 ke do components nahi hain.
 
-**Exam clue:** Track each lesion, not only the entire episode.
+**Exam clue:** UAS7 = daily wheal score plus itch score over seven days.
 
-**Clinical references:** [Clinical source](https://dermnetnz.org/topics/urticaria-an-overview) · [Clinical source](https://dermnetnz.org/topics/urticaria-and-urticaria-like-conditions).
+**Clinical references:** [International urticaria guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC13466004/) · [Indian urticaria guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC10043650/).
 
-**Related video:** See related teaching resources above; exact question mapping pending.
+**Related video:** Related teaching resources above; exact-question mapping pending.
 
 </details>
 

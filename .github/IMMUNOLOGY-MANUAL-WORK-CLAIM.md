@@ -1,10 +1,10 @@
 # Immunology, Allergy and Rheumatology chapter claim
 
-State: FREE
-Owner: none
-Scope: PR77 companion follow-up draft complete. No active writer.
-Claimed UTC: 2026-11-28T21:26:02Z
-Expiry UTC: 2026-11-28T21:56:02Z
+State: CLAIMED
+Owner: immunology-cycle02-myopathy-20261129
+Scope: Existing PR110 only, final additive Bank10 IAR-B02-097–120 from corrected gout/CPPD handoff; preserve Banks06–09, other claims and PR109.
+Claimed UTC: 2026-11-29T03:48:13.502Z
+Expiry UTC: 2026-11-29T04:18:13.502Z
 
 Preflight: Main chapter README and MCQs directory contain four preserved starter questions, no full mocks and only a past-paper research register. No matching open PR, branch or chapter-specific claim was returned. Other existing scopes and learner history are protected. All candidate work is separate from production until required reviews and integration.
 

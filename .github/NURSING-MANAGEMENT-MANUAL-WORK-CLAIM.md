@@ -1,5 +1,39 @@
 # Nursing Management and Education manual claim
 
+State: CLAIMED
+Owner: nme-cycle02-budget-20261129
+Scope: isolated Cycle 02 Bank07 budgeting candidates only, preserve Bank06 and concurrent PR109/110/111.
+Claimed UTC: 2026-11-29T04:03:20.721Z
+Expiry UTC: 2026-11-29T04:33:20.721Z
+
+Prior lease history:
+
+# Nursing Management and Education manual claim
+
+State: FREE
+Owner: none
+Scope: no active write lease; Cycle 02 continuation reserved in existing draft.
+Claimed UTC: none
+Expiry UTC: none
+
+Released nme-cycle02-education-20261129T0314Z after actual commit f57d0646c37d8e6e4d91816379b07167a84a5292, exact readback blob f46b67255e700f5eabb5b7acf88f17bd6548fbfe. Drafts/Nursing-Management-and-Education/Cycle-02/06-Curriculum-and-Instruction-24-MCQs.md contains 24 original candidate IDs NME-B02-001–024, 9 Easy/9 Medium/6 Difficult, 96 individual Roman Hinglish rationales, 24 exam clues and 24 closed answer blocks. Bounded exact screen all 104 published chapter stems, 2496 pairs, zero matches. Not global semantic certification. WHO/CDC/Cornell sources indexed, Kerala PSC official 132/2021 paper and final answer key retrieved, unscored evidence Q90/Q92–95. PDF screenshot cache miss, no fabricated item or video timestamps. Remaining 96 originals (36 Easy/36 Medium/24 Difficult), 384 rationales, targeted cross-bank and cross-category screening, distinct mocks/authentic PYQ eligibility, actual final required build, publication and deployment. No live question count added. Preserve active PR110 Immunology, PR109 video UI, prior PR40 104 chapter slots and all five automations. No duplicate PR.
+
+Prior lease history:
+
+# Nursing Management and Education manual claim
+
+State: CLAIMED
+Owner: nme-cycle02-education-20261129T0314Z
+Scope: Cycle 02 new original nursing education curriculum and teaching methods draft only, 120 target 45/45/30. No live navigation, other chapter or learner-storage edits. PR40 merged; preserve its 100 originals.
+Claimed UTC: 2026-11-29T03:14:00Z
+Expiry UTC: 2026-11-29T03:44:00Z
+
+Pinned main: 5ad7e24b70e955ea17a8365e3fcb647e9a27e8f0
+
+Prior lease history:
+
+# Nursing Management and Education manual claim
+
 State: FREE
 Owner: none
 Scope: no active write lease; continuation reserved at PR40.
