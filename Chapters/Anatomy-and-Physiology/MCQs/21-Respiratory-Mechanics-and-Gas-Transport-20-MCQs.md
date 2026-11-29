@@ -2,6 +2,25 @@
 
 **Original practice | Medium/Difficult | Unattempted.** Not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary study and examination practice. All 20 existing questions remain original practice. Kerala PSC 222/2023 booklet A Q46 was checked against the official paper and final-key text. The separate respiratory technician final key 124/2024/OL Q2 is related healthcare exam evidence, not nursing PYQ provenance. Official PDF page rendering was attempted but unavailable. No official NORCET item was authenticated. Video titles, descriptions and publisher chapter markers were checked, not complete playback. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Exam evidence – official Staff Nurse question paper | [Kerala PSC Staff Nurse Grade II – Health Services, 222/2023, 9 November 2023, booklet A, Q46](https://www.keralapsc.gov.in/sites/default/files/2023-11/222_2023_a.pdf) | Printed page 9: early manifestations of ARDS; related clinical application of impaired gas exchange and respiratory mechanics, not an exact bank question match. |
+| Official final answer key PDF | [Kerala PSC 222/2023 final key, booklet A](https://www.keralapsc.gov.in/sites/default/files/2023-12/222_2023_slsx.pdf) | Q46 B (dyspnoea and tachypnoea). Official historical exam answer, not a standalone diagnostic rule. Paper and key text checked; visual retrieval failed. |
+| Exam evidence – related healthcare examination, not nursing PYQ | [Kerala PSC Respiratory Technician Grade II, 124/2024/OL, 26 November 2024, Q2](https://www.keralapsc.gov.in/sites/default/files/2024-12/Final%20124-2024%20Respiratory%20Technician%20Gr%20II.pdf) | Official final key includes question and answer: Q2 D (residual volume), prerequisite concept for bank Q2 on functional residual capacity. Not a Staff Nurse or NORCET paper. Text verified; page rendering failed. |
+| Concept video | [RegisteredNurseRN – Lung Anatomy and Physiology, Gas Exchange](https://www.youtube.com/watch?v=SYu5E77IMAk) | Nursing lesson on alveolar-capillary gas exchange and pulmonary blood flow. |
+| Concept video | [Basic Respiratory Physiology – MEDEX/MCAI preparatory course](https://www.youtube.com/watch?v=RqWFp1MLItg) | Advanced supplementary concept lecture; publisher markers 08:34 lung volumes (Q1–Q3), 15:40 compliance (Q8–Q9), 40:15 oxygen transport (Q12–Q14), 46:31 Haldane and Bohr effects (Q14–Q15). Publisher notes variable audio quality. |
+| MCQ practice video | [Nursing Wallah – Aarogyam Infinity NORCET 10, Part 27](https://www.youtube.com/watch?v=lAy0Cb9o5ss) | Publisher timestamps: 15:58 dead space (Q4), 23:41 oxygen diffusion (Q11), 31:49 oxygen dissociation curve (Q14), 47:34 CO2 transport (Q15–Q17). Exam-style practice, not authenticated PYQs. |
+| MCQ practice video | [Om Nursing Academy Chandigarh – NORCET 2026 Respiratory System MCQs](https://www.youtube.com/watch?v=_dOjXZ6vCck) | Mixed respiratory exam practice: select lung capacities and gas exchange; publisher PYQ claims not independently authenticated. |
+| Practice questions | [OpenStax chapter 22 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-review-questions) | Publisher Q20 partial-pressure gradient (related to Q10), Q21 hypoxic pulmonary response (Q19). Not official examination PYQs. |
+| Practice questions | [OpenStax chapter 22 critical thinking questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-critical-thinking-questions) | Publisher exercises on compliance, ventilation and gas exchange. |
+| Textbook | [OpenStax 22.3 The process of breathing](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing) | Volumes, capacities, pressures, resistance, compliance and respiratory control. |
+| Textbook | [OpenStax 22.4 Gas exchange](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange) | Partial pressure gradients, diffusion and ventilation-perfusion matching. |
+| Textbook | [OpenStax 22.5 Transport of gases](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases) | Hemoglobin, fetal hemoglobin, oxygen affinity and CO2 transport. |
+
 ### Q1. A patient's inspiratory reserve volume is 2.5 L, tidal volume 0.5 L and expiratory reserve volume 1.0 L. What is vital capacity?
 
 **Difficulty:** Difficult | **Priority:** High
