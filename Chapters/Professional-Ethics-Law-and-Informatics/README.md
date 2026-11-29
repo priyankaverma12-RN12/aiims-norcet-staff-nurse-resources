@@ -4,6 +4,17 @@
 
 Study expansion in progress; four original starter questions remain included. [Health data standards and safe exchange — 16 MCQs](MCQs/01-Health-Data-Standards-and-Safe-Exchange-16-MCQs.md) · [Professional ethics and ethical decision-making — 12 MCQs](MCQs/02-Professional-Ethics-and-Ethical-Decision-Making-12-MCQs.md) · [Computerized order entry and usability safety — 12 MCQs](MCQs/03-Computerized-Order-Entry-and-Usability-Safety-12-MCQs.md) · [Health data security — 16 MCQs](MCQs/04-Health-Data-Security-and-Cybersecurity-Safeguards-16-MCQs.md) · [Database fundamentals — 16 MCQs](MCQs/05-Database-Fundamentals-and-Relational-Health-Information-16-MCQs.md) · [Spreadsheet skills — 16 MCQs](MCQs/06-Spreadsheet-Skills-for-Nursing-Information-Management-16-MCQs.md) · [Telehealth — 16 MCQs](MCQs/07-Telehealth-and-Assisted-Teleconsultation-16-MCQs.md) · [Electronic medication administration — 16 MCQs](MCQs/08-Electronic-Medication-Administration-and-Barcode-Safety-16-MCQs-v2.md) · [Browse all MCQ banks](MCQs/). Availability does not imply learner completion or independent clinical certification.
 
+## Cycle 02 — 120 additional original questions
+
+45 Easy · 45 Medium · 30 Difficult · 480 individual Roman Hinglish rationales. Candidate total 244 topic MCQs after successful deployment; verified count above remains the previous snapshot until production checks pass.
+
+- [Computer Hardware and Network Fundamentals — 16 MCQs](MCQs/09-Computer-Hardware-and-Network-Fundamentals-16-MCQs.md)
+- [Clinical Information Systems and Data Integrity — 24 MCQs](MCQs/10-Clinical-Information-Systems-and-Data-Integrity-24-MCQs.md)
+- [Nursing Regulation and Patient Safety Rights — 16 MCQs](MCQs/11-Nursing-Regulation-and-Patient-Safety-Rights-16-MCQs.md)
+- [AI Literacy and Clinical Analytics — 24 MCQs](MCQs/12-AI-Literacy-and-Clinical-Analytics-24-MCQs.md)
+- [Spreadsheet Analytics and Data Transformation — 16 MCQs](MCQs/13-Spreadsheet-Analytics-and-Data-Transformation-16-MCQs.md)
+- [ABDM and Digital Personal Data Protection — 24 MCQs](MCQs/14-ABDM-and-Digital-Personal-Data-Protection-24-MCQs.md)
+
 | Section | Open |
 |---|---|
 | Concepts and topic coverage | [Topic map](Concepts/Professional-Ethics-Law-and-Informatics-Topic-Coverage-Map.md) |
