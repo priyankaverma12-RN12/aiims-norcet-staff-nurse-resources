@@ -263,32 +263,32 @@
 
 </details>
 
-### Q82. A patient is preparing to leave after a long appointment and asks for the most important information first. Which teaching structure is best?
+### Q82. A patient leaflet achieves a low reading-grade score because it contains short words and sentences. Reviewers nevertheless find that it contains several unfamiliar short medical terms. What is the most appropriate conclusion?
 
-**Question ID:** NME-B02-082 | **Difficulty:** Medium | **Priority:** High | **Topic:** Prioritizing information | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** NME-B02-082 | **Difficulty:** Medium | **Priority:** High | **Topic:** Limitations of readability formulas | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Start with the history of the hospital
-- **B.** Explain essential immediate actions and warning signs first, then arrange further learning
-- **C.** Read every detail in alphabetical order
-- **D.** Give a large handbook without discussion
+- **A.** The reading-grade score proves that all readers understand the terms.
+- **B.** The formula measures textual features and does not establish understanding of the terms, so further content and user review are needed.
+- **C.** A low score proves that the clinical information is accurate.
+- **D.** Readability assessment should be used as the only criterion for approval.
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Explain essential immediate actions and warning signs first, then arrange further learning**
+**Correct answer: B. The formula measures textual features and does not establish understanding of the terms, so further content and user review are needed.**
 
-**A. Incorrect:** Hospital history immediate self-care need ko address nahi karti. Limited time mein patient ke safety-critical concerns prioritize karne chahiye.
+**A. Incorrect:** Short word bhi unfamiliar medical abbreviation ya technical term ho sakta hai. Low grade score actual patient comprehension guarantee nahi karta.
 
-**B. Correct:** Essential next steps aur warning signs pehle explain karne se patient ko immediate safety actions clear hote hain. Remaining content written support aur follow-up se address kiya ja sakta hai, with understanding checked.
+**B. Correct:** Readability formula aksar word aur sentence length jaise text features se estimate banati hai. Yeh terms ka meaning, clinical accuracy, layout aur real patient understanding directly measure nahi karti. Educator jargon simplify kare, required terminology explain kare aur intended readers ke feedback se material review kare.
 
-**C. Incorrect:** Alphabetical order clinical priority determine nahi karta. Less important topic urgent information se pehle aa sakta hai.
+**C. Incorrect:** Simple wording medically inaccurate bhi ho sakti hai. Clinical content current authoritative source aur approved instructions se independently verify karna important hai.
 
-**D. Incorrect:** Handbook useful supplement ho sakta hai lekin discussion ke bina patient essential page identify na kar paye. Key actions explicitly highlight karna zaroori hai.
+**D. Incorrect:** Readability score useful screening input hai, complete approval method nahi. Content accuracy, action clarity, accessibility aur target-reader review bhi important hain.
 
-**Exam clue:** Most important actions first.
+**Exam clue:** Readability is not equivalent to comprehension or accuracy.
 
-**Clinical reference:** [AHRQ health literacy toolkit](https://www.ahrq.gov/health-literacy/improve/precautions/toolkit.html) · [Education materials](https://www.ahrq.gov/health-literacy/improve/precautions/tool12.html) · [Shared decisions](https://www.ahrq.gov/sdm/about/index.html).
+**Academic reference:** [AHRQ Health Literacy Universal Precautions Toolkit, Tool 11](https://www.ahrq.gov/health-literacy/improve/precautions/tool11.html).
 
-**Related video:** [Patient Education: Importance, Evaluating Understanding, & Methods — Lecturio Nursing](https://www.youtube.com/watch?v=mx66NPHAYuc) — indexed concept coverage, not an authenticated exact-question explanation.
+**Related video:** Chapter-level education resources in [Notes & References](../Concepts/Nursing-Management-and-Education-Topic-Coverage-Map.md). Exact-question mapping pending.
 
 </details>
 
