@@ -2,7 +2,7 @@
 
 DRAFT ONLY. Four candidates (1 Easy, 2 Medium, 1 Difficult), no scored credit. Editorial priority is not a verified historical exam frequency.
 
-### Q029. Which instruction should the nurse give to an adult prescribed an extended-release potassium chloride tablet whose product label specifies administration with food and water?
+### Q029. Which administration instruction is appropriate for an adult prescribed the standard matrix-form extended-release potassium chloride tablet described in the referenced product label?
 
 **Candidate ID:** FEA-M01-029 | **Difficulty:** Easy | **Priority:** High | **Topic:** Oral potassium chloride administration | **Provenance:** Original mock candidate — HP Staff Nurse / NORCET-oriented
 
