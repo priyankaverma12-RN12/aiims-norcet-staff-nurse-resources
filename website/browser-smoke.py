@@ -1,4 +1,4 @@
-"""Run browser integration checks on a local static server, using live public sources."""
+"""Run browser integration checks against the actual built chapter snapshot."""
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from functools import partial
 from pathlib import Path
@@ -156,6 +156,11 @@ try:
         assert "Respiratory-System" in personal.locator("#recent .recent-card").first.get_attribute("href")
         personal.evaluate("localStorage.removeItem('nursing-last')")
         personal.close()
+        # The source must be the exact checkout; raw-main outages cannot affect Markdown reading.
+        for source in ("Chapters/NORCET-Full-Chapter-Index.md", sample):
+            response=page.request.get(base+"source-cache/"+source)
+            assert response.ok and response.body()==(site.parent/source).read_bytes(), source
+        page.route("https://raw.githubusercontent.com/**/*.md", lambda route: route.abort())
         page.goto(base)
         cards = page.locator("#chapters .chapter")
         expect(page.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
@@ -978,16 +983,9 @@ try:
             ctx.close()
         # Audit each chapter landing page from the checked-out candidate, not moving main.
         inventory=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))
-        def pinned_chapter_source(route):
-            rel=unquote(urlsplit(route.request.url).path.split("/main/",1)[-1])
-            target=(site.parent/rel).resolve()
-            if target.is_relative_to(site.parent/"Chapters") and target.is_file():
-                route.fulfill(status=200,content_type="text/plain; charset=utf-8",headers={"Access-Control-Allow-Origin":"*"},body=target.read_text(encoding="utf-8"))
-            else:
-                route.continue_()
         for width,height in [(1440,900),(390,844)]:
             audit=browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce")
-            audit.route("https://raw.githubusercontent.com/**/main/Chapters/**",pinned_chapter_source)
+            audit.route("https://raw.githubusercontent.com/**/*.md", lambda route: route.abort())
             audit_page=audit.new_page()
             for chapter_record in inventory["chapters"]:
                 chapter_path="Chapters/"+chapter_record["id"]+"/README.md"

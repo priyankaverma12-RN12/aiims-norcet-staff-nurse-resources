@@ -1,5 +1,5 @@
 'use strict';
-const repo='priyankaverma12-RN12/aiims-norcet-staff-nurse-resources',raw='https://raw.githubusercontent.com/'+repo+'/main/',git='https://github.com/'+repo+'/blob/main/',index='Chapters/NORCET-Full-Chapter-Index.md';
+const repo='priyankaverma12-RN12/aiims-norcet-staff-nurse-resources',git='https://github.com/'+repo+'/blob/main/',index='Chapters/NORCET-Full-Chapter-Index.md';
 const $=id=>document.getElementById(id), params=new URLSearchParams(location.search), path=params.get('doc');
 // Preserve legacy Library bookmarks without scrolling the Home page.
 if(!path&&!params.has('progress')&&!params.has('metrics')&&location.hash==='#library'){params.set('library','1');const u=new URL(location.href);u.search=params.toString();u.hash='';history.replaceState(history.state,'',u.href)}
@@ -8,7 +8,8 @@ const libraryPage=standalone&&params.get('library')==='1',savedPage=standalone&&
 function safe(p){return typeof p==='string'&&p.startsWith('Chapters/')&&!/[?#%\\\u0000-\u001f]/.test(p)&&!p.split('/').some(x=>x==='..'||x==='.')}
 function route(p,hash=''){return '?doc='+encodeURIComponent(p)+hash;}
 async function read(p){
- const url=raw+encodeRepoPath(p);let failure;
+ if(!safe(p)||!/\.md$/i.test(p))throw Error('Invalid study source path');
+ const url='./source-cache/'+encodeRepoPath(p);let failure;
  for(let attempt=0;attempt<3;attempt++){
   let res;try{res=await fetch(url,{cache:'no-cache'});if(res.ok)return await res.text()}catch(e){failure=e}
   if(res&&!res.ok){failure=Error('Source unavailable ('+res.status+') for '+p);if(res.status!==429&&res.status<500)throw failure}
@@ -267,7 +268,6 @@ function initOutline(){
 }
 async function listResources(p){
  const clean=p.replace(/\/$/,'');const catalog=await getCatalog();
- try{const res=await fetch('https://api.github.com/repos/'+repo+'/contents/'+encodeRepoPath(clean)+'?ref=main');if(res.ok){const files=await res.json();if(Array.isArray(files))return files.filter(f=>!successorBankPath(f.path))}}catch{}
  if(catalog&&Array.isArray(catalog.directories?.[clean]))return catalog.directories[clean].filter(f=>!successorBankPath(f.path));
  throw Error('This resource folder is unavailable. Open its chapter overview or the original on GitHub.');
 }
