@@ -2,6 +2,24 @@
 
 **Original practice | Medium/Difficult | Unattempted.** Not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary topic study and exam practice. All 20 existing questions remain original practice. Kerala PSC 222/2023 booklet A Q45 and Q47 were checked against the official question paper and final answer key text; page image retrieval was attempted but unavailable. The links identify related concepts, not original authorship. No official NORCET item was authenticated in this batch. Video relevance was checked against indexed titles, descriptions and publisher chapter markers, not complete playback. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Exam evidence – official Staff Nurse question paper | [Kerala PSC Staff Nurse Grade II – Health Services, 222/2023, 9 November 2023, booklet A, Q45 and Q47](https://www.keralapsc.gov.in/sites/default/files/2023-11/222_2023_a.pdf) | Printed pages 9–10: Q45 coronary arterial supply and conduction defects during myocardial infarction (related to bank Q13 and Q18 on coronary vessels); Q47 left middle cerebral artery territory and stroke signs (related to bank Q12). Concept relationships, not original authorship. |
+| Official final answer key PDF | [Kerala PSC 222/2023 final key, booklet A](https://www.keralapsc.gov.in/sites/default/files/2023-12/222_2023_slsx.pdf) | Q45 D (right coronary artery); Q47 A (left middle cerebral artery). Official exam answers, not a universal diagnostic rule; individual coronary anatomy and stroke presentations vary. |
+| Concept video | [RegisteredNurseRN – 9 Pulse Points Assessment on the Body Nursing](https://www.youtube.com/watch?v=UBnlYGl3T2k) | Publisher describes radial, brachial, femoral, dorsalis pedis and posterior tibial landmarks; relevant to bank Q1–Q5. |
+| Concept video | [Blood Vessels – Arteries, Veins, Capillaries, Venules and Arterioles, Hindi NORCET](https://www.youtube.com/watch?v=TVg8O48CIkc) | Exam-oriented vessel structure and function revision, per indexed description. |
+| MCQ practice video | [JINC E-NURSING – NORCET 10 and other nursing exam, Akki Sir #1013](https://www.youtube.com/watch?v=zEIA0beIV_Y) | Publisher chapter markers: 31:10–34:20 blood vessel matching questions; mixed examination practice, not authenticated PYQs. |
+| MCQ practice video | [Bhushan Science Nursing – Circulatory and lymphatic system MCQs](https://www.youtube.com/watch?v=25TkAHAFhh4) | BSc Nursing anatomy and physiology MCQ session; mixed circulation topics, not official PYQs. |
+| Practice questions | [OpenStax chapter 20 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/20-review-questions) | Publisher practice on arteries, veins, flow and circulation; not official PYQs. |
+| Textbook | [OpenStax 20.5 Circulatory pathways](https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways) | Regional systemic arteries and veins, cerebral and abdominal circulation and anastomoses. |
+| Textbook | [OpenStax 20.2 Blood flow, blood pressure and resistance](https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance) | Pulse landmarks, brachial blood pressure assessment and vascular pressure changes. |
+| Textbook | [OpenStax 19.1 Heart anatomy](https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy) | Coronary arterial branches and myocardial venous drainage. |
+| Textbook | [OpenStax chapter 20 review](https://openstax.org/books/anatomy-and-physiology-2e/pages/20-chapter-review) | Summary of systemic and pulmonary pathways. |
+
 ### Q1. Which artery is normally palpated in the anatomical snuffbox or at the lateral wrist?
 
 **Difficulty:** Medium | **Priority:** Medium
