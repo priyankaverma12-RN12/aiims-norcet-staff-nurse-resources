@@ -524,30 +524,30 @@
 
 </details>
 
-### Q67. A ward receives two separately prescribed infusions: liposomal amphotericin B and caspofungin. Which preparation comparison is correct for the cited products?
+### Q67. An infusion policy permits an in-line membrane filter for a prescribed liposomal amphotericin B product. Which filter specification should the nurse verify against the cited product label?
 
-**Question ID:** PHARM-C02-067 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Opposing diluent requirements | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** PHARM-C02-067 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Liposomal amphotericin B filter compatibility | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Liposomal amphotericin B requires the specified dextrose dilution; caspofungin must not be diluted in dextrose.
-- **B.** Both must always be diluted in normal saline because they are antifungals.
-- **C.** Both require dextrose because they are administered intravenously.
-- **D.** Either diluent can be used if the two medicines are infused in separate veins.
+- **A.** A mean pore diameter not less than 1 micron if an in-line filter is used.
+- **B.** A mandatory 0.22-micron filter regardless of formulation.
+- **C.** The smallest available pore diameter regardless of the manufacturer's instructions.
+- **D.** A filter selected solely according to the patient's blood group.
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Liposomal amphotericin B requires the specified dextrose dilution; caspofungin must not be diluted in dextrose.**
+**Correct answer: A. A mean pore diameter not less than 1 micron if an in-line filter is used.**
 
-**A. Correct:** Dono antifungals hain, lekin compatibility drug-specific hai. Cited liposomal amphotericin B label D5W dilution specify karta hai, jabki caspofungin dextrose mein unstable hai. Nurse exact formulation aur pharmacy instructions compare karti hai.
+**A. Correct:** Liposomal formulation mein drug lipid particles ke saath delivered hoti hai. Cited label in-line membrane filter allow karta hai agar mean pore diameter at least 1 micron ho. Nurse exact brand/formulation, pharmacy guidance aur local administration policy verify karti hai, kyunki inappropriate filter intended drug delivery affect kar sakta hai.
 
-**B. Incorrect:** Same therapeutic category same compatibility establish nahi karti. Liposomal product ki saline incompatibility important hai.
+**B. Incorrect:** Standard 0.22-micron filter kuch IV products ke liye useful ho sakta hai, lekin cited liposomal amphotericin B label ke minimum pore specification se chhota hai. Har formulation mein same filter assume nahi karna chahiye.
 
-**C. Incorrect:** IV route dextrose compatibility establish nahi karta. Caspofungin dextrose diluent contraindicated hai.
+**C. Incorrect:** Smallest pore automatically safest nahi hota. Drug particle characteristics ke according filter select karna zaroori hai, warna preparation ki delivery compromise ho sakti hai.
 
-**D. Incorrect:** Separate access drug stability ko change nahi karta. Each bag ki preparation label ke according honi chahiye.
+**D. Incorrect:** Blood group transfusion compatibility mein relevant hai. Is medicine ke in-line filter ka pore specification manufacturer ke product instructions se determine hota hai.
 
-**Exam clue:** Antifungal class se diluent assume mat karo.
+**Exam clue:** Liposomal amphotericin B mein product-specific filter size check karo.
 
-**Clinical reference:** [Relevant product label or CDC clinical guidance](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=593cffa0-c305-48b6-8ec7-331e0ff91d2b), [Caspofungin product label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e76d8d83-3691-451c-a32c-d91448c54d16).
+**Clinical reference:** [Liposomal amphotericin B product label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=593cffa0-c305-48b6-8ec7-331e0ff91d2b).
 
 **Related practice:** Exact question-specific video and authenticated historical item not established.
 
