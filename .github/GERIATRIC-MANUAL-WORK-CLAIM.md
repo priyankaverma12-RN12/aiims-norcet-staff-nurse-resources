@@ -1,10 +1,10 @@
 # Geriatric Nursing manual work claim
 
-State: CLAIMED
-Owner: geriatric-mock01-manual-20261129
-Scope: Original-only Geriatric Mock 01 candidate questions, isolated draft branch only. No existing topic bank, navigation, deployment, or learner-history edits.
-Claimed UTC: 2026-11-29
-Expiry UTC: Explicit release at end of this execution
+State: FREE
+Owner: none
+Scope: none
+Claimed UTC: none
+Expiry UTC: none
 
 Last owner: geriatric-priority-20261128-0540Z. Active write lease released. Geriatric chapter candidate remains reserved under open draft PR #39, branch `geriatric-priority-20261128`. Coordinate before resuming or claiming overlapping work; do not restart or merge an unreviewed candidate.
 
@@ -22,3 +22,8 @@ Last owner: geriatric-pr39-corrective-20261128-0657Z. Candidate PR39 head 56ba47
 ## Publication reconciliation released checkpoint — 28 November 2026
 
 Released owner: geriatric-pr39-publication-reconcile-20261128T1803Z. PR39 reconciled at 6ce32910c3345a47e8268110c9f12d5d8142f849 against main f6b310258b729b5c3e761467f0052bf8f1b378bc. All 26 additive chapter files exactly match the previous candidate blob identities; 200 staged originals, 800 rationales, seven concept guides and seven diagrams preserved. No question edits, no clinical approval implied, no live increment. Exact-head CI and independent clinical/semantic release remain pending, including Bank05 Q16 near-overlap (7243138935). Preserve other sessions, learner history and automations.
+
+
+## Original-only Mock 01 draft released checkpoint — 29 November 2026
+
+Released owner: geriatric-mock01-manual-20261129. Existing partial mock scope reserved for continuation on `draft/geriatric-mock01-20261129`, exact checkpoint `9be541a5376e7aebc960ac341727055d2b65e3c6` and checkpoint blob `7ab8b2570fc2fa00dfafb686e05da22543048a37`. 32 candidates (12 Easy/12 Medium/8 Difficult),128 rationales, 88 remaining. Eight prior blocks preserved; 24 additional, four targeted replacements. No scored/live content, no PR/CI for incomplete mock. See branch .github/drafts/geriatric-mock01/CHECKPOINT.md for remaining screening and official exam evidence. Production 46270540634 failed Pages configuration; other owner retains recovery. Preserve PR119/121/123, drafts, learner history and five automations. Resume existing mock, no regeneration or duplicate PR.
