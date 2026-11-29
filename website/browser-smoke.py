@@ -60,6 +60,36 @@ def verify_chapter_folders(page):
     expect(page.locator(".index-resource-group[open]")).to_have_count(0)
 
 
+def verify_month_outcomes(page):
+    # Isolated browser fixture. Restore exact previous history, including absent storage.
+    backup=page.evaluate("()=>localStorage.getItem(routineKey)")
+    year=page.locator("#study-history-year")
+    old_year=year.input_value()
+    disclosure=page.locator("#metrics-personal .history-disclosure").first
+    was_open=disclosure.get_attribute("open") is not None
+    try:
+        page.evaluate("""()=>{const d=emptyRoutine();d.days={'2020-12-01':{fixture:['a','a','b','legacy']},'2020-12-02':{fixture:['c','d']}};d.outcomes={'2020-12-01':{fixture:{a:'correct',b:'incorrect',skip:'skipped'}},'2020-12-02':{fixture:{c:'correct',d:'correct'}},'2020-11-01':{fixture:{skip:'skipped'}}};localStorage.setItem(routineKey,JSON.stringify(d));document.dispatchEvent(new CustomEvent('study-progress-change'))}""")
+        if not was_open:
+            disclosure.locator(":scope > summary").click()
+        year.select_option("2020")
+        month=page.locator('[data-month="2020-12"]')
+        for kind,value in [('total','6'),('solved','5'),('correct','3'),('incorrect','1'),('unanswered','1'),('accuracy','75.0%')]:
+            expect(month.locator(f'.history-outcome[data-kind="{kind}"] .history-outcome-value')).to_have_text(value)
+        for kind,value in [('correct','75.0%'),('incorrect','25.0%'),('unanswered','16.7%')]:
+            expect(month.locator(f'.history-outcome[data-kind="{kind}"] .history-outcome-percent')).to_have_text(value)
+        expect(month.locator(".history-unknown")).to_contain_text("1 solved with no recorded result")
+        skipped=page.locator('[data-month="2020-11"]')
+        expect(skipped.locator('.history-outcome[data-kind="unanswered"] .history-outcome-value')).to_have_text("1")
+        expect(skipped.locator('.history-outcome[data-kind="accuracy"] .history-outcome-value')).to_have_text("—")
+        assert month.locator(".history-outcome-grid").evaluate("e=>e.scrollWidth<=e.clientWidth+2")
+        assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
+    finally:
+        page.evaluate("""raw=>{if(raw===null)localStorage.removeItem(routineKey);else localStorage.setItem(routineKey,raw);document.dispatchEvent(new CustomEvent('study-progress-change'))}""",backup)
+        year.select_option(old_year)
+        if not was_open:
+            disclosure.locator(":scope > summary").click()
+    print("Monthly history: deduplicated counts, weighted accuracy, skips, unknown grades and responsive fit passed",flush=True)
+
 def expand_chapter(page, kind="metric"):
     card=page.locator(".metric-chapter" if kind=="metric" else ".completion-chapter").first
     expect(card).to_be_visible(timeout=30000)
@@ -276,6 +306,7 @@ try:
         expect(page.locator('[data-month="2020-12"] .history-month-solved')).to_have_text("1")
         page.evaluate("""()=>{if(window.historyFixtureBackup===null)localStorage.removeItem(routineKey);else localStorage.setItem(routineKey,window.historyFixtureBackup);document.dispatchEvent(new CustomEvent('study-progress-change'))}""")
         no_overflow(page)
+        verify_month_outcomes(page)
         print("V11.3 calendar totals, year navigation and historical activity passed.",flush=True)
         assert page.locator("#metrics-chapter").bounding_box()["height"]>=43
         expect(page.locator("#metrics-list")).to_have_count(0)
@@ -803,6 +834,7 @@ try:
                 no_overflow(mobile)
                 assert mobile.locator(".history-periods").evaluate("e=>{const r=[...e.children].map(c=>c.getBoundingClientRect());return r.length===3&&Math.max(...r.map(x=>x.top))-Math.min(...r.map(x=>x.top))<2&&Math.max(...r.map(x=>x.width))-Math.min(...r.map(x=>x.width))<2}")
                 assert mobile.locator("#metrics .metrics-totals").evaluate("e=>[...e.children].every(c=>c.getBoundingClientRect().width>0)")
+                verify_month_outcomes(mobile)
                 print(f"V12.6 aligned Metrics cards passed at {width}x{height}.",flush=True)
                 print(f"V12.4 compact Metrics filter and activity cards passed at {width}x{height}.",flush=True)
                 mobile.goto(base+"?progress=1&chapter=Nursing-Foundations")
