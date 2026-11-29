@@ -1,6 +1,8 @@
 # Immunology, Allergy and Rheumatology
 
-**Verified published inventory (29 November 2026 IST): 103 topic MCQs · 0 mock slots · 0 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46200797734).
+**Verified published inventory (29 November 2026 IST): 223 topic MCQs · 0 mock slots · 0 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46223658299).
+
+Cycle 02 has published 120 original practice MCQs (45 Easy, 45 Medium, 30 Difficult), with all five new banks included in the verified inventory.
 
 Study expansion in progress; no learner completion or independent clinical certification claimed.
 
