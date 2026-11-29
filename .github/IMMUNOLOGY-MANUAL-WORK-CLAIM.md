@@ -2,9 +2,9 @@
 
 State: FREE
 Owner: none
-Scope: PR77 companion follow-up draft complete. No active writer.
-Claimed UTC: 2026-11-28T21:26:02Z
-Expiry UTC: 2026-11-28T21:56:02Z
+Scope: none
+Claimed UTC: none
+Expiry UTC: none
 
 Preflight: Main chapter README and MCQs directory contain four preserved starter questions, no full mocks and only a past-paper research register. No matching open PR, branch or chapter-specific claim was returned. Other existing scopes and learner history are protected. All candidate work is separate from production until required reviews and integration.
 
@@ -32,3 +32,8 @@ Released own claim after exact readbacks at 5bc8d9817e8be3d43d491276d5f436a46b3b
 ## Published PR77 and companion follow-up — 29 November 2026
 
 PR77 merged 23dd2571ad5f4a19da16e53d8f8990fddeaca26a, 103 live confirmed by Issue72 7242977330 deployment 46169880737, all six main banks read back. New additive-only draft PR82 at 22b22758dae1144d64da30ea546c7419c31dee78, four concept guides, four SVGs and evidence/navigation checkpoint, ten commits exact readbacks. No existing question edits, no new MCQ credit. Remaining visual/video, clinical/semantic and navigation release gates recorded in companion checkpoint. Preserve all other sessions and schedules.
+
+
+## Cycle 02 merged checkpoint — 29 November 2026
+
+Released own scope after PR110 actual guarded merge dfa3a72a1fe336800fb7efd8d191221ffe2afe70. Exact corrected head 893ff697d42e99f46f7c812d3faeebc59b8f2e71; hosted regression 46223400608 and post-merge reconciliation 46223658314 SUCCESS. Five banks, 120 original questions, 45/45/30, 480 rationales. Q37/Q58/Q82/Q117 targeted corrections and navigation retained. Production 46223658299 in progress at release; actual website counts and README snapshots still require successful published inventory verification. No regeneration, duplicate PRs, learner history or automation edits. Preserve disjoint active owners and drafts.

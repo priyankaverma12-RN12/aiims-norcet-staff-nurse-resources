@@ -12,18 +12,18 @@
 
 ## 📊 Verified question inventory
 
-**22,591 available question slots · 19,249 topic MCQs · 36 chapters**
+**23,311 available question slots · 19,969 topic MCQs · 36 chapters**
 
 | Question category | Published slots |
 |---|---:|
-| Topic MCQs | 19,249 |
+| Topic MCQs | 19,969 |
 | Mock questions | 2,730 |
 | Reported PYQs | 442 |
 | Imported MCQs | 90 |
 | Embedded MCQs | 80 |
-| **Total** | **22,591** |
+| **Total** | **23,311** |
 
-Verified snapshot: 29 November 2026 (IST), [successful production deployment](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46215646975). Slots may repeat across categories; this is not a unique-question count. Reported PYQs are not all authenticated official questions. For the latest dynamic inventory, open the [Nursing Study Hub](https://priyankaverma12-rn12.github.io/aiims-norcet-staff-nurse-resources/).
+Verified snapshot: 29 November 2026 (IST), [successful production deployment](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46237684988). Slots may repeat across categories; this is not a unique-question count. Reported PYQs are not all authenticated official questions. For the latest dynamic inventory, open the [Nursing Study Hub](https://priyankaverma12-rn12.github.io/aiims-norcet-staff-nurse-resources/).
 
 > Ye hamari step-by-step nursing preparation ka repo hai. **Study-ready material bhi publish kiya ja sakta hai jab learner explicitly poora syllabus taiyar karne ko bole.** Medical words English mein, explanation simple Hindi-English mein.
 
@@ -175,11 +175,11 @@ The learner explicitly requests all curriculum chapters prepared in advance. Thi
 **Historical mock progress: 7/175 across 4/35 chapters.** [Current status and direct mock links](Chapters/NORCET-Full-Chapter-Index.md#current-mock-progress--26-november-2026). This update adds 176 newly authored practice questions. 168 full-length mocks remained pending at that update.
 
 
-### [Nervous System — Study-ready notes and 120 MCQs](Chapters/Nervous-System/README.md)
+### [Nervous System — Study-ready notes and 240 MCQs](Chapters/Nervous-System/README.md)
 
 [Concepts and topic plan](Chapters/Nervous-System/README.md) · [Previous Year Questions](Chapters/Nervous-System/Previous-Year-Questions/README.md) · [Quick revision](Chapters/Nervous-System/Revision/Nervous-System-Quick-Revision.md).
 
-**Nervous System practice:** [120 original topic-wise questions across 8 groups](Chapters/Nervous-System/README.md) · [120-question compiled mock](Chapters/Nervous-System/Mock-Tests/Nervous-System-Mock-01-120.md). Full mock expansion pending.
+**Nervous System practice:** [240 original topic-wise questions across 13 banks](Chapters/Nervous-System/README.md) · [120-question compiled mock](Chapters/Nervous-System/Mock-Tests/Nervous-System-Mock-01-120.md). Full mock expansion pending.
 
 
 ## Learner rule — topic-first chapter-by-chapter preparation

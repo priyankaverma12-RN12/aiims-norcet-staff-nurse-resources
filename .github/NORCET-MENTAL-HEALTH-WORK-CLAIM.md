@@ -1,10 +1,10 @@
 # Dedicated Mental Health Nursing manual claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: mental-health-cycle02-recovery-20261129
+Scope: Mental Health Cycle 02 draft-only psychiatric rehabilitation bank; exclude active chapters, no scored change.
+Claimed UTC: 2026-11-29T09:28:00Z
+Expiry UTC: End of current execution; explicit release
 
 ## Verified continuation — Group 02E, 28 November 2026
 

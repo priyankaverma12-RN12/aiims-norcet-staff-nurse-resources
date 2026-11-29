@@ -486,7 +486,7 @@ with sync_playwright() as p:
             expect(page.locator(".index-resource-group")).to_have_attribute("data-kind",kind)
             expect(page.locator("#original-index")).not_to_have_attribute("open","")
             group=page.locator(".index-resource-group")
-            group.locator("summary").click()
+            group.locator(":scope > summary").click()
             assert group.locator(".index-link-list a[href]").evaluate_all("(els,kind)=>els.every(a=>{const p=new URL(a.href).searchParams.get('doc');return p&&indexLinkKind(p,getResourceMeta(p))===kind})",kind), scoped_path
             if kind=="external":
                 expect(group.locator(".index-link-list a[href*=Medical-Surgical-Test-01-Imported-60]")).to_be_visible()

@@ -2,10 +2,37 @@
 
 State: FREE
 Owner: none
-Scope: none
+Scope: none; PR115 merged, verify production and synchronize counts only.
+Claimed UTC: none
+Expiry UTC: none
 
-Last owner: gi-b01-20261128-074752Z
-Last checkpoint: c5531a07dd395d711dc9389d472e34b1f2d6e2dc
-Draft PR: #53 (gi-priority-batch01-20261128)
+Last owner: gi-pr115-final-merge-20261129T055817Z
+Last checkpoint: fe06af24ef44e5a139fb9588f53eb60a193c6b7a (merged PR115, production 46232464146)
+Draft PR: #115 (gi-cycle02-validation-20261129)
 
 Released after 100 newly authored candidate MCQs across five topics and 400 option rationales; exact readback of all 20 new content files and checkpoint passed. Aggregate 100 distinct normalized stems and answer/rationale mapping verified. Two Nutrition candidate overlaps corrected. Five concept guides, five SVGs and five evidence registers. Existing main baseline four original starters and two reported adaptations (one currently unindexed); zero full mocks. No live inventory credit. Resume existing draft with isolated ownership, do not duplicate. Complete full bounded preflight, independent clinical/semantic/distractor review and difficulty calibration, question-level source/video verification, PR7/8/29 navigation/scope coordination, CI and rendered validation before safe integration. Other jobs and schedules untouched.
+
+
+## Cycle 02 Bank06 continuation — 29 November 2026
+
+Released own draft-only claim after two actual guarded main draft commits: 56712292ac4edab25d9cca92e9df3579808b1a24 and bcaca556fa4277e880fbb322cb40f1d93bb92753. Exact readbacks: Drafts/Gastrointestinal-System/Cycle-02-Bank06-Diverticular-Disease-16-Candidates.md blob a5a6cfe5f3f7e606175a4d1ebcab7b9bb2ff9fec and Cycle-02-Bank06-Diverticular-Disease-08-Additional-Candidates.md blob 24a48d519fd2d3b93d8776b9f9f3bedd5d8bb7c9. 24 unique IDs and normalized stems, 9 Easy/9 Medium/6 Difficult, 96 separately labelled Roman Hinglish rationales, 24 clues and answer blocks, six correct answers each A/B/C/D. Option/answer/rationale mapping passed. Bounded screen 24 vs 189 published numbered stems (4536 comparisons) in six GI banks, Nutrition GI therapeutic diets and constipation, Foundations bowel/stoma, Perioperative bowel recovery and top-up: zero normalized exact and zero Jaccard >=0.30 with >=3 shared filtered tokens. Not full global semantic certification. Review close internal disease-management tasks and distractor quality before scored promotion. ACG 2026 abstract directly retrieved, NICE indexed (direct request 403), Merck/AGA indexed, Level Up RN concept video publisher markers and related RegisteredNurseRN quiz, Osmosis video indexed via Merck. No verified item-level Staff Nurse paper or exact question-solving video established. No new scored mocks/PYQs. First two attempted 24-item payloads failed count gate with 25 items before writes; final successful 16+8 exact draft readbacks govern. Actual candidate build not run because cycle incomplete. Next generate 96 genuine distinct originals (36 Easy,36 Medium,24 Difficult), 384 option rationales in other uncovered GI topics, reserve own scope, preserve these two drafts and PR53 published banks. Complete targeted semantic/clinical review, reference and chapter navigation integration, actual required CI, publication and exact production/README counts. Newer concurrent Immunology production 46223658299 SUCCESS, README 22831 slots/19489 topic MCQs at check, GI remains 104 published. No other claim or automation changes, no learner-history edit, no new PR, no scored credit.
+
+
+## Cycle 02 — all authorship complete, validation PR created
+
+Released own claim. Preserved Bank06 drafts at 56712292ac4edab25d9cca92e9df3579808b1a24 and bcaca556fa4277e880fbb322cb40f1d93bb92753. Bank07 47d0e8109a7fe67372e5a8d8ef623b5c8391eb1c, Bank08 572fdeb12e1da67d1bbcecba897b1d87a33c9fd6, Bank09 12c01b9660185d7d085bf0a91d98307d0c0844a1, Bank10 049fecd589e0136584b6a12eef12f2d909d9ac28. 120 unique normalized stems, 45 Easy/45 Medium/30 Difficult, 480 individual option rationales, 30 answer keys per letter. New bank bounded screens 5592+6648+6144+7800 comparisons, prior 4536 reused; 144000 additional comparisons of all 120 original stems against 1200 Foundations/Anatomy mock stems, zero threshold lexical/exact hits. Two substantive overlaps identified independently: Q57 and Q113 corrected only in candidate copies; drafts preserved. Recheck targeted replacement eligibility and any unresolved close conceptual/distractor issues, not repeat completed screens. PR115 candidate af1dd0c61985fd6a29e8963a5076b6af8dcb9e76 includes five scored-location files and chapter README/map navigation; exact aggregate readback passed. Clinical guideline and related video links integrated; Kerala PSC 87/2025 final key located but paper linkage not verified. No authentic new PYQ or scored mock credit. Local DNS prevents full checkout; hosted required regression 46227528165 job 141235821862 in progress (unit step successful; browser dependencies installing). Not yet eligible for merge; full clinical/semantic certification not claimed. Reacquire scope, finish remaining targeted eligibility, reconcile newer main, complete actual required CI, publish existing PR safely, verify production and sync exact root/chapter inventory. Root README last read 22831 slots/19489 topic MCQs; GI104 remains published. Projected GI224, plus 120 to concurrent latest totals only after verified deployment. Other scopes, drafts, learner history, and automation schedules untouched.
+
+
+## Cycle 02 reconciled release checkpoint
+
+Own final publication lease released. Initial CI 46227528165 SUCCESS. Q57 and Q113 targeted source/related-bank check completed; no new replacement required in bounded review. All five banks unchanged and seven chapter paths reconciled to main d3b97ae3282be3fc8303c914b9de858b8d7620b0 in existing PR115 head 570196cd4ce10263c748caf7865fcef221b2f279. Handoff 7251176297. Final actual CI 46228525814/job 141238884376 still pending at release. Next verify CI, acquire scope, reconcile disjoint newer main, merge existing eligible PR, verify actual production and synchronize counts. Latest verified 23071 slots/19729 topics/GI104, projected 23191/19849/GI224 only after verified deployment absent concurrent additions. No duplicate PR, regeneration, historical audit, learner data or automation changes.
+
+
+## PR115 release-only continuation
+
+Released own claim after guarded non-force reconciliation to a2b4258f9ef44e7ea2a9a23ccaf2d3579da5fb43, with main 6595d87716ee2a4ff65ad0093d38a6f84e6b299a as second parent. Exactly seven intended GI blobs unchanged; previous CI 46228525814 SUCCESS. PR115 marked ready and mergeable. Actual new CI 46230756579/job141245786839 running at last check. No merge or new scored credit yet. Resume final CI and disjoint main reconciliation; do not regenerate or repeat audits. Verify deployment and exact counts, expected 23191 slots/19849 topic/GI224 absent concurrent additions. Preserve concurrent claims, drafts, learner history and five automations.
+
+
+## PR115 final merge checkpoint
+
+Final candidate CI 46230756579/job141245786839 SUCCESS. PR115 merged at fe06af24ef44e5a139fb9588f53eb60a193c6b7a; all seven candidate file blobs verified identical to tested head a2b4258f9ef44e7ea2a9a23ccaf2d3579da5fb43. Premerge-to-merge diff exactly seven GI files; tested-head-to-merge diff only disjoint claims and Informatics drafts. Reconciliation 46232464179 SUCCESS. Production 46232464146/job141251089381 running at checkpoint. No regeneration or repeated audits; no learner history, workflow or automation changes. Next only verify production (or successful successor) and synchronize root and GI README to actual metrics. Expected 23191 slots/19849 topic/GI224 absent concurrent additions. No repeat merge.

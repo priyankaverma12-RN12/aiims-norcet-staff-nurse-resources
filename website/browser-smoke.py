@@ -378,7 +378,7 @@ try:
             expect(page.locator(".index-resource-group")).to_have_attribute("data-kind",kind)
             expect(page.locator("#original-index")).not_to_have_attribute("open","")
             group=page.locator(".index-resource-group")
-            group.locator("summary").click()
+            group.locator(":scope > summary").click()
             assert group.locator(".index-link-list a[href]").evaluate_all("(els,kind)=>els.every(a=>{const p=new URL(a.href).searchParams.get('doc');return p&&indexLinkKind(p,getResourceMeta(p))===kind})",kind), scoped_path
             if kind=="external":
                 expect(group.locator(".index-link-list a[href*=Medical-Surgical-Test-01-Imported-60]")).to_be_visible()
@@ -924,9 +924,9 @@ try:
                 expect(mobile.locator(".completion-category:not([data-kind=theory]) .completion-resource")).to_have_count(0)
                 for section in ["theory","mcq","mock","pyq"]:
                     group=mobile.locator(f".completion-category[data-kind={section}]")
-                    assert group.locator("summary").bounding_box()["height"]>=44
+                    assert group.locator(":scope > summary").bounding_box()["height"]>=44
                     if group.get_attribute("open") is None:
-                        group.locator("summary").tap()
+                        group.locator(":scope > summary").tap()
                     expect(group.locator(".completion-resource").first).to_be_visible()
                     assert group.locator(".completion-resource input").evaluate_all("(els,k)=>els.every(e=>studyFolderKind(progressCatalog.find(r=>r.path===e.dataset.progressPath)?.kind)===k)",section)
                     if width==360:
@@ -940,7 +940,7 @@ try:
                         expect(group.locator(".completion-resource input").first).not_to_be_checked()
                         expect(group.locator(".completion-resource [data-role=status]").first).to_have_text("Not started")
                         assert group.locator(".completion-resources").evaluate("e=>getComputedStyle(e).animationName")== "none"
-                    group.locator("summary").tap()
+                    group.locator(":scope > summary").tap()
                     expect(group.locator(".completion-resource").first).not_to_be_visible()
                     no_overflow(mobile)
                 mobile.locator("#progress-kind").select_option("mcq")
