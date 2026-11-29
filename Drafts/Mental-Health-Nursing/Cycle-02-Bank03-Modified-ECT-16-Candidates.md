@@ -407,30 +407,27 @@
 
 </details>
 
-### Q48. An ECT treatment record shows minimal visible motor activity after muscle relaxation, while the EEG indicates seizure activity. Which interpretation is most appropriate for the nurse?
+### Q48. During review of an ECT course, a patient has clear mood improvement but develops increasingly distressing cognitive adverse effects. What information should the nurse present for the next specialist treatment decision?
 
 **ID:** MH-C02-048 · **Difficulty:** Difficult · **Priority:** HIGH YIELD · Original nursing exam practice
 
-- **A.** Minimal movement proves there was no cerebral seizure
-- **B.** The patient should be judged recovered solely from the EEG recording
-- **C.** Muscle relaxation should automatically be omitted at the next session
-- **D.** Visible motor movement alone cannot determine cerebral seizure adequacy in modified ECT
+- **A.** The number of planned sessions only
+- **B.** Mood improvement alone, because adverse effects are irrelevant after a response
+- **C.** Cognitive complaints alone, with no record of the clinical benefit
+- **D.** The trajectory of clinical benefit, cognitive adverse effects, functional impact and the patient's treatment preferences
 
 <details><summary>Answer aur easy explanation dekho</summary>
 
-**Correct answer: D. Visible motor movement alone cannot determine cerebral seizure adequacy in modified ECT**
+**Correct answer: D. The trajectory of clinical benefit, cognitive adverse effects, functional impact and the patient's treatment preferences**
 
-- **A.** Minimal movement cerebral seizure absence ka proof nahi hai. Modified ECT mein motor expression intentionally reduce hoti hai.
+- **A.** Planned session count schedule batata hai. Continuing treatment ka decision actual response, adverse effects aur patient preference ke assessment par depend karta hai.
+- **B.** Mood improvement important hai, lekin cognitive adverse effects patient ki functioning aur acceptability affect kar sakte hain. Inko ignore karna incomplete risk-benefit review hoga.
+- **C.** Cognitive concerns ko seriously lena chahiye, par therapeutic benefit bhi decision ke liye relevant hai. Dono sides document karke specialist individualized review kar sakta hai.
+- **D.** Benefit aur cognitive burden ka trend ek saath present karne se team ko individualized risk-benefit assessment mein help milti hai. Patient ki informed preference aur daily functioning bhi ongoing treatment decision mein relevant hain.
 
-- **B.** EEG seizure record immediate recovery status ka complete measure nahi hai. Airway, vital signs aur consciousness separately assess hote hain.
+**Exam clue:** ECT course review mein benefits aur adverse effects ka balanced trend present karo.
 
-- **C.** Muscle relaxation omit karna safety decision ko compromise kar sakta hai. Treatment modifications specialist team clinical assessment se decide karti hai.
-
-- **D.** Muscle relaxant visible motor activity suppress kar sakta hai, jabki brain seizure EEG par record ho sakta hai. Seizure quality aur adequacy specialist team multiple observations se assess karti hai.
-
-**Exam clue:** Modified ECT mein motor movement aur cerebral activity ko same measure mat samjho.
-
-[Indian Psychiatric Society ECT guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC10096214/) · [APNA treatment considerations](https://www.apna.org/electroconvulsive-therapy-ect-treatment-considerations/) · [Related MCQ video: Nursing Scoop, ECT Psychiatric Nursing for NORCET](https://www.youtube.com/watch?v=R0NEbqVbL-k) (indexed description only, exact item and timestamp not verified).
+[Indian Psychiatric Society ECT guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC10096214/) · [APNA treatment considerations](https://www.apna.org/electroconvulsive-therapy-ect-treatment-considerations/) · **YouTube practice:** exact mapping pending.
 
 </details>
 
