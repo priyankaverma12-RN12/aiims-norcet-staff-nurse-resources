@@ -653,30 +653,30 @@ No authenticated exact PYQ or exact-question video claimed.
 
 </details>
 
-### Q71. A patient with HAE received prescribed short-term prophylaxis before dental extraction. Several hours later the patient calls to report increasing throat tightness. Which advice is safest?
+### Q71. A patient with recurrent unexplained angioedema has repeatedly normal C1 inhibitor antigen and functional results. A specialist still suspects a hereditary form based on the detailed history. Which investigation may be appropriate when available?
 
-**Question ID:** IAR-B02-071 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Postprocedure breakthrough | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** IAR-B02-071 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Hereditary angioedema with normal C1 inhibitor | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Wait until the following day because prophylaxis was administered
-- **B.** Assume throat tightness is an expected harmless dental effect
-- **C.** Repeat the dental anesthetic at home
-- **D.** Use the prescribed emergency attack plan immediately and seek emergency care
+- **A.** A routine urine dipstick as definitive genetic confirmation
+- **B.** Repeat serum sodium alone as a diagnostic genetic marker
+- **C.** A skin prick test as proof of every hereditary angioedema subtype
+- **D.** Specialist-directed genetic evaluation for recognized normal-C1-inhibitor hereditary angioedema variants
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Use the prescribed emergency attack plan immediately and seek emergency care**
+**Correct answer: D. Specialist-directed genetic evaluation for recognized normal-C1-inhibitor hereditary angioedema variants**
 
-**A. Incorrect:** Prophylaxis risk reduce karti hai, guarantee nahi deti. Delayed review dangerous airway progression allow kar sakta hai.
+**A. Incorrect:** Urine dipstick renal aur urinary findings assess kar sakti hai. Yeh inherited angioedema gene variant identify nahi karti.
 
-**B. Incorrect:** Dental discomfort aur throat swelling alag safety concerns hain. Bina assessment symptom ko harmless declare nahi karna chahiye.
+**B. Incorrect:** Serum sodium fluid-electrolyte balance se related test hai. Normal ya abnormal sodium se hereditary angioedema ka genetic subtype establish nahi hota.
 
-**C. Incorrect:** Dental anesthetic HAE-specific attack therapy nahi hai. Unsupervised administration unsafe hai.
+**C. Incorrect:** Skin prick test selected IgE sensitization evaluate karne mein useful ho sakta hai. Isse hereditary angioedema ke sabhi genetic subtypes confirm nahi hote.
 
-**D. Correct:** Prophylaxis ke bawajood breakthrough angioedema possible hai. Throat tightness upper airway warning ho sakti hai, isliye prescribed rescue plan aur immediate emergency care zaroori hain.
+**D. Correct:** HAE ke kuch forms mein C1 inhibitor ki quantity aur function normal reh sakte hain. Specialist recurrent swelling pattern, family history, medicine exposure aur alternative causes review karke available genetic testing consider kar sakta hai. Negative genetic result bhi sabhi possible causes exclude nahi karta. Nurse detailed history aur specialist follow-up facilitate karti hai.
 
-**Exam clue:** Postprocedure airway symptoms remain urgent despite prophylaxis.
+**Exam clue:** Normal C1 inhibitor results do not exclude every hereditary form.
 
-**Clinical references:** [Clinical source](https://www.worldallergyorganizationjournal.org/article/S1939-4551%2826%2900168-7/fulltext) · [Clinical source](https://pmc.ncbi.nlm.nih.gov/articles/PMC10287105/).
+**Clinical references:** [WAO HAE guideline](https://www.worldallergyorganizationjournal.org/article/S1939-4551%2826%2900168-7/fulltext) · [WAO/EAACI guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC9023902/).
 
 **Related video:** See related teaching resources above; exact question mapping pending.
 
