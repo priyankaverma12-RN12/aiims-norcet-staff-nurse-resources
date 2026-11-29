@@ -270,32 +270,32 @@
 
 </details>
 
-### Q26. An adult has a temporary enteral feeding tube after total laryngectomy and pharyngeal reconstruction. The surgical plan has not yet authorized oral intake. Why should the nurse follow the prescribed feeding route?
+### Q26. After total laryngectomy with a left neck dissection, the surgical drain output becomes milky and increases after enteral feeding resumes. Which complication should the nurse suspect and report promptly?
 
-**Question ID:** ONC-B03-026 | **Difficulty:** Medium | **Priority:** High | **Topic:** Feeding route after reconstruction | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** ONC-B03-026 | **Difficulty:** Medium | **Priority:** High | **Topic:** Cervical chyle leak | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** It provides nutrition while the reconstructed swallowing passage heals and readiness is assessed
-- **B.** It proves the patient will never swallow again
-- **C.** It directs food through the permanent airway stoma
-- **D.** It eliminates the need for wound surveillance
+- **A.** Cervical chyle leak due to disruption of lymphatic drainage
+- **B.** Expected serosanguineous drainage from a healing incision
+- **C.** Isolated obstruction of the enteral feeding tube
+- **D.** A superficial adhesive-related skin injury
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. It provides nutrition while the reconstructed swallowing passage heals and readiness is assessed**
+**Correct answer: A. Cervical chyle leak due to disruption of lymphatic drainage**
 
-**A. Correct:** Pharyngeal closure ko heal hone ka time chahiye. Prescribed tube feeding nutrition maintain karti hai jab tak surgical team oral feeding ki readiness assess kare. Timing procedure aur complications ke hisaab se vary karti hai.
+**A. Correct:** Neck dissection ke dauran thoracic duct ya uski lymphatic branches ko injury ho sakti hai. Chyle mein absorbed dietary fat hota hai, isliye feeds resume hone ke baad drain ka output milky ho sakta hai aur badh sakta hai. Nurse output ka amount aur appearance document karke surgical team ko promptly report karti hai. Drain fluid ki laboratory testing se suspicion confirm karne mein help mil sakti hai.
 
-**B. Incorrect:** Temporary feeding tube lifelong swallowing failure prove nahi karti. Recovery individual hai aur assessment ke baad plan change ho sakta hai.
+**B. Incorrect:** Serosanguineous drainage mein serum aur thoda blood mix hota hai, isliye woh usually pink ya reddish dikhta hai. Feeding ke baad naya milky output lymphatic leak ka concern raise karta hai, jise normal healing maan kar ignore nahi karna chahiye.
 
-**C. Incorrect:** Stoma breathing passage hai, food delivery route nahi. Feeding tube ki identity aur correct route verify karna important hai.
+**C. Incorrect:** Feeding tube blockage mein feed ya flush pass karne mein difficulty aa sakti hai. Sirf tube blockage se neck drain mein milky lymphatic fluid ka output badhna explain nahi hota.
 
-**D. Incorrect:** Nutrition support ke bawajood wound leak aur infection assess karna zaroori hai. Feeding route wound monitoring replace nahi karta.
+**D. Incorrect:** Adhesive-related skin injury surface par redness, blister ya skin damage cause kar sakti hai. Deep surgical drain ke milky output aur feeding se uske relation ko yeh explain nahi karti.
 
-**Exam clue:** Follow the surgical feeding plan, not a fixed postoperative day.
+**Exam clue:** Neck dissection plus milky drainage after feeding suggests a chyle leak.
 
-**Clinical reference:** [Relevant clinical guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC12133950/).
+**Clinical reference:** [Review of chyle leak after head and neck surgery](https://pmc.ncbi.nlm.nih.gov/articles/PMC5288539/) and [UK multidisciplinary head and neck cancer guidelines](https://www.cambridge.org/core/journals/journal-of-laryngology-and-otology/article/head-and-neck-cancer-united-kingdom-national-multidisciplinary-guidelines-sixth-edition/81BBBF470F5F55A75935F78A88B15422).
 
-**Related video:** See bank-level learning resources; exact item mapping not established.
+**Related video:** Specific question-solving coverage and timestamp are not verified.
 
 </details>
 
@@ -357,32 +357,32 @@
 
 </details>
 
-### Q29. An unresponsive patient has a neck stoma, but the surgical history is unavailable and staff cannot establish whether it is a tracheostomy or a total laryngectomy. While activating the emergency airway response, where should initial oxygen be applied when feasible?
+### Q29. Months after total laryngectomy, a patient cannot identify an odor during an ordinary sniff but detects it during a therapist-taught nasal airflow-inducing maneuver. Which physiological explanation best accounts for this finding?
 
-**Question ID:** ONC-B03-029 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Uncertain neck airway | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** ONC-B03-029 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Mechanism of olfactory rehabilitation | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Only the nose, regardless of stoma airflow
-- **B.** Only the mouth because a neck stoma is never a breathing route
-- **C.** Delay oxygen until the operation report arrives
-- **D.** Both the face and stoma until the airway anatomy is clarified
+- **A.** The maneuver temporarily reconnects the nose to the trachea
+- **B.** The maneuver immediately regenerates damaged olfactory receptor neurons
+- **C.** The maneuver restores sound production by recreating the vocal folds
+- **D.** The maneuver creates nasal airflow that carries odor molecules toward functioning olfactory receptors
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Both the face and stoma until the airway anatomy is clarified**
+**Correct answer: D. The maneuver creates nasal airflow that carries odor molecules toward functioning olfactory receptors**
 
-**A. Incorrect:** Total laryngectomy mein face se lungs ka connection nahi hota. Sirf nose par oxygen dena neck breather ko oxygen nahi pahunchayega.
+**A. Incorrect:** Total laryngectomy ke baad lungs ka airway permanent neck stoma se connect hota hai. Mouth aur nose se airflow lungs tak nahi jaata. Smell rehabilitation technique surgically separated respiratory passage ko reconnect nahi karti.
 
-**B. Incorrect:** Neck stoma tracheostomy ya laryngectomy dono mein relevant airway ho sakta hai. Mouth-only approach uncertain anatomy mein unsafe hai.
+**B. Incorrect:** Technique ke dauran smell improve hona immediate nerve regeneration ka proof nahi hai. Agar olfactory receptors functioning hain lekin un tak odor molecules nahi pahunch rahe, toh nasal airflow restore karne se smell perception improve ho sakti hai.
 
-**C. Incorrect:** Airway emergency mein documentation ka wait treatment delay kar sakta hai. Emergency response activate karke available oxygen route address karo.
+**C. Incorrect:** Vocal folds total laryngectomy mein remove ho jaate hain. Nasal airflow-inducing maneuver smell rehabilitation ke liye hai, voice prosthesis ya speech rehabilitation ka replacement nahi hai.
 
-**D. Correct:** Agar stoma type uncertain hai toh emergency guidance face aur stoma dono par oxygen apply karne ko support karti hai. Trained team airway anatomy, airflow aur effective ventilation assess karti hai. Confirmed total laryngectomy mein stoma hi lung airway hai.
+**D. Correct:** Normal sniff mein hawa odor molecules ko nose ke olfactory region tak le jaati hai. Total laryngectomy ke baad pulmonary breathing neck stoma se hoti hai, isliye normal nasal airflow kam ho jaata hai. Speech and language therapist se seekhi nasal airflow-inducing technique mouth aur pharynx mein pressure change karke nose mein airflow generate kar sakti hai. Agar smell pathway functional hai toh odor recognition improve ho sakta hai, lekin har patient mein recovery guaranteed nahi hoti.
 
-**Exam clue:** Uncertain neck stoma: oxygen to both potential routes while clarifying.
+**Exam clue:** Smell returns during induced nasal airflow because odor delivery improves, not because the respiratory tract reconnects.
 
-**Clinical reference:** [Relevant clinical guidance](https://doi.org/10.1111/j.1365-2044.2012.07217.x).
+**Clinical reference:** [Olfactory rehabilitation using the nasal airflow-inducing maneuver](https://pubmed.ncbi.nlm.nih.gov/10864109/) and [One-year follow-up study](https://pubmed.ncbi.nlm.nih.gov/17638776/).
 
-**Related video:** See bank-level learning resources; exact item mapping not established.
+**Related video:** Specific question-solving coverage and timestamp are not verified.
 
 </details>
 
