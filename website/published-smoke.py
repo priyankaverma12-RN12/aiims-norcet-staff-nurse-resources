@@ -3,7 +3,8 @@ import json
 import os
 import time
 from pathlib import Path
-from urllib.parse import urlencode, urljoin
+from html.parser import HTMLParser
+from urllib.parse import urlencode, urljoin, urlsplit, parse_qs
 from playwright.sync_api import sync_playwright, expect
 
 site=Path(__file__).resolve().parent
@@ -18,6 +19,43 @@ for c in expected["chapters"]:
         assert total==sum(f["slots"] for f in c["records"] if f["category"]==key)
     print("LIVE INVENTORY CHAPTER:",c["id"],json.dumps(c["totals"],sort_keys=True),flush=True)
 
+
+# The trusted checkout, not the live page, defines required version declarations.
+# Keep the fixed required asset set so a missing declaration cannot weaken the gate.
+REQUIRED_VERSIONED_ASSETS = {"styles.css","app.js","titles.js","progress.js","routine.js","study-ui.js","quiz.js","media.js","favicon.svg"}
+
+class VersionedAssetParser(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.versions = {}
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "script":
+            ref = attrs.get("src")
+        elif tag == "link" and attrs.get("rel","").lower() in ("stylesheet","icon"):
+            ref = attrs.get("href")
+        else:
+            return
+        if not ref:
+            return
+        url = urlsplit(ref)
+        if url.scheme or url.netloc:
+            return
+        filename = url.path.removeprefix("./")
+        if filename not in REQUIRED_VERSIONED_ASSETS:
+            return
+        assert filename not in self.versions, "Duplicate checked-out asset declaration: " + filename
+        versions = parse_qs(url.query, keep_blank_values=True).get("v",[])
+        assert len(versions) == 1 and versions[0].strip(), "Invalid checked-out asset version: " + filename
+        self.versions[filename] = versions[0]
+
+def checkout_asset_versions(html):
+    parser = VersionedAssetParser()
+    parser.feed(html)
+    parser.close()
+    assert set(parser.versions) == REQUIRED_VERSIONED_ASSETS, "Missing checked-out asset declarations: " + str(sorted(REQUIRED_VERSIONED_ASSETS - set(parser.versions)))
+    return parser.versions
 
 def verify_month_outcomes(page):
     # Isolated browser fixture. Restore exact previous history, including absent storage.
@@ -137,7 +175,8 @@ with sync_playwright() as p:
             raise AssertionError("Published JSON does not exactly match deployment snapshot: "+filename)
         print("Published JSON exact readback:",filename,flush=True)
     # Compare public versioned assets with the exact checked-out deployment bytes.
-    asset_versions={"styles.css":"12.16-videos","app.js":"12.17-source-snapshot","titles.js":"12.13-bank-versions","progress.js":"12.16-videos","routine.js":"12.15-history","study-ui.js":"12.15-history","quiz.js":"12.13-bank-versions","media.js":"11.9.2","favicon.svg":"1"}
+    asset_versions=checkout_asset_versions((site/"index.html").read_text(encoding="utf-8"))
+    print("Expected checkout asset versions:",json.dumps(asset_versions,sort_keys=True),flush=True)
     for filename,version in asset_versions.items():
         response=api.get(urljoin(base,filename)+"?v="+version+"&build="+commit,headers={"Cache-Control":"no-cache"})
         assert response.ok and response.body()==(site/filename).read_bytes(), f"Published asset differs: {filename}"
