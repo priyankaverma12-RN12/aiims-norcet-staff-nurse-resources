@@ -2,6 +2,25 @@
 
 **Original practice | Medium/Difficult | Unattempted.** These are not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary study and exam practice. All 20 existing questions remain original practice. Kerala PSC 222/2023 booklet A Q23 and Q41 were checked against official question-paper and final-key text; PDF page rendering was attempted but unavailable. Links show related tested concepts, not original authorship. No official NORCET question provenance was authenticated in this batch. Video titles and indexed descriptions were checked, not full playback. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Exam evidence – official Staff Nurse question paper | [Kerala PSC Staff Nurse Grade II – Health Services, 222/2023, 9 November 2023, booklet A, Q23 and Q41](https://www.keralapsc.gov.in/sites/default/files/2023-11/222_2023_a.pdf) | Printed pages 6 and 8: Q23 interprets an ABG with primary metabolic acidosis (related to bank Q11–Q15); Q41 tests fluid selection for extracellular volume deficit (related to bank Q5). Official paper text checked; PDF page rendering failed. Concept relationships only. |
+| Official final answer key PDF | [Kerala PSC 222/2023 final key, booklet A](https://www.keralapsc.gov.in/sites/default/files/2023-12/222_2023_slsx.pdf) | Q23 A (metabolic acidosis); Q41 B (Ringer lactate). Official final key text checked. Fluid choice in clinical practice depends on the individual patient's condition. Visual retrieval failed. |
+| Concept video | [Nursing Wallah – Acid and Base Balance, Fundamental of Nursing, AIIMS NORCET 6](https://www.youtube.com/watch?v=10ccrJHym9c) | Nursing examination acid-base concept revision; indexed title and description verified. |
+| Concept video | [NORCET Xpress Series Day 47 – Fluid, Electrolyte and Acid-Base Balance](https://www.youtube.com/watch?v=aMwIWStVN0Q) | Publisher description covers fluid and electrolyte imbalances and ABG interpretation. |
+| MCQ practice video | [VS Nursing Academy – Fluid Electrolytes Imbalance MCQ Session 02, NORCET 10](https://www.youtube.com/watch?v=K55DcDIdgo8) | Publisher describes competitive nursing exam practice on fluid balance, sodium, potassium, acid-base and IV fluids. Not authenticated PYQs. |
+| Practice questions | [OpenStax chapter 26 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/26-review-questions) | Publisher questions 14–16 cover predominant extracellular and intracellular ions (bank Q2, Q3, Q9); Q23 covers bicarbonate buffering (bank Q10); Q27 covers diarrhea and metabolic acidosis (bank Q13). Not official exam PYQs. |
+| Practice questions | [OpenStax chapter 26 critical thinking questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/26-critical-thinking-questions) | Fluid-compartment movement and metabolic versus respiratory acid-base classification. |
+| Textbook | [OpenStax 26.1 Body fluids and fluid compartments](https://openstax.org/books/anatomy-and-physiology-2e/pages/26-1-body-fluids-and-fluid-compartments) | Fluid distribution, osmosis and tonicity. |
+| Textbook | [OpenStax 26.2 Water balance](https://openstax.org/books/anatomy-and-physiology-2e/pages/26-2-water-balance) | Thirst, osmolality and ADH-mediated renal water handling. |
+| Textbook | [OpenStax 26.3 Electrolyte balance](https://openstax.org/books/anatomy-and-physiology-2e/pages/26-3-electrolyte-balance) | Sodium, potassium, chloride, calcium, phosphate and magnesium physiology. |
+| Textbook | [OpenStax 26.4 Acid-base balance](https://openstax.org/books/anatomy-and-physiology-2e/pages/26-4-acid-base-balance) | Buffer systems, respiratory CO2 control and renal acid handling. |
+| Textbook | [OpenStax 26.5 Disorders of acid-base balance](https://openstax.org/books/anatomy-and-physiology-2e/pages/26-5-disorders-of-acid-base-balance) | Metabolic and respiratory disturbances and compensatory physiology. |
+
 ### Q1. In an average healthy adult, which compartment contains the largest share of total body water?
 
 **Difficulty:** Medium | **Priority:** Medium
