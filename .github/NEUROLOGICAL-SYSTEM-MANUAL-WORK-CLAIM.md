@@ -1,10 +1,10 @@
 # Neurological System manual chapter claim
 
-State: CLAIMED
-Owner: master-pr118-final-release-20261129
-Scope: Corrected-head publication only.
-Claimed UTC: 2026-11-29
-Expiry UTC: End of current execution; explicit release
+State: FREE
+Owner: none
+Scope: none; PR118 merged, verify production and synchronize exact counts only.
+Claimed UTC: none
+Expiry UTC: none
 
 Baseline main 07f43859eb2f482396660d194abc985003cb963b; production 46227781371 SUCCESS, 23071 slots, 19729 topic MCQs, Neurological System 124 existing topic MCQs. Start Cycle 02 at 45 Easy/45 Medium/30 Difficult target. No regeneration of existing banks or mocks.
 
@@ -36,3 +36,8 @@ Own isolated claim released. Additional bounded 28,920 cross-category pairs agai
 ## PR118 targeted correction checkpoint
 
 Prior reconciled CI 46257004872 SUCCESS. Integrated only saved Q66 and Q81 replacements from Issue72 7254638558 and PR118 7255065652. See checkpoint 7255259677. Corrected publication blobs 74a32066e567ac36ce7eb6d0fef937e365d1f7a3 and fb78a01f47a7689726fcb7d9dddd0d95773d10a3, same IDs, difficulty, answer keys and 4 rationales each; archived originals intact. Additional bounded replacement-specific checks completed; no full global certification. Reconciled head f5a0036d538d7023bfe55845ff571a9887363baa against main a38f32a89c1ffd12eb1ed4f5671bdc73d1f0d477, exact seven intended chapter paths. Corrected-head CI 46258277465/job141331842496 running; scripts and regression units passed, remaining gates pending. Own claim released. Next ONLY verify actual corrected CI, reconcile latest disjoint changes, safe single merge, actual production and exact README counts. Baseline 23431 slots/20089 topic/Neurological124. No regeneration, duplicate PRs, repeated review, learner history or automation changes.
+
+
+## PR118 final merge checkpoint
+
+Corrected-head CI 46258277465/job141331842496 SUCCESS. Exclusive release acquired a2d027ea58550683ad119fef19c6fb6a96e4d496. Intervening main changes only Skin draft and claim metadata, disjoint from tested seven paths. Expected-head normal merge e5d11eff88c137d33255914e0db2550efe88649a SUCCESS; merged PR readback confirmed all seven blobs match corrected tested candidate, including Q66/Q81. Reconciliation 46268613578/job141364189803 SUCCESS. Actual production 46268613537/job141364189777 running at checkpoint; no live credit yet. Own claim released. Next ONLY verify deployment or successful successor and synchronize root/chapter README actual counts. Baseline 23431 slots/20089 topic/Neurological124; expected 23551/20209/244 absent concurrent additions. No repeat merge, regeneration, audits, learner data or automation changes.
