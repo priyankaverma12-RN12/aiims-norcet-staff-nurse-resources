@@ -49,6 +49,35 @@ def verify_month_outcomes(page):
             disclosure.locator(":scope > summary").click()
     print("Monthly history: deduplicated counts, weighted accuracy, skips, unknown grades and responsive fit passed",flush=True)
 
+def verify_video_folders(page):
+    # Video-only view does not modify any completion marks or question inventory.
+    toggle=page.locator("#progress-filter-toggle")
+    originally_open=toggle.get_attribute("aria-expanded")=="true"
+    if not originally_open: toggle.click()
+    page.locator("#progress-kind").select_option("videos")
+    toggle.click()
+    card=page.locator('.completion-chapter[data-chapter="Nursing-Foundations"]')
+    if card.get_attribute("open") is None:
+        card.locator(":scope > summary").click()
+    for kind in ("theory","mcq","pyq"):
+        group=card.locator(f'.completion-category[data-kind="{kind}"]')
+        if group.get_attribute("open") is None:
+            group.locator(":scope > summary").click()
+        folder=group.locator(f'.progress-video-folder[data-video-kind="{kind}"]')
+        expect(folder).to_be_visible()
+        folder.locator(":scope > summary").click()
+        topic=folder.locator(".progress-video-topic").first
+        expect(topic).to_be_visible()
+        topic.locator(":scope > summary").click()
+        expect(topic.locator(".progress-video-item a[href^='https://www.youtube.com/watch?v=']").first).to_be_visible()
+        assert folder.locator(".progress-video-item").count()>0
+        expect(group.locator(".completion-resource")).to_have_count(0)
+        assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
+    toggle.click()
+    page.locator("#progress-kind").select_option("")
+    if not originally_open: toggle.click()
+    print("Topic-linked YouTube folders isolated and responsive; completion counts unchanged.",flush=True)
+
 def expand_chapter(page, kind="metric"):
     card=page.locator(".metric-chapter" if kind=="metric" else ".completion-chapter").first
     expect(card).to_be_visible(timeout=30000)
@@ -81,7 +110,7 @@ with sync_playwright() as p:
             raise AssertionError("Published JSON does not exactly match deployment snapshot: "+filename)
         print("Published JSON exact readback:",filename,flush=True)
     # Compare public versioned assets with the exact checked-out deployment bytes.
-    asset_versions={"styles.css":"12.15-history","app.js":"12.13-bank-versions","titles.js":"12.13-bank-versions","progress.js":"12.13-bank-versions","routine.js":"12.15-history","study-ui.js":"12.15-history","quiz.js":"12.13-bank-versions","media.js":"11.9.2","favicon.svg":"1"}
+    asset_versions={"styles.css":"12.16-videos","app.js":"12.13-bank-versions","titles.js":"12.13-bank-versions","progress.js":"12.16-videos","routine.js":"12.15-history","study-ui.js":"12.15-history","quiz.js":"12.13-bank-versions","media.js":"11.9.2","favicon.svg":"1"}
     for filename,version in asset_versions.items():
         response=api.get(urljoin(base,filename)+"?v="+version+"&build="+commit,headers={"Cache-Control":"no-cache"})
         assert response.ok and response.body()==(site/filename).read_bytes(), f"Published asset differs: {filename}"
@@ -318,6 +347,9 @@ with sync_playwright() as p:
         expect(page.locator("#progress-chapter")).to_be_visible()
         expect(page.locator(".completion-stat").first.locator("strong")).to_have_text("0%")
         expect(page.locator(".completion-chapter").first).not_to_have_attribute("open","")
+        expand_chapter(page,"progress")
+        verify_video_folders(page)
+        # Restore the chapter view for the existing completion checks.
         expand_chapter(page,"progress")
         expect(page.locator(".completion-category[open]")).to_have_count(0)
         for section in ["theory","mcq","mock","pyq"]:

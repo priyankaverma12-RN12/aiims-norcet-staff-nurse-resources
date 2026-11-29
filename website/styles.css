@@ -1192,3 +1192,12 @@ html[data-theme=dark]{--period-accuracy-bg:#243e53;--period-accuracy-ink:#a6d9ff
 .history-outcome[data-kind=unanswered]{background:var(--period-skip-bg)}
 #metrics .history-period .history-outcome-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:.25rem}
 @media(max-width:600px){#metrics .history-period .history-outcome-grid{grid-template-columns:minmax(0,1fr)}#metrics .history-period .history-outcome{padding:.25rem}#metrics .history-month .history-outcome-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.history-outcome-label,.history-outcome-percent{font-size:.72rem}.history-outcome-value{font-size:.9rem}}
+
+/* V12.16: independent topic-wise YouTube folders, no question-credit changes. */
+.progress-video-folder,.progress-video-topic,.progress-video-discovery{border:1px solid var(--line);border-radius:9px;min-width:0;margin:.35rem 0;background:var(--paper)}
+.progress-video-folder>summary,.progress-video-topic>summary,.progress-video-discovery>summary{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.35rem;min-height:44px;padding:.45rem .65rem;cursor:pointer;font-size:.85rem;overflow-wrap:anywhere}
+.progress-video-folder>summary strong,.progress-video-topic>summary strong{flex:1;min-width:0}.progress-video-folder>summary small,.progress-video-topic>summary small{color:var(--muted);font-size:.72rem}
+.progress-video-body,.progress-video-links,.progress-video-search-links{display:grid;gap:.35rem;padding:.45rem;min-width:0}
+.progress-video-item{display:grid;gap:.2rem;padding:.55rem;border:1px solid var(--line);border-radius:7px;overflow-wrap:anywhere;min-width:0}.progress-video-item>a:first-child{font-weight:650}.progress-video-item>a:last-child,.progress-video-search-links a,.video-evidence-note{font-size:.78rem}.progress-video-search-links a{padding:.35rem;min-height:44px;display:flex;align-items:center}
+.progress-video-summary{border-top:3px solid var(--accent)}.progress-video-summary strong{font-size:1.05rem;overflow-wrap:anywhere}
+@media(max-width:600px){.progress-video-folder>summary,.progress-video-topic>summary{padding:.4rem .45rem}.progress-video-body,.progress-video-links{padding:.3rem}.progress-video-item{padding:.4rem}}

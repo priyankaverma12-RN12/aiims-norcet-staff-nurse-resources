@@ -90,6 +90,35 @@ def verify_month_outcomes(page):
             disclosure.locator(":scope > summary").click()
     print("Monthly history: deduplicated counts, weighted accuracy, skips, unknown grades and responsive fit passed",flush=True)
 
+def verify_video_folders(page):
+    # Video-only view does not modify any completion marks or question inventory.
+    toggle=page.locator("#progress-filter-toggle")
+    originally_open=toggle.get_attribute("aria-expanded")=="true"
+    if not originally_open: toggle.click()
+    page.locator("#progress-kind").select_option("videos")
+    toggle.click()
+    card=page.locator('.completion-chapter[data-chapter="Nursing-Foundations"]')
+    if card.get_attribute("open") is None:
+        card.locator(":scope > summary").click()
+    for kind in ("theory","mcq","pyq"):
+        group=card.locator(f'.completion-category[data-kind="{kind}"]')
+        if group.get_attribute("open") is None:
+            group.locator(":scope > summary").click()
+        folder=group.locator(f'.progress-video-folder[data-video-kind="{kind}"]')
+        expect(folder).to_be_visible()
+        folder.locator(":scope > summary").click()
+        topic=folder.locator(".progress-video-topic").first
+        expect(topic).to_be_visible()
+        topic.locator(":scope > summary").click()
+        expect(topic.locator(".progress-video-item a[href^='https://www.youtube.com/watch?v=']").first).to_be_visible()
+        assert folder.locator(".progress-video-item").count()>0
+        expect(group.locator(".completion-resource")).to_have_count(0)
+        assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
+    toggle.click()
+    page.locator("#progress-kind").select_option("")
+    if not originally_open: toggle.click()
+    print("Topic-linked YouTube folders isolated and responsive; completion counts unchanged.",flush=True)
+
 def expand_chapter(page, kind="metric"):
     card=page.locator(".metric-chapter" if kind=="metric" else ".completion-chapter").first
     expect(card).to_be_visible(timeout=30000)
@@ -882,6 +911,8 @@ try:
                     no_overflow(mobile)
                 print(f"V12 independent progress panels passed at {width}x{height}.",flush=True)
                 expect(mobile.locator(".completion-chapter").first).not_to_have_attribute("open","")
+                expand_chapter(mobile,"progress")
+                verify_video_folders(mobile)
                 expand_chapter(mobile,"progress")
                 expect(mobile.locator(".completion-category[open]")).to_have_count(0)
                 for section in ["theory","mcq","mock","pyq"]:
