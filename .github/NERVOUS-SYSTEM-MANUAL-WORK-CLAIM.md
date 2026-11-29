@@ -1,8 +1,10 @@
 # Nervous System manual chapter claim
 
-State: FREE
-Owner: none
-Scope: Existing PR114 candidate reserved for final CI and release only; no duplicate authoring.
+State: CLAIMED
+Owner: master-prompt-pr114-release-20261129T0505Z
+Scope: Existing PR114 exact-head release and production verification only. No new authorship.
+Claimed UTC: 2026-11-29T05:05:00Z
+Expiry UTC: End of current execution; explicit release
 
 ## Cycle 02 checkpoint — 29 November 2026
 Last owner: nervous-cycle02-diagnostic-care-20261129T0427Z
