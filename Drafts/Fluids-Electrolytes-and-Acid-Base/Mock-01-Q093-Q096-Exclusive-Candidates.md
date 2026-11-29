@@ -1,31 +1,31 @@
 # Fluids Mock 01 — Q093–096 original candidates
 
-DRAFT ONLY. Reservation 7263619725, 30 November 2026 IST. Four original candidates, 2 Easy / 1 Medium / 1 Difficult. No historical exam claim or scored credit. Indexed product-label clinical evidence retrieved and used for these specific safety decisions, not Indian regulatory claims. Direct 64 published Fluids stems and 20 prior draft stems reviewed, with four targeted default-branch searches empty. Q093 targets liquid dilution, distinct from Q029 extended-release tablet handling. Q095 addresses post-antidote potassium redistribution, distinct from published Fluids Q48 pretreatment hypokalemia/digoxin risk. Q096 addresses an assay hazard distinct from Q078 conventional PD osmotic agent. Q085–092 remain separate reserved scopes and were unavailable at preflight. Full cross-category clinical/semantic, exam-depth, PD bank and question-specific video clearance pending. Priority reflects editorial clinical significance, not documented historical frequency.
+DRAFT ONLY. Reservation 7263619725, 30 November 2026 IST. Four original candidates, 2 Easy / 1 Medium / 1 Difficult. No historical exam claim or scored credit. Indexed product-label clinical evidence retrieved and used for these specific safety decisions, not Indian regulatory claims. Direct 64 published Fluids stems and 20 prior draft stems reviewed, with four targeted default-branch searches empty. Q093 original liquid dilution candidate superseded because earlier reservation Q085 owner7263607830 committed the same objective (checkpoint7263643705). Same-ID Easy/key A replacement uses mannitol crystal inspection, distinct from Q055 osmolal-gap monitoring. Earlier Q093 preserved in Git history. Two additional targeted mannitol phrase searches empty. Q095 addresses post-antidote potassium redistribution, distinct from published Fluids Q48 pretreatment hypokalemia/digoxin risk. Q096 addresses an assay hazard distinct from Q078 conventional PD osmotic agent. Q085–092 were unavailable at preflight. Q085 overlap addressed after concurrent checkpoint; Q089–092 remain separate scope. Full cross-category clinical/semantic, exam-depth, PD bank and question-specific video clearance pending. Priority reflects editorial clinical significance, not documented historical frequency.
 
-### Q093. An adult is prescribed a concentrated potassium chloride oral solution whose product instructions require dilution before use. Why should the nurse follow the specified dilution instructions rather than give the measured concentrate undiluted?
+### Q093. A nurse inspects a prescribed mannitol IV container before administration and sees visible crystals. Which immediate action is appropriate?
 
-**Candidate ID:** FEA-M01-093 | **Difficulty:** Easy | **Priority:** High | **Topic:** Dilution of oral potassium chloride solution | **Provenance:** Original mock candidate — HP Staff Nurse / HPRCA / AIIMS NORCET / PGIMER-oriented
+**Candidate ID:** FEA-M01-093 | **Difficulty:** Easy | **Priority:** High | **Topic:** Mannitol crystallization and infusion safety | **Provenance:** Original mock candidate — HP Staff Nurse / HPRCA / AIIMS NORCET / PGIMER-oriented
 
-- **A.** To reduce local gastrointestinal irritation from the concentrated solution
-- **B.** To convert potassium chloride into an intravenous preparation
-- **C.** To remove all potassium from the measured dose
-- **D.** To prevent the kidneys from excreting any potassium
+- **A.** Do not administer the crystallized solution and arrange product-specific preparation or replacement according to pharmacy guidance
+- **B.** Increase the infusion rate so that the crystals dissolve inside the vein
+- **C.** Inject the visible crystals through a small syringe
+- **D.** Assume the crystals are harmless and use any available administration set
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. To reduce local gastrointestinal irritation from the concentrated solution**
+**Correct answer: A. Do not administer the crystallized solution and arrange product-specific preparation or replacement according to pharmacy guidance**
 
-**A. Correct:** Jab concentrated potassium chloride seedha gastrointestinal tract ke contact mein aata hai, toh irritation ho sakti hai. Prescribed amount ko product instructions ke according dilute karne se local concentration kam hoti hai. Agar patient fluid restriction par hai, toh dilution volume ko allowance mein count karke pharmacist se plan clarify karna chahiye.
+**A. Correct:** Mannitol solution mein crystals ban sakte hain, especially jab solution low temperature ke contact mein aata hai. Nurse crystallized solution ko administer nahi karegi aur pharmacy ya product-specific procedure ke according safe preparation ya replacement arrange karegi. Administration se pehle solution ko dobara inspect karna aur prescribed compatible filter set use karna important hai.
 
-**B. Incorrect:** Oral solution ko water mein dilute karne se woh sterile intravenous medicine nahi banti. Oral formulation ko IV route se dena unsafe hai.
+**B. Incorrect:** Infusion speed badhane se visible crystals ko safely dissolve karne ki guarantee nahi milti. Crystallized solution ko patient ki vein mein bhejna unsafe hai. Mannitol ki rate clinician ke order aur product guidance ke according honi chahiye.
 
-**C. Incorrect:** Dilution se solution ki concentration kam hoti hai, lekin agar prescribed amount poora diya jaaye toh potassium ki total quantity same rehti hai. Dose ko apne aap reduce nahi karna chahiye.
+**C. Incorrect:** Visible crystals ko syringe se inject karna safe preparation ka method nahi hai. Patient ko sirf properly prepared, inspected solution hi appropriate administration set se diya jaana chahiye.
 
-**D. Incorrect:** Kidneys potassium balance regulate karti hain. Oral solution dilute karne se renal potassium excretion completely band nahi hota. Renal function aur potassium level ka monitoring plan alag se follow karna zaroori hai.
+**D. Incorrect:** Visible particles ko harmless assume nahi karna chahiye. Mannitol ke referenced product label mein crystal inspection aur filter-type administration set ki specific instructions hain. Filter use karna visibly crystallized solution ko seedha administer karne ki permission nahi hai.
 
-**Exam clue:** Oral potassium liquid ki dilution aur extended-release tablet ki handling alag safety decisions hain.
+**Exam clue:** Mannitol ke container mein visible crystals ho toh administration se pehle product-specific safety procedure follow karo.
 
-**Clinical reference:** https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fea3ae21-3395-437e-b773-b180e1c98801
+**Clinical reference:** https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ba7bf864-8a4d-4262-8fd1-00174fa2f9d1
 
 **Video evidence:** Specific question-solving video and timestamp pending.
 
