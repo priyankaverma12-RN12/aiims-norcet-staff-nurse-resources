@@ -3,7 +3,7 @@
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const {execFileSync}=require('node:child_process');
 const {parseBank,bankSignature}=require('./quiz.js');
-const {resourceMeta}=require('./titles.js');
+const {resourceMeta,historicalBankVersions,successorBankPath}=require('./titles.js');
 const root=path.resolve(__dirname,'..');
 const {countSlots}=require('./progress.js');
 const {practiceKey}=require('./routine.js');
@@ -25,7 +25,7 @@ assert.equal(category('Chapters/X/External-Practice-MCQs/Test-03.md'),'imported'
 const cats=['mcq','mock','pyq','imported','embedded'];
 function blank(){return Object.fromEntries(cats.map(k=>[k,0]))}
 function walk(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(dir,e.name)):e.isFile()&&e.name.endsWith('.md')?[path.join(dir,e.name)]:[])}
-const chapterRoot=path.join(root,'Chapters'),chapters=[],resources={};
+const chapterRoot=path.join(root,'Chapters'),chapters=[],resources={},historicalRecords=[];
 for(const ent of fs.readdirSync(chapterRoot,{withFileTypes:true})){
  if(!ent.isDirectory()||!fs.existsSync(path.join(chapterRoot,ent.name,'README.md')))continue;
  const records=[],totals=blank(),banks=blank();let evidenceFiles=0;const evidencePaths=[];
@@ -35,7 +35,9 @@ for(const ent of fs.readdirSync(chapterRoot,{withFileTypes:true})){
   if(!slots){if(kind==='pyq'){evidenceFiles++;evidencePaths.push(rel)}continue}
   const items=parseBank(md).items,scoreable=items.length,questionKeys=items.map(practiceKey),signature=bankSignature(items);
   const heading=md.match(/^#\s+(.+)$/m)?.[1]||path.basename(f,'.md').replace(/-/g,' ');
-  records.push({path:rel,title:meta.title,category:kind,slots,scoreable,questionKeys,signature});totals[kind]+=slots;banks[kind]++;
+  const record={path:rel,title:meta.title,category:kind,slots,scoreable,questionKeys,signature};
+  if(successorBankPath(rel)){historicalRecords.push({...record,successor:successorBankPath(rel)});continue}
+  records.push(record);totals[kind]+=slots;banks[kind]++;
  }
  records.sort((a,b)=>a.path.localeCompare(b.path,undefined,{numeric:true}));
  chapters.push({id:ent.name,name:ent.name.replace(/-/g,' '),totals,banks,evidenceFiles,evidencePaths,records});
@@ -47,7 +49,15 @@ const externalFull=respiratory.records.find(f=>f.path==='Chapters/Respiratory-Sy
 assert(externalFull&&externalFull.category==='imported'&&externalFull.slots===30&&externalFull.scoreable===30,'External Test 03 must expose 30 imported scoreable questions');
 assert(!respiratory.records.some(f=>f.path==='Chapters/Respiratory-System/External-Practice-MCQs/New-Heights-Academy-External-Test-02-50-Answer-Companion.md'||f.path==='Chapters/Respiratory-System/External-Practice-MCQs/README.md'),'Companion and catalog are not question banks');
 assert(respiratory.records.some(f=>f.path==='Chapters/Respiratory-System/MCQs/Medical-Surgical-Test-01-Imported-60.md'&&f.category==='imported'&&f.slots===60),'Original Test 01 imported path and count must remain unchanged');
-const output={schema:1,generatedAt:new Date().toISOString(),sourceCommit:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),method:'Counts include questions with four answer choices in the study files. Some questions appear in both topic practice and mock tests. Reported exam questions may not be official papers. Theory counts use published theory documents, one topic per document; indexes, research notes and drafts are excluded. Notes without questions do not add to question counts.',chapters,totals,banks,resources};
+for(const [legacy,current] of Object.entries(historicalBankVersions)){
+ const previous=historicalRecords.find(x=>x.path===legacy),active=chapters.flatMap(c=>c.records).find(x=>x.path===current);
+ assert(previous&&active,'Both historical and active bank must exist');
+ assert.equal(previous.slots,active.slots);assert.equal(previous.scoreable,active.scoreable);
+ assert.notEqual(previous.signature,active.signature);
+ assert.equal(previous.questionKeys.filter(k=>active.questionKeys.includes(k)).length,13,'Exactly three question objectives replaced');
+ assert(!chapters.some(c=>c.records.some(x=>x.path===legacy)),'Historical bank must not inflate current inventory');
+}
+const output={schema:1,historicalRecords,generatedAt:new Date().toISOString(),sourceCommit:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),method:'Counts include questions with four answer choices in the study files. Some questions appear in both topic practice and mock tests. Reported exam questions may not be official papers. Theory counts use published theory documents, one topic per document; indexes, research notes and drafts are excluded. Notes without questions do not add to question counts.',chapters,totals,banks,resources};
 fs.writeFileSync(path.join(__dirname,'study-metrics.json'),JSON.stringify(output));
 console.log('STUDY METRICS:',JSON.stringify({chapters:chapters.length,totals,banks}), 'all per-file sums verified.');
 console.log('RESOURCE TITLES:',Object.keys(resources).length,'Markdown documents indexed with consistent display metadata.');

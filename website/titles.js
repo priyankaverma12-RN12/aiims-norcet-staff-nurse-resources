@@ -1,5 +1,9 @@
 'use strict';
 // Stable display metadata only. Never change original file names, Markdown, or question anchors.
+// Version registry: keep the original path and bytes for historical attempts.
+const historicalBankVersions=Object.freeze({"Chapters/Professional-Ethics-Law-and-Informatics/MCQs/08-Electronic-Medication-Administration-and-Barcode-Safety-16-MCQs.md":"Chapters/Professional-Ethics-Law-and-Informatics/MCQs/08-Electronic-Medication-Administration-and-Barcode-Safety-16-MCQs-v2.md"});
+function successorBankPath(p){return Object.hasOwn(historicalBankVersions,p)?historicalBankVersions[p]:null}
+function previousBankPath(p){return Object.keys(historicalBankVersions).find(k=>historicalBankVersions[k]===p)||null}
 function cleanTitle(s){
  return String(s||'').replace(/!\[([^\]]*)\]\([^)]*\)/g,'$1').replace(/\[([^\]]+)\]\([^)]*\)/g,'$1').replace(/<[^>]+>/g,'').replace(/[\uFE0E\uFE0F\u200D]/g,'').replace(/\p{Extended_Pictographic}/gu,'').replace(/[*_\x60]/g,'').replace(/\s+/g,' ').trim().replace(/^[\s:—–|]+|[\s:—–|]+$/g,'');
 }
@@ -31,8 +35,11 @@ function resourceMeta(p,sourceHeading='',slots=null){
  }
  if(!isFolder&&(!title||/^(?:README|MCQs?|Theory|Notes|Questions|Index|Practice|Mock test|Study resource|Day\s*\d+|(?:Topic[- ]wise )?(?:Practice )?(?:MCQs|Questions))$/i.test(title)))title=filename.replace(/\s+\d[\d,]*\s+(?:MCQs?|questions?|slots?)$/i,'').trim()||chapter;
  // Preserve day labels, question ranges and evidence distinctions; no invented topic names.
+ const historical=Boolean(successorBankPath(p)),versioned=Boolean(previousBankPath(p));
+ if(historical){type='Historical practice bank';title=title.replace(/\s*\(Historical version\)$/,'')+' (Historical version)';slots=0}
+ if(versioned&&!/\(Version 2\)$/.test(title))title+=' (Version 2)';
  title=titleCaseFirst(title);
  const subtitle=[type,Number.isInteger(slots)&&slots>0?slots.toLocaleString('en-IN')+(slots===1?' question':' questions'):''].filter(Boolean).join(' · ');
- return {title,chapter,type,subtitle,sourceTitle:cleanTitle(sourceHeading),draft,slots:Number.isInteger(slots)?slots:null};
+ return {title,chapter,type,subtitle,sourceTitle:cleanTitle(sourceHeading),draft,historical,slots:Number.isInteger(slots)?slots:null};
 }
-if(typeof module!=='undefined')module.exports={cleanTitle,resourceMeta};
+if(typeof module!=='undefined')module.exports={cleanTitle,resourceMeta,successorBankPath,previousBankPath,historicalBankVersions};
