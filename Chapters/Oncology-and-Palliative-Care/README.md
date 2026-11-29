@@ -11,6 +11,8 @@ Study expansion in progress; four original starter questions remain included in 
   - [Diagnostic staging and radiotherapy nursing — 24 MCQs](MCQs/02A-Diagnostic-Staging-and-Radiotherapy-Nursing-24-MCQs.md)
   - [Systemic anticancer treatment and medication safety — 24 MCQs](MCQs/02B-Systemic-Anticancer-Treatment-and-Medication-Safety-24-MCQs.md)
   - [Cancer palliative symptom assessment and care — 24 MCQs](MCQs/02C-Cancer-Palliative-Symptom-Assessment-and-Care-24-MCQs.md)
+  - [Cancer prevention, screening and survivorship — 24 MCQs](MCQs/02D-Cancer-Prevention-Screening-and-Survivorship-24-MCQs.md)
+  - [Oncology-specific complications and emergency nursing — 24 MCQs](MCQs/02E-Oncology-Specific-Complications-and-Emergency-Nursing-24-MCQs.md)
 - **Chapter-only mocks** — [Mock plan](Mock-Tests/Oncology-and-Palliative-Care-Mock-Test-Plan.md)
 - **Previous Year Questions** — [Research register](Previous-Year-Questions/Oncology-and-Palliative-Care-Past-Paper-Research-Register.md)
 
