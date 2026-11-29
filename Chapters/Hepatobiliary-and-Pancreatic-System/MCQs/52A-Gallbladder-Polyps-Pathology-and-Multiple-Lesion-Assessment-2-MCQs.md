@@ -29,7 +29,7 @@ Two additional original unattempted questions for topic 52, supplementing the pu
 
 ### Q2. A 45-year-old adult without malignancy risk factors has three confirmed asymptomatic gallbladder polyps measuring 3 mm, 5 mm and 9 mm on a satisfactory ultrasound. Which size should guide subsequent size-based management under the 2022 European joint guideline?
 
-**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original practice
+**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice
 
 - **A.** The mean diameter of all three lesions
 - **B.** The combined diameter of all three lesions
