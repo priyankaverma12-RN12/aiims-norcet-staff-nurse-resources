@@ -1,8 +1,8 @@
 # Skin, Wounds and Burns
 
-**Verified published inventory (29 November 2026 IST): 184 topic MCQs · 0 mock slots · 1 reported PYQ slot.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46218903322).
+**Verified published inventory (29 November 2026 IST): 304 topic MCQs · 0 mock slots · 1 reported PYQ slot.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46281932318).
 
-Cycle 02 added 120 original practice questions (45 Easy, 45 Medium, 30 Difficult), verified in production. Cycle 03 adds five 24-question dermatology practice banks (45 Easy, 45 Medium, 30 Difficult; 480 option rationales). The verified inventory header remains the last production-confirmed snapshot until deployment verification and exact count synchronization.
+Cycle 02 added 120 original practice questions (45 Easy, 45 Medium, 30 Difficult), verified in production. Cycle 03 added five 24-question dermatology practice banks (45 Easy, 45 Medium, 30 Difficult; 480 option rationales), verified in production.
 
 Study expansion in progress; availability does not imply learner completion or full curriculum certification. [Browse all MCQ banks](MCQs/).
 
