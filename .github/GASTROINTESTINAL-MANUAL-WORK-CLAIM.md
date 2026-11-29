@@ -1,13 +1,13 @@
 # Gastrointestinal System manual chapter claim
 
-State: CLAIMED
-Owner: gi-pr115-release-manual-20261129T053920Z
-Scope: PR115 final release only; preserve all existing banks, drafts and other owners.
-Claimed UTC: 2026-11-29T05:39:20Z
-Expiry UTC: 2026-11-29T06:09:20Z
+State: FREE
+Owner: none
+Scope: none; resume existing PR115 after final reconciled-tree CI.
+Claimed UTC: none
+Expiry UTC: none
 
-Last owner: gi-cycle02-final-release-20261129T051548Z
-Last checkpoint: 570196cd4ce10263c748caf7865fcef221b2f279 (reconciled validation candidate)
+Last owner: gi-pr115-release-manual-20261129T053920Z
+Last checkpoint: a2b4258f9ef44e7ea2a9a23ccaf2d3579da5fb43 (ready PR115, final reconciled CI 46230756579)
 Draft PR: #115 (gi-cycle02-validation-20261129)
 
 Released after 100 newly authored candidate MCQs across five topics and 400 option rationales; exact readback of all 20 new content files and checkpoint passed. Aggregate 100 distinct normalized stems and answer/rationale mapping verified. Two Nutrition candidate overlaps corrected. Five concept guides, five SVGs and five evidence registers. Existing main baseline four original starters and two reported adaptations (one currently unindexed); zero full mocks. No live inventory credit. Resume existing draft with isolated ownership, do not duplicate. Complete full bounded preflight, independent clinical/semantic/distractor review and difficulty calibration, question-level source/video verification, PR7/8/29 navigation/scope coordination, CI and rendered validation before safe integration. Other jobs and schedules untouched.
@@ -26,3 +26,8 @@ Released own claim. Preserved Bank06 drafts at 56712292ac4edab25d9cca92e9df35798
 ## Cycle 02 reconciled release checkpoint
 
 Own final publication lease released. Initial CI 46227528165 SUCCESS. Q57 and Q113 targeted source/related-bank check completed; no new replacement required in bounded review. All five banks unchanged and seven chapter paths reconciled to main d3b97ae3282be3fc8303c914b9de858b8d7620b0 in existing PR115 head 570196cd4ce10263c748caf7865fcef221b2f279. Handoff 7251176297. Final actual CI 46228525814/job 141238884376 still pending at release. Next verify CI, acquire scope, reconcile disjoint newer main, merge existing eligible PR, verify actual production and synchronize counts. Latest verified 23071 slots/19729 topics/GI104, projected 23191/19849/GI224 only after verified deployment absent concurrent additions. No duplicate PR, regeneration, historical audit, learner data or automation changes.
+
+
+## PR115 release-only continuation
+
+Released own claim after guarded non-force reconciliation to a2b4258f9ef44e7ea2a9a23ccaf2d3579da5fb43, with main 6595d87716ee2a4ff65ad0093d38a6f84e6b299a as second parent. Exactly seven intended GI blobs unchanged; previous CI 46228525814 SUCCESS. PR115 marked ready and mergeable. Actual new CI 46230756579/job141245786839 running at last check. No merge or new scored credit yet. Resume final CI and disjoint main reconciliation; do not regenerate or repeat audits. Verify deployment and exact counts, expected 23191 slots/19849 topic/GI224 absent concurrent additions. Preserve concurrent claims, drafts, learner history and five automations.
