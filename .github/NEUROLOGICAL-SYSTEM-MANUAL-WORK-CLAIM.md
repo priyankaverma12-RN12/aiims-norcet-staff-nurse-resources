@@ -1,10 +1,10 @@
 # Neurological System manual chapter claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: master-prompt-neurological-pr118-release-20261129
+Scope: PR118 targeted review and release only; no regeneration.
+Claimed UTC: 2026-11-29
+Expiry UTC: End of current execution; explicit release
 
 Baseline main 07f43859eb2f482396660d194abc985003cb963b; production 46227781371 SUCCESS, 23071 slots, 19729 topic MCQs, Neurological System 124 existing topic MCQs. Start Cycle 02 at 45 Easy/45 Medium/30 Difficult target. No regeneration of existing banks or mocks.
 
