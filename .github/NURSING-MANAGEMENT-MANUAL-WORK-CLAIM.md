@@ -1,5 +1,15 @@
 # Nursing Management and Education manual claim
 
+State: CLAIMED
+Owner: nme-cycle02-budget-20261129
+Scope: isolated Cycle 02 Bank07 budgeting candidates only, preserve Bank06 and concurrent PR109/110/111.
+Claimed UTC: 2026-11-29T04:03:20.721Z
+Expiry UTC: 2026-11-29T04:33:20.721Z
+
+Prior lease history:
+
+# Nursing Management and Education manual claim
+
 State: FREE
 Owner: none
 Scope: no active write lease; Cycle 02 continuation reserved in existing draft.
