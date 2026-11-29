@@ -2,6 +2,26 @@
 
 **Original practice | Medium/Difficult | Unattempted.** These are not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary study and exam practice. All 20 existing questions remain original practice. Kerala PSC 132/2021 booklet A Q71, Q72 and Q75 were checked against official question-paper and final-key text; page image retrieval failed. Links describe related concepts, not original authorship. No official NORCET question provenance was authenticated in this batch. Video titles, descriptions and publisher chapter markers were checked, not complete playback. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Exam evidence – official Staff Nurse question paper | [Kerala PSC Staff Nurse Grade II, 132/2021, 19 December 2021, booklet A, Q71, Q72 and Q75](https://www.keralapsc.gov.in/sites/default/files/2021-12/staff_nurse_gr_ii__qp.pdf) | Printed pages 11–12: Q71 lateral implantation and Piskacek sign (related to bank Q12); Q72 milk ejection hormone (same concept as bank Q19); Q75 reduced sperm motility (related male reproductive physiology). Official paper text inspected; page image retrieval failed. |
+| Official final answer key PDF | [Kerala PSC 132/2021 final key, booklet A](https://www.keralapsc.gov.in/sites/default/files/2022-01/132_2021.pdf) | Q71 C (Piskacek sign), Q72 C (oxytocin), Q75 B (asthenozoospermia). Official final-key text inspected; visual retrieval failed. |
+| Concept video | [Anatomy and Physiology of Female Reproductive System — AIIMS NORCET](https://www.youtube.com/watch?v=6wiGkC5iQbY) | Nursing examination lecture on reproductive anatomy and physiology, per indexed description. |
+| MCQ practice video | [Aarogyam Infinity — Midwifery and Gynaecological Nursing, NORCET 10, Part 4](https://www.youtube.com/watch?v=4OkZo3jNLuw) | Publisher describes sperm physiology, HPO axis, ovarian cycle and embryonic growth; 47:10 fertilization site (bank Q10). Exam-style practice, not authenticated PYQs. |
+| MCQ practice video | [Nursing Wallah — Fundamental of Reproduction, NORCET 10 Countdown Part 1](https://www.youtube.com/watch?v=ezI_X4IHGkk) | Publisher marks 24:07 menstrual-cycle sequence, relevant to bank Q6–Q9. Exam-style practice; not authenticated PYQs. |
+| Practice questions | [OpenStax chapter 27 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/27-review-questions) | Publisher reproductive system practice. |
+| Practice questions | [OpenStax chapter 28 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/28-review-questions) | Publisher development and pregnancy practice. |
+| Textbook | [OpenStax 27.1 Testicular reproductive system](https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system) | Spermatogenesis, testicular cells and male reproductive ducts. |
+| Textbook | [OpenStax 27.2 Ovarian reproductive system](https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system) | Ovarian cycle, uterine cycle, hormonal regulation and menopause. |
+| Textbook | [OpenStax 28.1 Fertilization](https://openstax.org/books/anatomy-and-physiology-2e/pages/28-1-fertilization) | Fertilization and sperm-oocyte interaction. |
+| Textbook | [OpenStax 28.2 Embryonic development](https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development) | Implantation, trophoblast, placental development and exchange. |
+| Textbook | [OpenStax 28.3 Fetal development](https://openstax.org/books/anatomy-and-physiology-2e/pages/28-3-fetal-development) | Fetal circulation, including atrial shunting. |
+| Textbook | [OpenStax 28.6 Lactation](https://openstax.org/books/anatomy-and-physiology-2e/pages/28-6-lactation) | Prolactin and oxytocin physiology. |
+
 ### Q1. Which cells of the testes produce testosterone?
 
 **Difficulty:** Medium | **Priority:** Medium
