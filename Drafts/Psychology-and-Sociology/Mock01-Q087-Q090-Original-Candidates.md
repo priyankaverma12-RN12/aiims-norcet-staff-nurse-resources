@@ -31,59 +31,59 @@ Unpublished original mock candidates for Staff Nurse and Nursing Officer prepara
 
 </details>
 
-### Q088. During a nonurgent health-education discussion, a competent adult understands two clinically appropriate care options. The educator says that the adult has no right to choose between them. The adult objects specifically to the loss of freedom and becomes less willing to consider the educator's recommendation. Which concept and communication response best fit?
+### Q088. Before learners encounter misleading health advertisements, an educator explains that persuasive claims may be misleading, presents a mild example of such an argument and teaches learners how to refute it using reliable evidence. Which psychological approach is most specifically illustrated?
 
 **Candidate ID:** PSY-M01-088 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate
 
-- **A.** Extinction, followed by withholding all information
-- **B.** Psychological reactance, followed by restoring informed choice and discussing the options respectfully
-- **C.** Sensory adaptation, followed by increasing the volume of the message
-- **D.** Group polarization, followed by asking the adult to accept the majority view
+- **A.** Mere exposure to an unfamiliar claim
+- **B.** Psychological inoculation through anticipatory refutation
+- **C.** Punishment of an incorrect belief
+- **D.** Obedience to an authority figure
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Psychological reactance, followed by restoring informed choice and discussing the options respectfully**
+**Correct answer: B. Psychological inoculation through anticipatory refutation**
 
-**A. Incorrect:** Extinction mein previously learned response kam ho sakta hai jab expected reinforcement ya associated outcome nahi milta. Yahan patient freedom restrict hone par oppose kar raha hai. Information rokna informed decision making ko support nahi karega.
+**A. Incorrect:** Mere exposure mein kisi stimulus ko baar-baar encounter karne se uske prati liking change ho sakti hai. Yahan educator misleading argument ko pehchanne aur evidence se refute karne ki practice karwa raha hai.
 
-**B. Correct:** Psychological reactance tab ho sakti hai jab person ko apni valued freedom threatened lagti hai aur woh freedom restore karna chahta hai. Yahan patient ne specifically choice ke loss par objection kiya hai. Nurse ko clinically appropriate options, benefits aur risks samjha kar informed choice respect karni chahiye. Har disagreement ko reactance nahi samajhna chahiye.
+**B. Correct:** Psychological inoculation mein person ko possible persuasive challenge ke liye pehle se prepare kiya jaata hai. Educator ek manageable misleading argument dikhata hai aur reliable evidence se uska jawab samjhata hai. Isse future misleading claims ko critically evaluate karne mein help mil sakti hai. Is approach ka matlab yeh nahi hai ki person har future misinformation se protected ho jaayega.
 
-**C. Incorrect:** Sensory adaptation mein sensory stimulus ke continuous exposure se sensitivity ya response change ho sakta hai. Yahan communication ka content aur perceived control important hai, awaaz ki intensity nahi.
+**C. Incorrect:** Punishment mein kisi behavior ke baad consequence diya jaata hai jisse us behavior ki future frequency kam ho. Yahan educator kisi learner ko punish nahi kar raha hai, balki critical evaluation ki skill develop karwa raha hai.
 
-**D. Incorrect:** Group polarization mein discussion ke baad group ki average initial preference zyada extreme ho sakti hai. Is case mein group discussion nahi hua hai. Majority pressure dalna patient ki autonomy respect nahi karega.
+**D. Incorrect:** Obedience mein authority ki instruction follow karna central hota hai. Yahan learner ko independent evidence-based reasoning karna sikhaya ja raha hai, sirf educator ki baat accept karna nahi.
 
-**Exam clue:** Reactance ka main clue perceived freedom threat aur us freedom ko restore karne ki motivation hai.
+**Exam clue:** Psychological inoculation mein misleading persuasion ko encounter karne se pehle counterargument ki preparation hoti hai.
 
-**Academic reference:** https://academic.oup.com/joc/article-abstract/75/5/348/8098161 and https://pubmed.ncbi.nlm.nih.gov/33106046/
+**Academic reference:** https://dictionary.apa.org/inoculation-theory and https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.00122/full
 
 **Video evidence:** Specific question-solving video and timestamp pending.
 
 </details>
 
-### Q089. A learner personally prefers evening revision and estimates that 90% of classmates share that preference, using only the learner's own preference as evidence. A representative anonymous class survey later shows that 35% actually prefer evening revision. Which bias best explains the specific overestimation?
+### Q089. During a structured nursing skills assessment, an evaluator observes that a trainee communicates very warmly. Without observing the trainee's aseptic technique, the evaluator also assigns an excellent aseptic-technique rating solely because of that favorable impression. Which rating bias is most directly illustrated?
 
-**Candidate ID:** PSY-M01-089 | **Difficulty:** Medium | **Priority:** Moderate | **Provenance:** Original mock candidate
+**Candidate ID:** PSY-M01-089 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate
 
-- **A.** Pluralistic ignorance
-- **B.** Outgroup homogeneity bias
-- **C.** False-consensus effect
-- **D.** Mere-exposure effect
+- **A.** Recency effect
+- **B.** Social loafing
+- **C.** Halo effect
+- **D.** Retroactive interference
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. False-consensus effect**
+**Correct answer: C. Halo effect**
 
-**A. Incorrect:** Pluralistic ignorance mein group members doosron ke private beliefs ko galat samajh sakte hain, jaise apni private disagreement ke bawajood majority ko supportive maan lena. Yahan learner apne hi preference ko doosron mein zyada common maan raha hai.
+**A. Incorrect:** Recency effect mein recently presented information ko disproportionate importance mil sakti hai. Yahan question earlier aur later observations compare nahi karta. Ek favorable characteristic ke basis par doosri unobserved skill ko rate kiya gaya hai.
 
-**B. Incorrect:** Outgroup homogeneity bias mein person doosre group ke members ko apne group ke comparison mein zyada similar samajh sakta hai. Yahan ingroup aur outgroup ki variability compare nahi ho rahi hai.
+**B. Incorrect:** Social loafing mein group task ke dauran individual effort kam ho sakta hai jab individual contribution clearly identify nahi hota. Yahan group effort nahi, evaluator ke judgement ka issue hai.
 
-**C. Correct:** False-consensus effect mein person apne beliefs, choices ya behavior ko doosron mein actual se zyada common estimate kar sakta hai. Yahan learner ne apni preference ke basis par 90% estimate kiya, jabki representative survey mein 35% mila. Nurse ko community preferences ke liye actual feedback use karna chahiye, apni preference assume nahi karni chahiye.
+**C. Correct:** Halo effect mein person ki ek favorable quality ka impression doosri unrelated qualities ke judgement ko influence kar sakta hai. Warm communication se aseptic technique automatically excellent prove nahi hoti. Evaluator ko har competency ke observable criteria independently assess karne chahiye, especially infection prevention jaise safety-critical skills ko.
 
-**D. Incorrect:** Mere-exposure effect mein repeated exposure se kisi stimulus ke prati liking badh sakti hai. Yahan repeated exposure aur liking mein change nahi, doosron ki preference ka incorrect estimate diya gaya hai.
+**D. Incorrect:** Retroactive interference mein nayi information pehle seekhi hui information ke recall mein difficulty create kar sakti hai. Yahan memory recall ka problem nahi hai. Unobserved competency ko favorable impression ke basis par rate kiya gaya hai.
 
-**Exam clue:** False consensus mein apni preference ko doosron mein actual se zyada common samajhna main clue hai.
+**Exam clue:** Halo effect mein ek favorable impression doosri qualities ki independent assessment ko distort kar sakta hai.
 
-**Academic reference:** https://dictionary.apa.org/false-consensus-effect
+**Academic reference:** https://dictionary.apa.org/halo-effect
 
 **Video evidence:** Specific question-solving video and timestamp pending.
 
