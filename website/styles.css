@@ -1151,3 +1151,29 @@ html[data-theme=dark]{--period-accuracy-bg:#243e53;--period-accuracy-ink:#a6d9ff
 
 /* Practice-first references: separate exam links from bibliography. */
 .study-ui .bank-supporting-references{margin:1rem 0;padding:.5rem;border:1px solid var(--line);border-radius:8px}.bank-supporting-references>summary{min-height:44px;cursor:pointer;font-weight:700}.bank-reference-table th:first-child{width:24%}.bank-reference-table th:nth-child(2){width:39%}.bank-reference-table td{vertical-align:top;white-space:normal;overflow-wrap:anywhere}.bank-reference-table td:first-child{font-weight:650;color:var(--accent)}.bank-reference-table tr[data-reference-kind='Exam evidence'] td:first-child,.bank-reference-table tr[data-reference-kind='Past paper / reported source'] td:first-child{color:var(--ink)}@media(max-width:600px){.bank-reference-table{font-size:.78rem}.bank-reference-table td,.bank-reference-table th{padding:.35rem}.bank-reference-table th:first-child{width:25%}.bank-reference-table th:nth-child(2){width:40%}}
+
+/* Progress inventory: one readable overview, independent of completion metrics. */
+#progress-summary .progress-inventory{display:flex;flex-direction:column;align-items:stretch;gap:.85rem;grid-column:1/-1;padding:1rem}
+.progress-inventory .inventory-heading{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.3rem 1rem}
+.progress-inventory .inventory-heading span{font-size:.9rem;font-weight:650;color:var(--muted)}
+.progress-inventory .inventory-heading strong{font-size:clamp(1.8rem,4vw,2.3rem);line-height:1.1;letter-spacing:-.04em;color:var(--accent)}
+.progress-inventory [data-kind=mcq]{--inventory-color:#4386df}
+.progress-inventory [data-kind=mock]{--inventory-color:#9165d6}
+.progress-inventory [data-kind=pyq]{--inventory-color:#229b8d}
+.progress-inventory [data-kind=imported]{--inventory-color:#d39a35}
+.progress-inventory [data-kind=embedded]{--inventory-color:#8795a9}
+.progress-inventory .inventory-distribution{display:flex;height:8px;border-radius:999px;overflow:hidden;background:var(--line)}
+.progress-inventory .inventory-segment{flex-basis:0;min-width:0;background:var(--inventory-color)}
+.progress-inventory .inventory-tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.5rem}
+.progress-inventory .inventory-tile{display:flex;flex-direction:column;gap:.25rem;min-width:0;border:1px solid var(--line);border-radius:10px;padding:.65rem;background:var(--bg)}
+.progress-inventory .inventory-tile:before{content:"";width:9px;height:9px;border-radius:50%;background:var(--inventory-color)}
+.progress-inventory .inventory-tile-count{font-size:1.2rem;font-weight:700;font-variant-numeric:tabular-nums;color:var(--ink);line-height:1.2;letter-spacing:-.02em}
+.progress-inventory .inventory-tile-label{font-size:.76rem;color:var(--muted);line-height:1.35;overflow-wrap:normal}
+#progress-summary .progress-inventory .inventory-note{font-size:.76rem;line-height:1.4;color:var(--muted);margin:0;padding-top:.65rem;border-top:1px solid var(--line)}
+@media(max-width:760px){
+ #progress-summary .progress-inventory{padding:.75rem;gap:.65rem}
+ .progress-inventory .inventory-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem}
+ .progress-inventory .inventory-tile{padding:.5rem;gap:.2rem}
+ .progress-inventory .inventory-tile:last-child{grid-column:1/-1}
+ .progress-inventory .inventory-tile-count{font-size:1.1rem}
+}
