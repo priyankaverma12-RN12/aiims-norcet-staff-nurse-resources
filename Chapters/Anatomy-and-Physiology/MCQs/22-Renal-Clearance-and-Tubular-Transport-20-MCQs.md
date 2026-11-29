@@ -2,6 +2,25 @@
 
 **Original practice | Medium/Difficult | Unattempted.** Not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary study and examination practice. All 20 existing questions remain original practice. Kerala PSC 52/2023/OL Q3 was verified directly on page 1 of the official final-key PDF; it supports the GFR concept rather than establishing authorship of these bank items. No official NORCET item was authenticated. Video titles, indexed descriptions and publisher chapter markers were checked, not full playback. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Exam evidence – official Staff Nurse final answer key PDF | [Kerala PSC Staff Nurse Grade II (SR for SC/ST), 52/2023/OL, 21 March 2023, alpha code A, Q3](https://www.keralapsc.gov.in/sites/default/files/2023-03/final_answer_key_3.pdf) | PDF page 1 visually verified: Q3 tests the definition of GFR; official answer B (glomerular filtration rate). Prerequisite concept for bank Q1, Q2, Q4 and Q7; not identical question provenance. |
+| Concept video | [Ninja Nerd Nursing – Glomerular Filtration Rate](https://www.youtube.com/watch?v=FR09vyCjy5w) | Nursing-focused filtration and GFR measurement lecture; relevant to bank Q1–Q4 and Q7–Q9. |
+| Concept video | [Nursing Adda247 – NORCET 10 Renal System One Shot](https://www.youtube.com/watch?v=LwT38UFmX48) | Publisher description covers nephron function, GFR, ADH and RAAS. |
+| MCQ practice video | [VOOGLY – Renal and Urinary System, Saunders MCQs and Concepts, NCLEX/NORCET](https://www.youtube.com/watch?v=vPLijfb2tIk) | Publisher chapter markers: 02:30 renal structure and physiology, 14:00 lab values and fluid balance, 18:30 case-based MCQs. Publisher PYQ claims not independently authenticated. |
+| MCQ practice video | [NCLEX Bootcamp – Diuretics Pharmacology for Nurses](https://www.youtube.com/watch?v=o7BLNBqsYv8) | Published markers: 03:19 quick check, 04:13 thiazides, 05:44 loop diuretics, 08:43 second quick check. Related to bank Q13–Q16. NCLEX-style practice, not NORCET PYQs. |
+| Practice questions | [OpenStax chapter 25 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/25-review-questions) | Publisher Q4 ureter peristalsis (bank Q20), Q20 renal vascular autoregulation (bank Q9); not official PYQs. |
+| Practice questions | [OpenStax chapter 25 critical thinking questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/25-critical-thinking-questions) | Publisher exercises on countercurrent concentration and renal function. |
+| Concept and practice resource | [Osmosis – Renal clearance video and Qbank](https://www.osmosis.org/learn/Renal_clearance?from=%2Frn%2Fessential-sciences%2Fphysiology%2Frenal-system%2Frenal-clearance%2C-glomerular-filtration%2C-and-renal-blood-flow) | Clearance calculations and filtration versus secretion or reabsorption; possible access restrictions. |
+| Textbook | [OpenStax 25.5 Physiology of urine formation](https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation) | Filtration and GFR determinants. |
+| Textbook | [OpenStax 25.6 Tubular reabsorption](https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption) | Glucose transport, countercurrent mechanisms, urea and renal tubular function. |
+| Textbook | [OpenStax 25.7 Regulation of renal blood flow (first edition)](https://openstax.org/books/anatomy-and-physiology/pages/25-7-regulation-of-renal-blood-flow) | Myogenic autoregulation and tubuloglomerular feedback. |
+| Textbook | [IUPHAR Pharmacology Education Project – Renal system](https://pharmacologyeducation.org/renal-system/) | Nephron hormone responses and sites of action of loop and thiazide diuretics. |
+
 ### Q1. A freely filtered marker has urine concentration 100 mg/dL, plasma concentration 1 mg/dL and urine flow 1.2 mL/min. What is its clearance?
 
 **Difficulty:** Difficult | **Priority:** High

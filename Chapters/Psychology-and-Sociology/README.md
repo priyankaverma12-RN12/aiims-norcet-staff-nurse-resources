@@ -1,6 +1,8 @@
 # Psychology and Sociology
 
-**Study resources, not attempted.** This chapter contains 124 verified live MCQs: four preserved starter questions and 120 new original practice questions (45 Easy, 45 Medium, 30 Difficult). Mock and authenticated PYQ coverage remain incomplete.
+**Verified published inventory (29 November 2026 IST): 244 topic MCQs · 0 mock slots · 0 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46253007471).
+
+**Study resources, not attempted.** Four preserved starter questions and two completed 120-question original practice cycles. Cycle 02 adds 45 Easy, 45 Medium and 30 Difficult questions with 480 individual Roman Hinglish option rationales. Mock and authenticated PYQ coverage remain incomplete.
 
 **Study resources**
 
