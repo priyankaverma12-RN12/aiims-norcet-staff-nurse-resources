@@ -70,13 +70,23 @@ function collectVideos(chapter,rel,md,meta){
   }
  }
 }
+// Read only an explicit document-level editorial priority in the front matter.
+// Do not infer resource priority from individual question metadata or frequency.
+function resourceEditorialPriority(md){
+ const front=md.split(/^#{2,6}\s+/m)[0].split(/\r?\n/).slice(0,16).join('\n');
+ const hit=front.match(/^\s*(?:[-*]\s+)?(?:\*\*)?(?:Editorial\s+)?(?:Priority|Importance)(?:\*\*)?\s*:(?:\*\*)?\s*(?:[🔴🟠🟡🟢🔵⚪]\s*)?(Most\s+important|Very\s+important|High\s+yield|High|Important|Medium|Foundation|Low)\b/imu);
+ if(!hit)return null;const v=hit[1].toLowerCase();return /most|very/.test(v)?'most':/^high/.test(v)?'high':/important|medium/.test(v)?'important':'foundation';
+}
+assert.equal(resourceEditorialPriority('# Topic\n\n**Priority:** 🔴 MOST IMPORTANT\n\n## Q1. Example'),'most');
+assert.equal(resourceEditorialPriority('# Topic\n\n## Q1. Example\n**Priority:** High yield'),null);
+assert.equal(resourceEditorialPriority('# Topic\n\nPriority: High yield'),'high');
 const chapterRoot=path.join(root,'Chapters'),chapters=[],resources={},historicalRecords=[];
 for(const ent of fs.readdirSync(chapterRoot,{withFileTypes:true})){
  if(!ent.isDirectory()||!fs.existsSync(path.join(chapterRoot,ent.name,'README.md')))continue;
  const records=[],totals=blank(),banks=blank();let evidenceFiles=0;const evidencePaths=[];
  for(const f of walk(path.join(chapterRoot,ent.name))){
   const rel=path.relative(root,f).split(path.sep).join('/'),md=fs.readFileSync(f,'utf8'),kind=category(rel),slots=countSlots(md);
-  const sourceHeading=md.match(/^#\s+(.+)$/m)?.[1]||'';const meta=resourceMeta(rel,sourceHeading,slots);const anchors={};const used=new Map();let named='';for(const line of md.split(/\r?\n/)){const explicit=line.match(/<a\s+[^>]*name=["']([^"']+)["']/i);if(explicit)named=explicit[1];const h=line.match(/^#{1,6}\s+(.+)$/);if(!h)continue;if(/^Q(?:uestion)?\s*\d+[.):]/i.test(h[1])){named='';continue}const label=h[1].trim().replace(/[*_\x60]/g,'');const slug=label.toLowerCase().replace(/[^\p{L}\p{N}_ -]/gu,'').replace(/ /g,'-');const n=used.get(slug)||0;used.set(slug,n+1);if(slug)anchors[slug+(n?'-'+n:'')]=label;if(named){anchors[named]=label;named=''}}meta.anchors=anchors;resources[rel]=meta;assert(meta.title&&meta.type&&meta.subtitle,'Missing display metadata: '+rel);
+  const sourceHeading=md.match(/^#\s+(.+)$/m)?.[1]||'';const meta=resourceMeta(rel,sourceHeading,slots);const anchors={};const used=new Map();let named='';for(const line of md.split(/\r?\n/)){const explicit=line.match(/<a\s+[^>]*name=["']([^"']+)["']/i);if(explicit)named=explicit[1];const h=line.match(/^#{1,6}\s+(.+)$/);if(!h)continue;if(/^Q(?:uestion)?\s*\d+[.):]/i.test(h[1])){named='';continue}const label=h[1].trim().replace(/[*_\x60]/g,'');const slug=label.toLowerCase().replace(/[^\p{L}\p{N}_ -]/gu,'').replace(/ /g,'-');const n=used.get(slug)||0;used.set(slug,n+1);if(slug)anchors[slug+(n?'-'+n:'')]=label;if(named){anchors[named]=label;named=''}}meta.anchors=anchors;const priority=resourceEditorialPriority(md);if(priority)meta.priority=priority;resources[rel]=meta;assert(meta.title&&meta.type&&meta.subtitle,'Missing display metadata: '+rel);
   collectVideos(ent.name,rel,md,meta);
   if(!slots){if(kind==='pyq'){evidenceFiles++;evidencePaths.push(rel)}continue}
   const items=parseBank(md).items,scoreable=items.length,questionKeys=items.map(practiceKey),signature=bankSignature(items);
