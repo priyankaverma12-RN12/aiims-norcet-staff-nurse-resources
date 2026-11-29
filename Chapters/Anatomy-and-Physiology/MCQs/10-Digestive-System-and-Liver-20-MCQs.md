@@ -2,6 +2,26 @@
 
 **Original practice | Medium/Difficult | Unattempted.** These are not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary study and exam practice; all 20 original MCQs remain original practice. Official numbered questions from other healthcare recruitment exams are related concepts, not original provenance or nursing PYQs. Official PDF text was retrieved, but visual rendering was unavailable. The Staff Nurse 87/2025 booklet could not be retrieved, and no topic-specific question number is asserted for it. Video relevance and timestamps are based on published descriptions, not full playback. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Exam evidence (related healthcare exam) | [Kerala PSC Medical Records Librarian 132/2024/OL final key, Q8, Q9, Q12](https://keralapsc.gov.in/sites/default/files/2024-12/Final%20key%20132-2024.pdf) | Official 11 December 2024 exam; Q8 stomach anatomy, Q9 liver, Q12 portal circulation (related to bank Q10). Not a nursing recruitment paper or exact source of these originals. |
+| Exam evidence (advanced healthcare exam) | [Kerala PSC Assistant Professor in Medical Gastroenterology 62/2025/OL final key, Q87](https://www.keralapsc.gov.in/sites/default/files/2025-07/62-2025%20OL%20Final.pdf) | Official 26 June 2025 exam; Q87 tests macronutrient digestion and absorption, including pancreatic lipase and B12 physiology (related to bank Q2, Q7, Q13). Not NORCET or Staff Nurse. |
+| Official Staff Nurse paper listing | [Kerala PSC 87/2025, 18 July 2025](https://keralapsc.gov.in/staff-nurse-grade-iinurse-grade-ii) | General exam practice; linked booklet PDF retrieval failed; no topic-level question number authenticated. |
+| Official final answer key PDF | [Kerala PSC 87/2025 final key](https://www.keralapsc.gov.in/sites/default/files/2025-08/final_key_staff_nurse_grii.pdf) | Use corresponding booklet alpha code. Key text inspected. |
+| Concept video | [Digestive System Anatomy and Physiology – Full Lecture](https://www.youtube.com/watch?v=48XO9iyZevs) | Digestive organs, liver, gallbladder and pancreas; relevance per indexed description. |
+| MCQ practice video | [Nursing Wallah – NORCET 10 Digestive Countdown](https://www.youtube.com/watch?v=UIeDEjRQPrA) | Publisher lists stomach cells at 07:05, intrinsic factor at 10:17 and portal circulation at 1:38:47. Concepts and exam-style practice, not authenticated PYQs. |
+| MCQ practice video | [NextGen Nursing – Digestive System MCQs](https://www.youtube.com/watch?v=OgZztSM7T8w) | Nursing exam practice covering anatomy, physiology and enzymes. Publisher's PYQ attribution not independently authenticated. |
+| Practice questions | [OpenStax chapter 23 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/23-review-questions) | Publisher practice; not official exam PYQs. |
+| Textbook | [OpenStax 23.2 Digestive processes and regulation](https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation) | Motility, regulation and gastric secretion. |
+| Textbook | [OpenStax 23.4 The stomach](https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach) | Gastric cell types and secretions. |
+| Textbook | [OpenStax 23.5 Small and large intestines](https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines) | Intestinal structure, absorption and motility. |
+| Textbook | [OpenStax 23.6 Liver, pancreas and gallbladder](https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder) | Portal circulation, bile and pancreatic secretions. |
+| Textbook | [OpenStax 23.7 Chemical digestion and absorption](https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look) | Enzymes, nutrient uptake and lactase. |
+
 ### Q1. Which cells in the stomach secrete hydrochloric acid?
 
 **Difficulty:** Medium | **Priority:** Medium
