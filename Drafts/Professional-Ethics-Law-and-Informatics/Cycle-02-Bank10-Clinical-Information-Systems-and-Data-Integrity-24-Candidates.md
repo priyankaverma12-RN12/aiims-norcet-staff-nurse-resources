@@ -466,30 +466,30 @@
 
 </details>
 
-### Q33. An electronic request for a diagnostic ultrasound remains active even though the sonographer has documented completion. Which information should the system use to associate that completed activity with the correct request?
+### Q33. Two hospitals issue the same numeric medical record identifier, 8204, from separate identifier systems. In HL7 FHIR R4, which additional element distinguishes the namespaces in which these values were issued?
 
-**Question ID:** INF-C02-033 | **Difficulty:** Medium | **Priority:** High | **Topic:** Request and performed activity linkage | **Provenance:** Original practice
+**Question ID:** INF-C02-033 | **Difficulty:** Medium | **Priority:** High | **Topic:** Identifier namespace | **Provenance:** Original practice
 
-- **A.** A verified reference to the originating service request
-- **B.** The colour of the ultrasound console
-- **C.** The total number of requests in the hospital
-- **D.** The requesting department's name alone
+- **A.** Identifier.system
+- **B.** The display colour of the identifier
+- **C.** The number of characters in the identifier
+- **D.** The date on which the receiving nurse logs in
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. A verified reference to the originating service request**
+**Correct answer: A. Identifier.system**
 
-**A. Correct:** Originating service request ka verified reference actual performed activity ko correct authorized request se associate karne mein help karta hai. Isse duplicate work aur incorrect status update ka risk kam ho sakta hai.
+**A. Correct:** FHIR Identifier mein system identifier value ka namespace identify karta hai. Dono hospitals mein numeric value same ho sakti hai, lekin issuing namespace alag ho sakti hai. System aur value ko saath preserve karne se identifier interpretation clear rehti hai. Actual patient matching ke liye authorized verification phir bhi zaroori hai.
 
-**B. Incorrect:** Console colour clinical request identity ka reliable identifier nahi hai. Same equipment se multiple requests complete ho sakti hain.
+**B. Incorrect:** Display colour interface ki presentation property ho sakti hai. Isse identifier kis issuing namespace ka hai, yeh reliably establish nahi hota.
 
-**C. Incorrect:** Hospital ka total request count individual activity ka link establish nahi karta. Specific originating request identify karna zaroori hai.
+**C. Incorrect:** Dono identifiers same length ke ho sakte hain aur phir bhi alag namespaces se aaye ho sakte hain. Character count identifier system ka substitute nahi hai.
 
-**D. Incorrect:** Department name ek group ko identify karta hai, lekin ek department ki multiple ultrasound requests ho sakti hain. Unique request linkage chahiye.
+**D. Incorrect:** Nurse ka login date access activity se related hai. Identifier kis namespace mein issue hua hai, woh login date se decide nahi hota.
 
-**Exam clue:** Performed activity ko correct originating request se link karo.
+**Exam clue:** FHIR Identifier.system namespace batata hai; Identifier.value us namespace ka identifier hai.
 
-**Academic reference:** [Topic reference](https://www.hl7.org/fhir/R4/servicerequest.html).
+**Academic reference:** [HL7 FHIR R4 datatypes — Identifier](https://hl7.org/fhir/R4/datatypes.html#Identifier).
 
 **Related video:** [Using Information in Healthcare Management — Nursing Informatics](https://www.youtube.com/watch?v=mPkYdgsUOok), subject-level learning resource only; exact question coverage unverified.
 
