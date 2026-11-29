@@ -6,6 +6,20 @@
 
 **YouTube practice:** MMSE-specific terms indexed in a mixed psychiatric MCQ candidate. Exact question mapping and playback pending.
 
+## Notes and references
+
+Supplementary study and exam practice. All 30 existing MCQs and answer explanations remain original and unchanged. Official Kerala PSC 132/2021 booklet A Q23 and Q25 support related psychiatric assessment concepts; they are not MMSE questions. Paper and final-key text checked; screenshots failed. The existing reported NORCET 8 memory-based MMSE adaptation remains separately linked; its official question number and answer key remain unauthenticated. Video publisher descriptions and available chapter markers were checked, not complete playback or exact-item mapping. Existing question-level video verification notices remain applicable. No protected clinical test forms or administration items are copied. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Exam evidence – official Staff Nurse question paper | [Kerala PSC Staff Nurse Grade II, 132/2021, 19 December 2021, booklet A, Q23 and Q25](https://www.keralapsc.gov.in/sites/default/files/2021-12/staff_nurse_gr_ii__qp.pdf#page=5) | Q23 distinguishes the full mental status examination (MSE) from other terms; Q25 tests severe alcohol withdrawal (delirium tremens), a specific clinical context for acute confusion. Related psychiatric assessment background only, not MMSE-specific PYQs. |
+| Official final answer key PDF | [Kerala PSC 132/2021 final key, booklet A](https://www.keralapsc.gov.in/sites/default/files/2022-01/132_2021.pdf) | Q23 D (mental status examination); Q25 A (severe alcohol withdrawal symptoms). Official paper and key text checked; page screenshots unavailable. |
+| Concept video | [Dr James Gill – Mini-Mental State Examination (MMSE), Clinical Skills](https://www.youtube.com/watch?v=1dTjlEMhOFI) | Publisher chapter markers 00:38 orientation, 01:27 attention/calculation, 01:57 delayed recall, 03:42 scoring summary. Relevant to bank Q1–Q4. Demonstration only; use authorized instrument and local policy for clinical administration. |
+| MCQ practice video | [Mission High Nursing Classes – All Medical Scores and Scales: GCS, APGAR, MMSE, NORCET/RRB/OSSSC 2026](https://www.youtube.com/watch?v=U1Xef6qqO4A) | Publisher explicitly lists MMSE theory and practice MCQs. Mixed-scale lesson, exact MMSE question timestamps and playback not verified. |
+| Concept and MCQ practice video | [Nursing Peeth – Delirium in One Shot, Monika Mam](https://www.youtube.com/watch?v=RxUPnZGVP4o) | Publisher describes delirium versus dementia and exam-focused MCQs, relevant to Q11–Q13 and Q30; no authenticated historical question claims. |
+| Clinical study reference | [MedlinePlus – Cognitive testing](https://www.medlineplus.gov/lab-tests/cognitive-testing/) | Overview of MMSE, MoCA, Mini-Cog and follow-up assessment; not a reproduced instrument. |
+| Nursing textbook | [University of West Florida – Neurocognitive disorders](https://pressbooks.uwf.edu/uwfmentalhealthnursing2e/chapter/module-14-neurocognitive-disorders-2/) | Nursing assessment, screening versus diagnosis, delirium and dementia distinctions. |
+
 ### Q1. What is the maximum total score of the standard Mini-Mental State Examination (MMSE)?
 
 **Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original nursing exam practice
