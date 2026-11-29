@@ -39,6 +39,21 @@ Nurse Grade II (Government Homoeopathic Medical Colleges), category 018/2025, 20
 
 No new mock, topic MCQ or scored PYQ is allocated by this evidence table. Exact video mapping and HPRCA original booklet/key verification remain pending.
 
+### Bounded cross-category allocation review — 29 November 2026
+
+The previous 784-heading screening covered 184 published Mental Health topic questions and 600 Foundations mock questions ([checkpoint](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/issues/72#issuecomment-7257261379)). An additional 78 Community Health topic headings were reviewed at main `1aa41f96518beeb92b60edc4d4215e79fe2c3760`: 26 family-health, 26 home-visiting and 26 health-education/communication questions (each 20-item bank plus its six-item supplement). The related Community Health research register and two reported cold-chain adaptations were inspected too.
+
+| Kerala PSC item | Related existing objectives | Disposition |
+|---|---|---|
+| 12 | Health education bank item 4 assesses behaviour-change communication, not habit-loop structure. | No equivalent objective identified in this bounded subset; reference only. |
+| 13 | Earlier Mental Health published heading screen did not identify desensitization. | Mental Health draft/other evidence remains unchecked; reference only. |
+| 17 | Psychology Bank01 item 5 tests definition of socialization; Community Health family bank item 1 tests the family as the unit of nursing care, not primary socialization. | Distinct tasks in reviewed subset; reference only. |
+| 18 | Community Health communication and family banks address nursing practice rather than the disciplinary scope of sociology. | Reference only; no corpus-wide clearance. |
+| 19 | Community Health family supplement item 1 assesses nuclear-family structure, not kinship classification. | Retain official-key/context hold; no new scored question. |
+| 20 | Family-health bank items 3, 15 and 17 concern support networks, strengths and informal support assessment; not the sociological belonging function as such. | Related but different nursing assessment tasks; reference only. |
+
+Total cumulative bounded headings checked: 862 outside the initial Psychology review. These are not independent global semantic or clinical certification. Preserve all nine source links/keys, use the prior allocation decisions for items 14–16 and do not turn the evidence table into a second question bank. No scored inventory change is authorized by this update.
+
 ## Continue studying
 
 - [Chapter](../README.md)
