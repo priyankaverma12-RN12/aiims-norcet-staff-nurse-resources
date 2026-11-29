@@ -1,10 +1,10 @@
 # Psychology and Sociology — manual work claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: psychology-cycle02-cognition-20261129T0504Z
+Scope: Draft-only Cycle 02 cognition and language first bank; no shared UI or existing scored question edits.
+Claimed UTC: 2026-11-29T05:04:00Z
+Expiry UTC: End of current execution; release explicitly
 
 Verified production 46205896970: 22,231 slots, 18,889 topic MCQs, Psychology and Sociology 4 topic/0 mock/0 PYQ. Next standard cycle 45 Easy/45 Medium/30 Difficult. No live credit before verified deployment.
 
