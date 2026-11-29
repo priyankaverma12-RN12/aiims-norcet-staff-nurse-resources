@@ -276,30 +276,30 @@ No scored mock or authenticated historical question included. Exact practice vid
 
 </details>
 
-### Q82. A parent of a child with oligoarticular JIA says eye appointments are unnecessary because the child has no visual complaints. What should the nurse explain?
+### Q82. A growing child with juvenile idiopathic arthritis develops gradually reduced mouth opening and a new asymmetry of the lower face. Which focused assessment should the nurse arrange?
 
-**Question ID:** IAR-B02-082 | **Difficulty:** Medium | **Priority:** High | **Topic:** Silent JIA uveitis | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** IAR-B02-082 | **Difficulty:** Medium | **Priority:** High | **Topic:** JIA temporomandibular joint function | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Scheduled ophthalmic screening is important because chronic anterior uveitis can be asymptomatic
-- **B.** Uveitis always causes severe pain before any damage occurs
-- **C.** Normal vision at home permanently excludes eye inflammation
-- **D.** Eye review is needed only after the child develops cataract
+- **A.** Temporomandibular joint and orofacial growth assessment by the treating team
+- **B.** Repeat only knee circumference measurement
+- **C.** A routine hearing test as the sole explanation
+- **D.** Reassurance that facial growth cannot be affected by arthritis
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Scheduled ophthalmic screening is important because chronic anterior uveitis can be asymptomatic**
+**Correct answer: A. Temporomandibular joint and orofacial growth assessment by the treating team**
 
-**A. Correct:** JIA-associated chronic anterior uveitis silent ho sakti hai aur young child visual change report nahi kar paata. Risk-based slit-lamp screening early detection aur vision protection mein help karti hai.
+**A. Correct:** JIA temporomandibular joint ko involve kar sakti hai. Isse jaw opening, chewing aur mandibular growth affect ho sakte hain. Nurse symptoms aur visible facial change document karke rheumatology aur relevant dental or maxillofacial team se focused assessment arrange karti hai. Imaging ki zaroorat specialist decide karta hai.
 
-**B. Incorrect:** Har uveitis painful nahi hoti. Symptoms par alone depend karna detection delay kar sakta hai.
+**B. Incorrect:** Knee measurement peripheral joint monitoring mein useful ho sakti hai. Lekin jaw movement aur facial growth ki new problem ko isse assess nahi kar sakte.
 
-**C. Incorrect:** Home par apparently normal vision se anterior chamber inflammation exclude nahi hoti. Specialist examination chahiye.
+**C. Incorrect:** Hearing assessment indicated ear symptoms mein useful hai. Reduced mouth opening aur facial asymmetry ko hearing test akela explain nahi karta.
 
-**D. Incorrect:** Cataract complication ho sakti hai. Screening ka goal complication se pehle inflammation detect karna hai.
+**D. Incorrect:** Growing children mein TMJ inflammation facial growth ko affect kar sakti hai. New asymmetry ko normal kehkar ignore nahi karna chahiye.
 
-**Exam clue:** JIA eyes may be silent: maintain scheduled screening.
+**Exam clue:** JIA assessment includes jaw function and orofacial development.
 
-**Clinical references:** [Clinical source](https://pmc.ncbi.nlm.nih.gov/articles/PMC6777949/) · [Clinical source](https://www.aao.org/education/clinical-statement/ocular-screening-in-children-with-juvenile-idiopat).
+**Clinical reference:** [Clinical guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC10100353/).
 
 **Related video:** Related lecture leads above; exact-question coverage not established.
 

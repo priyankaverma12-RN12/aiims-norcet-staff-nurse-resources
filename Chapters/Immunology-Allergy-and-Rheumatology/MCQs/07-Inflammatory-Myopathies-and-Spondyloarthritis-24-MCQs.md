@@ -363,32 +363,32 @@ No authenticated historical item or scored mock/PYQ is included. Specific MCQ pr
 
 </details>
 
-### Q37. A person with inflammatory myopathy develops coughing during meals and a wet-sounding voice after drinking. What is the most appropriate nursing response?
+### Q37. An adult with active dermatomyositis has clinically significant dysphagia despite specialist-directed first-line treatment and appropriate swallowing precautions. Under the BSR guideline, which additional therapy may the specialist consider?
 
-**Question ID:** IAR-B02-037 | **Difficulty:** Medium | **Priority:** High | **Topic:** Myositis safe swallowing | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** IAR-B02-037 | **Difficulty:** Medium | **Priority:** High | **Topic:** Refractory inflammatory dysphagia | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Encourage rapid drinking to wash food down
-- **B.** Give increasingly large bites to strengthen the throat
-- **C.** Pause oral intake when unsafe and arrange prompt swallowing assessment
-- **D.** Treat the symptoms as proof that swallowing is normal
+- **A.** An oral antihistamine as definitive muscle therapy
+- **B.** Routine antibiotics without evidence of infection
+- **C.** Intravenous immunoglobulin
+- **D.** Independent discontinuation of all immunosuppressants
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Pause oral intake when unsafe and arrange prompt swallowing assessment**
+**Correct answer: C. Intravenous immunoglobulin**
 
-**A. Incorrect:** Rapid fluid intake aspiration risk badha sakta hai. Safe consistency aur technique specialist assessment ke hisaab se choose hoti hai.
+**A. Incorrect:** Antihistamine allergic symptoms mein useful ho sakti hai. Yeh refractory inflammatory swallowing muscle disease ki definitive therapy nahi hai.
 
-**B. Incorrect:** Large bites swallowing difficulty ko worsen kar sakte hain. Unsupervised strengthening ke liye aisa karna unsafe hai.
+**B. Incorrect:** Antibiotics confirmed ya suspected bacterial infection ke liye indicated ho sakti hain. Bina infection evidence ke autoimmune muscle involvement mein routine antibiotic dena appropriate nahi hai.
 
-**C. Correct:** Myositis swallowing muscles ko affect kar sakti hai. Cough aur wet voice aspiration risk ke clues hain. Unsafe intake pause karke clinical team aur swallowing specialist se safe plan arrange karo.
+**C. Correct:** BSR guideline active inflammatory myopathy mein treatment-resistant dysphagia ke selected patients ke liye IVIG consider karne ko kehti hai. Nurse prescribed infusion monitoring aur swallowing safety plan maintain karti hai. Iska selection specialist karega; har dysphagia patient ko IVIG automatically nahi di jaati.
 
-**D. Incorrect:** Cough aur wet voice ko normal swallowing ka proof nahi maana ja sakta. Respiratory status bhi assess karna chahiye.
+**D. Incorrect:** Prescribed immunosuppression independently stop karna disease control ko affect kar sakta hai. Therapy adjustment clinical team se hona chahiye.
 
-**Exam clue:** Myositis with meal-related coughing needs swallowing review.
+**Exam clue:** Refractory dysphagia with active inflammatory myopathy may warrant specialist IVIG review.
 
-**Clinical references:** [Clinical source](https://www.nhs.uk/conditions/myositis/) · [Clinical source](https://pmc.ncbi.nlm.nih.gov/articles/PMC9398208/).
+**Clinical reference:** [Clinical guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC9398208/).
 
-**Related video:** See chapter-level lecture leads above. Exact-question coverage not established.
+**Related video:** Related lecture leads above; exact-question coverage not established.
 
 </details>
 
