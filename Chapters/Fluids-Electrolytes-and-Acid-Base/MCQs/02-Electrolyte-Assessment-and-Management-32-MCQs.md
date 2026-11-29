@@ -203,6 +203,8 @@
 
 **Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypercalcemia).
 
+**Related verified examination evidence:** Kerala PSC Staff Nurse Grade II (SR for SC/ST), Health Services, paper 52/2023/OL, 21 March 2023, alpha A, Q27, historical final key D. [Official question and final answer key, PDF p.3](https://www.keralapsc.gov.in/sites/default/files/2023-03/final_answer_key_3.pdf#page=3). This is related concept evidence for the original practice question, not a claim that FEA-B01-031 appeared verbatim in the examination. The current original answer remains A.
+
 **Related YouTube practice:** [Fluid Electrolytes Imbalance MCQ Sessions #02 — Ritika Mam, VS Nursing Academy](https://www.youtube.com/watch?v=K55DcDIdgo8) — publisher description indexes sodium, potassium, calcium and magnesium, acid-base and IV fluid topics. Related chapter practice only, not a verified exact-question or timestamp mapping.
 
 </details>
