@@ -1,6 +1,6 @@
 # Pharmacology
 
-**Verified published inventory (29 November 2026 IST): 264 topic MCQs · 0 mock slots · 4 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46275331306).
+**Verified published inventory (29 November 2026 IST): 264 topic MCQs · 0 mock slots · 4 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46275997155).
 
 Study expansion in progress; availability does not imply learner completion or full curriculum certification. [Browse all MCQ banks](MCQs/).
 
