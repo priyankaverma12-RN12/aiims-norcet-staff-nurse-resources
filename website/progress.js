@@ -207,7 +207,7 @@ function chapterProgressLabel(id){
 }
 const videoSectionNames={theory:'YouTube video lectures',mcq:'MCQ practice videos',pyq:'PYQ discussion videos'};
 const videoLabels={theory:'Theory video',mcq:'MCQ video',pyq:'Reported PYQ discussion'};
-const nursingVideoProviders=[['Nursing Wallah',/\bnursing wallah\b/i],['Utkarsh Nursing',/\butkarsh nursing\b/i],['Nursing Next Live',/\b(?:nursing next live|NNL ONE)\b/i],['NPrep',/\bnprep\b/i],['Mission High Nursing',/\bmission high nursing\b/i],['LNN Academy',/\blnn academy\b/i]];
+const nursingVideoProviders=[['Nursing Wallah',/\bnursing wallah\b/i],['Utkarsh Nursing',/\butkarsh nursing\b/i],['Nursing Next Live',/\b(?:nursing next live|NNL ONE)\b/i],['NPrep',/\bnprep\b/i],['Mission High Nursing',/\bmission high nursing\b/i],['Adda247 Nursing',/\badda\s*247\b/i],['Concept RNA',/\bconcept rna\b/i]];
 function videoProvider(v){const title=v.title||'';return nursingVideoProviders.find(([name,pattern])=>pattern.test(title))?.[0]||''}
 function youtubeIcon(){const icon=node('span',undefined,'youtube-play-icon');icon.setAttribute('aria-hidden','true');return icon}
 function videoChevron(){const icon=node('span',undefined,'video-chevron');icon.setAttribute('aria-hidden','true');return icon}
@@ -308,4 +308,4 @@ const marks=loadCompletion(),routine=loadRoutine(),scoped=scope(),s=completionSu
  $('reset-progress').onclick=()=>resetCompletionScope(scope(),chapter.value?'this chapter':'all tracked chapters');
  document.addEventListener('study-progress-change',()=>draw());draw(true);
 }
-if(typeof module!=='undefined')module.exports={completionRecords,completionState,completionSummary,clearScope,countSlots,mockSummary,mockCountText,inventoryLabelParts,progressTagInfo,resourceProgressPercent,aggregateProgress,theoryRecords,theoryCountText};
+if(typeof module!=='undefined')module.exports={videoProvider,chapterStudyPriority,completionRecords,completionState,completionSummary,clearScope,countSlots,mockSummary,mockCountText,inventoryLabelParts,progressTagInfo,resourceProgressPercent,aggregateProgress,theoryRecords,theoryCountText};
