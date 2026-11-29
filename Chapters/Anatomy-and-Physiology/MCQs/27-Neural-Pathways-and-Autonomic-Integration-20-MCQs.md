@@ -2,6 +2,29 @@
 
 **Original practice | Medium/Difficult | Unattempted.** Not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary study and examination practice. All 20 existing questions remain original practice. Kerala PSC 222/2023 booklet A Q47 and 41/2024/OL Q10 were checked against official question and final-key text. The latter is a psychiatry faculty examination, not a nursing PYQ. PDF page rendering was attempted but unavailable. Links show related concepts rather than original authorship. No official NORCET item was authenticated. Video titles, descriptions and published chapter markers were checked, not complete playback. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Exam evidence – official Staff Nurse question paper | [Kerala PSC Staff Nurse Grade II – Health Services, 222/2023, 9 November 2023, booklet A, Q47](https://www.keralapsc.gov.in/sites/default/files/2023-11/222_2023_a.pdf#page=8) | Printed page 10: stroke with right-sided weakness and aphasia; related clinical application of contralateral motor pathways (bank Q6–Q7), not identical question provenance. |
+| Official final answer key PDF | [Kerala PSC 222/2023 final key, booklet A](https://www.keralapsc.gov.in/sites/default/files/2023-12/222_2023_slsx.pdf) | Q47 A (left middle cerebral artery). Official historical answer, not a standalone diagnostic rule; paper and key text checked, page images unavailable. |
+| Exam evidence – related healthcare examination, not nursing PYQ | [Kerala PSC Assistant Professor in Psychiatry, 41/2024/OL, 6 April 2024, Q10](https://www.keralapsc.gov.in/sites/default/files/2024-04/Final%20Answer%20key-%20Asst.%20Professor%20in%20Psychiatry.pdf) | Official final key Q10 C identifies GABA as inhibitory; same core concept as bank Q4. Different profession, not a Staff Nurse or NORCET paper. Text verified; screenshot unavailable. |
+| Concept video | [RegisteredNurseRN – Sympathetic and Parasympathetic Nervous System](https://www.youtube.com/watch?v=0reuEEwHwMs) | Autonomic outflow, neurotransmitters and receptor pharmacology. Use OpenStax 15.1 for the sympathetic cholinergic eccrine sweat-gland exception (bank Q12). |
+| Concept video | [One Stop Nursing Solutions – Nervous System Part 2: Impulse Conduction, Synapse and Neurotransmitters](https://www.youtube.com/watch?v=P6eqbxpjmUU) | Publisher description covers action potentials, chemical synapses and neurotransmitters (bank Q1–Q5 and Q19). |
+| MCQ practice video | [Nursing Wallah – RRB Nursing Superintendent General Science Part 5, NORCET 10](https://www.youtube.com/watch?v=07bHkBWjc6w) | Publisher chapter markers 06:03 synapse and 43:50 reflex arc (related to bank Q3 and Q11); mixed exam practice, not authenticated PYQs. |
+| MCQ practice video | [Nursing Wallah – NORCET 10 Mains, MSN Emergency and Disaster Management Class 1](https://www.youtube.com/watch?v=uQlTx__1LIk) | Published marker 02:12 autonomic nervous system and stress, related to bank Q16; selected segment of mixed-topic practice, not authenticated PYQs. |
+| Practice questions | [RegisteredNurseRN – Sympathetic vs. Parasympathetic Nervous System Quiz](https://www.registerednursern.com/sympathetic-vs-parasympathetic-nervous-system-quiz-includes-pharmacology/) | Nursing practice on autonomic transmitters and drug effects. Supplement with textbook for sweat-gland exception and exact outflow anatomy. |
+| Practice questions | [OpenStax chapter 15 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/15-review-questions) | Publisher MCQs on autonomic responses, receptors and homeostasis; not examination PYQs. |
+| Practice questions | [OpenStax chapter 15 critical thinking questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/15-critical-thinking-questions) | Publisher exercises on autonomic synaptic connections and reflexes. |
+| Textbook | [OpenStax 12.4 The action potential](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential) | Repolarization and refractory periods. |
+| Textbook | [OpenStax 12.5 Communication between neurons](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons) | Calcium-triggered transmitter release, GABA, glutamate and summation. |
+| Textbook | [OpenStax 14.2 Central processing](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing) | Sensory pathways, thalamic processing and spinal reflexes. |
+| Textbook | [OpenStax 15.1 Divisions of the autonomic nervous system](https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system) | Thoracolumbar and craniosacral outflow, cholinergic and adrenergic receptors. |
+| Textbook | [OpenStax 15.2 Autonomic reflexes and homeostasis](https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis) | Visceral reflexes, autonomic organ effects and pharmacology. |
+| Textbook | [OpenStax 15.3 Central control](https://openstax.org/books/anatomy-and-physiology-2e/pages/15-3-central-control) | Central integration of autonomic responses. |
+
 ### Q1. Which ion movement is the major cause of repolarization in a typical neuronal action potential?
 
 **Difficulty:** Difficult | **Priority:** High
