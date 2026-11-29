@@ -29,7 +29,7 @@ Two additional original unattempted questions for topic 51, supplementing the pu
 
 ### Q2. Following specialist treatment and documented inactivation of a hepatic cystic echinococcosis lesion, the patient asks about imaging surveillance. Which follow-up approach is consistent with WHO 2025 guidance?
 
-**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original practice
+**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice
 
 - **A.** End surveillance once abdominal discomfort resolves
 - **B.** Use a single antibody test at one month as the sole measure of success
