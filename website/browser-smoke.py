@@ -156,6 +156,13 @@ try:
         assert "Respiratory-System" in personal.locator("#recent .recent-card").first.get_attribute("href")
         personal.evaluate("localStorage.removeItem('nursing-last')")
         personal.close()
+        # Prove homepage and a real study document work without GitHub Raw.
+        page.route("https://raw.githubusercontent.com/**", lambda route: route.abort())
+        page.goto(base)
+        expect(page.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
+        page.goto(base+"?"+urlencode({"doc":sample}))
+        ready(page)
+        page.unroute("https://raw.githubusercontent.com/**")
         page.goto(base)
         cards = page.locator("#chapters .chapter")
         expect(page.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
