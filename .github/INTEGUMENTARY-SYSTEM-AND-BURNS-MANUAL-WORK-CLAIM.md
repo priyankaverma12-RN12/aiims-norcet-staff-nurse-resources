@@ -2,6 +2,54 @@
 
 State: CLAIMED
 Owner: skin-cycle03-hair-nails-20261129
+Scope: own final isolated Cycle03 validation branch, seven chapter-local paths, targeted correction copies only. No untested scored main changes. Preserve Bank01–05 archive and concurrent PRs.
+Claimed UTC: 2026-11-29T14:01:22.139Z
+Expiry UTC: 2026-11-29T14:31:22.139Z
+
+Bank05 73e356226d3e8da2d7c0954807fba7f97dbadd37 blob ab3ac0c11cbfba911c9b245da4c0cd0b11f44b3e. All 120/45-45-30/480 authored. Final corrections Q16/Q47 handoff; Q72 same in-situ definition as Q56, Q88 ocular urgent action overlaps prior skin infection Q17, Q117 direct pharmacology mechanism, Q119 impaired sweating mechanism overlaps anatomy Q9. Replace only these six objectives in publication copies. Q44 oncology bank 02B no equivalent stem, further targeted checks. Official Kerala PSC 52/2023/OL Q30 burn-fluid indicator D verified text and rendered page 4; chapter-only historical evidence, no scored PYQ. 87/2025 final key retrieved, source paper and screenshot cache misses, no exact matches claimed.
+
+Prior lease:
+
+# Integumentary System and Burns manual chapter claim
+
+State: CLAIMED
+Owner: skin-cycle03-hair-nails-20261129
+Scope: own extension to final Bank05 sweat disorders and photosensitivity draft. Preserve Bank01–04 and correction handoff. No scored change.
+Claimed UTC: 2026-11-29T13:52:59.670Z
+Expiry UTC: 2026-11-29T14:22:59.670Z
+
+Bank04 ffed527b6e8c01b5b078734c27a62a39ff08ebc3 blob 88bfc54f64d1ab48f474cf7aefa0a1abe7bc7ccf. Total 96 candidates/384 rationales. Bank04 7428 comparisons including internal, zero exact, Q88 flag vs shingles ocular urgency for adjudication.
+
+Prior lease:
+
+# Integumentary System and Burns manual chapter claim
+
+State: CLAIMED
+Owner: skin-cycle03-hair-nails-20261129
+Scope: own extension to isolated Bank04 inflammatory facial and papulosquamous dermatoses. Preserve Bank01–03 and targeted replacement handoff. No live content edit.
+Claimed UTC: 2026-11-29T13:48:20.389Z
+Expiry UTC: 2026-11-29T14:18:20.389Z
+
+Bank03 1c9a8e3da5120b9feb1a6c3cddbd80669cbd8e84 blob dadc9598690c33e779a73e25292080bf4b845bea. Total 72 candidates/288 rationales. Bank03 8004 bounded comparisons including internal, zero exact, one lexical flag with alopecia morphology, different lesion objective.
+
+Prior lease:
+
+# Integumentary System and Burns manual chapter claim
+
+State: CLAIMED
+Owner: skin-cycle03-hair-nails-20261129
+Scope: own extension to isolated Bank03 benign skin lesions and cutaneous tumor assessment draft. Bank01/02 and targeted correction handoff preserved. No live edit.
+Claimed UTC: 2026-11-29T13:43:58.949Z
+Expiry UTC: 2026-11-29T14:13:58.949Z
+
+Bank02 e46b1535ce76b003729bdde02a9bb53cda166440 blob 5820b17a62af94da1bf4d88978d5297fdeee9d8c. Targeted replacement handoff 63ce124bbda0e0862b10fa950eeea34e63bc88bb blob 2e05cde8ab9cce021fadc3fc449b6d63a8e6ae42. Total 48 candidates/192 rationales.
+
+Prior lease:
+
+# Integumentary System and Burns manual chapter claim
+
+State: CLAIMED
+Owner: skin-cycle03-hair-nails-20261129
 Scope: isolated Cycle03 Bank02 hair and nail disorders draft and Q16 targeted adjudication. Preserve Bank01 archive, live history, all other scopes.
 Claimed UTC: 2026-11-29T13:37:58.635Z
 Expiry UTC: 2026-11-29T14:07:58.635Z

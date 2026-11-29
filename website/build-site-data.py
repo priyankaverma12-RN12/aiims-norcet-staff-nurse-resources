@@ -1,4 +1,4 @@
-"""Build a deployment snapshot of public image assets and audit local Markdown references."""
+"""Build the published chapter-source and image snapshot; audit local Markdown references."""
 import json, re, shutil, posixpath, collections, tempfile
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
@@ -12,7 +12,17 @@ files={p.relative_to(root).as_posix():p for p in (root/"Chapters").rglob("*") if
 files.update({p.relative_to(root).as_posix():p for p in (root/"Assets").rglob("*") if p.is_file()})
 directories=collections.defaultdict(dict)
 assets=[]
+# Only the existing reader-visible Chapters Markdown namespace is published here.
+# Do not copy Drafts, repository metadata, or non-Markdown attachments.
+source_cache=site/"source-cache"
+if source_cache.exists(): shutil.rmtree(source_cache)
+source_count=0
 for name,p in sorted(files.items()):
+    if name.startswith("Chapters/") and p.suffix.lower()==".md" and not p.is_symlink():
+        dest=source_cache/name
+        dest.parent.mkdir(parents=True,exist_ok=True)
+        shutil.copyfile(p,dest)
+        source_count+=1
     parts=name.split("/")
     for i in range(1,len(parts)):
         parent="/".join(parts[:i]); child="/".join(parts[:i+1]); kind="file" if i==len(parts)-1 else "dir"
@@ -55,6 +65,8 @@ for name,p in sorted(files.items()):
         if dest is None:continue
         if dest not in files and dest not in directories and not (root/dest).is_file() and not (root/dest).is_dir():
             missing.append({"document":name,"reference":ref,"target":dest,"type":"image" if image else "link"})
+assert (source_cache/"Chapters/NORCET-Full-Chapter-Index.md").is_file(), "Missing reader index snapshot"
+print("CHAPTER SOURCE SNAPSHOT:",source_count,"Markdown files",flush=True)
 catalog={"directories":{k:list(v.values()) for k,v in directories.items()},"asset_count":len(assets),"assets":assets}
 (site/"site-catalog.json").write_text(json.dumps(catalog,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
 report={"markdown_documents":md_count,"assets_copied":len(assets),"image_references":image_refs,"link_references":link_refs,"mermaid_blocks":chart_count,"missing_references":missing,"invalid_svg":invalid_svg,"mermaid_examples":chart_samples}

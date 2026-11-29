@@ -1,10 +1,10 @@
 # Professional Ethics, Law and Informatics — manual work claim
 
-State: RELEASED
-Owner: manual-informatics-cycle02-release-pr117
-Scope: Final PR117 validated release only, reconcile concurrent chapter and index updates and preserve all learner history.
-Claimed UTC: 2026-11-29T07:21:31.720Z
-Expiry UTC: none — release completed; production verification pending
+State: FREE
+Owner: none
+Scope: none
+Claimed UTC: none
+Expiry UTC: none
 
 Latest verified checkpoint (29 November 2026 IST): policy PR93 merged a8c2bac51ee7ea7735b53476987aca2e058383d5, four main instruction files verified. Production 46198996621/job 141147525140 succeeded, 36 chapters, 16,587 topic MCQs, 2,730 mock slots, 440 reported PYQs, 90 imported, 80 embedded = 19,927 slots. README already synchronized. Informatics remains four live originals. Candidate PR94 head f73b384219d69b5c2f250bd62552cf6ce49ca187, bank blob 9b9efb3be881633e788a61f59caf3b82341b5c86, exact readback; 16 original questions (6 Easy/6 Medium/4 Difficult), 64 individual rationales, 16 clues and closed answer blocks, balanced answer positions, references and explicit video/official-PYQ gaps. Mandatory CI 46199559307 running at last check; cross-repository dedup scope incomplete, not certified. Chapter navigation overlaps PR7/8; preserve both and coordinate additive bank link. No candidate live credit. Remaining cycle target 39 Easy, 39 Medium, 26 Difficult =104. Complete eligible release before starting a duplicate bank. Preserve learner history, all other ownership and all five automations.
 
@@ -46,3 +46,8 @@ All 120 original English questions and 480 individual Roman Hinglish rationales 
 ## PR117 release checkpoint
 
 PR117 actually merged at 0ade37bcebc8518114a5bd9630ed98ba5173f6bf; required candidate CI 46237388070/job141266326372 SUCCESS including desktop/mobile, legacy bank history, saved attempts, bookmarks, revision and inventory. Reconciliation 46237685006 SUCCESS. Tested head 754f12401ae8a9e2b63c875262c6ab3c5df4dd77; only claim file differed in merge. Candidate catalog 23311 slots/19969 topic MCQs/Informatics244 expected; latest verified actual production remains 46233574417: 23191/19849/Informatics124. Actual deployment 46237684988/job141267229346 pending last check. Next ONLY verify actual deployment or successor and synchronize root and Informatics README counts to verified live metrics. No regeneration, no new PR, no repeated audits. All 120 originals and 480 rationales complete; all drafts preserved. Release claim now; preserve concurrent claims, PR109/111/113/116, learner history and all five automations.
+
+
+## PR117 final production verification — 29 November 2026
+
+PR117 merge 0ade37bcebc8518114a5bd9630ed98ba5173f6bf, production 46237684988/job141267229346 SUCCESS. Actual 36 chapter live inventory rows independently summed to 23311 slots,19969 topic MCQs, Informatics244. Desktop/mobile versioned bank history, saved attempt, bookmarks, revision and inventory passed. Latest successful production 46258244984/job141331735557 independently verified 23431 slots,20089 topic MCQs,2730 mocks,442 reported PYQs,90 imported,80 embedded; Informatics244, Psychology244. Root README already matches 23431/20089; chapter README already matches Informatics244 and lists all six banks. No redundant README write. Newer unrelated Neurological PR118 deployment 46268613537 failed browser integration; do not credit its additional 120 until a successful successor; separate owner scope preserved. PR117 fully published, no remaining authorship, no repeat merge or audit. Released own claim as FREE. Preserve all prior drafts, PR105 history-safe versions, other claims, concurrent work, learner history and five automations. Next batch select least-covered eligible unclaimed scope, resume eligible existing candidate instead of duplication.
