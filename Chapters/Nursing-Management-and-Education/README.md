@@ -1,8 +1,8 @@
 # Nursing Management and Education
 
-**Verified published inventory (29 November 2026 IST): 104 topic MCQs · 0 mock slots · 1 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46200797734).
+**Verified published inventory (29 November 2026 IST): 224 topic MCQs · 0 mock slots · 1 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46227781371).
 
-Cycle 02 includes five new banks, 120 originals (45 Easy, 45 Medium, 30 Difficult), and 480 individual Roman Hinglish rationales. These add to the existing 104 questions for a prospective 224 topic MCQs after successful publication. Verified production inventory above remains the last deployed snapshot until deployment confirmation. Study-ready does not imply learner completion or independent clinical certification.
+Cycle 02 includes five new banks, 120 originals (45 Easy, 45 Medium, 30 Difficult), and 480 individual Roman Hinglish rationales. These add to the existing 104 questions for 224 topic MCQs, confirmed in production. Study-ready does not imply learner completion or independent clinical certification.
 
 **Study resources**
 
