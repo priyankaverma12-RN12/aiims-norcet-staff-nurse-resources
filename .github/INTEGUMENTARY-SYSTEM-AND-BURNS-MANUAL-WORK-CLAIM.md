@@ -2,6 +2,18 @@
 
 State: CLAIMED
 Owner: skin-cycle03-hair-nails-20261129
+Scope: own final isolated Cycle03 validation branch, seven chapter-local paths, targeted correction copies only. No untested scored main changes. Preserve Bank01–05 archive and concurrent PRs.
+Claimed UTC: 2026-11-29T14:01:22.139Z
+Expiry UTC: 2026-11-29T14:31:22.139Z
+
+Bank05 73e356226d3e8da2d7c0954807fba7f97dbadd37 blob ab3ac0c11cbfba911c9b245da4c0cd0b11f44b3e. All 120/45-45-30/480 authored. Final corrections Q16/Q47 handoff; Q72 same in-situ definition as Q56, Q88 ocular urgent action overlaps prior skin infection Q17, Q117 direct pharmacology mechanism, Q119 impaired sweating mechanism overlaps anatomy Q9. Replace only these six objectives in publication copies. Q44 oncology bank 02B no equivalent stem, further targeted checks. Official Kerala PSC 52/2023/OL Q30 burn-fluid indicator D verified text and rendered page 4; chapter-only historical evidence, no scored PYQ. 87/2025 final key retrieved, source paper and screenshot cache misses, no exact matches claimed.
+
+Prior lease:
+
+# Integumentary System and Burns manual chapter claim
+
+State: CLAIMED
+Owner: skin-cycle03-hair-nails-20261129
 Scope: own extension to final Bank05 sweat disorders and photosensitivity draft. Preserve Bank01–04 and correction handoff. No scored change.
 Claimed UTC: 2026-11-29T13:52:59.670Z
 Expiry UTC: 2026-11-29T14:22:59.670Z
