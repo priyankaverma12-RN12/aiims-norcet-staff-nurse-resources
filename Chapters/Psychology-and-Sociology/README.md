@@ -1,6 +1,6 @@
 # Psychology and Sociology
 
-**Study resources, not attempted.** Four existing starter questions are preserved. Cycle 1 contains 120 authored original practice questions (45 Easy, 45 Medium, 30 Difficult); live inventory is confirmed by production verification. Mock and authenticated PYQ coverage remain incomplete.
+**Study resources, not attempted.** This chapter contains 124 verified live MCQs: four preserved starter questions and 120 new original practice questions (45 Easy, 45 Medium, 30 Difficult). Mock and authenticated PYQ coverage remain incomplete.
 
 **Study resources**
 
