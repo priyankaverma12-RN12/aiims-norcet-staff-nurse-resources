@@ -2,6 +2,29 @@
 
 **Original practice | Medium/Difficult | Unattempted.** Not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary study and examination practice. All 20 existing questions remain original practice. Kerala PSC 52/2023/OL Q4 was visually verified on the official final-key PDF page 1. Kerala PSC 132/2021 booklet A Q3 was matched against official question-paper and final-key text; screenshots were attempted but unavailable. These are related tested concepts, not original authorship. No official NORCET item was authenticated. Video relevance and available markers were checked against indexed descriptions, not complete playback. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Exam evidence – official Staff Nurse final answer key PDF | [Kerala PSC Staff Nurse Grade II (SR for SC/ST), 52/2023/OL, 21 March 2023, alpha code A, Q4](https://www.keralapsc.gov.in/sites/default/files/2023-03/final_answer_key_3.pdf#page=1) | Official header and Q4 visually verified: B (femur), longest and strongest bone; related lower-limb anatomy, not an exact bank question match. |
+| Exam evidence – official Staff Nurse question paper | [Kerala PSC Staff Nurse Grade II, 132/2021, 19 December 2021, booklet A, Q3](https://www.keralapsc.gov.in/sites/default/files/2021-12/staff_nurse_gr_ii__qp.pdf#page=3) | Q3 tests hinge-joint identification, with elbow as the correct example; complements bank Q2 and Q17 on elbow and shoulder anatomy. |
+| Official final answer key PDF | [Kerala PSC 132/2021 final key, booklet A](https://www.keralapsc.gov.in/sites/default/files/2022-01/132_2021.pdf) | Q3 A (elbow joint). Paper and final-key text checked; page screenshots failed to load. |
+| Concept video | [PW Nursing College Prep – Skeletal System, BSc Nursing First Year](https://www.youtube.com/watch?v=w0ApAYEXsbE) | Publisher describes axial and appendicular skeleton, bone structure and joint classification. |
+| Concept video | [Nursing Wallah – Musculoskeletal System, Medical Surgical Nursing, AIIMS NORCET 6](https://www.youtube.com/watch?v=gnl1c3QJIOI) | Mixed concept and clinical lecture; focus on musculoskeletal anatomy and clinical correlations. |
+| MCQ practice video | [NORCET 8 – Skeletal System, Human Anatomy and Physiology, Class 31](https://www.youtube.com/watch?v=RonaoluFNXc) | Publisher advertises 25 skeletal anatomy MCQs for NORCET; not authenticated previous-year questions. |
+| MCQ practice video | [JINC E-NURSING – NORCET 10 and other nursing exams, Akki Sir #1012](https://www.youtube.com/watch?v=i9r3kvvWSlU) | Indexed description marks 02:33 upper-limb bone identification (humerus, radius and ulna), relevant to bank Q1–Q2. Mixed-topic practice, not authenticated PYQs. |
+| Practice questions | [OpenStax chapter 8 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/8-review-questions) | Publisher Q18 tests scaphoid location, related to bank Q3; other questions cover regional limb anatomy. |
+| Practice questions | [OpenStax chapter 9 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-review-questions) | Publisher Q20 and Q30 intervertebral joints (bank Q8); Q32–Q33 joint movement classifications (bank Q17 and official 132/2021 Q3). |
+| Textbook | [OpenStax 7.2 The skull](https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull) | Skull bones, sella turcica, foramen magnum, sutures and fontanelles. |
+| Textbook | [OpenStax 7.3 The vertebral column](https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column) | Vertebral structure and intervertebral discs. |
+| Textbook | [OpenStax 8.2 Bones of the upper limb](https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb) | Humerus, olecranon and carpal bones. |
+| Textbook | [OpenStax 8.4 Bones of the lower limb](https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb) | Tibia, malleoli, talus and other regional landmarks. |
+| Textbook | [OpenStax 9.6 Anatomy of selected synovial joints](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints) | Shoulder, elbow, hip, knee and ankle anatomy; menisci and cruciate ligaments. |
+| Textbook | [OpenStax 11.5 Muscles of the pectoral girdle and upper limbs](https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs) | Rotator cuff and shoulder abduction. |
+| Textbook | [OpenStax 11.6 Appendicular muscles of the pelvic girdle and lower limbs](https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs) | Hip extensors, abductors and calf muscles. |
+
 ### Q1. Which bone forms the upper arm between shoulder and elbow?
 
 **Difficulty:** Medium | **Priority:** Medium
