@@ -2,6 +2,24 @@
 
 **Original practice | Medium/Difficult | Unattempted.** These are not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary study and examination practice. All 20 original MCQs remain original practice. The official Kerala PSC listing and final key correspond to the same exam; the question paper download was unavailable, so no topic-level paper question number or exact match is asserted. Video relevance is based on indexed titles and descriptions, not full playback. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Official Staff Nurse paper listing | [Kerala PSC 87/2025 (18 July 2025)](https://www.keralapsc.gov.in/ml/node/53712) | Full examination practice; linked question paper could not be retrieved |
+| Official final answer key PDF | [Kerala PSC 87/2025 final key](https://www.keralapsc.gov.in/sites/default/files/2025-08/final_key_staff_nurse_grii.pdf) | Official key retrieved as text; visual rendering unavailable; use matching booklet code |
+| Official NORCET information | [AIIMS NORCET examination archive](https://www.aiimsexams.ac.in/landingpage/courses/advertisement/66ab7926ebb3815a4b707804) | Official notices, not a question paper |
+| Concept video | [RegisteredNurseRN – Blood flow through the heart](https://www.youtube.com/watch?v=J3YTxBreXe4) | Heart chambers, valves and blood flow |
+| Concept video | [Heart anatomy and physiology for NORCET 10](https://www.youtube.com/watch?v=ntnxmQDoR4I) | Nursing revision; structure, circulation and cardiac cycle per indexed description |
+| MCQ practice video | [Cardiovascular anatomy and physiology – NORCET 8](https://www.youtube.com/watch?v=xS2Afpj6zAQ) | 25 exam-style MCQs per published description; no authenticated PYQ claim |
+| Practice questions | [OpenStax chapter 19 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/19-review-questions) | Publisher practice on valves, ECG and cardiac cycle |
+| Textbook | [OpenStax 19.1 Heart anatomy](https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy) | Chambers, valves and circulation |
+| Textbook | [OpenStax 19.3 Cardiac cycle](https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle) | Contraction, relaxation and pressure changes |
+| Textbook | [OpenStax 19.4 Cardiac physiology](https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology) | Cardiac output and control |
+| Textbook PDF | [eGyanKosh Unit 7 Cardiovascular System](https://www.egyankosh.ac.in/bitstream/123456789/104692/3/Unit-7.pdf) | Heart, blood vessels, blood pressure and ECG; extracted text inspected; visual rendering unavailable |
+
 ### Q1. Which chamber receives blood directly from the superior and inferior venae cavae?
 
 **Difficulty:** Medium | **Priority:** Medium
