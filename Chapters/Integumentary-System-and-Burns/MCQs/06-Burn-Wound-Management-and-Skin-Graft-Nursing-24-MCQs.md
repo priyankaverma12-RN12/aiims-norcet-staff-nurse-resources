@@ -423,30 +423,30 @@ Official question match and exact video mapping not verified.
 
 </details>
 
-### Q63. A patient is anxious about an upcoming scheduled burn dressing change. Which planning step can reduce predictable procedural pain?
+### Q63. A patient with a major burn reports low-level pain at rest but a brief, marked pain increase during wound debridement. How should the nurse classify the pain associated with debridement?
 
-**Question ID:** SWB-C02-063 | **Difficulty:** Medium | **Priority:** High | **Topic:** Analgesia timing for burn wound care | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** SWB-C02-063 | **Difficulty:** Medium | **Priority:** High | **Topic:** Procedural versus background burn pain | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Wait until the entire procedure is over before considering relief
-- **B.** Use only the previous day's pain rating
-- **C.** Coordinate prescribed analgesia timing with the dressing procedure
-- **D.** Assume pain during dressing means healing has failed
+- **A.** Background pain alone
+- **B.** Referred visceral pain confirmed by the procedure
+- **C.** Procedural pain superimposed on background pain
+- **D.** Chronic pain proven by any dressing-related discomfort
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Coordinate prescribed analgesia timing with the dressing procedure**
+**Correct answer: C. Procedural pain superimposed on background pain**
 
-**A. Incorrect:** Procedure ke baad relief dena anticipatory pain prevent nahi karta. Prescribed analgesic onset time ko plan mein consider karo.
+**A. Incorrect:** Background pain rest ke time bhi present ho sakti hai. Debridement ke specific period mein intense increase ko baseline pain alone bolne se separate procedural assessment miss ho sakta hai.
 
-**B. Incorrect:** Pain each procedure mein change ho sakta hai. Current assessment aur previous response dono useful hain.
+**B. Incorrect:** Referred pain source se different site par feel hoti hai. Debridement ke dauran wound pain se visceral referral establish nahi hoti.
 
-**C. Correct:** Dressing se pehle prescribed pain relief ko suitable timing par dene se peak procedure ke during better relief mil sakti hai. Sedation aur respiratory safety ka monitoring bhi plan karo.
+**C. Correct:** Burn wound ki baseline pain ke upar wound cleansing, debridement ya dressing intervention se brief intense procedural pain ho sakti hai. Nurse rest aur procedure ke pain scores alag document karti hai, patient ki anxiety aur response assess karti hai, aur treating team se individualized pain plan coordinate karti hai. Yeh classification appropriate relief aur safety monitoring plan karne mein madad karti hai.
 
-**D. Incorrect:** Dressing-related pain viable exposed tissue aur manipulation se ho sakta hai. Healing failure ka automatic proof nahi.
+**D. Incorrect:** Chronic pain ka diagnosis duration aur clinical context se hota hai. Ek procedure ke dauran discomfort chronic pain prove nahi karta.
 
-**Exam clue:** Predictable procedural pain ko anticipate karo.
+**Exam clue:** Resting baseline pain aur procedure-triggered pain ko separate assess karo.
 
-**Clinical reference:** [wound](https://msktc.org/burn/factsheets/wound-care-after-burn-injury).
+**Clinical reference:** [ABA adult burn acute pain guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC7703674/).
 
 **Related video:** Exact-question mapping not verified.
 
