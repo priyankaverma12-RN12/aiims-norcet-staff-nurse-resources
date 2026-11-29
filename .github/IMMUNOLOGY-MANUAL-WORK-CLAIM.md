@@ -1,10 +1,10 @@
 # Immunology, Allergy and Rheumatology chapter claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: master-immunology-complement-20261129T1447Z
+Scope: isolated Cycle03 Bank02 complement and innate immunity draft only; preserve Bank01 and all scored files.
+Claimed UTC: 2026-11-29T14:47:00Z
+Expiry UTC: 2026-11-29T15:17:00Z
 
 Preflight: Main chapter README and MCQs directory contain four preserved starter questions, no full mocks and only a past-paper research register. No matching open PR, branch or chapter-specific claim was returned. Other existing scopes and learner history are protected. All candidate work is separate from production until required reviews and integration.
 
