@@ -24,7 +24,7 @@ function completionRecords(data){
   const banks=new Map(c.records.map(r=>[r.path,r]));
   const prefix='Chapters/'+c.id+'/';
   for(const [p,m] of Object.entries(data.resources||{})){
-   if(!p.startsWith(prefix)||m.draft||m.type==='Draft question set')continue;
+   if(!p.startsWith(prefix)||m.draft||m.historical||m.type==='Draft question set')continue;
    const b=banks.get(p);let kind=b?.category;
    if(m.type==='Theory')kind='theory';else if(m.type==='Revision')kind='revision';
    if(!kind||!progressTypes[kind])continue;
@@ -93,7 +93,7 @@ function readerCompletion(p){
 
 function registerLiveBank(p,md,items){
  let existing=progressCatalog?.find(x=>x.path===p);const meta=getResourceMeta(p),slots=countSlots(md);
- if(meta.draft||meta.type==='Draft question set'||!slots)return existing;
+ if(meta.historical||meta.draft||meta.type==='Draft question set'||!slots)return existing;
  if(!existing){const kind=({'Topic MCQs':'mcq','Mock test':'mock','Previous year questions':'pyq','Reported exam practice':'pyq','Theory':'theory','Revision':'revision','Imported practice':'imported'}[meta.type]);if(!kind)return null;existing={path:p,chapter:p.split('/')[1],title:meta.title,kind};(progressCatalog||=[]).push(existing)}
  existing.slots=slots;existing.scoreable=items.length;existing.questionKeys=items.map(practiceKey);existing.signature=bankSignature(items);
  return existing;

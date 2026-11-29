@@ -926,6 +926,60 @@ try:
             expect(audit_page.locator("#practice")).to_have_count(0)
             no_overflow(audit_page)
             print(f"External practice candidate category, 30-question quiz and read-only companion passed at {width}x{height}.",flush=True)
+
+            # Versioned Informatics bank: preserve old path, original attempts and saved questions.
+            legacy_path="Chapters/Professional-Ethics-Law-and-Informatics/MCQs/08-Electronic-Medication-Administration-and-Barcode-Safety-16-MCQs.md"
+            current_path="Chapters/Professional-Ethics-Law-and-Informatics/MCQs/08-Electronic-Medication-Administration-and-Barcode-Safety-16-MCQs-v2.md"
+            previous=next(r for r in inventory["historicalRecords"] if r["path"]==legacy_path)
+            active=next(r for c in inventory["chapters"] for r in c["records"] if r["path"]==current_path)
+            assert previous["slots"]==active["slots"]==16
+            assert not any(r["path"]==legacy_path for c in inventory["chapters"] for r in c["records"])
+            audit_page.goto(base+"?"+urlencode({"doc":legacy_path}),wait_until="domcontentloaded")
+            ready(audit_page)
+            expect(audit_page.locator(".version-notice")).to_contain_text("Historical bank")
+            expect(audit_page.get_by_role("button",name="Start timed practice",exact=True)).to_have_count(0)
+            fixture=audit_page.evaluate("""async p=>{
+              const items=parseBank(await read(p)).items,q=items[6],d=emptyRoutine(),day=localDay();
+              updateRoutine(d,p,items,{[q.id]:'B'},day);
+              d.banks[p].questions[practiceKey(q)].due=day;
+              localStorage.setItem(routineKey,JSON.stringify(d));
+              localStorage.setItem(completionKey,JSON.stringify({[p]:{slots:items.length,signature:bankSignature(items),at:new Date().toISOString()}}));
+              localStorage.setItem('nursing-marks-v1',JSON.stringify([{path:p,stem:q.stem}]));
+              const attempt={signature:bankSignature(items),selected:{[q.id]:'B'},at:6,deadline:Date.now()+600000,penalty:0,finished:false};
+              localStorage.setItem('nursing-attempt-v1:'+p,JSON.stringify(attempt));
+              return {signature:attempt.signature,stem:q.stem,history:localStorage.getItem(routineKey),completion:localStorage.getItem(completionKey),marks:localStorage.getItem('nursing-marks-v1')};
+            }""",legacy_path)
+            assert fixture["signature"]==previous["signature"]
+            audit_page.reload(wait_until="domcontentloaded")
+            ready(audit_page)
+            expect(audit_page.get_by_role("button",name="Resume saved attempt",exact=True)).to_be_visible()
+            expect(audit_page.get_by_role("button",name="Revise due questions",exact=True)).to_be_visible()
+            expect(audit_page.locator(".version-notice")).to_contain_text("Historical progress: 1 / 16 checked")
+            audit_page.get_by_role("button",name="Resume saved attempt",exact=True).click()
+            expect(audit_page.locator(".question-stem")).to_contain_text(fixture["stem"])
+            audit_page.goto(base+"?"+urlencode({"doc":current_path}),wait_until="domcontentloaded")
+            ready(audit_page)
+            expect(audit_page.locator(".version-notice")).to_contain_text("Current version")
+            expect(audit_page.get_by_role("button",name="Start timed practice",exact=True)).to_be_visible()
+            expect(audit_page.get_by_role("button",name="Resume saved attempt",exact=True)).to_have_count(0)
+            assert audit_page.evaluate("""({p,q,f})=>{
+              const saved=JSON.parse(localStorage.getItem('nursing-attempt-v1:'+p));
+              return saved?.signature===f.signature&&saved.selected['7-6']==='B'
+                &&localStorage.getItem('nursing-attempt-v1:'+q)===null
+                &&localStorage.getItem(routineKey)===f.history
+                &&localStorage.getItem(completionKey)===f.completion
+                &&localStorage.getItem('nursing-marks-v1')===f.marks
+                &&!progressCatalog.some(r=>r.path===p)&&progressCatalog.some(r=>r.path===q);
+            }""",{"p":legacy_path,"q":current_path,"f":fixture})
+            audit_page.goto(base+"?"+urlencode({"doc":legacy_path,"question":fixture["stem"],"session":"saved"}),wait_until="domcontentloaded")
+            # Saved-question deep links enter learning immediately; the source notes are intentionally hidden.
+            expect(audit_page.locator("#status")).to_have_text(__import__("re").compile(r"^Live source"),timeout=30000)
+            expect(audit_page.locator("#practice[data-view=practice][data-learning=true]")).to_be_visible()
+            expect(audit_page.locator("#content")).to_be_hidden()
+            expect(audit_page.locator(".question-stem")).to_contain_text(fixture["stem"])
+            assert audit_page.evaluate("(p)=>JSON.parse(localStorage.getItem('nursing-attempt-v1:'+p)).selected['7-6']==='B'",legacy_path)
+            no_overflow(audit_page)
+            print(f"Informatics versioned bank history, saved attempt, bookmark, revision and inventory passed at {width}x{height}.",flush=True)
             audit.close()
         browser.close()
         print("Desktop/mobile integration, real diagram, hidden answers, score, bookmark reload, and timer expiry passed.", flush=True)
