@@ -2,6 +2,8 @@
 
 **Study-ready theory, not marked studied. 240 original practice questions and one compiled 120-question mock available. Full expansion in progress.**
 
+**Verified published inventory (29 November 2026 IST): 240 topic MCQs · 120 compiled mock slots · 10 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46227781371).
+
 [Repository](../../README.md) · [Previous Year Questions](Previous-Year-Questions/README.md) · [Revision](Revision/Nervous-System-Quick-Revision.md) · [References](References.md)
 
 ## Chapter plan
