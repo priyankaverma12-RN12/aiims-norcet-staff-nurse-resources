@@ -2,7 +2,7 @@
 
 State: CLAIMED
 Owner: manual-informatics-cycle02-data-quality-bank10
-Scope: New Cycle 02 Bank10 clinical information system and data quality candidates only; preserve existing Bank09 and historical versions.
+Scope: Cycle 02 Bank10 data integrity and new Bank11 nursing regulatory law and patient safety rights draft only; preserve Bank09 and historical versions.
 Claimed UTC: 2026-11-29T05:47:21.110Z
 Expiry UTC: 2026-11-29T06:17:21.110Z
 
