@@ -1,10 +1,10 @@
 # Oncology and Palliative Care — manual work claim
 
-State: CLAIMED
-Owner: master-pr121-targeted-mock-dedup-20261129
-Scope: Candidate-only Q26/Q29 corrections for confirmed Eye/ENT mock overlap. No publication.
-Claimed UTC: 2026-11-29
-Expiry UTC: End of current execution; explicit release
+State: FREE
+Owner: none
+Scope: Existing PR121 corrected candidate CI and validated release only. No new authorship.
+Claimed UTC: none
+Expiry UTC: none
 
 Baseline production 46209877729/job 141180972078 SUCCESS: 22471 slots, 19129 topic MCQs; Oncology44, zero mock/PYQ. No open overlapping PR at selection. No live credit before deployment. Preserve learner history and five automations.
 
@@ -46,3 +46,8 @@ Bank05 actual archive commit 9d547e62251f4eadb37dd07e5ff445b446fff11d, blob b8a9
 ## Reconciled candidate checkpoint — 29 November 2026
 
 PR121 branch fast-forward to ff001aa1cece7df818da441cae94d8c943c4a320, tree 59d603bc11c5abf44f13a164843b9a960e31070d, parents f52c86ac47740a00544c67ab5eae3eeac3d6bfa4 and e446def965e84f3a6c14a6eb8a6ebe0334ffa520. Exactly eight intended chapter paths against repaired main, six original bank blobs unchanged, evidence blob d0f33b59fac7e0d9cbaf5589a802f18f6b9c89d0 retained, no competing main edits overwritten. No new scored questions or live credit. Actual prior PR121 CI46270634747 SUCCESS and PR119 reconciled CI46270833633 SUCCESS. New exact-head CI pending verification. Pages API has_pages=false, last deployment46270540634 failed configure-pages Not Found after browser pass, no verified production. Preserve prior privacy intent, no visibility change or Pages re-enable without explicit confirmation of public access. No unchanged retry. Own claim released.
+
+
+## Eye/ENT cross-category correction checkpoint — 29 November 2026
+
+New screen: 120 Oncology candidates vs 120 Eye/ENT Mock01 published-file stems, blob a24832b714333dab1f0ea7ecc8f538f71dd48d94, 14400 pairs, zero normalized exact, one lexical flag Q29 vs Eye Q109 same oxygen decision, additional close Q26 vs Eye Q117 postoperative feeding clearance. Replaced only Q26 and Q29 candidate blocks with distinct cervical chyle leak recognition and induced nasal airflow olfaction mechanism respectively, IDs and Medium/Difficult levels and A/D keys retained. Clinical references PMC5288539, UK head/neck guidelines, PMID10864109 and PMID17638776 indexed and reviewed. New eight Roman Hinglish option rationales. 476 new comparisons against other 118 candidates and 120 Eye mock stems, zero exact, max Jaccard .1613, closest Q32 different fluid/complication. Original draft/history preserved. Candidate head 8324098ab8feaee2df6b098f50fbb2246724eb60, readback blob e0692557493c1e18a81de66b00e80a76302383fc, other 14 blocks unchanged=true. New exact-head CI [{"id":46272616144,"status":"queued","conclusion":null}]. Remaining targeted replacement screening against relevant published topic/PYQ banks and exact-head CI before eligibility. No live count credit; Pages remains disabled, preserve privacy, no unchanged retry, no changes to existing published questions. Own claim released.
