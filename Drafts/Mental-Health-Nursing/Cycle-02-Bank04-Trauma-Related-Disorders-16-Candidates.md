@@ -303,19 +303,19 @@
 
 **ID:** MH-C02-060 · **Difficulty:** Medium · **Priority:** HIGH YIELD · Original nursing exam practice
 
-- **A.** Arrange follow-up within one month and advise earlier help if symptoms worsen
+- **A.** Discharge permanently without explaining how to seek further help
 - **B.** Diagnose chronic PTSD solely because the event occurred
 - **C.** Offer compulsory psychologically focused debriefing immediately
-- **D.** Discharge permanently without explaining how to seek further help
+- **D.** Arrange follow-up within one month and advise earlier help if symptoms worsen
 
 <details><summary>Answer aur easy explanation dekho</summary>
 
-**Correct answer: A. Arrange follow-up within one month and advise earlier help if symptoms worsen**
+**Correct answer: D. Arrange follow-up within one month and advise earlier help if symptoms worsen**
 
-- **A.** NICE recent trauma ke baad subthreshold symptoms mein active monitoring consider karti hai. Follow-up arrange karne se emerging difficulties identify ho sakti hain aur worsening symptoms mein patient earlier help le sakta hai.
+- **A.** Active monitoring ka matlab person ko bina follow-up leave karna nahi hai. Clear contact aur planned reassessment useful hote hain.
 - **B.** Trauma exposure alone PTSD diagnosis establish nahi karta. Symptom pattern, duration aur functional impact assess karne hote hain.
 - **C.** Routine psychologically focused debriefing PTSD prevention ke liye recommended nahi hai. Supportive care aur indicated clinical referral more appropriate hain.
-- **D.** Active monitoring ka matlab person ko bina follow-up leave karna nahi hai. Clear contact aur planned reassessment useful hote hain.
+- **D.** NICE recent trauma ke baad subthreshold symptoms mein active monitoring consider karti hai. Follow-up arrange karne se emerging difficulties identify ho sakti hain aur worsening symptoms mein patient earlier help le sakta hai.
 
 **Exam clue:** Active monitoring mein planned follow-up aur earlier return advice dono hote hain.
 
