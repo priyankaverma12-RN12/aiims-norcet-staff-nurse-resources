@@ -1,10 +1,10 @@
 # Hepatobiliary and Pancreatic System manual chapter claim
 
 State: CLAIMED
-Owner: hepatobiliary-coverage-20261129T042811Z
-Scope: Isolated curriculum crosswalk and targeted residual 51/52 topic supplements only, no shared navigation or mock authorship before certification.
-Claimed UTC: 2026-11-29T04:28:11Z
-Expiry UTC: 2026-11-29T04:58:11Z
+Owner: hepatobiliary-pr113-reconcile-20261129T0538Z
+Scope: PR113 three additive chapter-local files only, reconcile and validate existing four originals; bounded adult jaundice coverage mapping. No mock until certified. Preserve concurrent chapters and learner history.
+Claimed UTC: 2026-11-29T05:38:00Z
+Expiry UTC: 2026-11-29T06:08:00Z
 
 ## Released checkpoint — 28 November 2026
 
@@ -82,3 +82,8 @@ Candidate head b640c88d8270221f915c1bb5f0a115f44d549d58. Added 17 distinct resid
 ## Batch 17 released checkpoint — 29 November 2026 IST
 
 Candidate head 9825e4c48ed1eb78c52645db31aae478be8fc3c4. Added 99 originals exactly 33 Easy/33 Medium/33 Difficult across five new banks (hereditary pancreatitis, congenital biliary cysts, adult hepatic trauma, hydatid cysts and gallbladder polyps), 396 individual rationales and 99 clues. Five initial bank writes, three intra-batch objective corrections and inventory exact readbacks passed. Final parser 99 distinct normalized stems, 396 options/rationales, 99 aligned keys and closed details, no structural errors. Zero exact matches against 200 targeted earlier base-bank stems. Previous 91 question files unchanged. Cumulative 1,279 staged originals, 5,116 rationales, 1,279 clues, 52 base banks and 44 supplements (96 question files), six guides and one SVG. Difficulty 406 Easy/471 Medium/402 Difficult. No live credit, mock or PYQ. Bilirubin disorders deferred pending sibling scope clarification. Next bounded INC curriculum reconciliation and remaining genuine gap/deficit checks, then original-exclusive mocks only after meaningful topic coverage certification. Independent clinical/semantic/distractor, source/video, concepts/diagrams, preflight, navigation, latest-main reconciliation and CI gates pending. Other claims, learner history and five hourly schedules preserved. Released only own claim.
+
+
+## Curriculum reconciliation follow-up — 29 November 2026 IST
+
+PR60 already merged at 82f82cf748f5556c271574e3277763e72dd99808. Published baseline 1,283 topic MCQs (1,279 new plus four legacy), zero mocks, one reported adaptation. Draft PR113, head 694eab674642a4b1b97ec15d15ce7a4504ed2414: four additional distinct originals in topics 51A/52A, 2 Easy/2 Medium, 16 separate rationales, four clues, aligned keys and closed details. Exact final bank blobs d80de257ab51e2c2f113d267ccbbf80650d88e49 and dae9238c06cb01931c6e274b34286c86237fd822. Zero normalized exact matches against 36 corresponding prior stems, only three additive chapter-local files. INC BSc and GNM bank-level crosswalk exact blob 4c25dd376f0d341ab49732801ee9ff1aa91625dc. Adult jaundice and sibling scope unresolved, no full curriculum certification or mock authorship. Await actual CI, latest-main reconciliation, safe publication and exact production verification. Expected 1,287 topic MCQs if four integrated, not live credit yet. No other owner or learner history changes. Existing continuation automation explicitly resumed and immediate run accepted; other four settings unchanged. Released own claim.
