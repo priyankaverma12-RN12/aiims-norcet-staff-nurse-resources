@@ -1,8 +1,10 @@
 # Gastrointestinal System manual chapter claim
 
-State: FREE
-Owner: none
-Scope: none
+State: CLAIMED
+Owner: gi-cycle02-diverticular-20261129
+Scope: Cycle 02 isolated draft Bank06 diverticular disease only, preserve published PR53 and other owners.
+Claimed UTC: 2026-11-29T04:20:00Z
+Expiry UTC: 2026-11-29T05:20:00Z
 
 Last owner: gi-b01-20261128-074752Z
 Last checkpoint: c5531a07dd395d711dc9389d472e34b1f2d6e2dc
