@@ -110,15 +110,21 @@ with sync_playwright() as p:
             raise AssertionError("Published JSON does not exactly match deployment snapshot: "+filename)
         print("Published JSON exact readback:",filename,flush=True)
     # Compare public versioned assets with the exact checked-out deployment bytes.
-    asset_versions={"styles.css":"12.16-videos","app.js":"12.13-bank-versions","titles.js":"12.13-bank-versions","progress.js":"12.16-videos","routine.js":"12.15-history","study-ui.js":"12.15-history","quiz.js":"12.13-bank-versions","media.js":"11.9.2","favicon.svg":"1"}
+    asset_versions={"styles.css":"12.16-videos","app.js":"12.17-source-snapshot","titles.js":"12.13-bank-versions","progress.js":"12.16-videos","routine.js":"12.15-history","study-ui.js":"12.15-history","quiz.js":"12.13-bank-versions","media.js":"11.9.2","favicon.svg":"1"}
     for filename,version in asset_versions.items():
         response=api.get(urljoin(base,filename)+"?v="+version+"&build="+commit,headers={"Cache-Control":"no-cache"})
         assert response.ok and response.body()==(site/filename).read_bytes(), f"Published asset differs: {filename}"
         print("Published versioned asset exact readback:",filename,flush=True)
+    # Verify served chapter sources, not just the metadata or a mocked raw response.
+    for source in ("Chapters/NORCET-Full-Chapter-Index.md", "Chapters/Respiratory-System/MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md", "Chapters/Neurological-System/README.md", "Chapters/Pharmacology/README.md"):
+        response=api.get(urljoin(base,"source-cache/"+source)+"?build="+commit,headers={"Cache-Control":"no-cache"})
+        assert response.ok and response.body()==(site.parent/source).read_bytes(), "Published chapter source differs: "+source
+        print("Published chapter source exact readback:",source,flush=True)
     api.dispose()
     browser=p.chromium.launch()
     for width,height in [(1440,900),(390,844)]:
         ctx=browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce")
+        ctx.route("https://raw.githubusercontent.com/**/*.md", lambda route: route.abort())
         page=ctx.new_page()
         def go(params):
             page.goto(base+"?"+urlencode({**params,"build":commit}),wait_until="domcontentloaded")
