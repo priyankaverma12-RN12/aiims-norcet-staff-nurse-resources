@@ -1,10 +1,10 @@
 # Oncology and Palliative Care — manual work claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: oncology-cycle03-bank05-20261129T1339Z
+Scope: Cycle03 Bank05 cancer-related lymphoedema nursing, draft only.
+Claimed UTC: 2026-11-29T13:39:00Z
+Expiry UTC: 2026-11-29T14:09:00Z
 
 Baseline production 46209877729/job 141180972078 SUCCESS: 22471 slots, 19129 topic MCQs; Oncology44, zero mock/PYQ. No open overlapping PR at selection. No live credit before deployment. Preserve learner history and five automations.
 
