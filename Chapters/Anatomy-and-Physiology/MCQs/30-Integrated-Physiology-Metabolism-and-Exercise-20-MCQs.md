@@ -2,6 +2,25 @@
 
 **Original practice | Medium/Difficult | Unattempted.** Not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary study and examination practice. All 20 existing MCQs remain original practice. Kerala PSC 222/2023 booklet A Q25–Q26 were matched against official question-paper and final-key text; PDF page rendering failed. These are conceptual links, not original authorship. No official NORCET item was authenticated. Video titles, descriptions and published chapter markers were checked, not complete playback. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Exam evidence – official Staff Nurse question paper | [Kerala PSC Staff Nurse Grade II Health Services, 222/2023, 9 November 2023, booklet A, Q25–Q26](https://www.keralapsc.gov.in/sites/default/files/2023-11/222_2023_a.pdf#page=4) | Q25 vivid dreaming in REM sleep (same core concept as bank Q18); Q26 postoperative compression stockings and venous return (related to bank Q2–Q3). |
+| Official final answer key PDF | [Kerala PSC 222/2023 booklet A](https://www.keralapsc.gov.in/sites/default/files/2023-12/222_2023_slsx.pdf) | Q25 A (REM sleep), Q26 D (promote venous return). Historical exam answer; compression use depends on patient assessment. |
+| Concept video | [Pearson – Muscle metabolism and ATP production during exercise](https://www.pearson.com/channels/anp/study-guides/muscle-metabolism-and-atp-production-during-exercise/video-lessons) | Publisher video lessons on energy systems; possible access restrictions. |
+| MCQ practice video | [Nursing Wallah – RRB Nursing Superintendent General Science Part 7, NORCET 10](https://www.youtube.com/watch?v=_OYQ9sXW2DI) | Published marker 40:34 body temperature regulation; mixed exam-style practice. |
+| MCQ practice video | [NORCET 10 Blood Transfusion, IV Therapy and Vital Signs](https://www.youtube.com/watch?v=RpMSsU42K4o) | Published marker 34:23 temperature and fever patterns. |
+| Practice questions | [OpenStax chapter 10 critical thinking questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/10-critical-thinking-questions) | Publisher exercise on creatine phosphate and early ATP supply (bank Q6). |
+| Practice questions | [OpenStax chapter 10 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/10-review-questions) | Muscle physiology and energy metabolism. |
+| Textbook | [OpenStax 10.3 Muscle fiber contraction and relaxation](https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation) | ATP sources and muscle energy systems. |
+| Textbook | [OpenStax 24.2 Carbohydrate metabolism](https://openstax.org/books/anatomy-and-physiology-2e/pages/24-2-carbohydrate-metabolism) | Glycolysis, glycogen, gluconeogenesis and oxidative phosphorylation. |
+| Textbook | [OpenStax 24.6 Energy and heat balance](https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance) | Thermoregulation and heat transfer. |
+| Textbook | [NCBI Bookshelf – Exercise physiology](https://www.ncbi.nlm.nih.gov/books/NBK482280/) | Exercise oxygen use and energy systems. |
+| Textbook | [OpenStax Fundamentals of Nursing 28.1 Concepts of sleep and rest](https://openstax.org/books/fundamentals-nursing/pages/28-1-concepts-of-sleep-and-rest) | REM and NREM sleep stages. |
+
 ### Q1. During moderate dynamic exercise, which change usually helps increase oxygen delivery to active skeletal muscles?
 
 **Difficulty:** Difficult | **Priority:** High

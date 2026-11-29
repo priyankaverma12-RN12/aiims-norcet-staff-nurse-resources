@@ -2,6 +2,25 @@
 
 **Original practice | Medium/Difficult | Unattempted.** Not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary study and examination practice. All 20 existing MCQs remain original practice. Kerala PSC 222/2023 booklet A Q5–Q6 were matched to the official final key in extracted text; visual retrieval failed. The separate 52/2023/OL Q2 was visually verified on PDF page 1. These are conceptual links, not original authorship. No official NORCET item was authenticated. Video titles, descriptions and published chapter markers were checked, not complete playback. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Exam evidence – official Staff Nurse question paper | [Kerala PSC Staff Nurse Grade II Health Services, 222/2023, 9 November 2023, booklet A, Q5–Q6](https://www.keralapsc.gov.in/sites/default/files/2023-11/222_2023_a.pdf#page=1) | Q5 innermost eye coat; Q6 unpaired laryngeal cartilage among the listed options. Related to bank Q4 and Q18; cricoid is also unpaired but not an option in that exam. |
+| Official final answer key PDF | [Kerala PSC 222/2023 booklet A](https://www.keralapsc.gov.in/sites/default/files/2023-12/222_2023_slsx.pdf) | Q5 D (retina), Q6 B (thyroid cartilage). Text checked; image retrieval failed. |
+| Exam evidence – official Staff Nurse final answer key PDF | [Kerala PSC 52/2023/OL, 21 March 2023, alpha A, Q2](https://www.keralapsc.gov.in/sites/default/files/2023-03/final_answer_key_3.pdf#page=1) | D (trigeminal nerve); related to bank Q15 and Q20. Official PDF page visually checked. |
+| Concept video | [PW Nursing College Prep – Human Eye Structure Explained](https://www.youtube.com/watch?v=rMmGCyXEIMU) | Model-based lecture covering iris, pupil, vitreous humor and extraocular muscles (bank Q1–Q4). |
+| Concept video | [Nursing Wallah – Eye Anatomy and Physiology, NORCET 6](https://www.youtube.com/watch?v=knOaWAixuiQ) | Eye layers and specialized cells. |
+| MCQ practice video | [GS India – Eyes MCQ for Nursing Competitive Exams](https://www.youtube.com/watch?v=bSc66vwFzLk) | Eye anatomy practice for nursing recruitment. |
+| MCQ practice video | [GS India – Eyes, Ear, Nerves Anatomy MCQ for Staff Nurse and CHO](https://www.youtube.com/watch?v=l2OdcBCLM7A) | Mixed sensory anatomy exam-style practice. |
+| Practice questions | [OpenStax chapter 14 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-review-questions) | Publisher sensory physiology practice. |
+| Practice questions | [OpenStax chapter 22 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-review-questions) | Upper airway and respiratory anatomy practice. |
+| Textbook | [OpenStax 14.1 Sensory perception](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception) | Vision, hearing, equilibrium, taste and smell. |
+| Textbook | [OpenStax 14.2 Central processing](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing) | Sensory pathways and visual processing. |
+| Textbook | [OpenStax 22.1 Organs and structures of the respiratory system](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system) | Laryngeal cartilages, vocal folds and nasal conchae. |
+
 ### Q1. Which extraocular muscle elevates the upper eyelid in normal voluntary opening?
 
 **Difficulty:** Medium | **Priority:** Medium

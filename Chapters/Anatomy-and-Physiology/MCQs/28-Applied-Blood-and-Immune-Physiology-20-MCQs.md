@@ -2,6 +2,25 @@
 
 **Original practice | Medium/Difficult | Unattempted.** Not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary study and examination practice. All 20 existing MCQs remain original practice. Kerala PSC Staff Nurse 52/2023/OL Q43 and Q77 were verified visually on final-key PDF pages 5 and 9; Q77 is related to hematocrit, not the same calculation as bank Q1. These are conceptual links, not original authorship. No official NORCET item was authenticated. Video titles, descriptions and published chapter markers were checked, not complete playback. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Exam evidence – official Staff Nurse final answer key PDF | [Kerala PSC Staff Nurse Grade II (SR for SC/ST), 52/2023/OL, 21 March 2023, alpha A, Q43](https://www.keralapsc.gov.in/sites/default/files/2023-03/final_answer_key_3.pdf#page=5) | Official answer D (isoimmune reaction); clinical application of immune responses in transfusion. PDF page visually checked. |
+| Exam evidence – official Staff Nurse final answer key PDF | [Same examination, Q77](https://www.keralapsc.gov.in/sites/default/files/2023-03/final_answer_key_3.pdf#page=9) | Official answer C (increased hematocrit is the exception to normal pregnancy blood changes); related to bank Q1. PDF page visually checked. |
+| Concept video | [Nursing Wallah – Blood, Cell and Tissue, NORCET 8](https://www.youtube.com/watch?v=LjzXHASh_jc) | Published markers 1:37:40 erythrocytes; 2:17:40 blood groups and clotting factors. |
+| MCQ practice video | [NORCET 10 Hematology Countdown](https://www.youtube.com/watch?v=DM1gG3aDWk4) | Hematology exam-style revision; publisher lists transfusion compatibility at 1:44:03. |
+| MCQ practice video | [NORCET 10 Blood Transfusion, IV Therapy and Vital Signs](https://www.youtube.com/watch?v=RpMSsU42K4o) | Fever patterns at 34:23; mixed-topic practice relevant to bank Q19. |
+| Practice questions | [OpenStax chapter 18 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/18-review-questions) | Publisher practice on blood cells and clotting. |
+| Practice questions | [OpenStax chapter 21 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-review-questions) | Publisher practice on innate and adaptive immunity. |
+| Textbook | [OpenStax 18.1 Overview of blood](https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood) | Hematocrit and blood composition. |
+| Textbook | [OpenStax 18.3 Erythrocytes](https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes) | Red cell structure, hemoglobin and iron recycling. |
+| Textbook | [OpenStax 18.5 Hemostasis](https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis) | Clotting cascade and fibrin stabilization. |
+| Textbook | [OpenStax 21.2 Innate immune response](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response) | Inflammation, fever and phagocytes. |
+| Textbook | [OpenStax chapter 21 review](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-chapter-review) | Antigen presentation, lymphocytes and immune memory. |
+
 ### Q1. A blood sample contains 45 mL of packed red cells per 100 mL of whole blood. What is the hematocrit?
 
 **Difficulty:** Difficult | **Priority:** High
