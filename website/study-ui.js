@@ -64,7 +64,7 @@ function isIndexDocument(p){return /\/(?:README|[^/]*[- ]Index|[^/]*-Topic-Cover
 // A chapter overview can aggregate categories; a section index must not.
 const indexSectionKinds=Object.freeze({'Concepts':'theory','MCQs':'mcq','Mock-Tests':'mock','Previous-Year-Questions':'pyq','External-Practice-MCQs':'external','Revision':'revision'});
 function indexScopeKind(p){return indexSectionKinds[p.split('/')[2]]||null}
-function indexLinkKind(target,meta){const folder=target.split('/')[2];return meta.type==='Mock test'||meta.type==='Draft question set'?'mock':indexSectionKinds[folder]||'other'}
+function indexLinkKind(target,meta){const folder=target.split('/')[2];return meta.type==='Imported practice'?'external':meta.type==='Mock test'||meta.type==='Draft question set'?'mock':indexSectionKinds[folder]||'other'}
 function indexKindLabel(kind){return ({external:'External practice',revision:'Revision'}[kind]||studyFolderLabel(kind))}
 function compactIndex(content,p,catalog){
  if(!isIndexDocument(p)||!catalog)return;
