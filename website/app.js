@@ -130,14 +130,66 @@ function mountMobileReader(){
 function compactMobileBank(content,p){
  if(p.endsWith('/')||/\/README\.md$/i.test(p)||(!/\/(MCQs|Mock-Tests|Previous-Year-Questions|External-Practice-MCQs)\//.test(p)&&!progressCatalog?.some(r=>r.path===p&&r.slots>0)))return;
  const children=[...content.children],first=children.find(e=>e.matches('.pyq-card')||(/^H[2-6]$/.test(e.tagName)&&/^(?:Q(?:uestion)?\s*)?\d+[.):]\s+/i.test(e.textContent.trim())));
- const prefix=first?children.slice(0,children.indexOf(first)):[],details=node('details',undefined,'mobile-bank-context');
- details.append(node('summary','Source notes, videos and topic context'));
- const table=node('table',undefined,'bank-reference-table'),thead=node('thead'),hr=node('tr');for(const label of ['Reference type','Source / link']){const th=node('th',label);th.scope='col';hr.append(th)}thead.append(hr);table.append(thead);const tbody=node('tbody'),seen=new Set();
- function add(href,label,type){let url;try{url=new URL(href,location.href);if(!['https:','http:'].includes(url.protocol)||seen.has(url.href))return}catch{return}seen.add(url.href);const row=node('tr'),link=node('a',label||url.hostname);link.href=url.href;link.target='_blank';link.rel='noopener noreferrer';const cell=node('td');cell.append(link);row.append(node('td',type),cell);tbody.append(row)}
- add(git+encodeRepoPath(p),'Original question bank on GitHub','Original study material');
- for(const link of content.querySelectorAll('a[href]')){const href=link.getAttribute('href');if(!href||href.startsWith('#')||href.startsWith('?doc='))continue;let u;try{u=new URL(href,location.href)}catch{continue}if(u.origin===location.origin)continue;const label=link.textContent.trim(),descriptor=label+' '+u.href;const type=/(?:youtube\.com|youtu\.be)/i.test(u.hostname)?'Video':/answer\s*key/i.test(descriptor)?'Answer key':/\.pdf(?:$|[?#])/i.test(u.href)?'PDF':/norcet|staff\s*nurse|hprca|exam|question\s*paper/i.test(descriptor)?'Exam / practice source':'Source / topic reference';add(u.href,label,type)}
- table.append(tbody);details.append(node('p','Links are taken from the original study material. A link alone does not establish official PYQ provenance.','muted'),table,...prefix);
- if(first)first.before(details);else content.prepend(details);content.classList.add('compact-mobile-bank');
+ const prefix=first?children.slice(0,children.indexOf(first)):[],details=node('details',undefined,'mobile-bank-context'),footer=node('details',undefined,'bank-supporting-references');
+ details.append(node('summary','Exam sources, concept videos and MCQ practice'));footer.append(node('summary','Books, PDFs and supporting references'));
+ const records=new Map(),priority={'Exam evidence':0,'Past paper / reported source':1,'Answer key':2,'Concept video':3,'MCQ practice video':4,'Video':5,'Practice questions':6,'Exam information':7,'Textbook / reference':8,'PDF / reference':9,'Original study material':10};
+ const clean=t=>String(t||'').replace(/\s+/g,' ').trim();
+ function register(href,label,type,note='',question=''){
+  let url;try{url=new URL(href,location.href);if(!['https:','http:'].includes(url.protocol))return}catch{return}
+  const local=url.origin===location.origin;if(local&&(!url.searchParams.has('doc')||!safe(url.searchParams.get('doc'))))return;
+  const key=url.href,existing=records.get(key);if(existing){if(priority[type]<priority[existing.type]){existing.type=type;existing.label=label||existing.label}if(note)existing.notes.add(note);if(question)existing.questions.add(question);return}
+  records.set(key,{url,label:label||url.hostname,type,notes:new Set(note?[note]:[]),questions:new Set(question?[question]:[])});
+ }
+ function classify(url,label,declared,context){
+  const d=clean(declared+' '+label),v=clean(context);
+  if(/(^|\.)youtube\.com$|^youtu\.be$|(^|\.)youtube-nocookie\.com$/i.test(url.hostname)){
+   if(/mcq|quiz|question.{0,15}(?:practice|answer)|practice.{0,15}question/i.test(d))return 'MCQ practice video';
+   if(/concept|lecture|lesson|tutorial|explanation/i.test(d)||/^concept video\s*:/i.test(v))return 'Concept video';
+   if(/\bMCQ practice\b/i.test(v)&&!/concept.{0,10}video/i.test(v))return 'MCQ practice video';
+   return 'Video';
+  }
+  if(/answer[ -]?key|final.key/i.test(d+' '+url.pathname))return 'Answer key';
+  if(/official (?:recruitment |exam )?booklet|retrieved (?:source|memory.based|question)|question report|reported question|historical source|exam evidence/i.test(d))return 'Exam evidence';
+  if(/previous.year|\bpyq\b|memory.based|paper (?:listing|archive)|(?:omr|question|exam) paper|staff nurse exam archive/i.test(d+' '+(url.searchParams.get('doc')||'')+' '+url.pathname))return 'Past paper / reported source';
+  if(/review questions|practice questions|publisher practice|practice quiz/i.test(d))return 'Practice questions';
+  if(/norcet|hprca|staff nurse|exam (?:portal|information|advertisement)/i.test(d))return 'Exam information';
+  return /\.pdf$/i.test(url.pathname)?'PDF / reference':'Textbook / reference';
+ }
+ register(git+encodeRepoPath(p),'Original question bank on GitHub','Original study material');
+ const structured=new Set(),movedNotes=[];
+ // Consume only simple, explicitly labelled reference tables; retain all original notes and question-level evidence.
+ for(const t of content.querySelectorAll(':scope > table')){
+  const headers=[...t.querySelectorAll('thead th')].map(x=>clean(x.textContent).toLowerCase()),rows=[...t.querySelectorAll('tbody tr')];
+  if(headers.length!==3||!['resource type','reference type'].includes(headers[0])||headers[1]!=='source'||headers[2]!=='how to use'||!rows.length||!rows.every(row=>row.cells.length===3&&row.querySelectorAll('a[href]').length===1&&row.cells[1].querySelector('a[href]')&&!row.querySelector('[id],img,details')))continue;
+  let heading=t.previousElementSibling;const notes=[];while(heading&&heading.tagName==='P'){notes.unshift(heading);heading=heading.previousElementSibling}
+  if(!heading||!/^H[2-6]$/.test(heading.tagName)||!/^notes and references$/i.test(clean(heading.textContent)))continue;
+  for(const row of rows){const link=row.cells[1].querySelector('a'),url=new URL(link.href,location.href),type=classify(url,link.textContent,row.cells[0].textContent,'');register(url.href,clean(link.textContent),type,clean(row.cells[2].textContent));structured.add(link)}
+  movedNotes.push(heading,...notes);t.remove();
+ }
+ let current='';
+ for(const child of children){
+  if(!content.contains(child))continue;
+  if(/^H[2-6]$/.test(child.tagName)){const q=clean(child.textContent).match(/^(?:Q(?:uestion)?\s*)?(\d+)[.):]\s+/i);if(q)current='Bank Q'+q[1]}
+  for(const link of child.querySelectorAll('a[href]')){
+   if(structured.has(link)||link.closest('.pyq-source-links,.pyq-exam-source'))continue;
+   const raw=link.getAttribute('href');if(!raw||raw.startsWith('#'))continue;let url;try{url=new URL(link.href,location.href)}catch{continue}
+   if(url.origin===location.origin&&!/Previous-Year-Questions\//i.test(url.searchParams.get('doc')||''))continue;
+   const label=clean(link.textContent),context=clean(link.closest('p,li,td')?.textContent||''),type=classify(url,label,'',context);
+   // Only carry explicit evidence annotations; never invent original paper numbers or infer a PYQ match.
+   const evidence=/^(?:exam evidence|published exam source)\s*:/i.test(context),note=evidence?context:'';
+   const card=link.closest('.pyq-card'),cardLabel=clean(card?.querySelector('.pyq-number')?.textContent||'');
+   register(url.href,label,type,note,type==='Exam evidence'||evidence?(cardLabel||current):'');
+  }
+ }
+ // Replace plain reference-only bibliography lines with the consolidated footer table, preserving the heading anchor.
+ for(const h of children.filter(e=>content.contains(e)&&/^H[2-6]$/.test(e.tagName)&&/^references$/i.test(clean(e.textContent)))){const para=h.nextElementSibling;if(!para||para.tagName!=='P'||para.id)continue;const links=[...para.querySelectorAll('a[href]')];if(!links.length||!links.every(l=>records.has(l.href)))continue;const clone=para.cloneNode(true);clone.querySelectorAll('a').forEach(l=>l.remove());if(/^[\s·|,;–—-]*$/.test(clone.textContent)){movedNotes.push(h);para.remove()}}
+ const table=(items,cls)=>{const t=node('table',undefined,'bank-reference-table '+cls),head=node('thead'),hr=node('tr');for(const label of ['Reference type','Source / link','How to use']){const th=node('th',label);th.scope='col';hr.append(th)}head.append(hr);t.append(head);const body=node('tbody');for(const item of items){const row=node('tr');row.dataset.referenceKind=item.type;const link=node('a',item.label);link.href=item.url.href;if(item.url.origin!==location.origin){link.target='_blank';link.rel='noopener noreferrer'}const cell=node('td');cell.append(link);const description=[...item.questions].length?[...item.questions].join(', ')+' · ':'';row.append(node('td',item.type),cell,node('td',description+([...item.notes].join(' · ')||(item.type==='Past paper / reported source'?'Related exam practice; exact match not established.':item.type==='Exam evidence'?'See original question evidence; not necessarily an official PYQ.':'Supplementary resource.'))));body.append(row)}t.append(body);return t};
+ const all=[...records.values()].sort((x,y)=>priority[x.type]-priority[y.type]),top=all.filter(x=>priority[x.type]<8),bottom=all.filter(x=>priority[x.type]>=8);
+ details.append(node('p','Exam references and videos are supplementary unless the original question evidence identifies a verified paper and question number.','muted'));
+ if(top.length)details.append(table(top,'bank-practice-table'));else details.append(node('p','No exam or video links are documented for this bank yet.','muted'));
+ const kept=prefix.filter(e=>content.contains(e)&&!movedNotes.includes(e));details.append(...kept);
+ footer.append(...movedNotes,table(bottom,'bank-support-table'));
+ if(first)first.before(details);else content.prepend(details);content.append(footer);content.classList.add('compact-mobile-bank');
 }
 function mountPageWelcome(){
  const header=document.querySelector('.topbar'),locationBar=$('reading-position')?.closest('.reading-location');

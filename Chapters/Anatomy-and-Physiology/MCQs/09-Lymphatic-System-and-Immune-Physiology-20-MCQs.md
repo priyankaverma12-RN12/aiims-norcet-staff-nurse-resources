@@ -2,6 +2,24 @@
 
 **Original practice | Medium/Difficult | Unattempted.** These are not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary topic study and exam practice. All 20 existing questions remain original practice. Official Staff Nurse exam listing and answer key are general examination resources; the linked paper could not be retrieved, so no exact question number is asserted. Video relevance was checked from indexed titles and descriptions, not full playback. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Official Staff Nurse paper listing | [Kerala PSC 87/2025, 18 July 2025](https://www.keralapsc.gov.in/ml/node/53712) | General exam practice; linked question paper could not be retrieved, no topic match authenticated. |
+| Official final answer key PDF | [Kerala PSC 87/2025 final key](https://www.keralapsc.gov.in/sites/default/files/2025-08/final_key_staff_nurse_grii.pdf) | Official key retrieved as text; visual rendering unavailable; use matching booklet code. |
+| Official NORCET information | [AIIMS NORCET-10 notice](https://www.aiimsexams.ac.in/advertisement/699d90c3a5c5ab7d59ac721b) | Official exam information only, not a question paper. |
+| Concept video | [Lymphatic system anatomy and physiology – GNM nursing one-shot](https://www.youtube.com/watch?v=BYrQ2kQOoyw) | Nursing-oriented anatomy and physiology per indexed description. |
+| Concept video | [How the Lymphatic System Works](https://www.youtube.com/watch?v=RALKXuNpmHU) | Fluid balance, lymph vessels and immune organs. |
+| MCQ practice video | [Lymphatic System Multiple Choice Questions – Anatomy and Physiology for Nurses](https://www.youtube.com/watch?v=ufI4S6YrTlw) | Nursing exam revision MCQs; not authenticated past-paper questions. |
+| Practice questions | [OpenStax chapter 21 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-review-questions) | Publisher questions on lymph drainage, immune cells and antibodies. |
+| Textbook | [OpenStax 21.1 Anatomy of lymphatic and immune systems](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems) | Lymph vessels, nodes, spleen and thymus. |
+| Textbook | [OpenStax 21.2 Innate immune response](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response) | Complement, NK cells and inflammation. |
+| Textbook | [OpenStax 21.3 T lymphocytes](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-3-the-adaptive-immune-response-t-lymphocytes-and-their-functional-types) | T-cell function and antigen recognition. |
+| Textbook | [OpenStax 21.4 B lymphocytes and antibodies](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies) | Immunoglobulins and adaptive immunity. |
+
 ### Q1. What is a major physiological function of lymphatic vessels?
 
 **Difficulty:** Medium | **Priority:** Medium

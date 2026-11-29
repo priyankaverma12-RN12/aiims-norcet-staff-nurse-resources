@@ -2,6 +2,24 @@
 
 **Original practice | Medium/Difficult | Unattempted.** These are not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary study and examination practice. All 20 original MCQs remain original practice. The official Kerala PSC listing and final key correspond to the same exam; the question paper download was unavailable, so no topic-level paper question number or exact match is asserted. Video relevance is based on indexed titles and descriptions, not full playback. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Official Staff Nurse paper listing | [Kerala PSC 87/2025 (18 July 2025)](https://www.keralapsc.gov.in/ml/node/53712) | Full examination practice; linked question paper could not be retrieved |
+| Official final answer key PDF | [Kerala PSC 87/2025 final key](https://www.keralapsc.gov.in/sites/default/files/2025-08/final_key_staff_nurse_grii.pdf) | Official key retrieved as text; visual rendering unavailable; use matching booklet code |
+| Official NORCET information | [AIIMS NORCET examination archive](https://www.aiimsexams.ac.in/landingpage/courses/advertisement/66ab7926ebb3815a4b707804) | Official notices, not a question paper |
+| Concept video | [Respiratory system introduction – NORCET 8](https://www.youtube.com/watch?v=NPXIOltIKcI) | Anatomy and physiology lecture per published description |
+| MCQ practice video | [Dear Competitive Exams – Respiration Physiology MCQs](https://www.youtube.com/watch?v=nLSz8qI5Pgo) | 30 practice MCQs per description on breathing, volumes, gas transport and control; not authenticated PYQs |
+| Practice questions | [OpenStax chapter 22 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-review-questions) | Publisher practice on airways, breathing and gas exchange |
+| Textbook | [OpenStax 22.1 Respiratory structures](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system) | Airways, alveoli and respiratory zones |
+| Textbook | [OpenStax 22.2 The lungs](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs) | Lung anatomy, pleura and circulation |
+| Textbook | [OpenStax 22.3 The process of breathing](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing) | Ventilation, lung volumes and control |
+| Textbook | [OpenStax 22.4 Gas exchange](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange) | Diffusion and partial pressure gradients |
+| Textbook | [OpenStax 22.5 Transport of gases](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases) | Oxygen and carbon dioxide transport |
+
 ### Q1. Which alveolar cells form most of the thin surface for gas exchange?
 
 **Difficulty:** Medium | **Priority:** Medium

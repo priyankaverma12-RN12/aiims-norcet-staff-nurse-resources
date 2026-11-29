@@ -1149,6 +1149,8 @@ html[data-theme=dark]{--period-accuracy-bg:#243e53;--period-accuracy-ink:#a6d9ff
 .personal-page .study-panel>summary{display:none}
 .personal-page .study-panel-body{padding:.45rem}
 
+/* Practice-first references: separate exam links from bibliography. */
+.study-ui .bank-supporting-references{margin:1rem 0;padding:.5rem;border:1px solid var(--line);border-radius:8px}.bank-supporting-references>summary{min-height:44px;cursor:pointer;font-weight:700}.bank-reference-table th:first-child{width:24%}.bank-reference-table th:nth-child(2){width:39%}.bank-reference-table td{vertical-align:top;white-space:normal;overflow-wrap:anywhere}.bank-reference-table td:first-child{font-weight:650;color:var(--accent)}.bank-reference-table tr[data-reference-kind='Exam evidence'] td:first-child,.bank-reference-table tr[data-reference-kind='Past paper / reported source'] td:first-child{color:var(--ink)}@media(max-width:600px){.bank-reference-table{font-size:.78rem}.bank-reference-table td,.bank-reference-table th{padding:.35rem}.bank-reference-table th:first-child{width:25%}.bank-reference-table th:nth-child(2){width:40%}}
 
 /* Progress inventory: one readable overview, independent of completion metrics. */
 #progress-summary .progress-inventory{display:flex;flex-direction:column;align-items:stretch;gap:.85rem;grid-column:1/-1;padding:1rem}

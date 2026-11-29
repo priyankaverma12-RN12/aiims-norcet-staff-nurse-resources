@@ -39,3 +39,6 @@ console.log('Results, classification and original rationale preservation tests p
 const {performanceFeedback}=require('./quiz.js');
 for(const [score,level,celebrate] of [[100,'perfect',true],[80,'strong',true],[79.9,'good',false],[60,'good',false],[59.9,'developing',false],[40,'developing',false],[39.9,'review',false],[20,'review',false],[0,'review',false],[-5,'review',false]]){const f=performanceFeedback(score);assert.equal(f.level,level);assert.equal(f.celebrate,celebrate);assert(f.greeting&&f.advice)}
 console.log('Score-based learning and exam feedback boundaries passed.');
+
+// Legacy attempts explicitly without deductions must remain valid after the new default.
+assert.deepEqual(validateAttempt({...saved,penalty:0},bank.items),{...saved,penalty:0});
