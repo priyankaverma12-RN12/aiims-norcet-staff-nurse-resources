@@ -1,10 +1,10 @@
 # Oncology and Palliative Care — manual work claim
 
-State: FREE
-Owner: none
-Scope: Existing PR121 reconciled candidate CI and validated release only. No new authorship.
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: master-pr121-targeted-mock-dedup-20261129
+Scope: Candidate-only Q26/Q29 corrections for confirmed Eye/ENT mock overlap. No publication.
+Claimed UTC: 2026-11-29
+Expiry UTC: End of current execution; explicit release
 
 Baseline production 46209877729/job 141180972078 SUCCESS: 22471 slots, 19129 topic MCQs; Oncology44, zero mock/PYQ. No open overlapping PR at selection. No live credit before deployment. Preserve learner history and five automations.
 
