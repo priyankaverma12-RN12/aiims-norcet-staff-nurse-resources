@@ -2,6 +2,18 @@
 
 State: CLAIMED
 Owner: skin-cycle03-hair-nails-20261129
+Scope: own extension to isolated Bank04 inflammatory facial and papulosquamous dermatoses. Preserve Bank01–03 and targeted replacement handoff. No live content edit.
+Claimed UTC: 2026-11-29T13:48:20.389Z
+Expiry UTC: 2026-11-29T14:18:20.389Z
+
+Bank03 1c9a8e3da5120b9feb1a6c3cddbd80669cbd8e84 blob dadc9598690c33e779a73e25292080bf4b845bea. Total 72 candidates/288 rationales. Bank03 8004 bounded comparisons including internal, zero exact, one lexical flag with alopecia morphology, different lesion objective.
+
+Prior lease:
+
+# Integumentary System and Burns manual chapter claim
+
+State: CLAIMED
+Owner: skin-cycle03-hair-nails-20261129
 Scope: own extension to isolated Bank03 benign skin lesions and cutaneous tumor assessment draft. Bank01/02 and targeted correction handoff preserved. No live edit.
 Claimed UTC: 2026-11-29T13:43:58.949Z
 Expiry UTC: 2026-11-29T14:13:58.949Z
