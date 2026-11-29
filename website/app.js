@@ -8,7 +8,10 @@ const libraryPage=standalone&&params.get('library')==='1',savedPage=standalone&&
 function safe(p){return typeof p==='string'&&p.startsWith('Chapters/')&&!/[?#%\\\u0000-\u001f]/.test(p)&&!p.split('/').some(x=>x==='..'||x==='.')}
 function route(p,hash=''){return '?doc='+encodeURIComponent(p)+hash;}
 async function read(p){
- const url=raw+encodeRepoPath(p);let failure;
+ if(!safe(p))throw Error("Invalid chapter path");
+ const encoded=encodeRepoPath(p);
+ try{const local=await fetch(new URL("source-cache/"+encoded,location.href),{cache:"no-cache"});if(local.ok&&!/text\/html/i.test(local.headers.get("content-type")||""))return await local.text()}catch(e){/* Older deployments may not have a snapshot. */}
+ const url=raw+encoded;let failure;
  for(let attempt=0;attempt<3;attempt++){
   let res;try{res=await fetch(url,{cache:'no-cache'});if(res.ok)return await res.text()}catch(e){failure=e}
   if(res&&!res.ok){failure=Error('Source unavailable ('+res.status+') for '+p);if(res.status!==429&&res.status<500)throw failure}
