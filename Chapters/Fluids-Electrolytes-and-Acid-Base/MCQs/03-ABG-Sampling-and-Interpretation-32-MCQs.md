@@ -120,61 +120,61 @@
 
 </details>
 
-### Q61. What is the intended purpose of a modified Allen test before radial arterial sampling where local policy uses it?
+### Q61. Which routinely reported arterial blood gas parameter is expressed as a dimensionless number rather than a pressure or concentration unit?
 
-**Question ID:** FEA-B01-061 | **Difficulty:** Easy | **Priority:** High | **Topic:** ABG circulation assessment | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** FEA-B01-061 | **Difficulty:** Easy | **Priority:** High | **Topic:** ABG pH reporting units | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Measure serum sodium
-- **B.** Measure respiratory rate
-- **C.** Assess collateral blood supply to the hand
-- **D.** Determine blood group
+- **A.** PaO2
+- **B.** PaCO2
+- **C.** pH
+- **D.** Bicarbonate concentration
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Assess collateral blood supply to the hand**
+**Correct answer: C. pH**
 
-**A. Incorrect:** Sodium ke liye laboratory electrolyte measurement hoti hai, Allen test nahi.
+**A. Incorrect:** PaO2 oxygen ki partial pressure batata hai. Isko aam taur par mmHg ya kPa mein report kiya jata hai, isliye iski pressure unit hoti hai.
 
-**B. Incorrect:** Respiratory rate breathing count se pata chalta hai; hand circulation test se nahi.
+**B. Incorrect:** PaCO2 carbon dioxide ki partial pressure hai. Iski bhi pressure unit hoti hai, jaise mmHg ya kPa.
 
-**C. Correct:** Test hand mein alternate arterial supply assess karne mein help karta hai. Abnormal result ya uncertain circulation mein local policy aur clinician review follow karna chahiye; test alone safety guarantee nahi hai.
+**C. Correct:** pH hydrogen ion activity ke logarithmic scale par acidity ya alkalinity ko represent karta hai. Iske saath mmHg ya mmol/L jaisi pressure ya concentration unit nahi lagti. Nurse pH ko uske appropriate reference interval mein interpret karti hai.
 
-**D. Incorrect:** Blood group antigen testing se determine hota hai; Allen test blood type nahi batata.
+**D. Incorrect:** Bicarbonate ek concentration hai. Iski report aam taur par mmol/L ya mEq/L mein hoti hai, isliye yeh dimensionless pH value se alag hai.
 
-**Exam clue:** Allen test collateral hand circulation assess karta hai.
+**Exam clue:** pH number hota hai, PaCO2 aur PaO2 pressures hain.
 
-**Clinical reference:** [Relevant clinical source](https://openstax.org/books/clinical-nursing-skills/pages/10-4-blood-sampling).
+**Clinical reference:** [Relevant clinical source](https://pmc.ncbi.nlm.nih.gov/articles/PMC9416819/).
 
-**Related video:** Specific verified video mapping pending; no invented link.
+**Related video:** [Chapter-level MCQ practice](https://www.youtube.com/watch?v=K55DcDIdgo8). Exact-question match and timestamp not verified.
 
 </details>
 
-### Q62. What is the main reason for applying firm direct pressure after arterial blood sampling?
+### Q62. Which local finding should be reported before selecting a site for arterial blood gas sampling?
 
-**Question ID:** FEA-B01-062 | **Difficulty:** Easy | **Priority:** High | **Topic:** ABG puncture care | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** FEA-B01-062 | **Difficulty:** Easy | **Priority:** High | **Topic:** ABG puncture site safety | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Reduce bleeding and hematoma formation
-- **B.** Increase blood glucose
-- **C.** Correct respiratory alkalosis
-- **D.** Increase the patient's oxygen saturation directly
+- **A.** Infection over the proposed puncture site
+- **B.** Intact skin over the proposed site
+- **C.** A palpable radial pulse at the proposed site
+- **D.** A clean and dry skin surface
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Reduce bleeding and hematoma formation**
+**Correct answer: A. Infection over the proposed puncture site**
 
-**A. Correct:** Artery pressure venous pressure se zyada hota hai, isliye puncture ke baad bleeding ho sakti hai. Direct pressure hemostasis mein help karta hai; duration patient aur policy ke hisab se hoti hai.
+**A. Correct:** Agar proposed puncture site par infection hai, toh us jagah needle insert karna unsafe ho sakta hai. Nurse trained sampling clinician ko finding report karti hai taaki alternative suitable site aur urgency assess ki ja sake. Sirf routine skin antisepsis established infection ko remove nahi karti.
 
-**B. Incorrect:** Puncture site pressure glucose metabolism control nahi karta.
+**B. Incorrect:** Intact skin suitable site assessment ka positive finding ho sakti hai. Phir bhi circulation, anatomy aur baaki contraindications check karna zaroori hai.
 
-**C. Incorrect:** Alkalosis ventilation ya metabolic cause se related hai; local pressure usko correct nahi karta.
+**C. Incorrect:** Palpable radial pulse artery locate karne mein help karta hai. Isse site automatically safe nahi ho jaati, lekin pulse milna local infection jaisa contraindication nahi hai.
 
-**D. Incorrect:** Pressure bleeding control karta hai, oxygen saturation direct increase nahi karta.
+**D. Incorrect:** Clean aur dry skin routine preparation ke liye suitable ho sakti hai. Approved antisepsis aur clinical site assessment phir bhi required hain.
 
-**Exam clue:** Arterial puncture ke baad hemostasis check karo.
+**Exam clue:** Local infection ho toh sampling site ki safety reassess karvao.
 
-**Clinical reference:** [Relevant clinical source](https://openstax.org/books/clinical-nursing-skills/pages/10-4-blood-sampling).
+**Clinical reference:** [Relevant clinical source](https://umbraco.bcas.ca/clinical-practice-guidelines/pr-clinical-procedure-guide/pr48-arterial-blood-gas-sampling/).
 
-**Related video:** Specific verified video mapping pending; no invented link.
+**Related video:** [Chapter-level MCQ practice](https://www.youtube.com/watch?v=K55DcDIdgo8). Exact-question match and timestamp not verified.
 
 </details>
 
@@ -526,32 +526,32 @@
 
 </details>
 
-### Q75. A new IV solution bag contains visible particles before connection. What should the nurse do?
+### Q75. A clinically stable adult on prolonged intravenous fluid therapy has an individualized plan to reduce the frequency of routine fluid and laboratory reassessment. Which action best supports continuity of care?
 
-**Question ID:** FEA-B01-075 | **Difficulty:** Medium | **Priority:** High | **Topic:** IV solution integrity | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** FEA-B01-075 | **Difficulty:** Medium | **Priority:** High | **Topic:** IV fluid monitoring plan documentation | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Shake the bag and administer it
-- **B.** Filter it through an improvised household material
-- **C.** Use it because the expiry date has not passed
-- **D.** Do not administer it; replace it and report according to policy
+- **A.** Remove the previous fluid balance record
+- **B.** Stop reassessment permanently because the patient is stable
+- **C.** Allow each shift to choose an undocumented monitoring schedule
+- **D.** Document the agreed reduced monitoring frequency in the fluid management plan and escalate new clinical changes
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Do not administer it; replace it and report according to policy**
+**Correct answer: D. Document the agreed reduced monitoring frequency in the fluid management plan and escalate new clinical changes**
 
-**A. Incorrect:** Visible particles contamination ya precipitation ka sign ho sakte hain. Shake karne se safety establish nahi hoti.
+**A. Incorrect:** Purana fluid balance record patient ki trend samajhne mein madad karta hai. Monitoring interval badalne ka matlab yeh nahi hai ki historical measurements delete kar dene chahiye.
 
-**B. Incorrect:** Improvised filtration sterility aur compatibility ensure nahi karti; unauthorized method unsafe hai.
+**B. Incorrect:** Patient abhi stable ho sakta hai, lekin IV fluid therapy ke dauran kidney function, hydration aur electrolytes baad mein change ho sakte hain. Isliye monitoring permanently band karna safe conclusion nahi hai.
 
-**C. Incorrect:** Expiry valid hone se solution visually abnormal hone ka concern remove nahi hota.
+**C. Incorrect:** Agar har shift apna interval decide kare aur usko document na kare, toh reassessment miss ho sakta hai. Agli nurse ko prescribed monitoring plan clearly pata hona chahiye.
 
-**D. Correct:** Abnormal bag patient ko connect nahi karte. Approved replacement obtain karo aur local reporting procedure follow karo.
+**D. Correct:** Stable long-term IV therapy mein clinician patient ki condition ke hisaab se monitoring frequency kam kar sakta hai. Nurse agreed schedule ko fluid management plan mein document karti hai aur naye symptoms ya abnormal findings par timely reassessment karwati hai. Isse handover clear rehta hai.
 
-**Exam clue:** Expiry ke saath clarity aur container integrity check karo.
+**Exam clue:** Reduced monitoring ka matlab documented individualized schedule hai, monitoring band karna nahi.
 
-**Clinical reference:** [Relevant clinical source](https://openstax.org/books/clinical-nursing-skills/pages/13-3-intravenous-infusion).
+**Clinical reference:** [Relevant authoritative source](https://www.nice.org.uk/guidance/cg174/chapter/recommendations).
 
-**Related video:** Specific verified video mapping pending; no invented link.
+**Related video:** Exact-question coverage not verified, retain relevant chapter-level resources only.
 
 </details>
 
@@ -700,61 +700,61 @@
 
 </details>
 
-### Q81. In a teaching case of metabolic acidosis with bicarbonate 12 mmol/L, Winter's formula is stated as expected PaCO2 = 1.5 × bicarbonate + 8 ± 2. Measured PaCO2 is 40 mmHg. Which additional disorder is suggested?
+### Q81. An ABG report lists pH 7.15, PaCO2 40 mmHg and calculated bicarbonate 24 mmol/L from the same specimen. For this teaching exercise, use pH = 6.1 + log10[HCO3/(0.03 × PaCO2)] and log10(20) = 1.30. Which nursing interpretation is safest?
 
-**Question ID:** FEA-B01-081 | **Difficulty:** Difficult | **Priority:** High | **Topic:** ABG compensation assessment | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** FEA-B01-081 | **Difficulty:** Difficult | **Priority:** High | **Topic:** ABG internal consistency | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Respiratory alkalosis
-- **B.** Appropriate respiratory compensation only
-- **C.** Concurrent respiratory acidosis
-- **D.** Metabolic alkalosis established by PaCO2 alone
+- **A.** The values are internally consistent and establish isolated metabolic acidosis
+- **B.** The calculated pH is approximately 7.40, so promptly verify the discrepancy while assessing the patient
+- **C.** The values establish complete compensation, so no assessment is required
+- **D.** Change the documented PaCO2 without laboratory confirmation
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Concurrent respiratory acidosis**
+**Correct answer: B. The calculated pH is approximately 7.40, so promptly verify the discrepancy while assessing the patient**
 
-**A. Incorrect:** Additional respiratory alkalosis mein PaCO2 predicted range se kam hota. Yahan measured CO2 zyada hai.
+**A. Incorrect:** Stated equation mein 24 ko 0.03 × 40 se divide karne par ratio 20 aata hai. Calculated pH 7.40 hai, jo printed pH 7.15 se substantially different hai. Isliye in values se isolated metabolic acidosis establish karna appropriate nahi hai.
 
-**B. Incorrect:** Expected CO2 18+8 = 26, range 24–28 mmHg hai. Measured 40 is range se bahar hai, appropriate compensation alone nahi.
+**B. Correct:** 6.1 plus 1.30 se pH 7.40 milta hai. Same specimen ke reported calculated bicarbonate aur measured pH ke beech itna bada difference transcription ya reporting issue suggest kar sakta hai. Nurse patient ki condition immediately assess karti hai, concerning findings escalate karti hai aur laboratory ya clinician se report verify karwati hai. Urgent patient care ko repeat test ke liye delay nahi karna chahiye.
 
-**C. Correct:** Metabolic acidosis mein ventilation se CO2 expected level tak reduce hona chahiye. 40 expected se high hai, isliye additional respiratory acidosis suspect karte hain; urgent clinical context review chahiye.
+**C. Incorrect:** Compensation ke baare mein conclusion tabhi useful hai jab blood gas values reliable hon. Printed pH 7.15 bhi clinically concerning hai, isliye patient assessment skip nahi kar sakte.
 
-**D. Incorrect:** PaCO2 se metabolic alkalosis alone diagnose nahi hoti; bicarbonate aur pH bhi assess karte hain.
+**D. Incorrect:** Nurse apni taraf se laboratory value change nahi karti. Original report preserve karke lab se confirmation ya corrected report leti hai, taaki clinical team accurate data use kar sake.
 
-**Exam clue:** Winter expected range se CO2 high = additional respiratory acidosis.
+**Exam clue:** Acid-base classification se pehle ABG values ki internal consistency check karo.
 
-**Clinical reference:** [Relevant clinical source](https://www.merckmanuals.com/professional/multimedia/table/primary-changes-and-compensations-in-simple-acid-base-disorders).
+**Clinical reference:** [Relevant clinical source](https://site.thoracic.org/assemblies/cc/clinical-education/interpretation-of-abgs).
 
-**Related video:** [115 MCQ — Fundamental of Nursing, AIIMS NORCET exam preparation](https://www.youtube.com/watch?v=G_2-0P9EfAg) — indexed description includes ABG interpretation; exact-question relationship and timestamp not verified.
+**Related video:** [Chapter-level MCQ practice](https://www.youtube.com/watch?v=K55DcDIdgo8). Exact-question match and timestamp not verified.
 
 </details>
 
-### Q82. A patient with confirmed metabolic acidosis has bicarbonate 16 mmol/L and PaCO2 23 mmHg. Using Winter's formula (1.5 × bicarbonate + 8 ± 2), which interpretation is most consistent?
+### Q82. A teaching case has an albumin-normal patient with sodium 140 mmol/L, chloride 96 mmol/L and bicarbonate 20 mmol/L. Use a normal anion gap of 12 and normal bicarbonate of 24. The rise in anion gap is 12, while the fall in bicarbonate is only 4. Which additional process should be considered?
 
-**Question ID:** FEA-B01-082 | **Difficulty:** Difficult | **Priority:** High | **Topic:** ABG mixed disorder | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** FEA-B01-082 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Delta-gap interpretation with metabolic alkalosis | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Additional respiratory alkalosis
-- **B.** Additional respiratory acidosis
-- **C.** Exactly expected compensation
-- **D.** Isolated metabolic alkalosis
+- **A.** A second metabolic alkalosis may coexist with high-anion-gap metabolic acidosis
+- **B.** The anion gap is zero because bicarbonate is below normal
+- **C.** A primary respiratory disorder can be diagnosed from these three chemistry results alone
+- **D.** All acid-base disturbances are excluded because the two differences are unequal
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Additional respiratory alkalosis**
+**Correct answer: A. A second metabolic alkalosis may coexist with high-anion-gap metabolic acidosis**
 
-**A. Correct:** Expected CO2 24+8=32, range 30–34 hai. Actual 23 lower hai, matlab CO2 removal compensation se bhi zyada hai; concurrent respiratory alkalosis consider karo.
+**A. Correct:** High-gap acidosis mein anion gap badhne ke saath bicarbonate aam taur par girta hai. Yahan gap 140 minus (96 + 20) = 24 hai, yani baseline se 12 zyada. Bicarbonate sirf 4 kam hai, isliye koi additional alkalinizing metabolic process bicarbonate ko expected se upar rakh sakti hai. Yeh screening clue hai, final diagnosis clinical history aur ABG se support karna hota hai.
 
-**B. Incorrect:** Respiratory acidosis mein measured CO2 expected se higher hota, lower nahi.
+**B. Incorrect:** Low bicarbonate hone se anion gap automatically zero nahi hota. Is calculation mein sodium, chloride aur bicarbonate sab include hote hain, aur stated values gap 24 deti hain.
 
-**C. Incorrect:** 23 expected 30–34 range mein nahi hai; simple compensation explanation insufficient hai.
+**C. Incorrect:** Respiratory disorder identify karne ke liye PaCO2 aur pH jaise measurements ki zaroorat hoti hai. Sirf three chemistry values se primary respiratory diagnosis establish nahi hota.
 
-**D. Incorrect:** Bicarbonate low hai aur metabolic acidosis already confirmed hai. Isolated metabolic alkalosis is case ko explain nahi karti.
+**D. Incorrect:** Gap rise aur bicarbonate fall ka unequal hona mixed metabolic process ki possibility dikhata hai. Yeh finding acid-base disturbance ko exclude nahi karti, balki further assessment ka reason hai.
 
-**Exam clue:** Winter expected range se CO2 low = additional respiratory alkalosis.
+**Exam clue:** Gap rise bicarbonate fall se kaafi zyada ho toh additional metabolic alkalosis consider karo.
 
-**Clinical reference:** [Relevant clinical source](https://www.merckmanuals.com/professional/multimedia/table/primary-changes-and-compensations-in-simple-acid-base-disorders).
+**Clinical reference:** [Relevant authoritative source](https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-regulation).
 
-**Related video:** [115 MCQ — Fundamental of Nursing, AIIMS NORCET exam preparation](https://www.youtube.com/watch?v=G_2-0P9EfAg) — indexed description includes ABG interpretation; exact-question relationship and timestamp not verified.
+**Related video:** Exact-question coverage not verified, retain relevant chapter-level resources only.
 
 </details>
 

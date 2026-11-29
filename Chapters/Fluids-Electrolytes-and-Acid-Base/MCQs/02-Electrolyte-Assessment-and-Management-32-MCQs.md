@@ -352,32 +352,32 @@
 
 </details>
 
-### Q37. A patient with chronic kidney disease is newly prescribed a potassium-sparing diuretic. Which laboratory trend deserves particular attention?
+### Q37. Two laboratories report serum magnesium in different units. A previous value is 0.80 mmol/L and a new value is 1.94 mg/dL. Using the stated conversion of 1 mmol/L = 2.43 mg/dL, which interpretation is most accurate?
 
-**Question ID:** FEA-B01-037 | **Difficulty:** Medium | **Priority:** High | **Topic:** Potassium medication risk | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** FEA-B01-037 | **Difficulty:** Medium | **Priority:** High | **Topic:** Magnesium reporting units | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Falling bilirubin
-- **B.** Rising serum potassium
-- **C.** Rising hemoglobin alone
-- **D.** Falling serum amylase
+- **A.** The magnesium concentration has approximately doubled
+- **B.** The values are approximately equivalent after conversion
+- **C.** The magnesium concentration has fallen to less than half its earlier level
+- **D.** The second result automatically establishes severe hypermagnesemia
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Rising serum potassium**
+**Correct answer: B. The values are approximately equivalent after conversion**
 
-**A. Incorrect:** Bilirubin mainly liver aur bile-related assessment mein useful hai. Potassium-sparing medication ka primary electrolyte risk is trend se nahi dikhata.
+**A. Incorrect:** Sirf numerical values 0.80 aur 1.94 ko compare karne se galat impression aa sakta hai. Dono reports ki units alag hain, isliye pehle ek hi unit mein convert karna zaroori hai.
 
-**B. Correct:** Kidney potassium excrete karti hai aur potassium-sparing diuretic further retention kar sakti hai. Dono factors ke saath high potassium ka risk badhta hai, isliye prescribed labs aur renal function closely monitor karna important hai.
+**B. Correct:** 0.80 ko 2.43 se multiply karne par 1.944 mg/dL milta hai. Yeh new result 1.94 mg/dL ke approximately barabar hai. Nurse laboratory reference interval aur clinical condition ko bhi dekhti hai, lekin in values se bada change establish nahi hota.
 
-**C. Incorrect:** Hemoglobin anemia ya erythrocyte status ka marker hai. Rising hemoglobin is medicine ke main acute electrolyte risk ko identify nahi karta.
+**C. Incorrect:** Conversion karne ke baad dono concentrations lagbhag same hain. Isliye in reports ke basis par concentration aadhi hone ka conclusion sahi nahi hai.
 
-**D. Incorrect:** Amylase pancreatic aur salivary enzyme hai. Iska fall potassium retention ka direct monitoring measure nahi hai.
+**D. Incorrect:** Hypermagnesemia ka assessment correct units, local reference interval aur patient ki clinical condition se hota hai. Sirf numerical result ka pehle se bada dikhna severe hypermagnesemia establish nahi karta.
 
-**Exam clue:** Potassium-sparing drug aur CKD mein high K ka risk yaad rakho.
+**Exam clue:** Lab trend compare karne se pehle units same karo.
 
-**Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hyperkalemia).
+**Clinical reference:** [Relevant clinical source](https://www.labcorp.com/test-menu/resources/si-unit-conversion-table).
 
-**Related YouTube practice:** [Fluid Electrolytes Imbalance MCQ Sessions #02 — Ritika Mam, VS Nursing Academy](https://www.youtube.com/watch?v=K55DcDIdgo8) — publisher description indexes sodium, potassium, calcium and magnesium, acid-base and IV fluid topics. Related chapter practice only, not a verified exact-question or timestamp mapping.
+**Related video:** [Chapter-level MCQ practice](https://www.youtube.com/watch?v=K55DcDIdgo8). Exact-question match and timestamp not verified.
 
 </details>
 

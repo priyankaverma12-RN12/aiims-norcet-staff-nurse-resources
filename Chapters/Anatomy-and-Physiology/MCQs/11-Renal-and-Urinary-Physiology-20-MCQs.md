@@ -2,6 +2,25 @@
 
 **Original practice | Medium/Difficult | Unattempted.** These are not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary study and exam practice. All 20 original questions remain original practice. Kerala PSC Staff Nurse Grade II 52/2023/OL Q3 and its final answer were checked in the official PDF text and page image; the relationship to bank Q4 and Q19 is conceptual, not exact question provenance. Videos were selected from published titles and descriptions, not complete playback. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Exam evidence – official Staff Nurse final answer key PDF | [Kerala PSC Staff Nurse Grade II, 52/2023/OL, 21 March 2023, Q3 (alpha code A)](https://www.keralapsc.gov.in/sites/default/files/2023-03/final_answer_key_3.pdf) | Official final key includes original question and options; Q3 tests the definition of GFR, final answer B. Related to bank Q4 and Q19; not an exact source of these original MCQs. PDF page 1 visually verified. |
+| Official Staff Nurse exam archive | [Kerala PSC Staff Nurse Grade II, category 274/2022](https://keralapsc.gov.in/staff-nurse-grade-ii-sr-scst-health-services) | Official listing for the same exam and final key; use paper code 52/2023/OL. |
+| Concept video | [Nursing Wallah – Introduction and Anatomy of Renal System, NORCET 8](https://www.youtube.com/watch?v=yXyNe89GMR0) | Renal anatomy and nephron revision according to published description. |
+| MCQ practice video | [VOOGLY – Renal and Urinary System, NCLEX and NORCET](https://www.youtube.com/watch?v=vPLijfb2tIk) | Published timestamps: 02:30 renal structure and physiology; 14:00 lab values and fluid balance; 18:30 case-based MCQs. Publisher PYQ claims not independently authenticated. |
+| MCQ practice video | [JINC E-NURSING – Renal / Urinary System Part 1, NORCET 2020](https://www.youtube.com/watch?v=MiSTI-Xj9FA) | MCQ-based crash course per published description; no authenticated paper question mapping. |
+| Practice questions | [OpenStax chapter 25 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/25-review-questions) | Publisher practice on nephron structure, filtration and kidney hormones; not official PYQs. |
+| Practice questions | [OpenStax chapter 25 critical thinking questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/25-critical-thinking-questions) | Countercurrent mechanisms, renal blood flow and sodium excretion. |
+| Textbook | [OpenStax 25.3 Gross Anatomy of the Kidney](https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney) | Kidney anatomy, renal vessels and urine drainage. |
+| Textbook | [OpenStax 25.4 Microscopic Anatomy of the Kidney](https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney) | Nephron and glomerular structures. |
+| Textbook | [OpenStax 25.5 Physiology of Urine Formation](https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation) | Filtration pressure, GFR, clearance and renal regulation. |
+| Textbook | [OpenStax 25.6 Tubular Reabsorption](https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption) | Tubular transport, concentration and acid-base regulation. |
+| Textbook | [OpenStax chapter 25 review](https://openstax.org/books/anatomy-and-physiology-2e/pages/25-chapter-review) | Urinary tract, micturition and renal homeostasis. |
+
 ### Q1. Which structure is the basic functional unit of the kidney?
 
 **Difficulty:** Medium | **Priority:** Medium
