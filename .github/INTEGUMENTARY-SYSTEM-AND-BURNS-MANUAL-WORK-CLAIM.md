@@ -2,6 +2,18 @@
 
 State: CLAIMED
 Owner: skin-cycle03-hair-nails-20261129
+Scope: own extension to isolated Bank03 benign skin lesions and cutaneous tumor assessment draft. Bank01/02 and targeted correction handoff preserved. No live edit.
+Claimed UTC: 2026-11-29T13:43:58.949Z
+Expiry UTC: 2026-11-29T14:13:58.949Z
+
+Bank02 e46b1535ce76b003729bdde02a9bb53cda166440 blob 5820b17a62af94da1bf4d88978d5297fdeee9d8c. Targeted replacement handoff 63ce124bbda0e0862b10fa950eeea34e63bc88bb blob 2e05cde8ab9cce021fadc3fc449b6d63a8e6ae42. Total 48 candidates/192 rationales.
+
+Prior lease:
+
+# Integumentary System and Burns manual chapter claim
+
+State: CLAIMED
+Owner: skin-cycle03-hair-nails-20261129
 Scope: isolated Cycle03 Bank02 hair and nail disorders draft and Q16 targeted adjudication. Preserve Bank01 archive, live history, all other scopes.
 Claimed UTC: 2026-11-29T13:37:58.635Z
 Expiry UTC: 2026-11-29T14:07:58.635Z
