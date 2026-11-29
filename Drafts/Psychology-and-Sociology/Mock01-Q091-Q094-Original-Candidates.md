@@ -1,6 +1,6 @@
 # Psychology and Sociology Mock 01 — Q091–094 original candidates
 
-DRAFT ONLY. Reservation 7263767807, 30 November 2026 IST. Four independently authored candidates, 2 Easy / 1 Medium / 1 Difficult. No historical exam attribution or scored credit. Actual indexed APA and ASHA sources retrieved. Directly inspected 104 published headings across Psychology02/05/08/11/12 and prior draft checkpoint objectives. Echoic memory differs from Q059 iconic memory by auditory rather than visual trace, but final assembly should consider breadth and repetition. Q094 assesses evidence-collection design rather than Q062 belief persistence after discrediting. Full semantic, academic, exam-depth and question-specific video checks pending. Preserve active Q083–090 reservations and all five corrective replacements. Priority is editorial, not measured exam frequency.
+DRAFT ONLY. Reservation 7263767807, 30 November 2026 IST. Four independently authored candidates, 2 Easy / 1 Medium / 1 Difficult. No historical exam attribution or scored credit. Actual indexed APA and ASHA sources retrieved. Directly inspected 104 published headings across Psychology02/05/08/11/12 and prior draft checkpoint objectives. Q093 false-consensus candidate replaced after earlier Q086 owner release7263777939 confirmed overlap. Original retained in Git history. Echoic memory differs from Q059 iconic memory by auditory rather than visual trace, but final assembly should consider breadth and repetition. Q094 assesses evidence-collection design rather than Q062 belief persistence after discrediting. Full semantic, academic, exam-depth and question-specific video checks pending. Preserve active Q083–090 reservations and all five corrective replacements. Priority is editorial, not measured exam frequency.
 
 ### Q091. During a quiet classroom demonstration, a brief tone stops, but a learner can still mentally access its sound for a very short interval without deliberately rehearsing it. Which memory system is most directly illustrated?
 
@@ -60,32 +60,30 @@ DRAFT ONLY. Reservation 7263767807, 30 November 2026 IST. Four independently aut
 
 </details>
 
-### Q093. A nurse personally prefers written appointment reminders. Without asking patients or examining preference data, the nurse estimates that nearly all patients share this preference. A representative survey later finds that substantially fewer patients prefer written reminders. Which bias best describes the initial overestimate?
+### Q093. During a discussion of a patient's accidental injury, a colleague argues that the patient must have deserved the injury because bad outcomes happen only to people who behave badly. No evidence supports this claim. Which social-cognitive belief is most directly illustrated?
 
-**Candidate ID:** PSY-M01-093 | **Difficulty:** Medium | **Priority:** Important | **Topic:** False consensus effect | **Provenance:** Original mock candidate — HP Staff Nurse / HPRCA / AIIMS NORCET / PGIMER-oriented
+**Candidate ID:** PSY-M01-093 | **Difficulty:** Medium | **Priority:** Important | **Topic:** Just-world belief and victim blaming | **Provenance:** Original mock candidate — HP Staff Nurse / HPRCA / AIIMS NORCET / PGIMER-oriented
 
 - **A.** Upward social comparison
 - **B.** Stereotype threat
-- **C.** False consensus effect
+- **C.** Just-world hypothesis
 - **D.** Actor-observer bias
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. False consensus effect**
+**Correct answer: C. Just-world hypothesis**
 
-**A. Incorrect:** Upward social comparison tab hota hai jab person apni performance ya situation ko kisi aise person se compare karta hai jise woh better maanta hai. Is case mein nurse apni preference ki popularity estimate kar rahi hai, performance compare nahi kar rahi hai.
+**A. Incorrect:** Upward social comparison mein person apni situation ko kisi better-performing person se compare karta hai. Yahan colleague kisi ki performance compare nahi kar raha, balki unfortunate event ko deserving punishment maan raha hai.
 
-**B. Incorrect:** Stereotype threat mein negative group stereotype ke context mein performance affect ho sakti hai. Yahan patients ki performance test nahi ho rahi hai, balki unki preferences ke baare mein assumption banaya gaya hai.
+**B. Incorrect:** Stereotype threat mein kisi negative group stereotype ke relevant context mein person ki performance affect ho sakti hai. Is case mein aisa performance task nahi hai.
 
-**C. Correct:** False consensus effect mein person apni beliefs ya preferences ko dusron mein actual se zyada common maan sakta hai. Survey aur individual patient preferences verify karna is assumption ko challenge karta hai. Nurse ko patient ki chosen reminder method respect karni chahiye.
+**C. Correct:** Just-world belief mein person assume kar sakta hai ki har kisi ko wahi outcome milta hai jo woh deserve karta hai. Yeh assumption kabhi kabhi innocent victim ko unfairly blame karne tak le ja sakta hai. Nurse ko evidence ke bina blame nahi karna chahiye aur patient ko respectful, nonjudgmental care deni chahiye.
 
-**D. Incorrect:** Actor-observer bias apne aur dusre ke behavior ke causes ko differently explain karne se related hai. Yahan behavior ka cause explain nahi kiya ja raha, balki apni preference ko widespread assume kiya gaya hai.
+**D. Incorrect:** Actor-observer bias apne aur dusre ke behavior ke causes ko differently explain karne se related hai. Yahan koi personal versus other-person comparison nahi diya gaya hai. Specific belief yeh hai ki bad outcome zaroor deserved hoga.
 
-**Exam clue:** Apni preference ko bina evidence sabki preference mat samjho.
+**Exam clue:** Unfortunate outcome apne aap mein patient ki galti ka evidence nahi hai.
 
-**Academic reference:** https://dictionary.apa.org/false-consensus-effect
-
-**Additional reference:** https://pubmed.ncbi.nlm.nih.gov/7965607/
+**Academic reference:** https://opentextbc.ca/socialpsychology/chapter/biases-in-attribution/
 
 **Video evidence:** Specific question-solving video and timestamp pending.
 
