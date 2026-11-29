@@ -114,3 +114,13 @@ const missing=emptyRoutine();missing.days[day]={[p]:['missing']};missing.banks[p
 assert.equal(performanceStudyStats(missing,day).daily.unknown,1);
 const beforeDays=JSON.stringify(legacy.days),beforeBanks=JSON.stringify(legacy.banks);recoverLegacyOutcomes(legacy);assert.equal(JSON.stringify(legacy.days),beforeDays);assert.equal(JSON.stringify(legacy.banks),beforeBanks);
 console.log('V12.8 legacy dated grade recovery, no false historical attribution and percentages passed.');
+
+const monthOutcomes=emptyRoutine();
+monthOutcomes.days={'2025-12-01':{bank:['a','a','b','legacy']},'2025-12-02':{bank:['c','d']},'2025-12-03':{},'2026-01-01':{bank:['future']}};
+monthOutcomes.outcomes={'2025-12-01':{bank:{a:'correct',b:'incorrect',skip:'skipped'}},'2025-12-02':{bank:{c:'correct',d:'correct'}},'2025-12-03':{bank:{skip:'skipped'}},'2026-01-01':{bank:{future:'correct'}}};
+const historyBefore=JSON.stringify(monthOutcomes);
+const monthlyResult=calendarStudyStats(monthOutcomes,{},'2025-12-31').months['2025-12'];
+assert.equal(monthlyResult.answered,5);assert.equal(monthlyResult.correct,3);assert.equal(monthlyResult.incorrect,1);assert.equal(monthlyResult.unknown,1);assert.equal(monthlyResult.unanswered,2);assert.equal(monthlyResult.graded,4);assert.equal(monthlyResult.accuracy,75);assert.equal(monthlyResult.activeDays,3);
+assert.equal(calendarStudyStats(monthOutcomes,{},'2025-12-31').months['2026-01'],undefined);
+assert.equal(JSON.stringify(monthOutcomes),historyBefore);
+console.log('Monthly weighted accuracy, historical unknowns, skip-only days, deduplication and future exclusion passed.');

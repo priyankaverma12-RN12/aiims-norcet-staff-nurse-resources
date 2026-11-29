@@ -1177,3 +1177,18 @@ html[data-theme=dark]{--period-accuracy-bg:#243e53;--period-accuracy-ink:#a6d9ff
  .progress-inventory .inventory-tile:last-child{grid-column:1/-1}
  .progress-inventory .inventory-tile-count{font-size:1.1rem}
 }
+
+/* V12.15: consistent calendar outcomes, readable at narrow mobile widths. */
+#metrics .history-months{gap:.45rem}
+#metrics .history-month{grid-template-columns:minmax(2.2rem,auto) minmax(0,1fr) minmax(2rem,auto);gap:.35rem;padding:.55rem;border:1px solid var(--line);min-width:0}
+#metrics .history-month-detail,#metrics .history-month .history-outcome-grid,#metrics .history-month .history-unknown{grid-column:1/-1}
+.history-outcome-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.25rem;min-width:0}
+.history-outcome{display:flex;flex-direction:column;align-items:flex-start;gap:.08rem;min-width:0;padding:.35rem;border-radius:6px;background:var(--bg);line-height:1.25;overflow-wrap:anywhere}
+.history-outcome-label,.history-outcome-percent,.history-unknown{color:var(--muted);font-size:.72rem}
+.history-outcome-value{font-size:.95rem;font-variant-numeric:tabular-nums;color:var(--ink)}
+.history-outcome[data-kind=correct]{background:var(--good-bg)}.history-outcome[data-kind=correct] .history-outcome-value{color:var(--good)}
+.history-outcome[data-kind=incorrect]{background:var(--bad-bg)}.history-outcome[data-kind=incorrect] .history-outcome-value{color:var(--bad)}
+.history-outcome[data-kind=accuracy]{background:var(--period-accuracy-bg)}.history-outcome[data-kind=accuracy] .history-outcome-value{color:var(--period-accuracy-ink)}
+.history-outcome[data-kind=unanswered]{background:var(--period-skip-bg)}
+#metrics .history-period .history-outcome-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:.25rem}
+@media(max-width:600px){#metrics .history-period .history-outcome-grid{grid-template-columns:minmax(0,1fr)}#metrics .history-period .history-outcome{padding:.25rem}#metrics .history-month .history-outcome-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.history-outcome-label,.history-outcome-percent{font-size:.72rem}.history-outcome-value{font-size:.9rem}}
