@@ -136,6 +136,14 @@ def verify_video_folders(page):
     expect(resource.locator(".completion-resource-title .progress-inventory-label")).to_be_visible()
     expect(card.locator(":scope > summary [data-kind=priority-most]")).to_be_visible()
     assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
+    # Reset the filter-driven lazy view after inspecting the mixed folder.
+    # Subsequent tests must still verify genuinely unopened resource groups.
+    if toggle.get_attribute("aria-expanded")!="true": toggle.click()
+    page.locator("#progress-kind").select_option("videos")
+    page.locator("#progress-kind").select_option("")
+    if not originally_open: toggle.click()
+    expect(page.locator(".completion-category[open]")).to_have_count(0)
+    expect(page.locator(".completion-resource")).to_have_count(0)
     print("Polished YouTube folders, direct links, compact question cards and priority badges passed.",flush=True)
 
 def expand_chapter(page, kind="metric"):
