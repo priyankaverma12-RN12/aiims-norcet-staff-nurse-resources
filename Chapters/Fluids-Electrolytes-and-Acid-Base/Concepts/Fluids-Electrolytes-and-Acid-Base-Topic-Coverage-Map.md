@@ -54,6 +54,12 @@ Actual examination source evidence is distinguished from concept/practice resour
 | HPRCA 4–5 May 2026 paper collection | Third-party paper research lead, no official item claim | [Paper collection](https://himexam.com/hprca-hamirpur-staff-nurse-post-code-25026-question-paper-held-on-04-05-may-2026/) |
 | HPRCA 5 May 2026 shift 3 | Third-party indexed paper lead; Q54 reported, not authenticated | [Source lead](https://rojgarbee.com/himachal-pradesh/staff-nurse/old-question-papers/25026-shift-3-05-may-2026) |
 | AIIMS NORCET | Official notices; no question-level appearance claim | [Official examination portal](https://www.aiimsexams.ac.in/) |
+| Kerala PSC Staff Nurse Grade II, paper 52/2023/OL, 21 March 2023, alpha A, Q27 | Official final key D; related calcium-stone concept in original FEA-B01-031, not an exact PYQ | [Official question and final key, p.3](https://www.keralapsc.gov.in/sites/default/files/2023-03/final_answer_key_3.pdf#page=3) |
+| Kerala PSC Staff Nurse Grade II, same paper, Q28 | Official final key A; related cardiac assessment in hyperkalemia, already covered in [renal Hyperkalemia Q15](../../Renal-and-Urinary-System/MCQs/Hyperkalemia-30-MCQs.md). Not the revised licorice question Q38. | [Official question and final key, pp.3–4](https://www.keralapsc.gov.in/sites/default/files/2023-03/final_answer_key_3.pdf#page=3) |
+| Kerala PSC Staff Nurse Grade II, same paper, Q30 | Official final key D; urine output as one burn-resuscitation endpoint, not a new scored item | [Official question and final key, p.4](https://www.keralapsc.gov.in/sites/default/files/2023-03/final_answer_key_3.pdf#page=4) |
+| Kerala PSC Staff Nurse Grade II, same paper, Q48 | Official final key C retained as historical evidence. Printed pH 7.0, PaCO2 23 and HCO3 12 are internally inconsistent, so excluded from scored practice. | [Official question and final key, p.6](https://www.keralapsc.gov.in/sites/default/files/2023-03/final_answer_key_3.pdf#page=6) |
+| Kerala PSC Staff Nurse Grade II, same paper, Q69 | Official text and key C extracted in prior source research. Page not visually confirmed. Separate ORS adaptation remains unscored pending eligibility. | [Official final key](https://www.keralapsc.gov.in/sites/default/files/2023-03/final_answer_key_3.pdf) |
+
 
 ### Concept and MCQ practice videos
 
