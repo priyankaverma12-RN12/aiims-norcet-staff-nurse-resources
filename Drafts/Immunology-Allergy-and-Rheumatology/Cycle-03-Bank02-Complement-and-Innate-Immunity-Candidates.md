@@ -1,265 +1,265 @@
-# Complement and innate immunity — Cycle 03 Bank 02 (24 draft candidates)
+# Complement, innate immunity and selected immunodeficiency disorders — Cycle 03 Bank 02 (24 draft candidates)
 
-**Draft only, not scored or attempted.** 9 Easy, 9 Medium, 6 Difficult. 96 separate Roman Hinglish option rationales. Original HP Staff Nurse/HPRCA/NORCET-oriented practice. Priority is editorial, not verified exam frequency. Functional assay questions are introductory clinical interpretation, not specialist diagnosis.
+**Draft only, not scored or attempted.** 9 Easy, 9 Medium, 6 Difficult. 96 separate Roman Hinglish option rationales. Original HP Staff Nurse/HPRCA/NORCET-oriented practice. Priority is editorial, not verified exam frequency. Functional assay questions are introductory clinical interpretation, not specialist diagnosis. Twelve candidate blocks were replaced after detecting overlap with existing Infection Control and Anatomy banks. Original draft is preserved in Git history. These replacements remain provisional pending cross-category review.
 
-### Q25. Which complement pathway is usually initiated by antigen-bound antibody activating C1?
+### Q25. What does CVID stand for in clinical immunology?
 
-**Question ID:** IMR-B03-025 | **Difficulty:** Easy | **Priority:** High | **Topic:** Classical pathway | **Provenance:** Original practice
+**Question ID:** IMR-B03-025 | **Difficulty:** Easy | **Priority:** High | **Topic:** CVID terminology | **Provenance:** Original practice
 
-- **A.** Lectin pathway
-- **B.** Alternative pathway
-- **C.** Classical pathway
-- **D.** Terminal pathway
-
-<details><summary>Answer aur detailed explanation dekho</summary>
-
-**Correct answer: C. Classical pathway**
-
-**A. Incorrect:** Lectin pathway mein mannose-binding lectin microbial sugars ko recognize karta hai. Antibody-C1 binding iska usual starting step nahi hai.
-
-**B. Incorrect:** Alternative pathway spontaneous C3 activation aur microbial surface par amplification se linked hai. Isko antibody se start hona zaroori nahi hai.
-
-**C. Correct:** Classical pathway mein antigen se judi suitable IgG ya IgM antibody C1 ko activate kar sakti hai. Isse complement proteins ek sequence mein activate hote hain.
-
-**D. Incorrect:** Terminal pathway baad mein membrane attack complex banata hai. Yeh initial antibody recognition pathway nahi hai.
-
-**Exam clue:** Antibody plus C1 ko classical pathway se jodo.
-
-**Clinical reference:** [Relevant academic or clinical guidance](https://www.immunology.org/public-information/bitesized-immunology/systems-processes/complement-system)
-
-**Video:** See topic-level resource table. Exact item playback and timestamp not verified.
-
-</details>
-
-### Q26. Which microbial surface feature is recognized by mannose-binding lectin?
-
-**Question ID:** IMR-B03-026 | **Difficulty:** Easy | **Priority:** High | **Topic:** Lectin recognition | **Provenance:** Original practice
-
-- **A.** Specific carbohydrate patterns
-- **B.** Human nuclear DNA only
-- **C.** Bacterial flagellar movement
-- **D.** Free hemoglobin
+- **A.** Combined vascular inflammatory disease
+- **B.** Congenital viral infection disorder
+- **C.** Common variable immunodeficiency
+- **D.** Chronic vitamin insufficiency disorder
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Specific carbohydrate patterns**
+**Correct answer: C. Common variable immunodeficiency**
 
-**A. Correct:** Mannose-binding lectin microbes ki surface par specific sugar arrangements ko bind karta hai. Isse antibody ke bina complement activation shuru ho sakta hai.
+**A. Incorrect:** Vascular inflammation vasculitis ke context mein aa sakti hai. CVID ka accepted full form yeh nahi hai.
 
-**B. Incorrect:** Nuclear DNA autoimmunity mein relevant ho sakta hai, lekin mannose-binding lectin ka main recognition target nahi hai.
+**B. Incorrect:** Congenital infection aur inherited immune defect alag concepts hain. CVID viral infection ka abbreviation nahi hai.
 
-**C. Incorrect:** Flagellar movement bacteria ki motility batata hai. Lectin chemical sugar pattern recognize karta hai, movement nahi.
+**C. Correct:** CVID mein antibody protection impair ho sakti hai, isliye recurrent infections aur other immune complications ho sakti hain. Iska full form common variable immunodeficiency hai.
 
-**D. Incorrect:** Free hemoglobin red blood cells ke breakdown se aa sakta hai. Lectin pathway ka usual microbial recognition signal nahi hai.
+**D. Incorrect:** Vitamin deficiency nutrition-related problem ho sakti hai. CVID antibody-related immune disorder ka established naam hai.
 
-**Exam clue:** Lectin ko microbial sugar recognition se yaad rakho.
+**Exam clue:** CVID means common variable immunodeficiency.
 
-**Clinical reference:** [Relevant academic or clinical guidance](https://www.immunology.org/public-information/bitesized-immunology/systems-processes/complement-system)
+**Clinical reference:** [Relevant academic or clinical guidance](https://www.merckmanuals.com/professional/immunology-allergic-disorders/immunodeficiency-disorders/overview-of-immunodeficiency-disorders)
 
-**Video:** See topic-level resource table. Exact item playback and timestamp not verified.
+**Video:** Exact item mapping and relevant disease-specific video pending.
 
 </details>
 
-### Q27. Which complement protein is cleaved at the common convergence point of the three activation pathways?
+### Q26. Which neurological finding is characteristic of ataxia-telangiectasia?
 
-**Question ID:** IMR-B03-027 | **Difficulty:** Easy | **Priority:** High | **Topic:** Complement convergence | **Provenance:** Original practice
+**Question ID:** IMR-B03-026 | **Difficulty:** Easy | **Priority:** High | **Topic:** Ataxia-telangiectasia | **Provenance:** Original practice
 
-- **A.** C1q
+- **A.** Progressive cerebellar ataxia
+- **B.** Isolated loss of smell
+- **C.** Isolated hearing loss
+- **D.** Pure sensory loss in one finger
+
+<details><summary>Answer aur detailed explanation dekho</summary>
+
+**Correct answer: A. Progressive cerebellar ataxia**
+
+**A. Correct:** Cerebellum body movements ko coordinate karta hai. Is disorder mein progressive incoordination aur balance difficulty immune problems ke saath ho sakti hai.
+
+**B. Incorrect:** Loss of smell nasal ya neurological causes se ho sakta hai. Ataxia-telangiectasia ka characteristic neurological feature alag hai.
+
+**C. Incorrect:** Hearing loss kai disorders mein ho sakti hai, par ataxia-telangiectasia ka main named neurological feature nahi hai.
+
+**D. Incorrect:** Ek finger ka isolated sensory loss local nerve problem suggest kar sakta hai. Yeh progressive cerebellar coordination problem nahi hai.
+
+**Exam clue:** Ataxia means impaired movement coordination.
+
+**Clinical reference:** [Relevant academic or clinical guidance](https://www.ncbi.nlm.nih.gov/books/NBK500027/)
+
+**Video:** Exact item mapping and relevant disease-specific video pending.
+
+</details>
+
+### Q27. Which antibody pattern is typical of hyper-IgM syndromes?
+
+**Question ID:** IMR-B03-027 | **Difficulty:** Easy | **Priority:** High | **Topic:** Hyper-IgM pattern | **Provenance:** Original practice
+
+- **A.** All immunoglobulin classes are always high
+- **B.** Only IgA is elevated
+- **C.** Normal IgG with isolated high IgE
+- **D.** Low IgG with preserved or increased IgM
+
+<details><summary>Answer aur detailed explanation dekho</summary>
+
+**Correct answer: D. Low IgG with preserved or increased IgM**
+
+**A. Incorrect:** Hyper-IgM syndromes mein class switching impaired ho sakti hai. Isliye har antibody class high hona expected nahi hai.
+
+**B. Incorrect:** Is condition mein IgA commonly low ho sakta hai. Isolated high IgA characteristic pattern nahi hai.
+
+**C. Incorrect:** Isolated IgE elevation allergy ya other immune disorders mein mil sakti hai. Hyper-IgM ka typical class-switch pattern alag hai.
+
+**D. Correct:** B cells IgM se other antibody classes mein efficiently switch nahi kar paati hain. IgG low aur IgM relatively preserved ya high mil sakta hai.
+
+**Exam clue:** Hyper-IgM: IgM preserved, switched antibodies reduced.
+
+**Clinical reference:** [Relevant academic or clinical guidance](https://www.ncbi.nlm.nih.gov/books/NBK500027/)
+
+**Video:** Exact item mapping and relevant disease-specific video pending.
+
+</details>
+
+### Q28. Which process is primarily impaired in leukocyte adhesion deficiency?
+
+**Question ID:** IMR-B03-028 | **Difficulty:** Easy | **Priority:** High | **Topic:** Leukocyte adhesion defect | **Provenance:** Original practice
+
+- **A.** Hemoglobin oxygen binding
+- **B.** Leukocyte adhesion and migration into tissues
+- **C.** Platelet fibrin production
+- **D.** Glomerular filtration
+
+<details><summary>Answer aur detailed explanation dekho</summary>
+
+**Correct answer: B. Leukocyte adhesion and migration into tissues**
+
+**A. Incorrect:** Hemoglobin oxygen transport karta hai. Leukocyte adhesion defect white cells ke tissue tak pahunchne ko affect karta hai.
+
+**B. Correct:** White cells normally blood vessel lining se attach hokar infection site tak jaati hain. Adhesion defect mein yeh movement impaired hoti hai.
+
+**C. Incorrect:** Fibrin clotting system ka product hai. Platelet-related bleeding defect se leukocyte trafficking ka main defect explain nahi hota.
+
+**D. Incorrect:** Glomerular filtration kidney function hai. Is immune disorder ka primary problem renal filtration nahi hai.
+
+**Exam clue:** LAD affects leukocyte trafficking from blood to tissue.
+
+**Clinical reference:** [Relevant academic or clinical guidance](https://www.merckmanuals.com/professional/immunology-allergic-disorders/immunodeficiency-disorders/overview-of-immunodeficiency-disorders)
+
+**Video:** Exact item mapping and relevant disease-specific video pending.
+
+</details>
+
+### Q29. Which immunoglobulin is characteristically elevated in classic hyper-IgE syndrome?
+
+**Question ID:** IMR-B03-029 | **Difficulty:** Easy | **Priority:** High | **Topic:** Hyper-IgE syndrome | **Provenance:** Original practice
+
+- **A.** IgD
+- **B.** IgM
+- **C.** IgA
+- **D.** IgE
+
+<details><summary>Answer aur detailed explanation dekho</summary>
+
+**Correct answer: D. IgE**
+
+**A. Incorrect:** IgD mature B cells ki surface par mil sakta hai. Is syndrome ka characteristic raised immunoglobulin IgD nahi hai.
+
+**B. Incorrect:** IgM hyper-IgM syndrome ke pattern mein relevant hota hai. Hyper-IgE syndrome mein naam aur characteristic elevation IgE ka hai.
+
+**C. Incorrect:** IgA mucosal defense mein role rakhta hai. Is syndrome ki characteristic immunoglobulin elevation IgA nahi hai.
+
+**D. Correct:** Classic hyper-IgE syndrome mein IgE markedly elevated ho sakta hai. Recurrent infections aur skin findings ke saath specialist evaluation important hai.
+
+**Exam clue:** Hyper-IgE naam se IgE elevation yaad rakho, diagnosis clinical context se hota hai.
+
+**Clinical reference:** [Relevant academic or clinical guidance](https://www.merckmanuals.com/professional/immunology-allergic-disorders/immunodeficiency-disorders/overview-of-immunodeficiency-disorders)
+
+**Video:** Exact item mapping and relevant disease-specific video pending.
+
+</details>
+
+### Q30. Which sites are characteristically affected in chronic mucocutaneous candidiasis?
+
+**Question ID:** IMR-B03-030 | **Difficulty:** Easy | **Priority:** High | **Topic:** Mucocutaneous candidiasis | **Provenance:** Original practice
+
+- **A.** Bone marrow only
+- **B.** Myocardium only
+- **C.** Skin, nails and mucous membranes
+- **D.** Renal glomeruli only
+
+<details><summary>Answer aur detailed explanation dekho</summary>
+
+**Correct answer: C. Skin, nails and mucous membranes**
+
+**A. Incorrect:** Bone marrow blood cells banata hai. Chronic mucocutaneous candidiasis ka typical distribution marrow tak limited nahi hai.
+
+**B. Incorrect:** Myocardial infection alag serious presentation ho sakti hai. Mucocutaneous term skin aur mucosa ko indicate karta hai.
+
+**C. Correct:** Candida skin, nails aur mucosal surfaces par persistent ya recurrent infection kar sakta hai. Yeh pattern selected immune defects mein important clue hai.
+
+**D. Incorrect:** Glomerular disease kidney filtration affect karti hai. Yeh chronic mucocutaneous candidiasis ka typical surface distribution nahi hai.
+
+**Exam clue:** Mucocutaneous means mucosa plus skin, often nails too.
+
+**Clinical reference:** [Relevant academic or clinical guidance](https://www.merckmanuals.com/professional/immunology-allergic-disorders/immunodeficiency-disorders/approach-to-the-patient-with-suspected-immunodeficiency)
+
+**Video:** Exact item mapping and relevant disease-specific video pending.
+
+</details>
+
+### Q31. Which pigmentation finding may accompany recurrent infections in Chédiak-Higashi syndrome?
+
+**Question ID:** IMR-B03-031 | **Difficulty:** Easy | **Priority:** High | **Topic:** Chédiak-Higashi phenotype | **Provenance:** Original practice
+
+- **A.** Partial oculocutaneous albinism
+- **B.** Generalized jaundice
+- **C.** Isolated post-inflammatory hyperpigmentation
+- **D.** An isolated dark mole
+
+<details><summary>Answer aur detailed explanation dekho</summary>
+
+**Correct answer: A. Partial oculocutaneous albinism**
+
+**A. Correct:** Is syndrome mein pigment granule handling abnormal ho sakti hai aur partial albinism recurrent infections ke saath mil sakta hai.
+
+**B. Incorrect:** Jaundice bilirubin accumulation se hota hai. Yeh characteristic inherited pigment finding nahi hai.
+
+**C. Incorrect:** Inflammation ke baad dark patches ban sakte hain. Chédiak-Higashi mein pigment distribution ka inherited defect relevant hai.
+
+**D. Incorrect:** Ek dark mole common localized skin finding ho sakta hai. Yeh inherited immune and pigment disorder ka typical clue nahi hai.
+
+**Exam clue:** Recurrent infections plus partial albinism is a clinical clue.
+
+**Clinical reference:** [Relevant academic or clinical guidance](https://www.ncbi.nlm.nih.gov/books/NBK500027/)
+
+**Video:** Exact item mapping and relevant disease-specific video pending.
+
+</details>
+
+### Q32. Which C3 cleavage product acts as an anaphylatoxin rather than primarily coating microbes?
+
+**Question ID:** IMR-B03-032 | **Difficulty:** Easy | **Priority:** High | **Topic:** Complement inflammatory fragment | **Provenance:** Original practice
+
+- **A.** C3b
+- **B.** C3a
+- **C.** C3 convertase
+- **D.** Intact C3
+
+<details><summary>Answer aur detailed explanation dekho</summary>
+
+**Correct answer: B. C3a**
+
+**A. Incorrect:** C3b microbes ko tag karne wala major opsonin hai. Asked inflammatory fragment C3a hai.
+
+**B. Correct:** C3a inflammatory signaling mein participate karta hai. C3b ka major microbial coating role isse alag hai.
+
+**C. Incorrect:** C3 convertase enzyme complex hai jo C3 ko cleave karta hai. Yeh cleavage product khud nahi hai.
+
+**D. Incorrect:** Intact C3 precursor protein hai. Cleavage ke baad C3a aur C3b different functions perform karte hain.
+
+**Exam clue:** C3a promotes inflammation, C3b tags microbes.
+
+**Clinical reference:** [Relevant academic or clinical guidance](https://www.immunology.org/public-information/bitesized-immunology/systems-processes/complement-system)
+
+**Video:** Exact item mapping and relevant disease-specific video pending.
+
+</details>
+
+### Q33. Which soluble complement regulator principally restrains the alternative pathway?
+
+**Question ID:** IMR-B03-033 | **Difficulty:** Easy | **Priority:** High | **Topic:** Factor H regulation | **Provenance:** Original practice
+
+- **A.** Factor B
 - **B.** Factor D
-- **C.** C9
-- **D.** C3
-
-<details><summary>Answer aur detailed explanation dekho</summary>
-
-**Correct answer: D. C3**
-
-**A. Incorrect:** C1q classical pathway ki recognition mein role nibhata hai. Teenon pathways ka common convergence point C1q nahi hai.
-
-**B. Incorrect:** Factor D alternative pathway mein kaam karta hai. Classical aur lectin pathways is factor par apna initial activation depend nahi karte.
-
-**C. Incorrect:** C9 late membrane attack complex ka component hai. Common early cleavage step usse pehle hota hai.
-
-**D. Correct:** Teenon pathways C3 cleavage tak pahunchte hain. C3 fragments inflammation aur microbial clearance ko support karte hain.
-
-**Exam clue:** Three pathways meet at C3.
-
-**Clinical reference:** [Relevant academic or clinical guidance](https://www.immunology.org/public-information/bitesized-immunology/systems-processes/complement-system)
-
-**Video:** See topic-level resource table. Exact item playback and timestamp not verified.
-
-</details>
-
-### Q28. Which complement fragment directly coats microbes to make them easier for phagocytes to recognize?
-
-**Question ID:** IMR-B03-028 | **Difficulty:** Easy | **Priority:** High | **Topic:** Opsonization | **Provenance:** Original practice
-
-- **A.** C5b
-- **B.** C3b
-- **C.** C3a
-- **D.** C9
-
-<details><summary>Answer aur detailed explanation dekho</summary>
-
-**Correct answer: B. C3b**
-
-**A. Incorrect:** C5b terminal complex ki assembly start karta hai. Yeh asked major opsonin nahi hai.
-
-**B. Correct:** C3b microbe ki surface par attach hokar tag ki tarah kaam karta hai. Phagocyte is tag ko recognize karke microbe ko engulf kar sakta hai.
-
-**C. Incorrect:** C3a inflammation mein signal ki tarah kaam karta hai. Microbe tagging ke liye C3b zyada relevant hai.
-
-**D. Incorrect:** C9 membrane attack complex ka pore-forming component hai. Yeh major phagocytic coating fragment nahi hai.
-
-**Exam clue:** C3b means bacterial tagging for phagocytosis.
-
-**Clinical reference:** [Relevant academic or clinical guidance](https://www.immunology.org/public-information/bitesized-immunology/systems-processes/complement-system)
-
-**Video:** See topic-level resource table. Exact item playback and timestamp not verified.
-
-</details>
-
-### Q29. Which complement fragment is a particularly potent chemoattractant for neutrophils?
-
-**Question ID:** IMR-B03-029 | **Difficulty:** Easy | **Priority:** High | **Topic:** Chemotaxis | **Provenance:** Original practice
-
-- **A.** C1q
-- **B.** C9
 - **C.** Factor H
-- **D.** C5a
+- **D.** Properdin
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. C5a**
+**Correct answer: C. Factor H**
 
-**A. Incorrect:** C1q classical complement recognition mein role nibhata hai. Neutrophil attraction ke liye C5a characteristic fragment hai.
+**A. Incorrect:** Factor B alternative convertase ka component ban sakta hai. Yeh pathway ko activate karne mein role rakhta hai, primary soluble brake nahi hai.
 
-**B. Incorrect:** C9 pore assembly mein participate karta hai. Yeh neutrophils ko attract karne wala principal asked fragment nahi hai.
+**B. Incorrect:** Factor D alternative pathway activation mein Factor B ko cleave karta hai. Iska main role Factor H jaisa inhibitory regulation nahi hai.
 
-**C. Incorrect:** Factor H alternative complement pathway ko regulate karta hai. Yeh potent neutrophil chemoattractant nahi hai.
+**C. Correct:** Factor H alternative pathway ki excessive activation ko restrain karta hai. Yeh host surfaces ko inappropriate complement attack se protect karne mein help karta hai.
 
-**D. Correct:** C5a chemical signal ki tarah neutrophils ko inflammation ke area ki taraf attract karta hai. Is directed movement ko chemotaxis kehte hain.
+**D. Incorrect:** Properdin alternative convertase ko stabilize karta hai. Isliye yeh activation ko support karta hai rather than principal brake.
 
-**Exam clue:** C5a attracts neutrophils.
+**Exam clue:** Factor H helps hold back alternative pathway activity.
 
-**Clinical reference:** [Relevant academic or clinical guidance](https://www.immunology.org/public-information/bitesized-immunology/systems-processes/complement-system)
+**Clinical reference:** [Relevant academic or clinical guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC6207586/)
 
-**Video:** See topic-level resource table. Exact item playback and timestamp not verified.
-
-</details>
-
-### Q30. Which group of complement components forms the terminal membrane attack complex?
-
-**Question ID:** IMR-B03-030 | **Difficulty:** Easy | **Priority:** High | **Topic:** Membrane attack complex | **Provenance:** Original practice
-
-- **A.** C1q, C1r and C1s
-- **B.** C2 and C4 only
-- **C.** C5b, C6, C7, C8 and C9
-- **D.** Factor B and factor D only
-
-<details><summary>Answer aur detailed explanation dekho</summary>
-
-**Correct answer: C. C5b, C6, C7, C8 and C9**
-
-**A. Incorrect:** C1 ke subcomponents classical pathway initiate karte hain. Yeh terminal pore nahi banate.
-
-**B. Incorrect:** C2 aur C4 early convertase formation mein role rakhte hain. Sirf in dono se terminal membrane pore nahi banta.
-
-**C. Correct:** C5b ke saath C6 se C9 tak proteins judkar membrane mein pore bana sakte hain. Yeh susceptible microbes ko damage karta hai.
-
-**D. Incorrect:** Factor B aur D alternative activation mein role nibhate hain. Yeh complete membrane attack complex nahi hain.
-
-**Exam clue:** Terminal complex is C5b through C9.
-
-**Clinical reference:** [Relevant academic or clinical guidance](https://www.immunology.org/public-information/bitesized-immunology/systems-processes/complement-system)
-
-**Video:** See topic-level resource table. Exact item playback and timestamp not verified.
-
-</details>
-
-### Q31. Which antimicrobial enzyme in tears can damage bacterial peptidoglycan?
-
-**Question ID:** IMR-B03-031 | **Difficulty:** Easy | **Priority:** High | **Topic:** Lysozyme | **Provenance:** Original practice
-
-- **A.** Lysozyme
-- **B.** Amylase
-- **C.** Pepsin
-- **D.** Lipase
-
-<details><summary>Answer aur detailed explanation dekho</summary>
-
-**Correct answer: A. Lysozyme**
-
-**A. Correct:** Lysozyme bacterial peptidoglycan ke bonds ko break kar sakta hai. Tears aur saliva mein yeh chemical defense ka part hai.
-
-**B. Incorrect:** Amylase starch digestion mein help karta hai. Tears ki asked peptidoglycan-breaking defense nahi hai.
-
-**C. Incorrect:** Pepsin stomach mein protein digestion karta hai. Tears mein bacterial wall defense ka characteristic enzyme alag hai.
-
-**D. Incorrect:** Lipase fats ko digest karta hai. Peptidoglycan bacterial wall ka carbohydrate-peptide structure hai.
-
-**Exam clue:** Lysozyme breaks bacterial wall material.
-
-**Clinical reference:** [Relevant academic or clinical guidance](https://openstax.org/books/microbiology/pages/17-2-chemical-defenses)
-
-**Video:** See topic-level resource table. Exact item playback and timestamp not verified.
-
-</details>
-
-### Q32. Which group of cytokines signals nearby cells to establish an antiviral state during early viral infection?
-
-**Question ID:** IMR-B03-032 | **Difficulty:** Easy | **Priority:** High | **Topic:** Antiviral cytokine | **Provenance:** Original practice
-
-- **A.** Histamine
-- **B.** Type I interferons
-- **C.** Immunoglobulin D
-- **D.** Complement C9
-
-<details><summary>Answer aur detailed explanation dekho</summary>
-
-**Correct answer: B. Type I interferons**
-
-**A. Incorrect:** Histamine allergy aur inflammation mein vascular changes se linked hai. Antiviral state ka specific signaling role interferon ka hai.
-
-**B. Correct:** Type I interferons infected cells se signal bhejkar nearby cells mein antiviral defenses activate karte hain. Isse viral replication limit ho sakti hai.
-
-**C. Incorrect:** IgD antibody class hai aur B cell receptor mein mil sakti hai. Yeh antiviral cytokine nahi hai.
-
-**D. Incorrect:** C9 complement pore formation mein kaam karta hai. Nearby cells ko antiviral state ka cytokine signal nahi deta.
-
-**Exam clue:** Interferon interferes with viral replication.
-
-**Clinical reference:** [Relevant academic or clinical guidance](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response)
-
-**Video:** See topic-level resource table. Exact item playback and timestamp not verified.
-
-</details>
-
-### Q33. What is formed when a phagosome fuses with a lysosome inside a phagocyte?
-
-**Question ID:** IMR-B03-033 | **Difficulty:** Easy | **Priority:** High | **Topic:** Phagolysosome | **Provenance:** Original practice
-
-- **A.** Nucleosome
-- **B.** Ribosome
-- **C.** Phagolysosome
-- **D.** Peroxisome
-
-<details><summary>Answer aur detailed explanation dekho</summary>
-
-**Correct answer: C. Phagolysosome**
-
-**A. Incorrect:** Nucleosome DNA packaging ka structure hai. Engulfed microbe ko digest karne wala compartment nahi hai.
-
-**B. Incorrect:** Ribosome protein banata hai. Engulfed material ka digestion ribosome ka primary role nahi hai.
-
-**C. Correct:** Phagosome microbe ko andar rakhta hai aur lysosome digestive enzymes laata hai. Dono fuse hokar phagolysosome banate hain.
-
-**D. Incorrect:** Peroxisome kuch metabolic reactions mein kaam karta hai. Yeh phagosome-lysosome fusion ka naam nahi hai.
-
-**Exam clue:** Phagosome plus lysosome equals phagolysosome.
-
-**Clinical reference:** [Relevant academic or clinical guidance](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response)
-
-**Video:** See topic-level resource table. Exact item playback and timestamp not verified.
+**Video:** Exact item mapping and relevant disease-specific video pending.
 
 </details>
 
@@ -292,32 +292,32 @@
 
 </details>
 
-### Q35. An adolescent has experienced two episodes of invasive meningococcal disease. Which complement defect should be considered in the specialist evaluation?
+### Q35. A newborn has unusually delayed umbilical cord separation and recurrent bacterial skin infections with very little pus. Which immune disorder warrants specialist consideration?
 
-**Question ID:** IMR-B03-035 | **Difficulty:** Medium | **Priority:** High | **Topic:** Terminal deficiency pattern | **Provenance:** Original practice
+**Question ID:** IMR-B03-035 | **Difficulty:** Medium | **Priority:** High | **Topic:** LAD cord clue | **Provenance:** Original practice
 
-- **A.** Deficiency of terminal complement components
-- **B.** Isolated C1 inhibitor deficiency only
-- **C.** Isolated secretory IgA deficiency as the only possible cause
-- **D.** Isolated C4 excess
+- **A.** Leukocyte adhesion deficiency
+- **B.** Isolated IgA deficiency
+- **C.** X-linked agammaglobulinemia as the only possibility
+- **D.** Isolated terminal complement deficiency
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Deficiency of terminal complement components**
+**Correct answer: A. Leukocyte adhesion deficiency**
 
-**A. Correct:** C5 se C9 deficiency se terminal pore formation impair ho sakti hai. Recurrent invasive Neisseria mein specialist terminal aur alternative pathway defects consider karta hai.
+**A. Correct:** Leukocytes infection site tak efficiently nahi pahunch paati hain, isliye pus kam ho sakta hai aur cord detachment delay ho sakta hai. Nurse history aur signs communicate karti hai.
 
-**B. Incorrect:** C1 inhibitor deficiency recurrent swelling attacks se linked hoti hai. Repeated invasive Neisseria ka characteristic terminal pathway association miss nahi karna chahiye.
+**B. Incorrect:** Selective IgA deficiency mucosal infection se linked ho sakti hai. Delayed cord separation aur poor pus formation ka combination leukocyte migration defect ko suggest karta hai.
 
-**C. Incorrect:** IgA deficiency kuch mucosal infections se linked ho sakti hai, lekin yeh sole explanation nahi hai. Recurrent meningococcal disease complement assessment ka reason hai.
+**C. Incorrect:** X-linked agammaglobulinemia antibody deficiency hai. Neonatal cord clue aur little pus ko sirf is diagnosis se explain nahi karna chahiye.
 
-**D. Incorrect:** C4 excess is pattern ka established characteristic defect nahi hai. Clinical history ke hisab se functional complement evaluation useful ho sakti hai.
+**D. Incorrect:** Terminal complement defects mein invasive Neisseria susceptibility characteristic ho sakti hai. Is specific neonatal pattern mein LAD ko consider karna useful hai.
 
-**Exam clue:** Repeated Neisseria infection is a complement-defect clue, not a diagnosis by itself.
+**Exam clue:** Delayed cord separation plus little pus is a LAD clue, not diagnostic alone.
 
-**Clinical reference:** [Relevant academic or clinical guidance](https://www.merckmanuals.com/professional/multimedia/table/complement-deficiencies)
+**Clinical reference:** [Relevant academic or clinical guidance](https://www.merckmanuals.com/professional/immunology-allergic-disorders/immunodeficiency-disorders/approach-to-the-patient-with-suspected-immunodeficiency)
 
-**Video:** See topic-level resource table. Exact item playback and timestamp not verified.
+**Video:** Exact item mapping and relevant disease-specific video pending.
 
 </details>
 
@@ -408,32 +408,32 @@
 
 </details>
 
-### Q39. A laboratory teaching session demonstrates an innate lymphocyte killing an abnormal host cell without prior antigen-specific sensitization. Which cell is being demonstrated?
+### Q39. A child with recurrent staphylococcal abscesses and eczema has retained primary teeth beyond the expected shedding age. Which additional diagnosis should the team consider?
 
-**Question ID:** IMR-B03-039 | **Difficulty:** Medium | **Priority:** High | **Topic:** NK cell function | **Provenance:** Original practice
+**Question ID:** IMR-B03-039 | **Difficulty:** Medium | **Priority:** High | **Topic:** Hyper-IgE dental clue | **Provenance:** Original practice
 
-- **A.** Plasma cell
-- **B.** Natural killer cell
-- **C.** Eosinophil
-- **D.** Memory B cell
+- **A.** Isolated iron-deficiency anemia
+- **B.** Classic STAT3-associated hyper-IgE syndrome
+- **C.** Isolated factor VIII deficiency
+- **D.** Isolated vitamin C excess
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Natural killer cell**
+**Correct answer: B. Classic STAT3-associated hyper-IgE syndrome**
 
-**A. Incorrect:** Plasma cells antibodies secrete karti hain. Direct innate killing of abnormal host cells unka characteristic task nahi hai.
+**A. Incorrect:** Iron deficiency weakness aur pallor cause kar sakti hai. Recurrent abscesses plus retained primary teeth ka syndromic pattern isse adequately explain nahi hota.
 
-**B. Correct:** Natural killer cells abnormal ya virus-infected host cells ko recognize karke programmed cell death induce kar sakti hain. Yeh innate defense ka important component hai.
+**B. Correct:** Classic STAT3-associated hyper-IgE syndrome mein recurrent skin or lung infections aur primary teeth shedding delay ho sakta hai. Specialist immune and dental evaluation appropriate hai.
 
-**C. Incorrect:** Eosinophils parasites aur allergic inflammation mein role rakhte hain. Asked innate lymphocyte eosinophil nahi hai.
+**C. Incorrect:** Factor VIII deficiency bleeding risk badhati hai. Recurrent bacterial abscesses aur delayed tooth shedding its characteristic combination nahi hain.
 
-**D. Incorrect:** Memory B cells antigen-specific adaptive response mein participate karti hain. Yeh described nonsensitized innate killer cell nahi hai.
+**D. Incorrect:** Vitamin C excess is immune-dental pattern ka established explanation nahi hai. Child ki full clinical assessment important hai.
 
-**Exam clue:** NK cells are innate lymphocytes that kill selected abnormal host cells.
+**Exam clue:** Recurrent abscesses and retained baby teeth suggest classic hyper-IgE syndrome.
 
-**Clinical reference:** [Relevant academic or clinical guidance](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response)
+**Clinical reference:** [Relevant academic or clinical guidance](https://www.merckmanuals.com/professional/immunology-allergic-disorders/immunodeficiency-disorders/overview-of-immunodeficiency-disorders)
 
-**Video:** See topic-level resource table. Exact item playback and timestamp not verified.
+**Video:** Exact item mapping and relevant disease-specific video pending.
 
 </details>
 
@@ -495,32 +495,32 @@
 
 </details>
 
-### Q42. A patient has an elevated C-reactive protein during an inflammatory illness. Which explanation is most appropriate?
+### Q42. A patient with longstanding chronic mucocutaneous candidiasis develops symptoms suggestive of adrenal insufficiency. Which additional assessment direction is appropriate?
 
-**Question ID:** IMR-B03-042 | **Difficulty:** Medium | **Priority:** High | **Topic:** Acute phase marker | **Provenance:** Original practice
+**Question ID:** IMR-B03-042 | **Difficulty:** Medium | **Priority:** High | **Topic:** Candidiasis endocrine association | **Provenance:** Original practice
 
-- **A.** CRP identifies the exact bacterial species
-- **B.** CRP measures only antibody concentration
-- **C.** CRP is an acute-phase protein that can rise with inflammation
-- **D.** CRP confirms an inherited complement deficiency
+- **A.** Assume the fungal infection rules out endocrine disease
+- **B.** Treat all symptoms as isolated oral thrush
+- **C.** Communicate possible associated autoimmune endocrinopathy for specialist evaluation
+- **D.** Ignore the history of recurrent candidiasis
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. CRP is an acute-phase protein that can rise with inflammation**
+**Correct answer: C. Communicate possible associated autoimmune endocrinopathy for specialist evaluation**
 
-**A. Incorrect:** Exact bacterial species identify karne ke liye suitable microbiological testing chahiye. CRP alone pathogen identify nahi karta.
+**A. Incorrect:** Chronic candidiasis selected immune syndromes mein endocrine disorders ke saath coexist kar sakti hai. Fungal disease endocrine concern ko exclude nahi karti.
 
-**B. Incorrect:** CRP immunoglobulin concentration test nahi hai. Yeh inflammation ke response mein badhne wala protein hai.
+**B. Incorrect:** Oral thrush treatment local infection address kar sakta hai, par suspected adrenal insufficiency ki separate urgent assessment zaroori ho sakti hai.
 
-**C. Correct:** Liver inflammatory signals ke response mein CRP production badha sakta hai. Nurse trend ko symptoms aur other findings ke saath interpret karti hai.
+**C. Correct:** Chronic mucocutaneous candidiasis with endocrine symptoms autoimmune polyendocrine disorders ka clue ho sakti hai. Nurse symptoms aur prior history communicate karti hai, severe illness mein urgent assessment arrange karti hai.
 
-**D. Incorrect:** Inherited complement deficiency ke liye specialist functional aur component testing chahiye. CRP rise se woh diagnosis confirm nahi hota.
+**D. Incorrect:** Longstanding candidiasis syndromic clue ho sakti hai. History ignore karne se underlying immune or endocrine condition ki assessment delay ho sakti hai.
 
-**Exam clue:** CRP indicates inflammation, not its exact cause.
+**Exam clue:** Persistent candidiasis plus endocrine symptoms merits specialist evaluation.
 
-**Clinical reference:** [Relevant academic or clinical guidance](https://openstax.org/books/microbiology/pages/17-2-chemical-defenses)
+**Clinical reference:** [Relevant academic or clinical guidance](https://www.merckmanuals.com/professional/immunology-allergic-disorders/immunodeficiency-disorders/approach-to-the-patient-with-suspected-immunodeficiency)
 
-**Video:** See topic-level resource table. Exact item playback and timestamp not verified.
+**Video:** Exact item mapping and relevant disease-specific video pending.
 
 </details>
 
@@ -705,6 +705,8 @@
 | [British Society for Immunology complement system](https://www.immunology.org/public-information/bitesized-immunology/systems-processes/complement-system) | Pathways, complement fragments and terminal complex. |
 | [OpenStax Microbiology chemical defenses](https://openstax.org/books/microbiology/pages/17-2-chemical-defenses) and [Anatomy and Physiology innate response](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response) | Innate defense mechanisms and phagocytes. |
 | [Merck complement deficiencies](https://www.merckmanuals.com/professional/multimedia/table/complement-deficiencies) and [2024 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC11441536/) | Clinical patterns and functional screening limitations. |
+| [Merck suspected immunodeficiency](https://www.merckmanuals.com/professional/immunology-allergic-disorders/immunodeficiency-disorders/approach-to-the-patient-with-suspected-immunodeficiency) and [primary/secondary immunodeficiency review](https://www.ncbi.nlm.nih.gov/books/NBK500027/) | Selected syndrome recognition and differential clues. |
+| [Complement regulation review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6207586/) | Factor H regulatory role. |
 | [Mayo Clinic Laboratories AH50](https://www.mayocliniclabs.com/test-catalog/overview/88676) | Functional test interpretation and handling guidance. |
 | [CDC complement inhibitor clinical guidance](https://www.cdc.gov/meningococcal/hcp/clinical-guidance/complement-inhibitor.html) | Meningococcal risk, vaccination and residual risk. Apply local specialist protocol. |
 | [Complement System Made Easy — Classical Alternate & Lectin pathway](https://www.youtube.com/watch?v=d6qFPegEYV0) | Indexed concept-video title. Channel display name, playback and exact timestamps not verified. |
