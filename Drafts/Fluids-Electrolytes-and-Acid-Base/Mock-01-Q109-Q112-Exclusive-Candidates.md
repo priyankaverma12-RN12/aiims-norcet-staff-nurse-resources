@@ -25,7 +25,7 @@ DRAFT ONLY. Four original positions (1 Easy, 2 Medium, 1 Difficult). No historic
 
 **Exam clue:** Percentage aur mEq/mL strength ko volume se confuse mat karo.
 
-**Clinical reference:** https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2f05947f-a489-4298-a871-90db75b2a6c5
+**Clinical reference:** https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d8516f38-6f92-32d1-e053-2995a90a96bf
 
 **Video evidence:** Exact item mapping and playback pending.
 
@@ -112,7 +112,7 @@ DRAFT ONLY. Four original positions (1 Easy, 2 Medium, 1 Difficult). No historic
 
 **Exam clue:** Mannitol monitoring mein osmolal gap ek indirect marker hai, standalone stop rule nahi.
 
-**Clinical reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC7272487/
+**Clinical reference:** https://link.springer.com/article/10.1007/s12028-020-00959-7
 
 **Video evidence:** Exact item mapping and playback pending.
 
@@ -120,4 +120,4 @@ DRAFT ONLY. Four original positions (1 Easy, 2 Medium, 1 Difficult). No historic
 
 ## Screening and release status
 
-Direct read of Q089–104 (16 draft stems), earlier Q025–084 and published Fluids/renal headings from preceding lane reused, four targeted code searches returned empty. Q109 label comparison is related to Q081/Q101/Q105/Q106 but tests comparative bicarbonate strength; assess repeated quantitative objectives at assembly. Q110 acetate precursor differs from Q026 chloride concentration, Q072 saline-associated acidosis and Q092 bicarbonate carbon dioxide burden. Q111 persistent SIADH desalination differs from volume-restoration aquaresis Q038 and tolvaptan Q098. Q112 osmolal gap monitoring is different from mannitol crystal inspection Q093 and excipient-related acidosis Q090 correction; full neurological/critical care cross-check pending. Source evidence directly web-indexed: DailyMed sodium bicarbonate 4.2/7.5/8.4 label, Nutrition in Clinical Practice DOI10.1002/ncp.11231, NDT hyponatraemia treatment standard 2024, NCS cerebral edema guideline PMC7272487 and Guideline Central recommendation summary. This is bounded screening, not global semantic certification. Full clinical, specific video, difficulty fit and selected assembly release checks outstanding. Q105–108 and Q113–116 separate owners preserved. No complete mock CI or live publication claim.
+Direct read of Q089–104 (16 draft stems), earlier Q025–084 and published Fluids/renal headings from preceding lane reused, four targeted code searches returned empty. Q109 label comparison is related to Q081/Q101/Q105/Q106 but tests comparative bicarbonate strength; assess repeated quantitative objectives at assembly. Q110 acetate precursor differs from Q026 chloride concentration, Q072 saline-associated acidosis and Q092 bicarbonate carbon dioxide burden. Q111 persistent SIADH desalination differs from volume-restoration aquaresis Q038 and tolvaptan Q098. Q112 osmolal gap monitoring is different from mannitol crystal inspection Q093 and excipient-related acidosis Q090 correction; full neurological/critical care cross-check pending. Source evidence directly web-indexed: DailyMed sodium bicarbonate 4.2/8.4 label, Nutrition in Clinical Practice DOI10.1002/ncp.11231, NDT hyponatraemia treatment standard 2024, NCS cerebral edema guideline PMC7272487 and Guideline Central recommendation summary. This is bounded screening, not global semantic certification. Full clinical, specific video, difficulty fit and selected assembly release checks outstanding. Q105–108 and Q113–116 separate owners preserved. No complete mock CI or live publication claim.
