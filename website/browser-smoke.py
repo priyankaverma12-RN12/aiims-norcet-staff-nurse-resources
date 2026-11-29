@@ -972,8 +972,13 @@ try:
                 &&!progressCatalog.some(r=>r.path===p)&&progressCatalog.some(r=>r.path===q);
             }""",{"p":legacy_path,"q":current_path,"f":fixture})
             audit_page.goto(base+"?"+urlencode({"doc":legacy_path,"question":fixture["stem"],"session":"saved"}),wait_until="domcontentloaded")
-            ready(audit_page)
+            # Saved-question deep links enter learning immediately; the source notes are intentionally hidden.
+            expect(audit_page.locator("#status")).to_have_text(__import__("re").compile(r"^Live source"),timeout=30000)
+            expect(audit_page.locator("#practice[data-view=practice][data-learning=true]")).to_be_visible()
+            expect(audit_page.locator("#content")).to_be_hidden()
             expect(audit_page.locator(".question-stem")).to_contain_text(fixture["stem"])
+            assert audit_page.evaluate("(p)=>JSON.parse(localStorage.getItem('nursing-attempt-v1:'+p)).selected['7-6']==='B'",legacy_path)
+            no_overflow(audit_page)
             print(f"Informatics versioned bank history, saved attempt, bookmark, revision and inventory passed at {width}x{height}.",flush=True)
             audit.close()
         browser.close()
