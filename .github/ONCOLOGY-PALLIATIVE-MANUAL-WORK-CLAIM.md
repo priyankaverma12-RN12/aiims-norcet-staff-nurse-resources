@@ -1,10 +1,10 @@
 # Oncology and Palliative Care — manual work claim
 
-State: CLAIMED
-Owner: oncology-cycle03-mfw-20261129T1054Z
-Scope: Cycle 03 Bank03 malignant fungating wound nursing draft only; no overlapping production edits.
-Claimed UTC: 2026-11-29T10:54:00Z
-Expiry UTC: 2026-11-29T11:24:00Z
+State: FREE
+Owner: none
+Scope: none
+Claimed UTC: none
+Expiry UTC: none
 
 Baseline production 46209877729/job 141180972078 SUCCESS: 22471 slots, 19129 topic MCQs; Oncology44, zero mock/PYQ. No open overlapping PR at selection. No live credit before deployment. Preserve learner history and five automations.
 
@@ -21,3 +21,8 @@ New isolated draft commit 03b42a19181870c898973e29884263566d6e4044, exact readba
 ## Released Cycle 03 Bank02 checkpoint — 29 November 2026
 
 Actual draft commit c48198540d90c1a77a9e6bcbc29613cb292c6817, blob 9ead103429e9bc53dcdc90f6dd4694004243be24 exact remote readback. Drafts/Oncology-and-Palliative-Care/Cycle-03-Bank02-Total-Laryngectomy-Nursing-16-Candidates.md. 16 new English originals, IDs ONC-B03-017–032, 6 Easy/6 Medium/4 Difficult, 64 Roman Hinglish option rationales, 16 clues. Structural key/option/rationale alignment passed. Key distribution A4/B5/C4/D3; balance in remaining banks. Bank01 blob 337568dd64a84cf24fe715e2cc73543bc984f2bc unchanged. Q5/Q12 reviewed: timeline definition versus emergency handover information; Q7/Q14 reviewed: collection response versus supplied cell-dose arithmetic. Distinct tasks, but improve distractor quality through controlled candidate review before publication. Bank02 screened against Bank01 and four related airway/thyroid banks (88 headings, 1,408 comparisons); zero normalized exact or filtered Jaccard >=0.30 with at least three shared tokens. Bounded check only; further topic/mocks/reported PYQ/embedded screening and within-batch semantic review pending (particularly HME abbreviation vs tracheostomy humidification, and feeding-route objective versus related historical practice). CUH and MSKCC clinical HTML directly retrieved; emergency airway guideline indexed, DOI direct retrieval failed; fistula review and Iowa guidance indexed. NHS Greater Glasgow and Clyde video linked from CUH, second video indexed with 03:06 airway section, exact playback not confirmed. Reported DHS Staff Nurse 2018 shift 2 feeding objective indexed, direct page cache miss and official answer key not available. No new scored PYQ or mock. Cumulative 32 originals (12 Easy/12 Medium/8 Difficult), 128 rationales. Remaining 88 originals (33 Easy/33 Medium/22 Difficult), 352 rationales. No candidate-tree CI or scored publication yet. PR116 already merged by concurrent owner; preserve all other scopes and history-safe Fluids checkpoint. No learner history or automation changes. Release own claim and continue distinct cancer-specific nursing/palliative topics. Do not regenerate banks or repeat completed comparisons.
+
+
+## Released Cycle 03 Bank03 checkpoint — 29 November 2026
+
+Actual draft commit 2a2f5d408553b7e79a49e30a2ddfda2d5c14cf54, exact readback blob c00a41d770dc5d90e78af17fa50d2a092b3a4faf. Drafts/Oncology-and-Palliative-Care/Cycle-03-Bank03-Malignant-Fungating-Wound-Nursing-16-Candidates.md: 16 English originals (6 Easy/6 Medium/4 Difficult), 64 Roman Hinglish option rationales, 16 clues, IDs ONC-B03-033–048, keys A4/B4/C4/D4, zero key/rationale alignment defects. Existing Bank01 337568dd64a84cf24fe715e2cc73543bc984f2bc and Bank02 9ead103429e9bc53dcdc90f6dd4694004243be24 preserved byte-for-byte. New-only comparison with prior two drafts and five relevant published banks: 136 stems, 2176 cross-pairs, zero exact or filtered Jaccard >=0.30 with >=3 shared tokens. Bounded screen, not complete semantic certification. Review Q38 anaerobic odor mechanism vs Q41 metronidazole use and Q34 comfort goal vs existing palliative goals for distinct learning objectives; improve distractor realism as needed. NCG India indexed PDF (visual verification pending), PCNOW and Cambridge wound-care review directly retrieved; two related video titles indexed, no publisher/playback/exact timestamp verified. Targeted exam search did not locate an authenticated historical item/key. Cumulative 48 originals (18 Easy/18 Medium/12 Difficult), 192 rationales; remaining 72 (27 Easy/27 Medium/18 Difficult), 288 rationales. Latest root verified snapshot production 46253007471: 23431 slots, 20089 topic MCQs; no new scored Oncology credit. PR116 already merged; preserve active PR109/111/113/118, history-safe Fluids correction, all drafts, learner history and five automations. No candidate-tree CI or scored publication performed. Continue distinct objectives, complete outstanding screening, integrated build, deployment and exact README counts. Own claim released.
