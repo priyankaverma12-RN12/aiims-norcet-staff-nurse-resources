@@ -1,6 +1,6 @@
 # Nervous System — NORCET 12 / Staff Nurse / CHO
 
-**Study-ready theory, not marked studied. 120 original practice questions and one compiled 120-question mock available. Full expansion in progress.**
+**Study-ready theory, not marked studied. 240 original practice questions and one compiled 120-question mock available. Full expansion in progress.**
 
 [Repository](../../README.md) · [Previous Year Questions](Previous-Year-Questions/README.md) · [Revision](Revision/Nervous-System-Quick-Revision.md) · [References](References.md)
 
@@ -47,7 +47,19 @@
   - **Priority:** High
 
 
-Priority study guidance hai, official exam weightage nahi. Concepts mein diagrams aur teaching/practice video links hain. New material unattempted hai. Har group mein 15 topic-wise MCQs hain. Individual topics ko 10–30 questions tak expand karna pending hai. Mock target 1/5 achieved, compilation only.
+Priority study guidance hai, official exam weightage nahi. Concepts mein diagrams aur teaching/practice video links hain. New material unattempted hai. Pehle aath groups mein 15 topic-wise MCQs hain; Cycle 02 ke paanch naye banks mein 24 questions per bank hain. Individual topics ko 10–30 questions tak expand karna pending hai. Mock target 1/5 achieved, compilation only.
+
+## Cycle 02 — 120 additional topic MCQs
+
+| Bank | Practice | Questions | Easy / Medium / Difficult |
+|---|---|---:|---|
+| 9 | [Stroke rehabilitation and functional recovery](MCQs/09-Stroke-Rehabilitation-and-Functional-Recovery-24-MCQs.md) | 24 | 9 / 9 / 6 |
+| 10 | [Epilepsy diagnostics and care](MCQs/10-Epilepsy-Diagnostics-and-Care-24-MCQs.md) | 24 | 9 / 9 / 6 |
+| 11 | [Neurological investigations and procedural safety](MCQs/11-Neurological-Investigations-and-Procedural-Safety-24-MCQs.md) | 24 | 9 / 9 / 6 |
+| 12 | [Neuromuscular care](MCQs/12-Neuromuscular-Care-24-MCQs.md) | 24 | 9 / 9 / 6 |
+| 13 | [Headache and movement disorders](MCQs/13-Headache-and-Movement-Disorders-24-MCQs.md) | 24 | 9 / 9 / 6 |
+
+Original practice questions, not authenticated PYQs. [Cycle 02 clinical sources and evidence limits](References.md#cycle-02--notes--references). Existing questions and compiled mock remain unchanged.
 
 ## Mock practice
 

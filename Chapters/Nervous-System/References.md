@@ -37,3 +37,15 @@ See [Previous Year Questions](Previous-Year-Questions/README.md) for question-le
 - [Adda247 Stroke](https://www.youtube.com/watch?v=OpoWHRT2wmY)
 - [Mission High Meningitis](https://www.youtube.com/watch?v=bIQeZRT-z7I)
 - [PW Nursing nervous anatomy](https://www.youtube.com/watch?v=XLvCdzG3X3A).
+
+## Cycle 02 — Notes & References
+
+| Bank | Clinical guidance and topic practice | Evidence limits |
+|---|---|---|
+| [09](MCQs/09-Stroke-Rehabilitation-and-Functional-Recovery-24-MCQs.md) | [Canadian Stroke Best Practices 2025](https://doi.org/10.1097/PHM.0000000000002821), [NICE NG236](https://www.nice.org.uk/guidance/ng236), [stroke teaching/practice](https://www.youtube.com/watch?v=OpoWHRT2wmY) | Guidance consulted; topic-level video, exact item mapping pending. |
+| [10](MCQs/10-Epilepsy-Diagnostics-and-Care-24-MCQs.md) | [NICE NG217](https://www.nice.org.uk/guidance/ng217), [NHS EEG](https://www.nhs.uk/tests-and-treatments/electroencephalogram/), [ILAE](https://www.ilae.org/patient-care/drug-resistant-epilepsy), [seizure MCQ practice lead](https://www.youtube.com/watch?v=4LDuV3l-2-U) | Indexed guidance and video description, not verified item playback. |
+| [11](MCQs/11-Neurological-Investigations-and-Procedural-Safety-24-MCQs.md) | [NICE NG228](https://www.nice.org.uk/guidance/ng228), [NICE NG240](https://www.nice.org.uk/guidance/ng240), [Mayo EMG](https://www.mayoclinic.org/tests-procedures/emg/about/pac-20393913), [FDA MRI safety](https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks) | Item-level clinical links in bank; exact practice video pending. |
+| [12](MCQs/12-Neuromuscular-Care-24-MCQs.md) | [NICE NG42](https://www.nice.org.uk/guidance/ng42), [EAN/PNS GBS 2023](https://pubmed.ncbi.nlm.nih.gov/37814551/), [MGFA cautionary drugs](https://myasthenia.org/understanding-mg/learn-more-about-mg-treatments/mg-brochures/cautionary-drugs/) | Indexed clinical guidance, some direct pages restricted; exact practice video pending. |
+| [13](MCQs/13-Headache-and-Movement-Disorders-24-MCQs.md) | [NICE CG150](https://www.nice.org.uk/guidance/cg150), [NICE NG71](https://www.nice.org.uk/guidance/ng71), [Parkinson's Foundation](https://www.parkinson.org/understanding-parkinsons/movement-symptoms) | Indexed clinical guidance; exact practice video pending. |
+| Exam source lead | [Kerala PSC 87/2025 final key listing](https://www.keralapsc.gov.in/staff-nurse-grade-iinurse-grade-ii-0) | No authenticated item-level matching to these originals; no new PYQ credit. |
+| Existing practice | [Revision](Revision/Nervous-System-Quick-Revision.md), [compiled mock](Mock-Tests/Nervous-System-Mock-01-120.md), [reported PYQs](Previous-Year-Questions/README.md) | Existing inventory retained, no new mock or PYQ count. |
