@@ -74,12 +74,14 @@ function collectVideos(chapter,rel,md,meta){
 // Do not infer resource priority from individual question metadata or frequency.
 function resourceEditorialPriority(md){
  const front=md.split(/^#{2,6}\s+/m)[0].split(/\r?\n/).slice(0,16).join('\n');
- const hit=front.match(/^\s*(?:[-*]\s+)?(?:\*\*)?(?:Editorial\s+)?(?:Priority|Importance)(?:\*\*)?\s*:(?:\*\*)?\s*(?:[🔴🟠🟡🟢🔵⚪]\s*)?(Most\s+important|Very\s+important|High\s+yield|High|Important|Medium|Foundation|Low)\b/imu);
- if(!hit)return null;const v=hit[1].toLowerCase();return /most|very/.test(v)?'most':/^high/.test(v)?'high':/important|medium/.test(v)?'important':'foundation';
+ const hit=front.match(/^\s*(?:[-*]\s+)?(?:\*\*)?(?:Editorial\s+)?(?:Priority|Importance)(?:\*\*)?\s*:(?:\*\*)?\s*(?:[🔴🟠🟡🟢🔵⚪]\s*)?(Most\s+important|Very\s+important|High\s+yield|High|Important|Medium|Foundation|Basic|Low)\b/imu);
+ if(!hit)return null;const v=hit[1].toLowerCase();return /^most/.test(v)?'most':/^(?:high|very)/.test(v)?'high':/important|medium/.test(v)?'important':'foundation';
 }
 assert.equal(resourceEditorialPriority('# Topic\n\n**Priority:** 🔴 MOST IMPORTANT\n\n## Q1. Example'),'most');
 assert.equal(resourceEditorialPriority('# Topic\n\n## Q1. Example\n**Priority:** High yield'),null);
 assert.equal(resourceEditorialPriority('# Topic\n\nPriority: High yield'),'high');
+assert.equal(resourceEditorialPriority('# Topic\n\nPriority: Very important'),'high');
+assert.equal(resourceEditorialPriority('# Topic\n\nPriority: Basic'),'foundation');
 const chapterRoot=path.join(root,'Chapters'),chapters=[],resources={},historicalRecords=[];
 for(const ent of fs.readdirSync(chapterRoot,{withFileTypes:true})){
  if(!ent.isDirectory()||!fs.existsSync(path.join(chapterRoot,ent.name,'README.md')))continue;

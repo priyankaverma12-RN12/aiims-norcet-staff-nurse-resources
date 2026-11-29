@@ -50,7 +50,7 @@ assert.equal(resourceProgressPercent({done:false,checked:1,slots:10000}),0.1);
 assert.equal(resourceProgressPercent({done:false,checked:4,slots:4}),99.9);
 console.log('Consistent Not started, In progress and Completed states across MCQ, mock, PYQ, theory and aggregate progress passed.');
 
-const {videoProvider,chapterStudyPriority}=require('./progress.js');
+const {videoProvider,chapterStudyPriority,priorityNames}=require('./progress.js');
 assert.equal(videoProvider({title:'Nursing Wallah — Cardiac MCQ practice'}),'Nursing Wallah');
 assert.equal(videoProvider({title:'Utkarsh Nursing Classes — NORCET'}),'Utkarsh Nursing');
 assert.equal(videoProvider({title:'NNL ONE — concept lecture'}),'Nursing Next Live');
@@ -61,3 +61,11 @@ assert.equal(chapterStudyPriority['Nursing-Foundations'],'most');
 assert.equal(chapterStudyPriority['Anatomy-and-Physiology'],'foundation');
 assert.equal(chapterStudyPriority['Not-reviewed'],undefined);
 console.log('Coaching-title match and editorial priority are separate from question completion and PYQ provenance.');
+
+// Every actual chapter must have an explicit editorial study priority.
+const chapterDirs=require('node:fs').readdirSync(require('node:path').join(__dirname,'../Chapters'),{withFileTypes:true}).filter(x=>x.isDirectory()).map(x=>x.name).sort();
+assert.deepEqual(Object.keys(chapterStudyPriority).sort(),chapterDirs);
+assert.deepEqual(priorityNames,{most:'Most important',high:'Very important',important:'Important',foundation:'Basic'});
+assert.ok(Object.values(chapterStudyPriority).every(x=>Object.hasOwn(priorityNames,x)));
+assert.equal(chapterStudyPriority['Emergency-and-Critical-Care-Nursing'],'most');
+console.log('All chapter directories have one plain-English study priority label.');

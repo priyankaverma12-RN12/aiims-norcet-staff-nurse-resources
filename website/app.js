@@ -255,9 +255,9 @@ function decorateQuestionPriority(target){
    const raw=text.nodeValue,marker=/(?:Priority|Importance)\s*:/i.exec(raw);
    if(marker)seen=true;if(!seen)continue;
    const offset=marker?marker.index+marker[0].length:0;
-   const match=/^\s*(?:[🔴🟠🟡🟢🔵⚪]\s*)?(Most\s+important|Very\s+important|High\s+yield|High|Important|Medium|Foundation|Low)\b/iu.exec(raw.slice(offset));
+   const match=/^\s*(?:[🔴🟠🟡🟢🔵⚪]\s*)?(Most\s+important|Very\s+important|High\s+yield|High|Important|Medium|Foundation|Basic|Low)\b/iu.exec(raw.slice(offset));
    if(!match){if(raw.slice(offset).trim())break;continue}
-   const v=match[1].toLowerCase(),level=/most|very/.test(v)?'most':/^high/.test(v)?'high':/important|medium/.test(v)?'important':'foundation';const badge=priorityTag(level);badge.textContent=match[1];
+   const v=match[1].toLowerCase(),level=/^most/.test(v)?'most':/^(?:high|very)/.test(v)?'high':/important|medium/.test(v)?'important':'foundation';const badge=priorityTag(level);
    text.replaceWith(document.createTextNode(raw.slice(0,offset)),badge,document.createTextNode(raw.slice(offset+match[0].length)));break
   }
  }

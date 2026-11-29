@@ -31,10 +31,10 @@ Continue discovering other appropriate providers including local HP exam prepara
 
 ## Four editorial importance levels
 - Red: Most important.
-- Orange: High yield.
+- Orange: Very important.
 - Blue: Important.
-- Neutral slate: Foundation.
-Use these labels across chapter, topic, and question views wherever justified. Keep importance separate from difficulty (Easy/Medium/Difficult), resource type, exam provenance and progress. Render existing priority labels in place, not a duplicate row. Preserve original meaning and evidence. Label a chapter-level clinical/curriculum judgment as editorial, not measured exam frequency. Assign topic priority only from explicit topic metadata or documented rationale. Do not inherit chapter priority to all questions or invent priority for unassessed material. Initial editorial chapter seeds in website/progress.js emphasize fundamentals, emergencies and medication safety, then core care systems; other chapters can be reviewed in sequence. Add explicit document-level **Priority:** metadata when a topic-level judgment has been documented.
+- Neutral slate: Basic.
+Use these labels across chapter, topic, and question views wherever justified. Keep importance separate from difficulty (Easy/Medium/Difficult), resource type, exam provenance and progress. Render existing priority labels in place, not a duplicate row. Preserve original meaning and evidence. Label a chapter-level clinical/curriculum judgment as editorial, not measured exam frequency. Assign topic priority only from explicit topic metadata or documented rationale. Do not inherit chapter priority to all questions or invent priority for unassessed material. Every chapter must have exactly one of the four simple labels. The explicit 36-chapter mapping in website/progress.js is a suggested study order, not official exam weightage. Check chapter-directory coverage in regression; assign new chapters a justified label before publication. Avoid jargon such as High yield and Foundation in learner-facing badges; accept older source metadata and normalize it on display. Basic means foundational knowledge, not optional material. Add explicit document-level **Priority:** metadata when a topic-level judgment has been documented.
 - Authenticate actual exam-frequency claims with deduplicated official paper/question evidence and denominator; never make up frequency or marks weight.
 - Preserve question wording, options, answers, rationales, anchors, saved attempts, bookmarks and history. All five automations stay unchanged.
 - Execute actual required build/regression checks and verify published UI after deployment. Keep candidate status distinct from live. No test bypass or duplicate PR.
