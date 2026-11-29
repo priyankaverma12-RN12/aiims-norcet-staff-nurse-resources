@@ -44,3 +44,15 @@ Guillain-Barre mein nerves weak ho sakti hain aur breathing muscles bhi affect h
 
 - [Chapter](../README.md)
 - [MCQs](../MCQs/Neurological-System-Topic-Wise-Starter-MCQs.md)
+
+## Cycle 02 — disease-specific practice and references
+
+These are original learning objectives, not authenticated past examination questions. Source depth and video evidence limits are documented in each bank. No mock or PYQ count is added.
+
+| Topic | Practice | Clinical reference |
+|---|---|---|
+| Huntington disease care | [24 MCQs](../MCQs/01-Huntington-Disease-Care-24-MCQs.md) | [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK1305/) |
+| Prion disease diagnosis and supportive care | [24 MCQs](../MCQs/02-Prion-Disease-Care-24-MCQs.md) | [Clinical reference](https://www.nhs.uk/conditions/creutzfeldt-jakob-disease-cjd/diagnosis/) |
+| Friedreich ataxia and multisystem care | [24 MCQs](../MCQs/03-Friedreich-Ataxia-Care-24-MCQs.md) | [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK1281/) |
+| Atypical parkinsonian syndromes | [24 MCQs](../MCQs/04-Atypical-Parkinsonian-Syndromes-24-MCQs.md) | [Clinical reference](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2021.694872/full) |
+| Chiari malformation and syringomyelia care | [24 MCQs](../MCQs/05-Chiari-and-Syringomyelia-Care-24-MCQs.md) | [Clinical reference](https://www.nhs.uk/conditions/chiari-malformation/) |

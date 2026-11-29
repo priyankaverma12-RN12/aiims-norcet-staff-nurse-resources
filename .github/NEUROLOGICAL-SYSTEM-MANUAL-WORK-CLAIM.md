@@ -2,7 +2,7 @@
 
 State: FREE
 Owner: none
-Scope: none
+Scope: none; PR118 merged, verify production and synchronize exact counts only.
 Claimed UTC: none
 Expiry UTC: none
 
@@ -26,3 +26,18 @@ Draft commit afbe3d5d0356e9589af6540c55a264b23250d760, remote blob d44ab318fbd90
 ## Released full Cycle 02 candidate checkpoint
 
 PR118 head 187abd3911f2ea9b9649a63d53fc49501c6f8b0f, five banks / 120 originals / 45-45-30 / 480 rationales, combined unique ID/stem and answer alignment passed. Bank04/05 drafts preserved at 6f8fde18517363f1679ad778e0c841466f3c539e and 9c21e9ad70800a60fa2d6750fe0ae25f132e234f. CI 46254393191/job141319606356. Handoff 7254736221. Final targeted review, exact-head required CI, publication, deployment and actual README counts outstanding. Latest verified 46253007471: 23431 slots,20089 topic,Neurological124. No scored credit, no learner or automation changes. Preserve active PR109/111/113 and separate Fluids history-safe correction.
+
+
+## PR118 reconciled release checkpoint
+
+Own isolated claim released. Additional bounded 28,920 cross-category pairs against 241 mock/PYQ stems, zero exact and one distinct lexical flag; ten additional reported PYQ prompts manually reviewed. Targeted guideline and label key checks documented in PR118 comment 7255086904; prior Q66 adjudication reused. No concrete new key error established in inspected scope, no global semantic or independent clinical certification. Actual guarded reconciliation aa63045e368edfc3a7f21b842a2a71d37c9348ff against main 4d89face4c3a7f503f08080e20fe35abc3496cd8 preserved all seven candidate blobs. PR118 ready and mergeable. Original CI 46254393191 SUCCESS; final CI 46257004872/job141327777734 scripts, units, dependency installation and catalog build passed, desktop/mobile browser gate pending at release. Verify final CI and reconcile any newer disjoint main changes, merge once eligible, verify actual production and synchronize root/chapter counts. Verified baseline 23431 slots/20089 topic/Neurological124; projected 23551/20209/244 subject to concurrent releases. No new generation, repeated audits, mock/PYQ credit, learner data or automation changes.
+
+
+## PR118 targeted correction checkpoint
+
+Prior reconciled CI 46257004872 SUCCESS. Integrated only saved Q66 and Q81 replacements from Issue72 7254638558 and PR118 7255065652. See checkpoint 7255259677. Corrected publication blobs 74a32066e567ac36ce7eb6d0fef937e365d1f7a3 and fb78a01f47a7689726fcb7d9dddd0d95773d10a3, same IDs, difficulty, answer keys and 4 rationales each; archived originals intact. Additional bounded replacement-specific checks completed; no full global certification. Reconciled head f5a0036d538d7023bfe55845ff571a9887363baa against main a38f32a89c1ffd12eb1ed4f5671bdc73d1f0d477, exact seven intended chapter paths. Corrected-head CI 46258277465/job141331842496 running; scripts and regression units passed, remaining gates pending. Own claim released. Next ONLY verify actual corrected CI, reconcile latest disjoint changes, safe single merge, actual production and exact README counts. Baseline 23431 slots/20089 topic/Neurological124. No regeneration, duplicate PRs, repeated review, learner history or automation changes.
+
+
+## PR118 final merge checkpoint
+
+Corrected-head CI 46258277465/job141331842496 SUCCESS. Exclusive release acquired a2d027ea58550683ad119fef19c6fb6a96e4d496. Intervening main changes only Skin draft and claim metadata, disjoint from tested seven paths. Expected-head normal merge e5d11eff88c137d33255914e0db2550efe88649a SUCCESS; merged PR readback confirmed all seven blobs match corrected tested candidate, including Q66/Q81. Reconciliation 46268613578/job141364189803 SUCCESS. Actual production 46268613537/job141364189777 running at checkpoint; no live credit yet. Own claim released. Next ONLY verify deployment or successful successor and synchronize root/chapter README actual counts. Baseline 23431 slots/20089 topic/Neurological124; expected 23551/20209/244 absent concurrent additions. No repeat merge, regeneration, audits, learner data or automation changes.

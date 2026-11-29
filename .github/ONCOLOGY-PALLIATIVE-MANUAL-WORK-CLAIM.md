@@ -1,10 +1,10 @@
 # Oncology and Palliative Care — manual work claim
 
 State: CLAIMED
-Owner: oncology-cycle03-myeloma-bank04
-Scope: Oncology Cycle 03 Bank04 myeloma-specific draft only.
-Claimed UTC: current execution
-Expiry UTC: End of current execution; explicit release
+Owner: oncology-cycle03-bank05-20261129T1339Z
+Scope: Cycle03 Bank05 cancer-related lymphoedema nursing, draft only.
+Claimed UTC: 2026-11-29T13:39:00Z
+Expiry UTC: 2026-11-29T14:09:00Z
 
 Baseline production 46209877729/job 141180972078 SUCCESS: 22471 slots, 19129 topic MCQs; Oncology44, zero mock/PYQ. No open overlapping PR at selection. No live credit before deployment. Preserve learner history and five automations.
 
@@ -26,3 +26,8 @@ Actual draft commit c48198540d90c1a77a9e6bcbc29613cb292c6817, blob 9ead103429e9b
 ## Released Cycle 03 Bank03 checkpoint — 29 November 2026
 
 Actual draft commit 2a2f5d408553b7e79a49e30a2ddfda2d5c14cf54, exact readback blob c00a41d770dc5d90e78af17fa50d2a092b3a4faf. Drafts/Oncology-and-Palliative-Care/Cycle-03-Bank03-Malignant-Fungating-Wound-Nursing-16-Candidates.md: 16 English originals (6 Easy/6 Medium/4 Difficult), 64 Roman Hinglish option rationales, 16 clues, IDs ONC-B03-033–048, keys A4/B4/C4/D4, zero key/rationale alignment defects. Existing Bank01 337568dd64a84cf24fe715e2cc73543bc984f2bc and Bank02 9ead103429e9bc53dcdc90f6dd4694004243be24 preserved byte-for-byte. New-only comparison with prior two drafts and five relevant published banks: 136 stems, 2176 cross-pairs, zero exact or filtered Jaccard >=0.30 with >=3 shared tokens. Bounded screen, not complete semantic certification. Review Q38 anaerobic odor mechanism vs Q41 metronidazole use and Q34 comfort goal vs existing palliative goals for distinct learning objectives; improve distractor realism as needed. NCG India indexed PDF (visual verification pending), PCNOW and Cambridge wound-care review directly retrieved; two related video titles indexed, no publisher/playback/exact timestamp verified. Targeted exam search did not locate an authenticated historical item/key. Cumulative 48 originals (18 Easy/18 Medium/12 Difficult), 192 rationales; remaining 72 (27 Easy/27 Medium/18 Difficult), 288 rationales. Latest root verified snapshot production 46253007471: 23431 slots, 20089 topic MCQs; no new scored Oncology credit. PR116 already merged; preserve active PR109/111/113/118, history-safe Fluids correction, all drafts, learner history and five automations. No candidate-tree CI or scored publication performed. Continue distinct objectives, complete outstanding screening, integrated build, deployment and exact README counts. Own claim released.
+
+
+## Released Cycle 03 Bank04 checkpoint — 29 November 2026
+
+Actual draft commit 4b968357d1eeadf5bbc64ba49afb82e3c0e0a434, exact readback blob 66f86a6f28346953156275b99834f97eb7f17a4a. Drafts/Oncology-and-Palliative-Care/Cycle-03-Bank04-Multiple-Myeloma-Nursing-24-Candidates.md: 24 English originals (9 Easy/9 Medium/6 Difficult), 96 Roman Hinglish option rationales, 24 clues, IDs ONC-B03-049–072, keys A6/B6/C6/D6, zero structural key/rationale defects. Banks01–03 exact original blobs 337568dd64a84cf24fe715e2cc73543bc984f2bc, 9ead103429e9bc53dcdc90f6dd4694004243be24, c00a41d770dc5d90e78af17fa50d2a092b3a4faf preserved. New-only screen against prior 48 candidates and four published biochemistry, bone tumor, hypercalcemia and transfusion banks: 138 stems, 3,312 cross-pairs, zero normalized exact or filtered Jaccard >=0.30 with >=3 shared tokens. Bounded screen only, not global semantic certification. Review Q55/Q71 MRD definition vs interpretation and Q58/Q72 imaging modality vs diagnostic criterion for distinct learning objectives; improve distractor realism and independent clinical review before integration. Clinical evidence indexed from NCI PDQ, NICE NG35, IMWG diagnostic criteria, approved UK daratumumab/bortezomib/lenalidomide product information and IMF infection consensus. ONS and Voogly YouTube titles indexed; exact playback/timestamps not verified. Targeted Kerala PSC search did not locate a myeloma question with matching official key. Cumulative72 originals (27 Easy/27 Medium/18 Difficult),288 rationales. Remaining48 (18 Easy/18 Medium/12 Difficult),192 rationales. Root last verified 46253007471: 23431 slots/20089 topic MCQs. No new scored credit, candidate-tree CI, or publication. Preserve active PR109/111/113/118, concurrent drafts, Fluids history-safe correction, learner history and five automations. Complete remaining authorship and outstanding targeted semantic/clinical/evidence review, actual CI, safe publication, production verification and README counts. Release own claim.

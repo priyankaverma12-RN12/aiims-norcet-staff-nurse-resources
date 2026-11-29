@@ -2,6 +2,25 @@
 
 **Original practice | Medium/Difficult | Unattempted.** Not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary study and examination practice. All 20 existing questions remain original practice. Kerala PSC 222/2023 booklet A Q45 was checked against official question-paper and final-key text; visual page retrieval was attempted but unavailable. It is related clinical application evidence, not original authorship. No official NORCET item was authenticated in this batch. Video titles, descriptions and publisher chapter markers were checked, not full playback. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Exam evidence – official Staff Nurse question paper | [Kerala PSC Staff Nurse Grade II – Health Services, 222/2023, 9 November 2023, booklet A, Q45](https://www.keralapsc.gov.in/sites/default/files/2023-11/222_2023_a.pdf) | Printed page 9 (PDF page 7): Q45 links coronary blood supply with conduction impairment during myocardial infarction; related to bank Q4–Q5 and Q15. Clinical application, not an exact match or original authorship. |
+| Official final answer key PDF | [Kerala PSC 222/2023 final key, booklet A](https://www.keralapsc.gov.in/sites/default/files/2023-12/222_2023_slsx.pdf) | Q45 D (right coronary artery). Official historical exam answer; coronary anatomy and causes of conduction defects vary. Official paper and key text checked; PDF page retrieval failed. |
+| Concept video | [Nursing Wallah – NORCET 11 Anatomy and Physiology of Heart, MSN Part 2](https://www.youtube.com/watch?v=X5iJZInY-vk) | Publisher chapter markers: 16:51 cardiac cycle and valves (bank Q8–Q10), 38:32 S1/S2 (Q16), 1:30:57 physiological splitting (Q17). Publisher PYQ claims not independently authenticated. |
+| Concept video | [Nursing School Explained – Basic Electrophysiology, Foundation for EKG Interpretation](https://www.youtube.com/watch?v=dE5cN1exCjE) | Description covers action potentials, pacemaker cells, conduction, ECG waves and determinants of cardiac output; related to Q1–Q6 and Q11–Q15. |
+| Concept video | [RegisteredNurseRN – Cardiac Conduction System Electrical Signal Animation with ECG Waveform](https://www.youtube.com/watch?v=hTpkAoT4l84) | Visual revision of conduction sequence and ECG waveform. |
+| MCQ practice video | [NORCET 10 Marathon – Complete ECG Revision, MCQ Series](https://www.youtube.com/watch?v=HKCcFWlO07M) | Exam-style ECG revision per indexed title; original paper provenance not authenticated. |
+| MCQ practice video | [Nursing Adda247 – ECG, Electrolytes and ABG Analysis, Theory + MCQs](https://www.youtube.com/watch?v=pb-xAsSIr2s) | Mixed-topic nursing recruitment practice; prioritize ECG section. Not an authenticated question paper. |
+| Practice questions | [OpenStax chapter 19 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/19-review-questions) | Publisher practice on conducting tissue and heart sounds; not exam PYQs. |
+| Practice questions | [OpenStax chapter 19 critical thinking questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/19-critical-thinking-questions) | Publisher exercises on plateau phase, electrical coupling and cardiac-cycle sequence. |
+| Textbook | [OpenStax 19.2 Cardiac muscle and electrical activity](https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity) | Ventricular action potential, refractory period, pacemaker activity and ECG. |
+| Textbook | [OpenStax 19.3 Cardiac cycle](https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle) | Valve timing, isovolumetric phases, ventricular filling and heart sounds. |
+| Textbook | [OpenStax 19.4 Cardiac physiology](https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology) | Heart rate, cardiac output, filling, sympathetic regulation and Frank-Starling mechanism. |
+
 ### Q1. In a ventricular contractile cell, which ion influx mainly produces the rapid phase 0 upstroke?
 
 **Difficulty:** Difficult | **Priority:** High

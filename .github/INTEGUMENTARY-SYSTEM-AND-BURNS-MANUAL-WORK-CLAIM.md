@@ -1,0 +1,31 @@
+# Integumentary System and Burns manual chapter claim
+
+State: CLAIMED
+Owner: skin-cycle03-hair-nails-20261129
+Scope: isolated Cycle03 Bank02 hair and nail disorders draft and Q16 targeted adjudication. Preserve Bank01 archive, live history, all other scopes.
+Claimed UTC: 2026-11-29T13:37:58.635Z
+Expiry UTC: 2026-11-29T14:07:58.635Z
+
+Prior lease:
+
+# Integumentary System and Burns manual chapter claim
+
+State: FREE
+Owner: none
+Scope: Cycle 03 continuation reserved in existing Bank01 draft, no active write lease.
+Claimed UTC: none
+Expiry UTC: none
+
+Released after actual Bank01 commit 67f55f351e36166cf1c9a1c1afdf37163084a9ef, exact readback blob d8383925518f6a3dc9f1d9368adb186beca3cd64. Drafts/Integumentary-System-and-Burns/Cycle-03-Bank01-Pigmentary-Disorders-24-Candidates.md contains 24 original English candidates, 9 Easy/9 Medium/6 Difficult, 96 individual Roman Hinglish rationales, 24 IDs/clues/closed answer blocks. 5,376 bounded comparisons with 224 published and archived chapter headings, zero exact matches, one lexical flag (macule morphology Q2 vs acne blackhead term old Q97, different learning objective). Cross-category screening still required, especially Q16 sensory deficit and leprosy, and internal substantive distinction. Clinical sources DermNet/AAD indexed, X-Plain and Dr Rasya Dixit topic video description/chapter evidence inspected; no playback/exact practice-video mapping. Kerala PSC 87/2025 landing page only, no verified pigmentary item/final key pair. Remaining 96 (36/36/24), 384 rationales. No scored inventory addition. Prior PR106 184 live originals, 40 held archive items, PR109/111/113/118/119, Oncology and Mental Health drafts and history-safe Fluids correction preserved. Next consider uncovered hair/nail disorders and other dermatology objectives after checking adjacent banks; do not regenerate. Actual final CI, publication, deployment and counts outstanding. Production 46253007471 baseline 23431 slots/20089 topic MCQs.
+
+Prior lease:
+
+# Integumentary System and Burns manual chapter claim
+
+State: CLAIMED
+Owner: skin-cycle03-pigment-20261129
+Scope: isolated new Cycle 03 pigmentary disorder and dermatology assessment candidates only. No live navigation or history changes. Preserve PR106, 184 published topic MCQs, 40 held archive questions, all concurrent PRs and five automations. Fluids history-safe correction remains separate.
+Claimed UTC: 2026-11-29T12:36:00.795Z
+Expiry UTC: 2026-11-29T13:06:00.795Z
+
+Pinned main 2965bf6981cf14ad730cf22a823b22dc808f8510; production 46253007471. No active overlapping Skin PR or recent draft observed. Target 120 originals 45/45/30, first draft bank only.

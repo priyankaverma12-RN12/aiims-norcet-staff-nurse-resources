@@ -553,32 +553,32 @@
 
 </details>
 
-### Q20. A patient has significant acetylcholinesterase inhibitor toxicity with bronchial secretions and severe muscle weakness. Under an emergency treatment plan, muscarinic signs improve after atropine but weakness persists. Which interpretation is best?
+### Q20. A patient receiving long-term methyldopa has a newly positive direct antiglobulin test before planned surgery, without current evidence of hemolysis. Which interpretation is appropriate?
 
-**Question ID:** PHARM-C02-020 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Cholinergic crisis receptor distinction | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** PHARM-C02-020 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Methyldopa and pretransfusion testing | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Atropine directly reverses all nicotinic effects
-- **B.** Persistent weakness proves acetylcholine is no longer elevated
-- **C.** The patient no longer requires ventilatory assessment
-- **D.** Atropine blocks muscarinic receptors but does not directly reverse nicotinic neuromuscular weakness
+- **A.** The positive result alone proves severe active hemolysis.
+- **B.** Methyldopa cannot influence immunohematology testing.
+- **C.** The finding permits bypassing the routine compatibility check.
+- **D.** Methyldopa can cause a positive direct antiglobulin test without hemolysis; inform the blood bank and assess for anemia.
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Atropine blocks muscarinic receptors but does not directly reverse nicotinic neuromuscular weakness**
+**Correct answer: D. Methyldopa can cause a positive direct antiglobulin test without hemolysis; inform the blood bank and assess for anemia.**
 
-**A. Incorrect:** Atropine muscarinic antagonist hai. Neuromuscular junction par nicotinic receptors hote hain, jo directly atropine se block ya restore nahi hote.
+**A. Incorrect:** Positive test red-cell antibody coating show kar sakta hai. Hemolysis establish karne ke liye clinical findings aur appropriate laboratory assessment bhi chahiye.
 
-**B. Incorrect:** Secretions improve hone ke baad bhi nicotinic toxicity persist kar sakti hai. Isse acetylcholine level normal prove nahi hota.
+**B. Incorrect:** Methyldopa ke label mein direct Coombs positivity described hai. Drug history blood bank interpretation mein useful hai.
 
-**C. Incorrect:** Severe weakness respiratory muscles affect kar sakti hai. Urgent airway aur ventilation support assessment essential rehta hai.
+**C. Incorrect:** Positive result routine compatibility safety checks ko remove nahi karta. Blood bank ki guidance follow karna zaroori hai.
 
-**D. Correct:** Muscarinic aur nicotinic manifestations alag receptor sites se arise hoti hain. Atropine muscarinic signs treat kar sakta hai, lekin weakness aur ventilatory failure ke liye additional clinician-directed management zaroori ho sakta hai.
+**D. Correct:** Methyldopa therapy ke dauran red cells par antibodies attach ho sakti hain. Direct antiglobulin test is change ko detect karta hai. Positive test alone active hemolysis prove nahi karta. Nurse blood bank ko drug history aur available hemoglobin findings batati hai, taaki compatibility aur anemia ka appropriate review ho.
 
-**Exam clue:** Atropine muscarinic signs treat karta hai, nicotinic weakness separately assess.
+**Exam clue:** Methyldopa can cause DAT positivity without hemolysis.
 
-**Clinical reference:** [Relevant academic or product-label source](https://openstax.org/books/pharmacology/pages/10-2-cholinergic-drugs).
+**Clinical reference:** [Clinical source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e1114a58-9ab5-486e-85ed-360365b06396).
 
-**Related practice video:** [Drugs acting on Autonomic Nervous System (ANS) MCQs part-1](https://www.youtube.com/watch?v=BOUFvCR-BlY). Indexed topic coverage only, exact item or timestamp not verified.
+**Related practice:** Exact question-specific video and authenticated historical item not established.
 
 </details>
 
@@ -640,30 +640,30 @@
 
 </details>
 
-### Q23. A patient receiving midodrine for symptomatic orthostatic hypotension has an order for the final dose immediately before going to bed. Which drug-specific risk makes the timing important?
+### Q23. A patient taking prescribed oral bethanechol for nonobstructive urinary retention has repeated nausea after swallowing each dose immediately after a full meal. Which administration review is supported by its label?
 
-**Question ID:** PHARM-C02-023 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Midodrine and supine hypertension | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** PHARM-C02-023 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Bethanechol and meal timing | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** The medication loses all activity when the patient stands
-- **B.** Bedtime dosing prevents every episode of hypertension
-- **C.** Alpha-1-mediated vasoconstriction may raise supine blood pressure, so the bedtime dose requires clarification
-- **D.** Midodrine is primarily a sedative used to induce sleep
+- **A.** Give every dose with a larger meal to eliminate muscarinic effects.
+- **B.** Change the dose to an extended-release formulation independently.
+- **C.** Review dosing on an empty stomach, preferably one hour before or two hours after meals, with the prescribing team.
+- **D.** Add an antimuscarinic drug without review to prevent every adverse effect.
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Alpha-1-mediated vasoconstriction may raise supine blood pressure, so the bedtime dose requires clarification**
+**Correct answer: C. Review dosing on an empty stomach, preferably one hour before or two hours after meals, with the prescribing team.**
 
-**A. Incorrect:** Midodrine ka active metabolite blood vessels mein alpha-1 receptors stimulate karta hai. Standing ke time BP support karna hi is therapy ka intended purpose hai.
+**A. Incorrect:** Food muscarinic receptor effects ko eliminate nahi karta. Large meal ke baad dosing cited instructions se match nahi karti.
 
-**B. Incorrect:** Jab patient flat let jata hai, toh drug ka pressor effect BP ko excessively badha sakta hai. Bedtime dosing hypertension ko prevent nahi karti.
+**B. Incorrect:** Formulation ya dose change clinician aur pharmacy ke authorized plan se hona chahiye. Nausea ka assessment pehle zaroori hai.
 
-**C. Correct:** Midodrine se blood vessels constrict hoti hain aur BP badh sakta hai. Patient ko khade hone par iska benefit mil sakta hai, lekin letne par supine hypertension ka risk rehta hai. Product guidance final dose bedtime se several hours pehle schedule karti hai. Nurse order clarify karti hai aur prescribed position-specific BP monitoring follow karti hai.
+**C. Correct:** Bethanechol muscarinic receptors stimulate karta hai aur gastrointestinal activity bhi badha sakta hai. Meal ke turant baad lene par nausea ya vomiting ho sakti hai. Product label empty stomach timing prefer karta hai. Nurse dose aur symptoms review karwati hai, aur persistent vomiting ya other concerning findings ko promptly report karti hai.
 
-**D. Incorrect:** Midodrine sleep medicine nahi hai. Iska clinical purpose selected patients mein symptomatic orthostatic hypotension ko manage karna hai.
+**D. Incorrect:** Antimuscarinic drug bethanechol ke intended bladder action ko oppose kar sakti hai. Unreviewed combination appropriate nahi hai.
 
-**Exam clue:** Midodrine ke saath standing aur supine BP dono ka dhyan rakho.
+**Exam clue:** Oral bethanechol: check empty-stomach timing.
 
-**Clinical reference:** [DailyMed midodrine hydrochloride label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2bf011fe-d114-42a4-93e2-76a993a3ba34).
+**Clinical reference:** [Clinical source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=80393410-dd51-4cac-b27c-50ece00cca37).
 
 **Related practice:** Exact question-specific video and authenticated historical item not established.
 

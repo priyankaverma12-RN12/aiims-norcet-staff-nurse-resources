@@ -197,12 +197,36 @@ function chapterCardProgress(id){
 function chapterProgressLabel(id){
  if(!progressCatalog)return null;const records=progressCatalog.filter(x=>x.chapter===id);if(!records.length)return null;const label=node('span',undefined,'chapter-completion-label');liveProgressRefresh(()=>{label.textContent=scopeProgressText(records)},label);return label;
 }
+const videoSectionNames={theory:'YouTube video lectures',mcq:'MCQ practice videos',pyq:'PYQ discussion videos'};
+function youtubeVideoFolder(chapter,type,videos,records,search=''){
+ const section=node('details',undefined,'progress-video-folder');section.dataset.videoKind=type;
+ const selected=videos.filter(v=>v.kind===type&&(!search||(v.title+' '+v.topic+' '+v.source+' '+chapter.name).toLowerCase().includes(search)));
+ const unique=new Set(selected.map(v=>v.id));const head=node('summary');head.append(node('strong',videoSectionNames[type]),node('small',countPhrase(unique.size,'linked video')));section.append(head);
+ const body=node('div',undefined,'progress-video-body');section.append(body);
+ function populate(){
+  if(body.children.length)return;
+  body.append(node('p',type==='pyq'?'Reported past-paper discussions only; exact question and official exam provenance are unverified unless explicitly documented in the source.':'Topic-linked YouTube references. Playback and teaching accuracy may require review.','muted video-evidence-note'));
+  const topics=new Map();for(const v of selected){const topic=v.source||v.topic;if(!topics.has(topic))topics.set(topic,[]);topics.get(topic).push(v)}
+  for(const [source,links] of topics){
+   const group=node('details',undefined,'progress-video-topic'),title=getResourceMeta(source).title||links[0].topic,summary=node('summary');summary.append(node('strong',title),node('small',countPhrase(new Set(links.map(v=>v.id)).size,'video')));group.append(summary);
+   const list=node('div',undefined,'progress-video-links');const used=new Set();
+   for(const v of links){if(used.has(v.id)||! /^[A-Za-z0-9_-]{11}$/.test(v.id))continue;used.add(v.id);const item=node('div',undefined,'progress-video-item'),watch=node('a',v.title);watch.href='https://www.youtube.com/watch?v='+v.id;watch.target='_blank';watch.rel='noopener noreferrer';const evidence=node('small',v.evidence,'muted'),original=node('a','Original topic / reference notes');original.href=route(v.source);item.append(watch,evidence,original);list.append(item)}
+   group.append(list);body.append(group);
+  }
+  const more=node('details',undefined,'progress-video-discovery');more.append(node('summary','Find more videos by topic (YouTube search)'));
+  const searchList=node('div',undefined,'progress-video-search-links'),seen=new Set();for(const r of records){if(seen.has(r.title))continue;seen.add(r.title);const a=node('a',r.title+' — search YouTube');const terms={theory:'nursing concept lecture',mcq:'NORCET nursing MCQ question practice',pyq:'NORCET staff nurse previous year question discussion'};a.href='https://www.youtube.com/results?search_query='+encodeURIComponent(chapter.name+' '+r.title+' '+terms[type]);a.target='_blank';a.rel='noopener noreferrer';searchList.append(a)}
+  if(!searchList.children.length){const a=node('a','Search '+chapter.name+' on YouTube');a.href='https://www.youtube.com/results?search_query='+encodeURIComponent(chapter.name+' nursing '+videoSectionNames[type]);a.target='_blank';a.rel='noopener noreferrer';searchList.append(a)}
+  more.append(node('p','Search results are not verified video references and are not included in video totals.','muted'),searchList);body.append(more);
+  if(!selected.length)body.prepend(node('p','No classified video references for this section yet. Search by topic below.','muted'));
+ }
+ section.ontoggle=()=>{if(section.open)populate()};return section;
+}
 async function showProgress(){
  $('home').hidden=true;$('reader').hidden=true;$('metrics').hidden=true;$('progress-page').hidden=false;document.title='My progress | Nursing Study Hub';
  const data=await getMetrics();if(!data){$('progress-status').textContent='Study inventory unavailable. Your saved progress is unchanged.';return}
  const records=completionRecords(data);progressCatalog=records;
  const chapter=$('progress-chapter'),kind=$('progress-kind'),query=$('progress-search'),filter=$('progress-filter'),list=$('progress-list'),summary=$('progress-summary'),message=$('progress-status');
- for(const c of data.chapters){const o=node('option',c.name);o.value=c.id;chapter.append(o)}for(const [key,label] of Object.entries(progressTypes)){const o=node('option',label);o.value=key;kind.append(o)}
+ for(const c of data.chapters){const o=node('option',c.name);o.value=c.id;chapter.append(o)}for(const [key,label] of Object.entries(progressTypes)){const o=node('option',label);o.value=key;kind.append(o)}const videoOption=node('option','YouTube videos');videoOption.value='videos';kind.append(videoOption)
  const requested=params.get('chapter');if(data.chapters.some(c=>c.id===requested))chapter.value=requested;
  const opened=new Set(),openedGroups=new Set();
  function scope(){return records.filter(r=>!chapter.value||r.chapter===chapter.value)}
@@ -230,13 +254,13 @@ const marks=loadCompletion(),routine=loadRoutine(),scoped=scope(),s=completionSu
    tile.append(node('span',count.toLocaleString('en-IN'),'inventory-tile-count'),caption);tiles.append(tile);
   }
   distribution.hidden=!total;
-  inv.append(heading,distribution,tiles,node('small','Includes practice slots; completion excludes drafts.','inventory-note'));summary.append(inv);
+  inv.append(heading,distribution,tiles,node('small','Includes practice slots; completion excludes drafts.','inventory-note'));summary.append(inv);const videos=inventoryChapters.flatMap(c=>data.videoCatalog?.[c.id]||[]),videoSummary=node('section',undefined,'completion-stat progress-video-summary');videoSummary.append(node('span','YouTube video library'),node('strong',countPhrase(new Set(videos.map(v=>v.id)).size,'linked video')));for(const type of Object.keys(videoSectionNames))videoSummary.append(node('small',videoSectionNames[type]+' · '+new Set(videos.filter(v=>v.kind===type).map(v=>v.id)).size));videoSummary.append(node('small','Separate from questions and completion totals.','muted'));summary.append(videoSummary);
 
   const search=query.value.trim().toLowerCase(),selected=kind.value,show=filter.value;
   list.replaceChildren();let visible=0;
   for(const c of data.chapters.filter(c=>!chapter.value||c.id===chapter.value)){
    const all=records.filter(r=>r.chapter===c.id),matches=all.filter(r=>{const x=completionState(r,marks,routine);return (!selected||r.kind===selected)&&(!search||(r.title+' '+r.path+' '+c.name).toLowerCase().includes(search))&&(!show||(show==='pending'?!x.done:progressTagInfo(x)[1]===(show==='not-started'?'neutral':show)))});
-   if(!matches.length)continue;visible+=matches.length;
+   const chapterVideos=data.videoCatalog?.[c.id]||[],videoOnly=selected==='videos',videoMatch=!show&&chapterVideos.some(v=>(!selected||videoOnly||v.kind===studyFolderKind(selected))&&(!search||(v.title+' '+v.topic+' '+v.source+' '+c.name).toLowerCase().includes(search)));if(!matches.length&&!videoMatch&&(!videoOnly||search||show))continue;visible+=matches.length+(videoOnly?new Set(chapterVideos.filter(v=>!search||(v.title+' '+v.topic+' '+v.source+' '+c.name).toLowerCase().includes(search)).map(v=>v.id)).size:0);
    const card=node('details',undefined,'completion-chapter');card.dataset.chapter=c.id;
    const head=node('summary'),cs=completionSummary(all,marks,routine),label=node('div');const ca=aggregateProgress(all,marks,routine);label.append(node('strong',c.name),node('small',countPhrase(['mcq','mock','pyq','imported','embedded'].reduce((n,k)=>n+Number(c.totals[k]||0),0),'available question')+' · '+countPhrase(Number(c.totals.mcq||0),'topic MCQ'),'progress-inventory-label'),node('small',ca.label+' · '+cs.done+' / '+cs.total+' resources done'));head.append(label,node('strong',ca.percent+'%','chapter-completion-percent'));card.append(head,completionMeter(ca.percent,c.name+' completion'));
    const actions=node('div',undefined,'completion-chapter-actions'),link=node('a','Open chapter');link.href=route('Chapters/'+c.id+'/README.md');const reset=node('button','Reset chapter progress','completion-reset');reset.type='button';reset.onclick=()=>{if(!resetCompletionScope(all,c.name))return};actions.append(link,reset);card.append(actions);
@@ -245,14 +269,16 @@ const marks=loadCompletion(),routine=loadRoutine(),scoped=scope(),s=completionSu
     if(categories.children.length)return;
     for(const type of ['theory','mcq','mock','pyq','other']){
      const rows=matches.filter(r=>studyFolderKind(r.kind)===type),allType=all.filter(r=>studyFolderKind(r.kind)===type);
-     if(!rows.length&&(selected||search||show||!['theory','mcq','mock','pyq'].includes(type)))continue;
+     const hasVideo=Object.hasOwn(videoSectionNames,type)&&!show&&(!selected||videoOnly||studyFolderKind(selected)===type)&&(!search||chapterVideos.some(v=>v.kind===type&&(v.title+' '+v.topic+' '+v.source+' '+c.name).toLowerCase().includes(search))||rows.length>0);
+     if(!rows.length&&!hasVideo&&(selected||search||show||!['theory','mcq','mock','pyq'].includes(type)))continue;
+     if(videoOnly&&!hasVideo)continue;
      const group=node('details',undefined,'completion-category');group.dataset.kind=type;group.dataset.group=c.id+':'+type;
      const counts=completionSummary(allType,marks,routine),groupHead=node('summary'),copy=node('div',undefined,'completion-category-copy');
      const name=studyFolderLabel(type);
      const ga=aggregateProgress(allType,marks,routine);copy.append(node('strong',name),node('small',type==='theory'?countPhrase(allType.length,'theory topic'):countPhrase(c.records.filter(r=>studyFolderKind(r.category)===type).reduce((n,r)=>n+Number(r.slots||0),0),'available question'),'progress-inventory-label'),node('small',ga.label+' · '+counts.done+' / '+counts.total+' done'+(rows.length!==allType.length?' · '+rows.length+' shown':'')));
      groupHead.append(copy,node('span',counts.total?ga.percent+'%':'—','completion-category-percent'));group.append(groupHead);
      const body=node('div',undefined,'completion-resources');group.append(body);
-     function populateRows(){if(body.children.length)return;if(!rows.length){body.append(node('p','No published resources in this section yet.','muted completion-empty'));return}for(const r of rows){
+     function populateRows(){if(body.children.length)return;if(hasVideo)body.append(youtubeVideoFolder(c,type,chapterVideos,[...allType,...all.filter(r=>r.kind==='theory')].filter(r=>!search||(r.title+' '+r.path+' '+c.name).toLowerCase().includes(search)),search));if(videoOnly)return;if(!rows.length){if(!hasVideo)body.append(node('p','No published resources in this section yet.','muted completion-empty'));return}for(const r of rows){
     const x=completionState(r,loadCompletion(),loadRoutine()),tile=node('article',undefined,'completion-resource'),a=node('a',undefined,'completion-resource-link');a.href=route(r.path);
     a.append(resourceTypeTag(r.path),node('strong',r.title));if(r.slots)a.append(node('small',countPhrase(r.slots,'available question'),'progress-inventory-label'));tile.append(a);const [state,kind]=progressTagInfo(x);const tag=studyTag(state,kind);tag.dataset.role='status';tile.append(tag);
     if(r.slots){const line=node('div',undefined,'completion-question-label');line.append(node('span',x.checked+' / '+r.slots+' checked'+(x.automatic?' · Auto-completed':'')),node('strong',resourceProgressPercent(x)+'% covered'));tile.append(line,completionMeter(resourceProgressPercent(x),r.title+' question coverage'));if(x.changed)tile.append(node('small','Updated questions — review again','muted'));if(r.scoreable<r.slots)tile.append(node('small',r.scoreable+' questions can be answered here; read the others in the original notes','muted'))}
@@ -266,8 +292,8 @@ const marks=loadCompletion(),routine=loadRoutine(),scoped=scope(),s=completionSu
    }
    card.open=opened.has(c.id);if(card.open)populate();card.ontoggle=()=>{if(card.open){opened.add(c.id);populate()}else opened.delete(c.id)};list.append(card);
   }
-  if(!visible)list.append(node('p','No matching study resources.','empty-state'));
-  message.textContent=visible+' study resources';$('clear-progress').hidden=!chapter.value&&!selected&&!show&&!search;if(focusPath)[...list.querySelectorAll('input[data-progress-path]')].find(x=>x.dataset.progressPath===focusPath)?.focus({preventScroll:true});
+  if(!list.children.length)list.append(node('p','No matching study resources.','empty-state'));
+  message.textContent=visible+(selected==='videos'?' linked videos':' study resources');$('clear-progress').hidden=!chapter.value&&!selected&&!show&&!search;if(focusPath)[...list.querySelectorAll('input[data-progress-path]')].find(x=>x.dataset.progressPath===focusPath)?.focus({preventScroll:true});
  }
  chapter.onchange=()=>{const u=new URL(location.href);if(chapter.value)u.searchParams.set('chapter',chapter.value);else u.searchParams.delete('chapter');history.replaceState(history.state,'',u.href);draw(true)};
  kind.onchange=()=>draw(true);query.oninput=()=>draw(true);filter.onchange=()=>draw(true);$('clear-progress').onclick=()=>{chapter.value='';kind.value='';filter.value='';query.value='';chapter.onchange();query.focus()};

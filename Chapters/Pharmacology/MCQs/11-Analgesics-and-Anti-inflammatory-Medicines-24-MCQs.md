@@ -60,30 +60,30 @@
 
 </details>
 
-### Q75. Which gout medicine is a purine analogue that lowers uric acid production through xanthine oxidase inhibition?
+### Q75. Which medicine belongs to the oxicam chemical class of NSAIDs?
 
-**Question ID:** PHARM-C02-075 | **Difficulty:** Easy | **Priority:** High | **Topic:** Urate production inhibition | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** PHARM-C02-075 | **Difficulty:** Easy | **Priority:** High | **Topic:** Oxicam NSAID classification | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Allopurinol
-- **B.** Colchicine
-- **C.** Probenecid
-- **D.** Febuxostat
+- **A.** Meloxicam
+- **B.** Diclofenac
+- **C.** Ibuprofen
+- **D.** Celecoxib
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Allopurinol**
+**Correct answer: A. Meloxicam**
 
-**A. Correct:** Allopurinol aur active metabolite oxypurinol xanthine oxidase inhibit karte hain. Isse uric acid formation kam hoti hai. yeh immediate analgesic nahi hai.
+**A. Correct:** Meloxicam oxicam ya enolic acid group ka NSAID hai. Yeh prostaglandin formation reduce karke pain aur inflammation ko manage karne mein help karta hai. Iske saath usual NSAID safety risks ka assessment bhi important hai.
 
-**B. Incorrect:** Colchicine acute crystal-associated inflammation ko reduce karti hai, uric acid synthesis directly inhibit nahi karti.
+**B. Incorrect:** Diclofenac acetic acid derivative NSAID hai. Yeh oxicam chemical group ka member nahi hai.
 
-**C. Incorrect:** Probenecid uricosuric medicine hai jo renal urate excretion increase karti hai.
+**C. Incorrect:** Ibuprofen propionic acid derivative NSAID hai. Iski chemical classification meloxicam se alag hai.
 
-**D. Incorrect:** Febuxostat bhi xanthine oxidase inhibitor hai, lekin non-purine inhibitor hai. Stem specifically purine analogue poochta hai.
+**D. Incorrect:** Celecoxib coxib group ka selective COX-2 inhibitor hai. Oxicam class mein nahi aata.
 
-**Exam clue:** Allopurinol = purine analogue XO inhibitor.
+**Exam clue:** Meloxicam belongs to the oxicam class.
 
-**Clinical reference:** [Relevant FDA or product-label source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=266dbae7-ea4b-7348-e063-6394a90af9ea).
+**Clinical reference:** [Clinical source](https://www.ncbi.nlm.nih.gov/books/NBK548278/).
 
 **Related practice:** Exact question-specific video and authenticated historical item not established.
 
@@ -553,30 +553,30 @@
 
 </details>
 
-### Q92. A patient with chronic kidney disease takes colchicine. Clarithromycin is newly prescribed. Which mechanism makes this combination especially dangerous?
+### Q92. A patient taking celecoxib has a new prescription for fluconazole. Which mechanism explains the need to review celecoxib exposure and dosing?
 
-**Question ID:** PHARM-C02-092 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Colchicine and dual inhibition | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** PHARM-C02-092 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Celecoxib metabolic interaction | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Clarithromycin induces colchicine elimination so strongly that a larger colchicine dose is required.
-- **B.** Both medicines are eliminated solely by exhalation, so kidney function is irrelevant.
-- **C.** Spacing the doses by an hour removes all interaction risk.
-- **D.** Clarithromycin inhibits CYP3A4 and P-glycoprotein, increasing colchicine exposure in a patient with impaired elimination.
+- **A.** Fluconazole induces CYP2C9 and necessarily lowers celecoxib exposure.
+- **B.** The two medicines chemically neutralize each other in the stomach.
+- **C.** Celecoxib is excreted unchanged exclusively through the lungs.
+- **D.** Fluconazole inhibits CYP2C9-mediated celecoxib metabolism and can increase its plasma concentration.
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Clarithromycin inhibits CYP3A4 and P-glycoprotein, increasing colchicine exposure in a patient with impaired elimination.**
+**Correct answer: D. Fluconazole inhibits CYP2C9-mediated celecoxib metabolism and can increase its plasma concentration.**
 
-**A. Incorrect:** Clarithromycin inhibitor hai, inducer nahi. Dose increase potentially severe toxicity worsen kar sakta hai.
+**A. Incorrect:** Cited interaction enzyme inhibition se related hai, induction se nahi. Isliye concentration badhne ka concern hai.
 
-**B. Incorrect:** Colchicine exposure renal and hepatic factors se affected ho sakta hai. Kidney disease clinically relevant hai.
+**B. Incorrect:** Interaction drug metabolism se related hai. Stomach mein neutralization ko primary explanation nahi maana ja sakta.
 
-**C. Incorrect:** Enzyme aur transporter inhibition persistent ho sakti hai. Short spacing contraindication resolve nahi karti.
+**C. Incorrect:** Celecoxib hepatic metabolism undergo karta hai. Pulmonary excretion is interaction ko explain nahi karti.
 
-**D. Correct:** Colchicine narrow safety margin wali medicine hai. Clarithromycin metabolism aur efflux dono inhibit kar sakta hai. renal impairment accumulation risk aur badhata hai. Label renal/hepatic impairment mein dual-inhibitor combination contraindicate karta hai. Urgent prescription review needed hai.
+**D. Correct:** Celecoxib liver mein mainly CYP2C9 enzyme se metabolize hota hai. Fluconazole is pathway ko inhibit kar sakta hai, jisse celecoxib exposure badhta hai. Higher exposure se adverse effects ka risk badh sakta hai. Nurse prescriber aur pharmacist ko combination report karti hai, aur authorized dose review aur monitoring follow karti hai.
 
-**Exam clue:** Renal impairment + colchicine + clarithromycin: urgent interaction review.
+**Exam clue:** Fluconazole may increase celecoxib exposure via CYP2C9 inhibition.
 
-**Clinical reference:** [Relevant FDA or product-label source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee1583ac-c308-4beb-b602-9ecac4977026).
+**Clinical reference:** [Clinical source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=59f495e8-3cea-9d98-e063-6394a90a89d4).
 
 **Related practice:** Exact question-specific video and authenticated historical item not established.
 
@@ -669,30 +669,30 @@
 
 </details>
 
-### Q96. A patient from a population with a high prevalence of HLA-B*58:01 is being assessed before allopurinol initiation. Which interpretation of a clinician-ordered genetic test is appropriate?
+### Q96. A patient takes prescribed low-dose aspirin for secondary cardiovascular prevention and plans to use regular ibuprofen for joint pain. Apart from additive bleeding risk, which pharmacodynamic concern should guide the medication review?
 
-**Question ID:** PHARM-C02-096 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Allopurinol pharmacogenetics | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** PHARM-C02-096 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Aspirin antiplatelet interference | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** A positive result proves the patient already has gout.
-- **B.** A negative result guarantees that skin reactions will never occur.
-- **C.** The test measures the patient's current plasma allopurinol concentration.
-- **D.** HLA-B*58:01 is associated with increased severe cutaneous hypersensitivity risk; screening may inform treatment selection in higher-risk populations.
+- **A.** Ibuprofen permanently increases aspirin's platelet inhibition in every dosing pattern.
+- **B.** Aspirin should automatically be stopped whenever joint pain occurs.
+- **C.** The interaction has no relevance because both medicines can relieve pain.
+- **D.** Ibuprofen can interfere with aspirin's intended antiplatelet action, so the analgesic choice and timing require professional review.
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. HLA-B*58:01 is associated with increased severe cutaneous hypersensitivity risk; screening may inform treatment selection in higher-risk populations.**
+**Correct answer: D. Ibuprofen can interfere with aspirin's intended antiplatelet action, so the analgesic choice and timing require professional review.**
 
-**A. Incorrect:** HLA result drug reaction susceptibility marker hai, serum urate/crystal diagnosis nahi.
+**A. Incorrect:** Ibuprofen ka interaction aspirin ke intended antiplatelet effect ko reduce bhi kar sakta hai. Har dosing pattern mein increased inhibition assume karna sahi nahi hai.
 
-**B. Incorrect:** Genetic test risk inform karta hai, absolute safety guarantee nahi. Clinical monitoring continue hona chahiye.
+**B. Incorrect:** Secondary prevention ke liye prescribed aspirin ko bina clinician review stop karna thrombosis risk affect kar sakta hai. Analgesic plan separately review karna chahiye.
 
-**C. Incorrect:** Genetic allele testing drug concentration measurement se different investigation hai.
+**C. Incorrect:** Common analgesic properties ka matlab identical platelet effect nahi hota. Aspirin ka cardiovascular prevention role specific hai.
 
-**D. Correct:** Specific HLA allele allopurinol severe cutaneous adverse reactions ke increased risk se associated hai. Population prevalence aur clinical guidance ke according prescriber screening consider karta hai. Negative result all reactions exclude nahi karta. rash counselling still important hai.
+**D. Correct:** Aspirin platelet COX-1 ko irreversibly inhibit karke platelet aggregation kam karti hai. Ibuprofen reversible binding ke through aspirin ke target access ko affect kar sakta hai. Kuch dosing patterns mein cardioprotective antiplatelet effect reduce ho sakta hai. Nurse aspirin ko independently stop nahi karwati aur suitable analgesic aur timing ke liye clinician aur pharmacist ka review arrange karti hai.
 
-**Exam clue:** HLA-B*58:01 and allopurinol hypersensitivity risk.
+**Exam clue:** Regular ibuprofen may attenuate low-dose aspirin antiplatelet action.
 
-**Clinical reference:** [Relevant FDA or product-label source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=266dbae7-ea4b-7348-e063-6394a90af9ea).
+**Clinical reference:** [Clinical source](https://www.fda.gov/drugs/safe-use-aspirin/information-about-taking-ibuprofen-and-aspirin-together).
 
 **Related practice:** Exact question-specific video and authenticated historical item not established.
 
