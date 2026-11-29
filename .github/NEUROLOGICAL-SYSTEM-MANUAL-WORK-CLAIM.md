@@ -1,10 +1,10 @@
 # Neurological System manual chapter claim
 
-State: CLAIMED
-Owner: master-pr118-targeted-corrections-20261129
-Scope: Only Q66/Q81 saved corrections and final release; preserve archived banks.
-Claimed UTC: 2026-11-29
-Expiry UTC: End of current execution; explicit release
+State: FREE
+Owner: none
+Scope: none; PR118 corrected-head CI and publication only.
+Claimed UTC: none
+Expiry UTC: none
 
 Baseline main 07f43859eb2f482396660d194abc985003cb963b; production 46227781371 SUCCESS, 23071 slots, 19729 topic MCQs, Neurological System 124 existing topic MCQs. Start Cycle 02 at 45 Easy/45 Medium/30 Difficult target. No regeneration of existing banks or mocks.
 
@@ -31,3 +31,8 @@ PR118 head 187abd3911f2ea9b9649a63d53fc49501c6f8b0f, five banks / 120 originals 
 ## PR118 reconciled release checkpoint
 
 Own isolated claim released. Additional bounded 28,920 cross-category pairs against 241 mock/PYQ stems, zero exact and one distinct lexical flag; ten additional reported PYQ prompts manually reviewed. Targeted guideline and label key checks documented in PR118 comment 7255086904; prior Q66 adjudication reused. No concrete new key error established in inspected scope, no global semantic or independent clinical certification. Actual guarded reconciliation aa63045e368edfc3a7f21b842a2a71d37c9348ff against main 4d89face4c3a7f503f08080e20fe35abc3496cd8 preserved all seven candidate blobs. PR118 ready and mergeable. Original CI 46254393191 SUCCESS; final CI 46257004872/job141327777734 scripts, units, dependency installation and catalog build passed, desktop/mobile browser gate pending at release. Verify final CI and reconcile any newer disjoint main changes, merge once eligible, verify actual production and synchronize root/chapter counts. Verified baseline 23431 slots/20089 topic/Neurological124; projected 23551/20209/244 subject to concurrent releases. No new generation, repeated audits, mock/PYQ credit, learner data or automation changes.
+
+
+## PR118 targeted correction checkpoint
+
+Prior reconciled CI 46257004872 SUCCESS. Integrated only saved Q66 and Q81 replacements from Issue72 7254638558 and PR118 7255065652. See checkpoint 7255259677. Corrected publication blobs 74a32066e567ac36ce7eb6d0fef937e365d1f7a3 and fb78a01f47a7689726fcb7d9dddd0d95773d10a3, same IDs, difficulty, answer keys and 4 rationales each; archived originals intact. Additional bounded replacement-specific checks completed; no full global certification. Reconciled head f5a0036d538d7023bfe55845ff571a9887363baa against main a38f32a89c1ffd12eb1ed4f5671bdc73d1f0d477, exact seven intended chapter paths. Corrected-head CI 46258277465/job141331842496 running; scripts and regression units passed, remaining gates pending. Own claim released. Next ONLY verify actual corrected CI, reconcile latest disjoint changes, safe single merge, actual production and exact README counts. Baseline 23431 slots/20089 topic/Neurological124. No regeneration, duplicate PRs, repeated review, learner history or automation changes.
