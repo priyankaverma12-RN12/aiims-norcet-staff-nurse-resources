@@ -49,3 +49,15 @@ assert.equal(aggregateProgress(four,Object.fromEntries(four.map(r=>[r.path,{slot
 assert.equal(resourceProgressPercent({done:false,checked:1,slots:10000}),0.1);
 assert.equal(resourceProgressPercent({done:false,checked:4,slots:4}),99.9);
 console.log('Consistent Not started, In progress and Completed states across MCQ, mock, PYQ, theory and aggregate progress passed.');
+
+const {videoProvider,chapterStudyPriority}=require('./progress.js');
+assert.equal(videoProvider({title:'Nursing Wallah — Cardiac MCQ practice'}),'Nursing Wallah');
+assert.equal(videoProvider({title:'Utkarsh Nursing Classes — NORCET'}),'Utkarsh Nursing');
+assert.equal(videoProvider({title:'NNL ONE — concept lecture'}),'Nursing Next Live');
+assert.equal(videoProvider({title:'Adda247 — clinical practice'}),'Adda247 Nursing');
+assert.equal(videoProvider({title:'Mayo Clinic — epilepsy'}),'');
+assert.equal(videoProvider({title:'NORCET exam practice'}),'');
+assert.equal(chapterStudyPriority['Nursing-Foundations'],'most');
+assert.equal(chapterStudyPriority['Anatomy-and-Physiology'],'foundation');
+assert.equal(chapterStudyPriority['Not-reviewed'],undefined);
+console.log('Coaching-title match and editorial priority are separate from question completion and PYQ provenance.');
