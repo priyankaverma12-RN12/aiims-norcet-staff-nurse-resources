@@ -1,10 +1,10 @@
 # Neurological System manual chapter claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: neurological-cycle02-prion-care-20261129
+Scope: isolated Cycle 02 Bank02 prion disease diagnosis and supportive care draft; preserve Bank01 and all live banks, no scored integration.
+Claimed UTC: 2026-11-29
+Expiry UTC: End of this execution; release explicitly
 
 Baseline main 07f43859eb2f482396660d194abc985003cb963b; production 46227781371 SUCCESS, 23071 slots, 19729 topic MCQs, Neurological System 124 existing topic MCQs. Start Cycle 02 at 45 Easy/45 Medium/30 Difficult target. No regeneration of existing banks or mocks.
 
