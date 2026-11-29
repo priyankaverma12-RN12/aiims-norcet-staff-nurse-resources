@@ -2,6 +2,26 @@
 
 **Original practice | Medium/Difficult | Unattempted.** These are not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary study and exam practice. All 20 existing questions remain original practice. Kerala PSC 132/2021 booklet A Q2 was checked against official paper and final-key text; page image retrieval failed. Kerala PSC 52/2023/OL Q2 was verified on the official final-key page image. These are concept relationships, not original authorship. No official NORCET question provenance was authenticated in this batch. Video titles and descriptions were inspected, not full playback. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Exam evidence – official Staff Nurse question paper | [Kerala PSC Staff Nurse Grade II, 132/2021, 19 December 2021, booklet A, Q2](https://www.keralapsc.gov.in/sites/default/files/2021-12/staff_nurse_gr_ii__qp.pdf) | Printed page 3: lateral rectus innervation; same tested concept as bank Q2, not established original authorship. Official paper text checked; page image retrieval failed. |
+| Official final answer key PDF | [Kerala PSC 132/2021 final key, booklet A](https://www.keralapsc.gov.in/sites/default/files/2022-01/132_2021.pdf) | Q2 D (abducens); official key text checked, visual retrieval failed. |
+| Exam evidence – official Staff Nurse final answer key PDF | [Kerala PSC Staff Nurse Grade II (SR for SC/ST), 52/2023/OL, 21 March 2023, alpha code A, Q2](https://www.keralapsc.gov.in/sites/default/files/2023-03/final_answer_key_3.pdf) | Page 1 visually inspected: Q2 identifies cranial nerve V, final option D (trigeminal); related to bank Q5 on mastication, not an identical question. |
+| Concept video | [RegisteredNurseRN – Cranial Nerve Examination Nursing I–XII](https://www.youtube.com/watch?v=oZGFrwogx14) | Nursing assessment of all twelve cranial nerves, related to bank Q1–Q11. |
+| Concept video | [Brachial Plexus Anatomy – Basics to Clinical Application](https://www.youtube.com/watch?v=U85TJ4intw0) | Upper limb nerve anatomy and clinical applications, related to bank Q12–Q15; indexed title and description checked. |
+| MCQ practice video | [Cranial Nerves – Anatomy and Physiology, Video with Quiz](https://www.youtube.com/watch?v=CooophR9bHQ) | Publisher description confirms questions and answers alongside animations; general educational quiz, not an authenticated nursing PYQ. |
+| MCQ practice video | [RRB Nursing Superintendent / NORCET 10 General Science Part 6](https://www.youtube.com/watch?v=V07AHpfpoZg) | Publisher lists cranial and spinal nerve review and a trochlear nerve MCQ; supplementary mixed-topic exam practice, not authenticated PYQs. |
+| Practice questions | [Osmosis – Anatomy of the brachial plexus](https://www.osmosis.org/learn/Anatomy_of_the_brachial_plexus) | Video with quiz sections on roots and terminal branches; possible access restrictions. |
+| Practice questions | [OpenStax chapter 13 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-review-questions) | Publisher practice on nervous system anatomy. |
+| Practice questions | [OpenStax chapter 16 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/16-review-questions) | Publisher neurological examination practice. |
+| Textbook | [OpenStax 13.4 Peripheral nervous system](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system) | Cranial nerves, spinal nerves, brachial, lumbar and sacral plexuses. |
+| Textbook | [OpenStax 16.3 Cranial nerve exam](https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam) | Functional tests and neurological localization. |
+| Textbook | [OpenStax 16.4 Sensory and motor exams](https://openstax.org/books/anatomy-and-physiology-2e/pages/16-4-the-sensory-and-motor-exams) | Dermatomes, motor assessment and tendon reflexes. |
+
 ### Q1. A patient cannot identify a familiar odor with either nostril despite patent nasal passages. Which cranial nerve is assessed?
 
 **Difficulty:** Medium | **Priority:** Medium
