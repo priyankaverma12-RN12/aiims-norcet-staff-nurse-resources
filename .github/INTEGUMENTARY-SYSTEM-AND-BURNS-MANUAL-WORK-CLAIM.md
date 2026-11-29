@@ -1,5 +1,15 @@
 # Integumentary System and Burns manual chapter claim
 
+State: CLAIMED
+Owner: skin-cycle03-hair-nails-20261129
+Scope: isolated Cycle03 Bank02 hair and nail disorders draft and Q16 targeted adjudication. Preserve Bank01 archive, live history, all other scopes.
+Claimed UTC: 2026-11-29T13:37:58.635Z
+Expiry UTC: 2026-11-29T14:07:58.635Z
+
+Prior lease:
+
+# Integumentary System and Burns manual chapter claim
+
 State: FREE
 Owner: none
 Scope: Cycle 03 continuation reserved in existing Bank01 draft, no active write lease.
