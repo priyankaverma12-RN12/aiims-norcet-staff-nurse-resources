@@ -2,6 +2,22 @@
 
 **NORCET-style and Indian staff nurse practice.** Original questions, not official PYQs. Medium and Difficult labels are editorial estimates. Attempt before opening each answer.
 
+## Notes and references
+
+Supplementary examination and skills practice. All 40 original MCQs remain unchanged and are not official PYQs. Kerala PSC Staff Nurse 52/2023/OL Q7 was visually verified; Kerala PSC 134/2024/OL Q90 was authenticated from official text but is a hospital housekeeping instructor examination, not nursing. HP Staff Nurse and NORCET reported leads were not promoted to authenticated PYQs because original question-number/final-key pairing was not established. Video titles and indexed descriptions were checked, not full playback. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Exam evidence – official Staff Nurse final answer key PDF | [Kerala PSC Staff Nurse Grade II (SR for SC/ST), 52/2023/OL, 21 March 2023, alpha A, Q7](https://www.keralapsc.gov.in/sites/default/files/2023-03/final_answer_key_3.pdf#page=1) | Official answer B (commensals), visually verified on page 1. Related microbial-flora background for bank Q14–Q15; not a question on the WHO Five Moments. |
+| Exam evidence – related healthcare examination, not nursing PYQ | [Kerala PSC Junior Instructor in Hospital House Keeping, 134/2024/OL, 17 December 2024, Q90](https://www.keralapsc.gov.in/sites/default/files/2025-01/134-2024%20Final%20key.pdf) | Official answer C identifies the five WHO indications. Directly relevant to bank Q1–Q3, Q28–Q29 and Q36. Official final-key text checked; screenshot unavailable. Not a Staff Nurse or NORCET paper. |
+| Concept video | [WHO – How to handrub with alcohol-based formulation](https://www.youtube.com/watch?v=ZnSjFr6J9HI) | Official WHO demonstration; use with the existing healthcare Five Moments guideline. |
+| Concept video | [WHO – How to handwash with soap and water](https://www.youtube.com/watch?v=3PmVJQUCm4E) | Official WHO technique demonstration; complements bank Q5, Q8 and Q21–Q22. |
+| Concept video | [Nursing Wallah – Hand Washing Steps, AIIMS NORCET 2024](https://www.youtube.com/watch?v=LJcXF0XxX5A) | Exam-oriented technique revision; indexed description checked. |
+| MCQ practice video | [Hand Hygiene Techniques – Fundamentals of Nursing MCQ, RRB Staff Nurse / AIIMS NORCET](https://www.youtube.com/watch?v=n_uxCEsfozg) | Publisher describes nursing infection-control practice questions. Not authenticated examination questions. |
+| Practice questions | [Krishna Vishwa Vidyapeeth e-module – Hand Hygiene](https://emodules.kvv.edu.in/e-modules/hand-hygiene/) | Interactive practice on technique, timing and gloves; not official PYQs. |
+| Practice resource | [WHO infection prevention and control training resources](https://www.who.int/teams/integrated-health-services/infection-prevention-control/ipc-training-resources) | Official healthcare training, scenario game and self-paced hand hygiene module. |
+| Clinical guideline – audit | [WHO Guidelines on Hand Hygiene in Health Care – Hand hygiene as a performance indicator](https://www.ncbi.nlm.nih.gov/books/NBK144028/) | Observation, opportunities and compliance measurement; relevant to bank Q24–Q26. |
+
 ### Q1. A nurse checks a patient's pulse, then prepares to palpate another patient's abdomen. Which action is required between these contacts?
 
 **Difficulty:** Medium | **Priority:** High
