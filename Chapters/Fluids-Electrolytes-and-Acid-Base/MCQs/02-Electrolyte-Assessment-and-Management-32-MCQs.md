@@ -207,32 +207,32 @@
 
 </details>
 
-### Q32. Which molecule directly uses phosphate groups to store and transfer cellular energy?
+### Q32. Which structural component of cell membranes contains phosphorus as part of its chemical structure?
 
-**Question ID:** FEA-B01-032 | **Difficulty:** Easy | **Priority:** High | **Topic:** Phosphate and energy | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** FEA-B01-032 | **Difficulty:** Easy | **Priority:** High | **Topic:** Phosphorus in membrane structure | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Bilirubin
-- **B.** Hemoglobin
-- **C.** Albumin
-- **D.** ATP
+- **A.** Cholesterol alone
+- **B.** Triglycerides
+- **C.** Glycogen
+- **D.** Phospholipids
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. ATP**
+**Correct answer: D. Phospholipids**
 
-**A. Incorrect:** Bilirubin heme breakdown ka product hai. Yeh cells ke immediate energy transfer ka main molecule nahi hai.
+**A. Incorrect:** Cholesterol cell membrane ko stability aur suitable fluidity dene mein help karta hai, lekin cholesterol ke molecule mein phosphate group nahi hota. Isliye membrane mein hona aur phosphorus-containing molecule hona alag baat hai.
 
-**B. Incorrect:** Hemoglobin oxygen carry karta hai. Oxygen delivery energy production mein help karti hai, lekin hemoglobin ATP jaisa energy carrier nahi hai.
+**B. Incorrect:** Triglycerides glycerol aur teen fatty acids se bante hain. Yeh energy storage ka important form hai, lekin ordinary triglyceride mein phosphate group nahi hota.
 
-**C. Incorrect:** Albumin plasma protein hai jo oncotic pressure aur transport mein help karta hai. Phosphate bond-based energy transfer iska main role nahi hai.
+**C. Incorrect:** Glycogen glucose units ka storage polymer hai. Liver aur muscles mein glucose reserve ke liye important hai, lekin membrane ka main phosphorus-containing lipid nahi hai.
 
-**D. Correct:** ATP ka full form adenosine triphosphate hai aur phosphate groups energy transfer reactions mein important hain. Severe phosphate deficiency muscles aur doosre tissues ki function ko impair kar sakti hai.
+**D. Correct:** Phospholipid ke structure mein phosphate-containing head hota hai. Iska water-attracting head aur water-repelling lipid region membrane ki bilayer arrangement banane mein help karte hain. Phosphorus sirf energy metabolism ke liye nahi, cell structure ke liye bhi important hai.
 
-**Exam clue:** ATP ke naam mein triphosphate hai, isliye phosphate energy metabolism se linked hai.
+**Exam clue:** Phospholipid ka phospho part phosphate se related hai; triglyceride mainly storage lipid hai.
 
-**Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypophosphatemia).
+**Clinical reference:** [NIH Office of Dietary Supplements, phosphorus health professional fact sheet](https://ods.od.nih.gov/factsheets/Phosphorus-HealthProfessional/).
 
-**Related YouTube practice:** [Fluid Electrolytes Imbalance MCQ Sessions #02 — Ritika Mam, VS Nursing Academy](https://www.youtube.com/watch?v=K55DcDIdgo8) — publisher description indexes sodium, potassium, calcium and magnesium, acid-base and IV fluid topics. Related chapter practice only, not a verified exact-question or timestamp mapping.
+**Related video:** Exact-question video not verified.
 
 </details>
 
@@ -381,32 +381,32 @@
 
 </details>
 
-### Q38. An adult with kidney dysfunction has potassium 6.5 mmol/L and new tall peaked T waves. What is the appropriate nursing priority?
+### Q38. During a medication history, an adult with newly elevated blood pressure and unexplained hypokalemia reports frequent use of a herbal product containing licorice root (glycyrrhizin). Which concern should the nurse communicate?
 
-**Question ID:** FEA-B01-038 | **Difficulty:** Medium | **Priority:** High | **Topic:** Hyperkalemia ECG recognition | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** FEA-B01-038 | **Difficulty:** Medium | **Priority:** High | **Topic:** Herbal product-associated potassium loss | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Urgently escalate, assess the patient and arrange cardiac monitoring per emergency protocol
-- **B.** Wait until the next outpatient visit
-- **C.** Encourage potassium-rich snacks
-- **D.** Record the result without contacting the responsible clinician
+- **A.** Glycyrrhizin-containing licorice can promote sodium retention and potassium loss.
+- **B.** Licorice always prevents urinary potassium loss.
+- **C.** Herbal products cannot affect blood pressure or electrolytes.
+- **D.** Licorice use proves that the patient has primary hyperaldosteronism.
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Urgently escalate, assess the patient and arrange cardiac monitoring per emergency protocol**
+**Correct answer: A. Glycyrrhizin-containing licorice can promote sodium retention and potassium loss.**
 
-**A. Correct:** High potassium ke saath new ECG changes dangerous rhythm disturbance ka warning ho sakte hain. Nurse patient ko assess karke emergency team ko promptly inform karegi aur ordered monitoring aur treatment prepare karegi.
+**A. Correct:** Licorice root mein glycyrrhizin naam ka compound ho sakta hai. Iske metabolites kidney mein cortisol ke effect ko badha sakte hain, jisse sodium aur paani retain hote hain aur potassium urine se zyada nikal sakta hai. Blood pressure badhna aur potassium girna isi effect se related ho sakte hain. Nurse product ka naam, quantity aur use ki duration note karke clinical team ko batati hai, taaki cause aur treatment plan review ho sake.
 
-**B. Incorrect:** Routine appointment tak wait karna dangerous delay hai. ECG change ka matlab current electrical instability ka risk hai.
+**B. Incorrect:** Glycyrrhizin wali licorice kidney mein potassium ka loss badha sakti hai. Isliye low potassium wale patient mein ise potassium bachane wala product samajhna galat hai.
 
-**C. Incorrect:** Potassium-rich snacks extra potassium add kar sakte hain. Severe elevation mein bina prescribed plan aisa advice inappropriate hai.
+**C. Incorrect:** Herbal product bhi body ke receptors, enzymes aur medicines par effect kar sakta hai. Isliye medication history mein supplements aur herbal preparations include karna important hai.
 
-**D. Incorrect:** Documentation zaroori hai, lekin critical result par active communication aur action bhi chahiye. Sirf chart mein likhna sufficient nahi.
+**D. Incorrect:** Licorice ke effect se primary hyperaldosteronism jaisi findings aa sakti hain, lekin isse actual adrenal disease prove nahi hoti. Diagnosis ke liye clinical assessment aur appropriate investigations chahiye.
 
-**Exam clue:** High K plus ECG change ko urgent emergency risk samjho.
+**Exam clue:** Unexplained low potassium aur high BP mein herbal product history bhi relevant ho sakti hai.
 
-**Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hyperkalemia).
+**Clinical reference:** https://www.merckmanuals.com/professional/special-subjects/dietary-supplements/licorice and https://pubmed.ncbi.nlm.nih.gov/28660884/ (indexed clinical evidence).
 
-**Related YouTube practice:** [Fluid Electrolytes Imbalance MCQ Sessions #02 — Ritika Mam, VS Nursing Academy](https://www.youtube.com/watch?v=K55DcDIdgo8) — publisher description indexes sodium, potassium, calcium and magnesium, acid-base and IV fluid topics. Related chapter practice only, not a verified exact-question or timestamp mapping.
+**Related video:** Exact question coverage not established.
 
 </details>
 
@@ -555,61 +555,61 @@
 
 </details>
 
-### Q44. A severely malnourished patient develops profound hypophosphatemia and increasing difficulty taking deep breaths. Which mechanism may contribute?
+### Q44. A patient with unexplained low phosphate reports taking large amounts of an aluminum-containing antacid for several months. Which mechanism should be considered?
 
-**Question ID:** FEA-B01-044 | **Difficulty:** Medium | **Priority:** High | **Topic:** Phosphate and respiratory muscles | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** FEA-B01-044 | **Difficulty:** Medium | **Priority:** High | **Topic:** Antacid-related phosphate depletion | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Increased oxygen content from excess phosphate
-- **B.** Reduced cellular energy availability impairing respiratory muscle function
-- **C.** Enhanced muscle contraction caused by low phosphate
-- **D.** Increased red cell production within minutes
+- **A.** Aluminum causes immediate conversion of phosphate to sodium.
+- **B.** The antacid can bind phosphate in the intestine and reduce its absorption.
+- **C.** The antacid guarantees increased dietary phosphate absorption.
+- **D.** Phosphate concentration is independent of medicines taken by mouth.
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Reduced cellular energy availability impairing respiratory muscle function**
+**Correct answer: B. The antacid can bind phosphate in the intestine and reduce its absorption.**
 
-**A. Incorrect:** Question mein phosphate low hai, excess nahi. Phosphate deficiency mein oxygen delivery aur muscle function impaired ho sakti hai.
+**A. Incorrect:** Sodium aur phosphate alag chemical ions hain. Antacid inko ek doosre mein convert nahi karta. Is situation mein intestine ke andar phosphate binding relevant mechanism hai.
 
-**B. Correct:** Phosphate ATP formation mein important hai. Severe deficiency mein respiratory muscles enough energy generate nahi kar pate aur weakness develop ho sakti hai. Breathing deterioration urgent evaluation demand karti hai.
+**B. Correct:** Aluminum-containing antacid phosphate ko digestive tract mein bind kar sakta hai. Agar long-term large amounts use hon, toh food se phosphate absorption kam ho sakti hai aur blood phosphate gir sakta hai. Nurse exact product, actual duration, diet, renal function aur lab results note karke prescriber ko report karti hai. Medicine change authorized review ke baad hona chahiye.
 
-**C. Incorrect:** Low phosphate severe cases mein muscle weakness cause kar sakta hai. Isse contraction automatically stronger nahi hoti.
+**C. Incorrect:** Binding ki wajah se phosphate absorption kam ho sakti hai, guaranteed increase nahi. Har antacid ka composition bhi same nahi hota, isliye actual ingredients dekhna zaroori hai.
 
-**D. Incorrect:** Red cell production minutes mein rapidly increase nahi hoti. Is explanation se acute respiratory weakness account nahi hoti.
+**D. Incorrect:** Oral medicines bhi absorption, renal excretion ya electrolyte intake ko affect kar sakti hain. Medication history mein OTC products aur supplements ko include karna zaroori hai.
 
-**Exam clue:** Severe low phosphate mein respiratory muscle weakness bhi possible hai.
+**Exam clue:** Long-term aluminum antacid → intestinal phosphate binding → low phosphate ka risk.
 
-**Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypophosphatemia).
+**Clinical reference:** [Merck Manual Professional, medications for gastric acidity](https://www.merckmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/medications-for-the-treatment-of-gastric-acidity).
 
-**Related YouTube practice:** [Fluid Electrolytes Imbalance MCQ Sessions #02 — Ritika Mam, VS Nursing Academy](https://www.youtube.com/watch?v=K55DcDIdgo8) — publisher description indexes sodium, potassium, calcium and magnesium, acid-base and IV fluid topics. Related chapter practice only, not a verified exact-question or timestamp mapping.
+**Related video:** Exact-question video not verified.
 
 </details>
 
-### Q45. A patient with advanced chronic kidney disease has progressively elevated phosphate. Which mechanism is most relevant?
+### Q45. A clinically stable patient with markedly elevated serum paraproteins has a new unexpected high serum phosphate result. The laboratory reports that interference with its phosphate assay is possible. Which response is most appropriate?
 
-**Question ID:** FEA-B01-045 | **Difficulty:** Medium | **Priority:** High | **Topic:** Phosphate retention | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** FEA-B01-045 | **Difficulty:** Medium | **Priority:** High | **Topic:** Paraprotein-related phosphate assay interference | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Excess phosphate removal by healthy kidneys
-- **B.** Complete absence of phosphate in food
-- **C.** Increased intestinal loss as the only cause
-- **D.** Reduced ability of the kidneys to excrete phosphate
+- **A.** Assume the result proves advanced kidney failure
+- **B.** Begin unprescribed phosphate-binding medication
+- **C.** Ignore every future phosphate result
+- **D.** Communicate the possible analytical interference and coordinate laboratory confirmation with clinical assessment
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Reduced ability of the kidneys to excrete phosphate**
+**Correct answer: D. Communicate the possible analytical interference and coordinate laboratory confirmation with clinical assessment**
 
-**A. Incorrect:** Healthy kidney phosphate remove karti hai aur excess removal se phosphate kam ho sakta hai. Advanced CKD mein clearance reduced hoti hai.
+**A. Incorrect:** Kidney dysfunction se phosphate retention ho sakti hai, lekin ek high result se advanced kidney failure prove nahi hota. Yahan lab ne measurement interference ki possibility bhi batayi hai. Renal function aur patient ki condition alag se assess karni chahiye.
 
-**B. Incorrect:** Food mein phosphate absent hone se elevated phosphate explain nahi hota. Dietary contribution evaluate kar sakte hain lekin renal excretion important hai.
+**B. Incorrect:** Phosphate binder ek prescribed treatment hai. Agar reported value falsely high ho toh bina confirmation aur clinical direction ke binder dena actual phosphate level ko unnecessarily kam kar sakta hai.
 
-**C. Incorrect:** Intestinal phosphate loss se level lower ho sakta hai. Yeh progressive retention ka best explanation nahi hai.
+**C. Incorrect:** Ek assay mein interference ka suspicion future results ko automatically invalid nahi banata. Laboratory appropriate confirmation method choose kar sakti hai, isliye future monitoring ko ignore karna galat hai.
 
-**D. Correct:** Advanced CKD mein functioning nephrons kam ho jate hain aur phosphate clearance inadequate ho sakti hai. Nurse renal labs aur prescribed dietary/medication plan follow-up mein support karti hai.
+**D. Correct:** Paraproteins abnormal proteins hote hain jo kuch laboratory measurement methods ko disturb kar sakte hain. Isse measured phosphate falsely high aa sakta hai, lekin true hyperphosphatemia bhi possible hai. Nurse result, clinical findings aur laboratory ki warning team ko promptly batati hai. Lab aur clinician se appropriate confirmation coordinate karti hai aur concerning symptoms par urgent assessment delay nahi karti.
 
-**Exam clue:** CKD mein phosphate retention common concern hai.
+**Exam clue:** Unexpected phosphate result aur assay interference ki warning ko clinical context mein verify karo.
 
-**Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hyperphosphatemia).
+**Clinical reference:** [Merck Manual — Hyperphosphatemia](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hyperphosphatemia?autoredirectid=37386&media=print).
 
-**Related YouTube practice:** [Fluid Electrolytes Imbalance MCQ Sessions #02 — Ritika Mam, VS Nursing Academy](https://www.youtube.com/watch?v=K55DcDIdgo8) — publisher description indexes sodium, potassium, calcium and magnesium, acid-base and IV fluid topics. Related chapter practice only, not a verified exact-question or timestamp mapping.
+**Related video:** Chapter-level practice, exact mapping pending.
 
 </details>
 
@@ -700,32 +700,32 @@
 
 </details>
 
-### Q49. A stable patient has an unexpected potassium of 6.0 mmol/L in a markedly hemolyzed blood sample. Which response best addresses both safety and the possible analytical artifact?
+### Q49. Two complete 24-hour urine collections each have a potassium concentration of 20 mmol/L. Patient X produces 0.4 L in 24 hours and patient Y produces 2 L. Which interpretation is mathematically correct?
 
-**Question ID:** FEA-B01-049 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Potassium specimen integrity | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** FEA-B01-049 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Urinary potassium concentration versus daily excretion | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Assume the patient cannot have true hyperkalemia
-- **B.** Administer oral potassium while awaiting results
-- **C.** Assess the patient and ECG promptly, notify the clinician and arrange an urgent properly collected repeat sample
-- **D.** Record the value as normal without repeat testing
+- **A.** Both excrete 20 mmol of potassium per day.
+- **B.** Patient X excretes 40 mmol and patient Y excretes 8 mmol per day.
+- **C.** Both excrete the same total amount because their concentrations match.
+- **D.** Patient X excretes 8 mmol and patient Y excretes 40 mmol per day, assuming both collections are complete.
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Assess the patient and ECG promptly, notify the clinician and arrange an urgent properly collected repeat sample**
+**Correct answer: D. Patient X excretes 8 mmol and patient Y excretes 40 mmol per day, assuming both collections are complete.**
 
-**A. Incorrect:** Hemolysis false high potassium produce kar sakti hai, lekin true hyperkalemia bhi coexist kar sakti hai. Assessment ke bina result dismiss nahi karte.
+**A. Incorrect:** 20 mmol/L ek concentration hai. Isko daily amount samajhna tabhi sahi hoga jab total collection exactly ek litre ho.
 
-**B. Incorrect:** Unexpected high potassium mein extra potassium dena potentially dangerous hai. Repeat test aur clinical review se pehle unprescribed supplement nahi dena chahiye.
+**B. Incorrect:** Is option mein dono patients ke calculated amounts reverse ho gaye hain. X ka urine volume kam hai, isliye same concentration par uska total amount bhi kam hai.
 
-**C. Correct:** Sample cells rupture hone se potassium release ho sakta hai, jise pseudohyperkalemia consider karte hain. Nurse patient aur ECG assess karegi, urgent repeat sample arrange karegi aur concerning findings par treatment delay nahi karegi.
+**C. Incorrect:** Concentration same hone ka matlab hai ki har litre mein amount same hai. Total litres alag hone par daily excretion alag hogi.
 
-**D. Incorrect:** Abnormal value ko normal record karna documentation error hai. Hemolysis flag aur actual value report karke confirmation chahiye.
+**D. Correct:** Daily amount nikalne ke liye potassium concentration ko total collected litres se multiply karte hain. X mein 20 × 0.4 = 8 mmol aur Y mein 20 × 2 = 40 mmol milte hain. Nurse collection completeness verify karti hai, kyunki missed urine se result falsely low ho sakta hai. In numbers se akela renal wasting diagnose nahi karna chahiye, serum potassium, kidney function aur treatment context bhi important hain.
 
-**Exam clue:** Hemolyzed high K ko urgently confirm karo, lekin clinical risk ignore mat karo.
+**Exam clue:** mmol/L concentration hai, mmol/day total daily amount hai.
 
-**Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hyperkalemia).
+**Clinical reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC5881435/ (24-hour urinary potassium assessment), https://www.kcl.ac.uk/open-global/assets/open-global-potassium-2019.pdf (indexed calculation guidance).
 
-**Related YouTube practice:** [Fluid Electrolytes Imbalance MCQ Sessions #02 — Ritika Mam, VS Nursing Academy](https://www.youtube.com/watch?v=K55DcDIdgo8) — publisher description indexes sodium, potassium, calcium and magnesium, acid-base and IV fluid topics. Related chapter practice only, not a verified exact-question or timestamp mapping.
+**Related video:** Exact mapping pending.
 
 </details>
 

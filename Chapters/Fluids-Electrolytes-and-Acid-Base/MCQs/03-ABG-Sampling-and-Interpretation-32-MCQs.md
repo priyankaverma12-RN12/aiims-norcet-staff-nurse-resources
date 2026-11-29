@@ -729,32 +729,32 @@
 
 </details>
 
-### Q82. A teaching case has an albumin-normal patient with sodium 140 mmol/L, chloride 96 mmol/L and bicarbonate 20 mmol/L. Use a normal anion gap of 12 and normal bicarbonate of 24. The rise in anion gap is 12, while the fall in bicarbonate is only 4. Which additional process should be considered?
+### Q82. An adult with marked hypothermia has two arterial blood gas reports. One reports the standard measured values at 37°C and the other includes values adjusted to the patient's temperature. Before interpreting a change in pH and PaCO2 as clinical deterioration, what should the nurse check?
 
-**Question ID:** FEA-B01-082 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Delta-gap interpretation with metabolic alkalosis | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** FEA-B01-082 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Blood gas temperature reporting consistency | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** A second metabolic alkalosis may coexist with high-anion-gap metabolic acidosis
-- **B.** The anion gap is zero because bicarbonate is below normal
-- **C.** A primary respiratory disorder can be diagnosed from these three chemistry results alone
-- **D.** All acid-base disturbances are excluded because the two differences are unequal
+- **A.** Confirm the temperature reporting method and compare equivalent values with the clinical team.
+- **B.** Treat all temperature-adjusted values as laboratory errors.
+- **C.** Assume body temperature never influences gas solubility or pH.
+- **D.** Average the two reports without considering the reporting method.
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. A second metabolic alkalosis may coexist with high-anion-gap metabolic acidosis**
+**Correct answer: A. Confirm the temperature reporting method and compare equivalent values with the clinical team.**
 
-**A. Correct:** High-gap acidosis mein anion gap badhne ke saath bicarbonate aam taur par girta hai. Yahan gap 140 minus (96 + 20) = 24 hai, yani baseline se 12 zyada. Bicarbonate sirf 4 kam hai, isliye koi additional alkalinizing metabolic process bicarbonate ko expected se upar rakh sakti hai. Yeh screening clue hai, final diagnosis clinical history aur ABG se support karna hota hai.
+**A. Correct:** Blood gas analyzer aam taur par sample ko 37°C par measure karta hai. Jab patient ki body temperature bahut kam ya zyada ho, toh gas solubility aur acid-base values temperature se influence ho sakti hain. Kuch reports mein patient temperature ke hisaab se calculated adjusted values bhi milti hain. Agar do reports alag reporting methods use kar rahi hain toh unka direct comparison misleading ho sakta hai. Nurse reporting label, actual body temperature aur sample time verify karti hai aur clinician ke saath equivalent results review karti hai. Deteriorating patient ki urgent assessment ko report clarification ke liye delay nahi karna chahiye.
 
-**B. Incorrect:** Low bicarbonate hone se anion gap automatically zero nahi hota. Is calculation mein sodium, chloride aur bicarbonate sab include hote hain, aur stated values gap 24 deti hain.
+**B. Incorrect:** Temperature-adjusted value ek calculated reporting method hai, automatically error nahi. Routine correction ki clinical necessity par practice aur guidance vary kar sakti hai, isliye laboratory reporting method aur clinical protocol samajhna zaroori hai.
 
-**C. Incorrect:** Respiratory disorder identify karne ke liye PaCO2 aur pH jaise measurements ki zaroorat hoti hai. Sirf three chemistry values se primary respiratory diagnosis establish nahi hota.
+**C. Incorrect:** Temperature gases ki solubility aur measured partial pressure ko influence kar sakti hai. Marked hypothermia mein reporting method ka difference relevant ho sakta hai.
 
-**D. Incorrect:** Gap rise aur bicarbonate fall ka unequal hona mixed metabolic process ki possibility dikhata hai. Yeh finding acid-base disturbance ko exclude nahi karti, balki further assessment ka reason hai.
+**D. Incorrect:** Do different methods se aayi values ka average banane se comparable physiological trend establish nahi hota. Nurse ko consistent method aur patient assessment use karna chahiye.
 
-**Exam clue:** Gap rise bicarbonate fall se kaafi zyada ho toh additional metabolic alkalosis consider karo.
+**Exam clue:** Serial ABG compare karte waqt specimen, time aur reporting method consistent hona chahiye.
 
-**Clinical reference:** [Relevant authoritative source](https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-regulation).
+**Clinical references:** https://doi.org/10.1111/imj.16439 and https://doi.org/10.4187/respcare.02786 and https://www.ncbi.nlm.nih.gov/books/NBK371/ (indexed clinical source text verified, routine temperature correction not mandated).
 
-**Related video:** Exact-question coverage not verified, retain relevant chapter-level resources only.
+**Related video:** Specific mapping pending.
 
 </details>
 
@@ -816,32 +816,30 @@
 
 </details>
 
-### Q85. An adult has pH 7.40, PaCO2 20 mmHg and bicarbonate 12 mmol/L. Which approach is most appropriate?
+### Q85. A peripheral venous blood gas shows a low oxygen partial pressure, but the clinical team needs an accurate arterial oxygen partial pressure. Which interpretation should guide the nurse?
 
-**Question ID:** FEA-B01-085 | **Difficulty:** Difficult | **Priority:** High | **Topic:** ABG normal pH trap | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** FEA-B01-085 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Venous versus arterial oxygen measurement | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Declare the entire ABG normal because pH is normal
-- **B.** Diagnose isolated respiratory acidosis
-- **C.** Recognize that opposing abnormal acid-base processes may coexist and assess expected compensation
-- **D.** Ignore the bicarbonate because PaCO2 is available
+- **A.** The venous oxygen partial pressure is identical to PaO2 in every patient.
+- **B.** Adding a fixed correction of 10 mmHg always gives the arterial oxygen partial pressure.
+- **C.** Peripheral venous oxygen partial pressure cannot reliably substitute for PaO2, so verify the specimen source and arrange arterial assessment when clinically indicated.
+- **D.** A venous oxygen partial pressure can be used to exclude tissue hypoxia without other assessment.
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Recognize that opposing abnormal acid-base processes may coexist and assess expected compensation**
+**Correct answer: C. Peripheral venous oxygen partial pressure cannot reliably substitute for PaO2, so verify the specimen source and arrange arterial assessment when clinically indicated.**
 
-**A. Incorrect:** Normal pH ke bawajood CO2 aur bicarbonate dono markedly abnormal hain. Sirf pH dekhna mixed disorder miss karwa sakta hai.
+**A. Incorrect:** Arterial blood lungs se oxygen lekar tissues tak jaata hai. Tissues oxygen use karte hain, isliye peripheral venous blood mein oxygen pressure arterial blood jaisa hona zaroori nahi hai.
 
-**B. Incorrect:** PaCO2 low hai, isolated respiratory acidosis ka pattern high CO2 hota hai.
+**B. Incorrect:** Tissues kitni oxygen use karte hain aur un tak kitna blood pahunchta hai, ye patient ki condition par depend karta hai. Isliye venous result mein fixed number add karke reliable PaO2 nikalna possible nahi hai.
 
-**C. Correct:** Low bicarbonate metabolic acidifying process suggest karta hai aur CO2 20 predicted 24–28 se lower hai. Opposing respiratory alkalosis pH ko near normal la sakti hai; clinical assessment zaroori hai.
+**C. Correct:** PaO2 specifically arterial blood mein dissolved oxygen ka partial pressure batata hai. Venous sample selected acid-base assessments mein useful ho sakta hai, lekin arterial oxygen pressure ka direct replacement nahi hai. Nurse sample source verify karti hai, patient ki breathing aur reliable pulse oximetry assess karti hai, aur clinically indicated arterial sampling ke liye team se coordinate karti hai.
 
-**D. Incorrect:** Bicarbonate metabolic component assess karne ke liye essential hai. CO2 alone complete interpretation nahi deta.
+**D. Incorrect:** Tissue oxygen delivery blood flow aur hemoglobin par bhi depend karti hai. Ek peripheral venous oxygen value se poori body ki oxygen delivery ko normal declare nahi kar sakte.
 
-**Exam clue:** Normal pH ≠ normal ABG.
+**Exam clue:** VBG ka PO2 aur ABG ka PaO2 interchangeable nahi hain.
 
-**Clinical reference:** [Relevant clinical source](https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-regulation).
-
-**Related video:** [115 MCQ — Fundamental of Nursing, AIIMS NORCET exam preparation](https://www.youtube.com/watch?v=G_2-0P9EfAg) — indexed description includes ABG interpretation; exact-question relationship and timestamp not verified.
+**Clinical reference:** https://handbook.ggcmedicines.org.uk/guidelines/respiratory-system/guidelines-for-blood-gas-analysis/ and https://doi.org/10.4187/respcare.02786 .
 
 </details>
 

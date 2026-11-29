@@ -2,6 +2,22 @@
 
 **Original practice | Medium/Difficult | Unattempted.** These are not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary study and exam practice. All 20 existing questions remain original practice. Kerala PSC 132/2021 booklet A Q2 and Q5 were checked in the official question paper and matched to the official final answer key. Q5 complements bank Q3 and relates to bank Q20; neither bank item is attributed to the paper. PDF text was available, but visual page retrieval failed. Videos were selected from indexed titles and descriptions, not full playback. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Exam evidence – official Staff Nurse question paper | [Kerala PSC Staff Nurse Grade II, 132/2021, 19 December 2021, booklet A, Q2 and Q5](https://www.keralapsc.gov.in/sites/default/files/2021-12/staff_nurse_gr_ii__qp.pdf) | Printed page 3: Q2 tests lateral rectus innervation; Q5 tests bright-light vision (complements bank Q3 on dim-light vision and relates to Q20 on photoreceptors). Concept links only, not original question provenance. |
+| Official final answer key PDF | [Kerala PSC 132/2021 final answer key, booklet A](https://www.keralapsc.gov.in/sites/default/files/2022-01/132_2021.pdf) | Q2 D (abducens nerve); Q5 B (cones). Official paper and final-key text checked; visual retrieval failed. |
+| Concept video | [Nursing Wallah – Eye Anatomy and Physiology, AIIMS NORCET 6](https://www.youtube.com/watch?v=knOaWAixuiQ) | Eye structure and function for nursing examinations; indexed title and description checked. |
+| Concept video | [The Sensory System – Eye, Ear, Taste, Smell and General Senses](https://www.youtube.com/watch?v=frfoV6iwTPg) | Description covers rods and cones, accommodation, auditory ossicles, cochlea, balance and cranial nerves for taste and smell. |
+| MCQ practice video | [HEALTH TIPS Medical knowledge – Ear Anatomy MCQ Marathon](https://www.youtube.com/watch?v=5pVK8jhKZdM) | Publisher advertises 50+ expected questions on ear anatomy, organ of Corti, Rinne and Weber tests; PYQ claims not independently authenticated. |
+| MCQ practice video | [GS India – Eyes MCQ: Anatomy and Physiology for Nursing Competitive Exams](https://www.youtube.com/watch?v=bSc66vwFzLk) | Eye anatomy and physiology practice for Staff Nurse, ANM and GNM examinations; indexed title and description checked. |
+| Practice questions | [OpenStax chapter 14 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-review-questions) | Publisher sensory physiology practice, including taste and sensory processing; not official PYQs. |
+| Textbook | [OpenStax 14.1 Sensory Perception](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception) | Eye and ear structures, visual transduction, hearing, equilibrium, gustation and olfaction. |
+| Textbook | [OpenStax chapter 14 review](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-chapter-review) | Summary of sensory receptors, special senses and central processing. |
+
 ### Q1. Which transparent structure provides most of the refractive power of the eye?
 
 **Difficulty:** Medium | **Priority:** Medium

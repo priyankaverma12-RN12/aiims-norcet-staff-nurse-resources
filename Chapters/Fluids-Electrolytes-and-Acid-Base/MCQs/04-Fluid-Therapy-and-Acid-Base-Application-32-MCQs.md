@@ -903,31 +903,31 @@
 
 </details>
 
-### Q120. A patient with metabolic acidosis initially has deep rapid breathing but later becomes fatigued, with rising PaCO2 and worsening consciousness. What is the most appropriate nursing interpretation?
+### Q120. After substantial citrate-containing blood component transfusion, an adult with restored perfusion develops rising bicarbonate. The clinical team is reviewing possible causes of metabolic alkalosis. Which explanation should the nurse understand?
 
-**Question ID:** FEA-B01-120 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Compensation and oxygen safety | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** FEA-B01-120 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Citrate metabolism and acid-base balance after transfusion | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Breathing fatigue confirms complete correction
-- **B.** Rising PaCO2 is always a sign of successful recovery
-- **C.** Wait for the next routine electrolyte panel because the breathing pattern is irrelevant
-- **D.** Compensatory ventilation may be failing; obtain urgent clinical assessment and support according to emergency protocol
+- **A.** Transfused citrate always produces metabolic acidosis regardless of its metabolism.
+- **B.** Transfused citrate directly prevents every rise in bicarbonate.
+- **C.** The bicarbonate rise proves that the patient no longer requires electrolyte monitoring.
+- **D.** Metabolism of citrate can contribute bicarbonate, while impaired citrate metabolism and other clinical factors may produce different disturbances.
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Compensatory ventilation may be failing; obtain urgent clinical assessment and support according to emergency protocol**
+**Correct answer: D. Metabolism of citrate can contribute bicarbonate, while impaired citrate metabolism and other clinical factors may produce different disturbances.**
 
-**A. Incorrect:** Deep breathing compensation ka sign ho sakti hai, lekin fatigue aur deteriorating consciousness recovery prove nahi karte.
+**A. Incorrect:** Blood components mein citrate anticoagulant ke roop mein ho sakta hai. Jab body citrate ko metabolize karti hai, toh bicarbonate contribution ho sakta hai. Isliye har transfusion ke baad acidosis hi hoga, aisa fixed rule nahi hai.
 
-**B. Incorrect:** PaCO2 metabolic acidosis mein expected lower reh sakta hai; rising CO2 plus deterioration ventilatory failure suggest kar sakta hai.
+**B. Incorrect:** Citrate metabolism se bicarbonate banne ka effect ho sakta hai, isliye citrate ko bicarbonate rise rokne wala substance samajhna galat hai. Patient ki perfusion aur kidney function bhi result par effect dalte hain.
 
-**C. Incorrect:** Breathing aur mental status changes urgent findings hain. Routine labs ka wait dangerous delay ho sakta hai.
+**C. Incorrect:** Bicarbonate badhna safe electrolyte status ka proof nahi hai. Large transfusion ke baad calcium, potassium aur doosre parameters bhi abnormal ho sakte hain. Nurse prescribed serial testing, vital signs aur clinical assessment continue karti hai.
 
-**D. Correct:** Patient CO2 eliminate karne ke liye increased ventilation maintain nahi kar paa raha ho sakta hai. Urgent ABC assessment, emergency help aur clinician-led support zaroori hai.
+**D. Correct:** Citrate blood ko storage ke dauran clot hone se bachane mein help karta hai. Body mein citrate metabolize hone par bicarbonate contribute kar sakta hai. Agar citrate load zyada ho aur extra alkali excrete na ho paaye, toh metabolic alkalosis develop ho sakti hai. Poor perfusion ya impaired citrate metabolism mein alag problems bhi ho sakti hain, isliye nurse transfusion history, acid-base trend, electrolytes aur patient ki condition clinical team ko communicate karti hai. Sirf citrate ko dekhkar final cause assume nahi karna chahiye.
 
-**Exam clue:** Loss of compensatory breathing is a warning sign.
+**Exam clue:** Citrate ka metabolic effect patient ki perfusion, metabolism aur bicarbonate handling par depend karta hai.
 
-**Clinical reference:** [Relevant clinical source](https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-regulation).
+**Clinical references:** [Massive Transfusion](https://www.ncbi.nlm.nih.gov/books/NBK499929/) and [Acid-Base Disorders in the Critically Ill Patient](https://pmc.ncbi.nlm.nih.gov/articles/PMC10101555/).
 
-**Related video:** [115 MCQ — Fundamental of Nursing, AIIMS NORCET exam preparation](https://www.youtube.com/watch?v=G_2-0P9EfAg) — indexed ABG topic, exact match/timestamp not verified.
+**Related video:** Exact-question mapping not established.
 
 </details>

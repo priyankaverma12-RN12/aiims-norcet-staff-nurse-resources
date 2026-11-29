@@ -33,32 +33,32 @@
 
 </details>
 
-### Q2. Which method makes serial body weights most comparable when monitoring an adult for fluid retention?
+### Q2. When measuring collected urine in a graduated container, which position reduces reading error?
 
-**Question ID:** FEA-B01-002 | **Difficulty:** Easy | **Priority:** High | **Topic:** Daily weighing | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** FEA-B01-002 | **Difficulty:** Easy | **Priority:** High | **Topic:** Accurate graduated-container measurement | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Use a different scale every morning
-- **B.** Weigh after a large meal on some days
-- **C.** Use the same scale at a consistent time with similar clothing
-- **D.** Compare a standing weight with an unadjusted bed-scale weight
+- **A.** Hold the container tilted above the head.
+- **B.** Estimate volume from urine color.
+- **C.** Set the container on a level surface and read the scale at eye level.
+- **D.** Read the scale while walking.
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Use the same scale at a consistent time with similar clothing**
+**Correct answer: C. Set the container on a level surface and read the scale at eye level.**
 
-**A. Incorrect:** Alag scale ki calibration thodi different ho sakti hai. Isliye actual fluid change ke bina bhi reading badal sakti hai.
+**A. Incorrect:** Container tilt hone se liquid ka level scale ke saath sahi align nahi hota, isliye reading galat ho sakti hai.
 
-**B. Incorrect:** Meal ke baad weight mein food aur drink ka temporary contribution aata hai. Inconsistent timing se trend misleading ho sakta hai.
+**B. Incorrect:** Urine ka color concentration ka clue de sakta hai, lekin volume nahi batata. Isliye actual graduated measurement zaroori hai.
 
-**C. Correct:** Same scale, similar clothing aur same time se measurement ka variation kam hota hai. Ideally local protocol ke hisab se morning mein void karne ke baad weight lete hain, taki fluid trend samajhna aasaan ho.
+**C. Correct:** Flat surface par container seedha rakhne se liquid level stable rehta hai. Eye level par markings dekhne se viewing angle ki galti kam hoti hai. Nurse measured amount ko mL mein chart karti hai aur required infection-control procedure follow karti hai.
 
-**D. Incorrect:** Bed scale par linen aur equipment ka weight bhi aa sakta hai. Bina tare aur method consistency ke standing scale se direct comparison reliable nahi hoga.
+**D. Incorrect:** Chalte hue container hil sakta hai, isliye stable reading nahi milti. Pehle container ko stable position mein rakhna chahiye.
 
-**Exam clue:** Same scale, same time, similar clothing se trend reliable banta hai.
+**Exam clue:** Accurate fluid measurement ke liye flat surface aur eye-level reading use karo.
 
-**Clinical reference:** [Relevant clinical guidance or nursing text](https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes).
+**Clinical reference:** [Open RN nursing skills, urinary elimination](https://www.ncbi.nlm.nih.gov/sites/books/NBK599385/) and [Urinary elimination practice](https://opentextbc.ca/hcalabtheoryandpractice/chapter/urinary-elimination/).
 
-**Related YouTube practice:** [Fluid Electrolytes Imbalance MCQ Sessions for NORCET 10, RRB, KGMU, SGPGI | Ritika Ma'am](https://www.youtube.com/watch?v=LViv18WFbfs) — VS NURSING ACADEMY (Hindi + English), related topic practice, publisher description verified. Exact question and timestamp not established.
+**Related video:** Exact-question mapping not verified.
 
 </details>
 
