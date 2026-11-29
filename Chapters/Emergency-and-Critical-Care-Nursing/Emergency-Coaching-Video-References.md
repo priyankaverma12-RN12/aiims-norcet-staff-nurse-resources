@@ -1,0 +1,18 @@
+# Emergency and Critical Care — coaching video references
+
+Verified discovery and chapter mapping: 30 November 2026. These are supplementary external learning references, not independently playback-certified clinical training. Publisher titles/descriptions and publisher-supplied chapter markers were inspected. No exact official examination question or answer-key match established. No new scored questions.
+
+## Adult BLS and resuscitation quality
+
+- [Teaching — Nursing Wallah by PW: Cardio Pulmonary Resuscitation (CPR), Fundamental of Nursing, AIIMS NORCET 2024](https://www.youtube.com/watch?v=hTBOsskvCSc) — publisher date 18 October 2023. Introductory CPR lecture. No reliable timestamp or full transcript inspected. Predates the 2025 guideline.
+- Study alongside [Adult BLS and resuscitation quality](Concepts/02-Adult-BLS-and-Resuscitation-Quality.md) and the [2025 AHA adult BLS guideline](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support). Adult cardiac arrest mein trained provider pulse aur breathing jaldi assess kare, emergency response activate kare, high-quality compressions 100–120/min, depth lagbhag 5–6 cm, full recoil aur AED as soon as available. Current guideline aur local training ko priority dein. Video ko current protocol certification na samjhein.
+
+## Shock recognition and ICU monitoring
+
+- [MCQ practice — Nursing Wallah by PW: Aarogyam Infinity Part 26, shock mechanisms and tamponade](https://www.youtube.com/watch?v=HxPTSOYf4o0&t=1213s) — 1 January 2026. Publisher markers: 10:03 obstructive shock in tamponade, 20:13 shock definition, 21:40 distributive shock, 26:10 cardiogenic shock, 28:17 initial priorities. Already indexed in Renal and Urinary System, new relevant chapter placement only.
+- [MCQ practice — Nursing Wallah by PW: Aarogyam Infinity Part 42, shock and hemodynamic monitoring](https://www.youtube.com/watch?v=wW3_7KoMytI&t=61s) — 8 March 2026. Publisher markers: 01:01 compensated shock, 09:32 left ventricular preload. Already indexed in Gastrointestinal System and Nursing Foundations, new chapter placement only.
+- Read [non-septic shock](Concepts/15-Non-Septic-Shock-Decisions.md), [advanced ICU monitoring](Concepts/14-Advanced-ICU-Monitoring.md), and [Merck Manual, Shock (reviewed June 2026)](https://www.merckmanuals.com/professional/critical-care-medicine/shock-and-fluid-resuscitation/shock) alongside [WHO/ICRC Basic Emergency Care](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured). Normal BP se shock rule out nahi hota. Perfusion, mentation, urine output aur clinical context dekhein. Shock ke cause ke hisaab se treatment hota hai. Cardiac arrest mein CPR delay na karein. CVP ya filling pressure akela fluid responsiveness ka reliable proof nahi hai. These notes cross-check the named concepts, not uninspected spoken answers.
+
+## Evidence boundaries
+
+Part 38 (ID ymdUmaON3jk) held: publisher's broad emergency description does not establish coverage of all listed topics, and the hypoxic-drive teaching claim requires contextual review. Other CPR and college lecture leads remain unselected pending stronger source evidence. No reported or official PYQ video label assigned to mixed coaching practice. All markers above are publisher-supplied, not independently timed. Direct playback not independently verified. Catalog baseline artifact 15331860708, source cd45e17ee5b7a397ee7b72e361cf0ef993fab85e: Emergency 2 unique IDs / 3 links, global 636 / 1432. CPR ID absent globally, both MCQ IDs present only in other chapters. Three new chapter links, one new global ID expected.
