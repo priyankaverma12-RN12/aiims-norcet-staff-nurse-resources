@@ -2,6 +2,26 @@
 
 **Original practice | Medium/Difficult | Unattempted.** These are not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary study and exam practice. All 20 existing questions remain original practice. Kerala PSC 52/2023/OL Q1 was verified in the official final key text and page image; Kerala PSC 132/2021 booklet A Q72 was checked against official paper and final-key text, but visual page retrieval failed. Links show related concepts, not original question authorship. No official NORCET item was authenticated in this reference batch. Video relevance was checked using indexed titles and descriptions, not complete playback. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Exam evidence – official Staff Nurse final answer key PDF | [Kerala PSC Staff Nurse Grade II (SR for SC/ST), 52/2023/OL, 21 March 2023, alpha code A, Q1](https://www.keralapsc.gov.in/sites/default/files/2023-03/final_answer_key_3.pdf) | PDF page 1 visually inspected. Q1 tests calcitonin secretion by thyroid parafollicular C-cells, official answer A (calcitonin). Same tested concept as bank Q5, not established authorship or verbatim provenance. |
+| Exam evidence – official Staff Nurse question paper | [Kerala PSC Staff Nurse Grade II, 132/2021, 19 December 2021, booklet A, Q72](https://www.keralapsc.gov.in/sites/default/files/2021-12/staff_nurse_gr_ii__qp.pdf) | Printed page 11: Q72 tests the hormone responsible for milk ejection; contrast oxytocin with prolactin-mediated milk production in bank Q14. Official text inspected; page image retrieval failed. |
+| Official final answer key PDF | [Kerala PSC 132/2021 final key, booklet A](https://www.keralapsc.gov.in/sites/default/files/2022-01/132_2021.pdf) | Q72 C (oxytocin). Official key text inspected; page image retrieval failed. |
+| Concept video | [Endocrine System Anatomy and Physiology Part 1 — NORCET 10 theory](https://www.youtube.com/watch?v=_bPmrRWgrTQ) | Nursing exam endocrine anatomy and hormone functions; indexed description inspected. |
+| Concept video | [Endocrine System Anatomy and Physiology Part 3 — NORCET 10 theory](https://www.youtube.com/watch?v=aqlbdF5HPk8) | Continuation of endocrine gland and hormone revision series; indexed description inspected. |
+| MCQ practice video | [Endocrine System Anatomy & Physiology MCQs with Answers — Nursing Officer 2026](https://www.youtube.com/watch?v=whltxf4Hf7U) | Publisher advertises 60 practice MCQs including pituitary hormones, ADH, oxytocin and thyroid. Not authenticated NORCET PYQs. |
+| Practice questions | [OpenStax chapter 17 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/17-review-questions) | Publisher questions on endocrine glands, hormones and feedback. |
+| Textbook | [OpenStax 17.2 Hormones](https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones) | Peptide and steroid signalling and receptor location. |
+| Textbook | [OpenStax 17.3 Pituitary gland and hypothalamus](https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus) | ADH, oxytocin, TSH, ACTH, prolactin and GH. |
+| Textbook | [OpenStax 17.4 Thyroid gland](https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland) | Thyroid hormone feedback and calcitonin. |
+| Textbook | [OpenStax 17.6 Adrenal glands](https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands) | Cortical zones, aldosterone, cortisol and medullary hormones. |
+| Textbook | [OpenStax 17.9 Endocrine pancreas](https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas) | Insulin, glucagon and blood glucose control. |
+| Textbook | [OpenStax chapter 17 review](https://openstax.org/books/anatomy-and-physiology-2e/pages/17-chapter-review) | Endocrine system summary including PTH and pineal gland. |
+
 ### Q1. Which brain region releases regulatory hormones into the hypophyseal portal circulation?
 
 **Difficulty:** Medium | **Priority:** Medium
