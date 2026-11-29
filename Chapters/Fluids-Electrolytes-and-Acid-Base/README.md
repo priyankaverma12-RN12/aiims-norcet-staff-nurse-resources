@@ -1,6 +1,6 @@
 # Fluids, Electrolytes and Acid-Base
 
-**Study-ready practice; not attempted.** This chapter contains the four preserved starter questions and 120 new original practice questions (45 Easy, 45 Medium, 30 Difficult). Mock and PYQ coverage remain incomplete.
+**Study-ready practice; not attempted.** This chapter contains 124 MCQs: four preserved starter questions and 120 new original practice questions (45 Easy, 45 Medium, 30 Difficult). Mock and PYQ coverage remain incomplete.
 
 **Study resources**
 
