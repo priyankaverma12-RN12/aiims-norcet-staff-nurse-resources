@@ -17,3 +17,13 @@
 [60 topic-wise questions, part 1](MCQs/Neurological-System-Clinical-Question-Bank-Part-01-60.md) · [60 topic-wise questions, part 2](MCQs/Neurological-System-Clinical-Question-Bank-Part-02-60.md) · [120-question mock 01](Mock-Tests/Neurological-System-Mock-01-120.md).
 
 The mock compiles the new topic bank. Further mocks and complete topic coverage remain pending.
+
+## Cycle 02 — original disease-specific practice
+
+- [Huntington disease care — 24 MCQs](MCQs/01-Huntington-Disease-Care-24-MCQs.md)
+- [Prion disease diagnosis and supportive care — 24 MCQs](MCQs/02-Prion-Disease-Care-24-MCQs.md)
+- [Friedreich ataxia and multisystem care — 24 MCQs](MCQs/03-Friedreich-Ataxia-Care-24-MCQs.md)
+- [Atypical parkinsonian syndromes — 24 MCQs](MCQs/04-Atypical-Parkinsonian-Syndromes-24-MCQs.md)
+- [Chiari malformation and syringomyelia care — 24 MCQs](MCQs/05-Chiari-and-Syringomyelia-Care-24-MCQs.md)
+
+These five banks extend topic-wise practice and are not mock-exclusive or authenticated historical questions. Existing learner attempts and the legacy compiled mock remain unchanged. The verified inventory header will be synchronized after successful production.
