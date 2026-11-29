@@ -554,27 +554,27 @@
 
 </details>
 
-### Q120. A substance-use service reports improved attendance after introducing a contingency management programme, but has not measured substance-related health outcomes. Which conclusion is justified?
+### Q120. An adult with alcohol dependence and poor nutritional intake presents with new confusion, gait instability and abnormal eye movements. A withdrawal assessment is also being performed. Which action should the nurse prioritize in addition to immediate medical assessment?
 
 **ID:** MH-C02-120 · **Difficulty:** Difficult · **Priority:** HIGH YIELD · Original nursing exam practice
 
-- **A.** The programme has proved complete clinical recovery in every participant
-- **B.** Attendance is meaningless and should never be measured
-- **C.** Engagement improved, while clinical outcomes require separate evaluation
-- **D.** All clinical outcomes can be calculated from attendance alone
+- **A.** Focus solely on the withdrawal score until the neurological findings resolve
+- **B.** Arrange a routine memory assessment before seeking acute treatment
+- **C.** Alert the treating team to suspected Wernicke encephalopathy and facilitate prompt prescribed parenteral thiamine
+- **D.** Defer assessment of nutritional causes until the planned addiction counselling session
 
 <details><summary>Answer aur easy explanation dekho</summary>
 
-**Correct answer: C. Engagement improved, while clinical outcomes require separate evaluation**
+**Correct answer: C. Alert the treating team to suspected Wernicke encephalopathy and facilitate prompt prescribed parenteral thiamine**
 
-- **A.** Attendance se each participant ki complete recovery prove nahi hoti. Different outcomes ka actual evidence chahiye.
-- **B.** Attendance useful process measure ho sakti hai kyunki engagement care access ko influence karti hai. Isko discard karne ke bajay clinical measures ke saath interpret karo.
-- **C.** Improved attendance engagement ka documented indicator hai. Substance-related health outcomes aur recovery goals separately measure kiye bina programme ka complete clinical effect conclude nahi kar sakte.
-- **D.** Attendance count se health outcomes automatically calculate nahi hote. Actual relevant assessment aur follow-up data required hain.
+- **A.** Withdrawal assessment important hai, par confusion, gait instability aur eye movement changes se Wernicke encephalopathy ka suspicion bhi hota hai. Withdrawal score alone neurological emergency ko rule out nahi karta.
+- **B.** Memory assessment baad mein useful ho sakti hai. Suspected acute thiamine deficiency related neurological disorder mein timely treatment delay nahi karna chahiye.
+- **C.** Poor nutritional intake aur alcohol dependence ke context mein ye neurological findings Wernicke encephalopathy ka concern raise karti hain. NICE CG100 suspected cases mein parenteral thiamine recommend karta hai. Nurse urgent medical assessment aur prescribed treatment facilitate kare.
+- **D.** Counselling recovery mein helpful hai, par acute neurological symptoms ki evaluation aur treatment ko counselling tak postpone karna unsafe hai.
 
-**Exam clue:** Engagement metric aur clinical outcome alag-alag report karo.
+**Exam clue:** Suspected Wernicke encephalopathy ko withdrawal alone samajh kar treatment delay mat karo.
 
-[Clinical reference](https://www.nice.org.uk/guidance/cg115/chapter/Recommendations) · [NICE psychosocial intervention guidance](https://www.nice.org.uk/guidance/cg51/chapter/Recommendations) · [Related NPrep NORCET mental health question practice](https://www.youtube.com/watch?v=jPZamlPvg-I) (indexed description, exact question and timestamp pending).
+[NICE physical complications of alcohol-use disorders](https://www.nice.org.uk/guidance/cg100/chapter/Recommendations) · **YouTube practice:** exact mapping pending.
 
 </details>
 
