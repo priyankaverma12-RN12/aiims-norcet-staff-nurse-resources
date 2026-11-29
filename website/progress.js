@@ -227,7 +227,7 @@ const marks=loadCompletion(),routine=loadRoutine(),scoped=scope(),s=completionSu
    const segment=node('span',undefined,'inventory-segment');segment.dataset.kind=key;segment.style.flexGrow=String(count);distribution.append(segment);
    const tile=node('div',undefined,'inventory-tile');tile.dataset.kind=key;
    const caption=node('span',label,'inventory-tile-label');
-   tile.append(node('strong',count.toLocaleString('en-IN')),caption);tiles.append(tile);
+   tile.append(node('span',count.toLocaleString('en-IN'),'inventory-tile-count'),caption);tiles.append(tile);
   }
   distribution.hidden=!total;
   inv.append(heading,distribution,tiles,node('small','Includes practice slots; completion excludes drafts.','inventory-note'));summary.append(inv);
