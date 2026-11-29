@@ -1,8 +1,8 @@
 # Fluids Mock 01 — non-live provisional structural assembly, part 03 (Q081–120)
 
-Reservation 7263845414. Pinned authoring head 2e29065846e0dd58ef0ef2bb06637ae9933f3018. This is a staging copy, NOT a scored mock or independent clinical/semantic clearance. Explicit holds excluded. Q090 replacement substituted once, original retained in source history, Q093 uses the final corrected file. No clinical text edited. All selected blocks extracted verbatim through closing details tag. Further overlap, clinical, difficulty and video review remain mandatory.
+Reservation 7263845414. Pinned authoring head 2e29065846e0dd58ef0ef2bb06637ae9933f3018. This is a staging copy, NOT a scored mock or independent clinical/semantic clearance. Explicit holds excluded. Q090 replacement substituted once, original retained in source history, Q093 uses the final corrected file. Q096 newly excluded after direct published Renal 12A Q7 comparison confirmed the same icodextrin glucose-meter safety objective. No clinical text edited. All selected blocks extracted verbatim through closing details tag. Further overlap, clinical, difficulty and video review remain mandatory.
 
-**Structural inventory:** 40 authored positions retrieved, 36 provisionally included, 0 unavailable, 0 structural exceptions. Difficulty: {"Easy":14,"Medium":13,"Difficult":9}.
+**Structural inventory:** 40 authored positions retrieved, 35 provisionally included, 0 unavailable, 0 structural exceptions. Difficulty: {"Easy":14,"Medium":13,"Difficult":8}.
 
 | ID | Difficulty | Key | Status | Source file | Source ref | Blob |
 |---|---|---|---|---|---|---|
@@ -21,7 +21,7 @@ Reservation 7263845414. Pinned authoring head 2e29065846e0dd58ef0ef2bb06637ae993
 | 093 | Easy | A | Provisional | Mock-01-Q093-Q096-Exclusive-Candidates.md | 2e29065846e0dd58ef0ef2bb06637ae9933f3018 | 5307cb667feeee21d0e924c18b75448f5dd7f2a0 |
 | 094 | Easy | B | Provisional | Mock-01-Q093-Q096-Exclusive-Candidates.md | 2e29065846e0dd58ef0ef2bb06637ae9933f3018 | 5307cb667feeee21d0e924c18b75448f5dd7f2a0 |
 | 095 | Medium | C | Provisional | Mock-01-Q093-Q096-Exclusive-Candidates.md | 2e29065846e0dd58ef0ef2bb06637ae9933f3018 | 5307cb667feeee21d0e924c18b75448f5dd7f2a0 |
-| 096 | Difficult | D | Provisional | Mock-01-Q093-Q096-Exclusive-Candidates.md | 2e29065846e0dd58ef0ef2bb06637ae9933f3018 | 5307cb667feeee21d0e924c18b75448f5dd7f2a0 |
+| 096 | Difficult | D | Held | Mock-01-Q093-Q096-Exclusive-Candidates.md | 2e29065846e0dd58ef0ef2bb06637ae9933f3018 | 5307cb667feeee21d0e924c18b75448f5dd7f2a0 |
 | 097 | Easy | B | Provisional | Mock-01-Q097-Q100-Exclusive-Candidates.md | 2e29065846e0dd58ef0ef2bb06637ae9933f3018 | 364ec8983c6ecef09c9d80acb87e900614fd02d7 |
 | 098 | Medium | D | Provisional | Mock-01-Q097-Q100-Exclusive-Candidates.md | 2e29065846e0dd58ef0ef2bb06637ae9933f3018 | 364ec8983c6ecef09c9d80acb87e900614fd02d7 |
 | 099 | Medium | A | Provisional | Mock-01-Q097-Q100-Exclusive-Candidates.md | 2e29065846e0dd58ef0ef2bb06637ae9933f3018 | 364ec8983c6ecef09c9d80acb87e900614fd02d7 |
@@ -390,37 +390,6 @@ Reservation 7263845414. Pinned authoring head 2e29065846e0dd58ef0ef2bb06637ae993
 **Exam clue:** Digoxin toxicity mein high potassium aur antidote ke baad low potassium ka risk alag clinical phases hain.
 
 **Clinical reference:** https://dailymed.awsprod.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=c05ee6a5-c98b-45f4-83fd-40781639d653&type=display
-
-**Video evidence:** Specific question-solving video and timestamp pending.
-
-</details>
-
-### Q096. A patient using icodextrin peritoneal dialysis solution becomes sweaty and confused. A bedside meter using a GDH-PQQ method reports glucose of 245 mg/dL. The nurse learns that the meter cannot distinguish glucose from maltose. Which response best addresses the dialysis-related measurement hazard while urgent assessment proceeds?
-
-**Candidate ID:** FEA-M01-096 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Icodextrin dialysate and glucose assay interference | **Provenance:** Original mock candidate — HP Staff Nurse / HPRCA / AIIMS NORCET / PGIMER-oriented
-
-- **A.** Give correction insulin based only on the displayed glucose value
-- **B.** Assume that confusion cannot be caused by hypoglycemia because the meter reads high
-- **C.** Stop all dialysis exchanges indefinitely without contacting the renal team
-- **D.** Urgently obtain a reliable glucose-specific measurement and follow the emergency hypoglycemia assessment protocol without relying on the incompatible meter
-
-<details><summary>Answer aur detailed explanation dekho</summary>
-
-**Correct answer: D. Urgently obtain a reliable glucose-specific measurement and follow the emergency hypoglycemia assessment protocol without relying on the incompatible meter**
-
-**A. Incorrect:** Icodextrin breakdown se maltose ban sakta hai aur incompatible meter glucose ko falsely high dikha sakta hai. Sirf is reading par insulin dene se actual low glucose aur gir sakta hai. Nurse ko reliable measurement aur urgent clinical assessment arrange karna chahiye.
-
-**B. Incorrect:** Sweating aur confusion hypoglycemia ke possible symptoms hain. Incompatible device ki high reading se hypoglycemia exclude nahi hoti. Patient ki clinical condition ko priority deni hogi.
-
-**C. Incorrect:** Dialysis prescription ko indefinitely band karna measurement error ka appropriate solution nahi hai. Renal team ko inform karke compatible glucose testing arrange karna zaroori hai.
-
-**D. Correct:** GDH-PQQ method maltose interference ki wajah se falsely high glucose report kar sakta hai. Nurse urgently laboratory ya verified compatible glucose-specific method se result obtain karegi, emergency hypoglycemia protocol follow karegi aur treatment ko inappropriate meter result par base nahi karegi. Symptomatic patient ki immediate safety assessment delay nahi honi chahiye.
-
-**Exam clue:** Dialysate ka osmotic agent bhi glucose testing ki safety ko affect kar sakta hai.
-
-**Clinical reference:** https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5b85158-b0d6-4855-9d07-8d1b3ad9ab71
-
-**Additional safety reference:** https://www.gov.uk/drug-safety-update/extraneal-and-products-that-contain-or-are-metabolised-to-maltose-xylose-or-galactose-false-blood-glucose-readings
 
 **Video evidence:** Specific question-solving video and timestamp pending.
 
