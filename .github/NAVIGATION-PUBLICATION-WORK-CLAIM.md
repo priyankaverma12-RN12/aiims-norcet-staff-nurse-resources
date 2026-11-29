@@ -1,7 +1,7 @@
 # Navigation publication claim
 
 State: CLAIMED
-Owner: manual-source-snapshot-repair-20261129
+Owner: user-authorized-source-snapshot-recovery-20261129
 Scope: Website chapter source availability repair only; separate from PR118/119 bank content and PR109 video work. No workflow or history edits.
 Claimed UTC: 2026-11-29T13:49:06.803Z
 Expiry UTC: 2026-11-29T14:19:06.803Z
