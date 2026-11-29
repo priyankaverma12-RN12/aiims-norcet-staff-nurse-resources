@@ -1,6 +1,8 @@
 # Neurological System
 
-**Starter stage, not studied.** This chapter has 124 original questions, including 120 new clinical questions. It is not complete yet.
+**Verified published inventory (29 November 2026 IST): 244 topic MCQs · 120 mock slots · 1 reported PYQ slot.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46270540634).
+
+**Study resources, not attempted.** Four preserved starters and two 120-question original practice cycles. The legacy mock compiles earlier topic questions; it is not an additional unique-question bank.
 
 **Study resources**
 
@@ -26,4 +28,4 @@ The mock compiles the new topic bank. Further mocks and complete topic coverage 
 - [Atypical parkinsonian syndromes — 24 MCQs](MCQs/04-Atypical-Parkinsonian-Syndromes-24-MCQs.md)
 - [Chiari malformation and syringomyelia care — 24 MCQs](MCQs/05-Chiari-and-Syringomyelia-Care-24-MCQs.md)
 
-These five banks extend topic-wise practice and are not mock-exclusive or authenticated historical questions. Existing learner attempts and the legacy compiled mock remain unchanged. The verified inventory header will be synchronized after successful production.
+These five banks extend topic-wise practice and are not mock-exclusive or authenticated historical questions. Existing learner attempts and the legacy compiled mock remain unchanged. The verified inventory header reflects successful production job 141381234314.
