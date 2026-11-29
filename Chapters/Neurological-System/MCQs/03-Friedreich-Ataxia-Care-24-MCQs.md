@@ -495,32 +495,32 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 
 </details>
 
-### Q66. A patient asks whether specialist-prescribed omaveloxolone permanently cures Friedreich ataxia. Which explanation is accurate?
+### Q66. An adult with Friedreich ataxia cannot swallow an intact omaveloxolone capsule but has been assessed as safe to swallow the specified applesauce consistency. Which administration method is consistent with the cited US product label?
 
-**Question ID:** NLG-B02-066 | **Difficulty:** Medium | **Priority:** High | **Topic:** Disease-modifying medicine | **Provenance:** Original practice (HP Staff Nurse / HPRCA / NORCET-oriented)
+**Question ID:** NLG-B02-066 | **Difficulty:** Medium | **Priority:** High | **Topic:** Product-specific capsule administration | **Provenance:** Original practice (HP Staff Nurse / HPRCA / NORCET-oriented)
 
-- **A.** It corrects both FXN gene copies permanently
-- **B.** It may slow disease progression but is not an established cure
-- **C.** It eliminates the need for cardiac review
-- **D.** It is a routine antibiotic for neurological infections
+- **A.** Crush the capsule contents and mix them into milk.
+- **B.** Open the prescribed capsules, mix the entire contents with 30 mL of applesauce as directed and administer the mixture immediately.
+- **C.** Prepare the applesauce mixture the previous evening and store it until morning.
+- **D.** Administer the mixture through an enteral feeding tube because oral and tube routes are interchangeable.
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. It may slow disease progression but is not an established cure**
+**Correct answer: B. Open the prescribed capsules, mix the entire contents with 30 mL of applesauce as directed and administer the mixture immediately.**
 
-**A. Incorrect:** Medicine gene copies permanently replace nahi karta. Genetic cure ka promise accurate nahi.
+**A. Incorrect:** Har medicine ko crush ya kisi bhi liquid mein mix karna safe nahi hota. Is product ki specific instruction milk mein mixing aur crushing ko allow nahi karti. Nurse approved formulation aur swallowing plan verify karti hai.
 
-**B. Correct:** Evidence mein omaveloxolone neurological progression ko slow karne mein benefit dikha sakta hai. Eligibility aur risks specialist review karega; supportive care continue hoti hai.
+**B. Correct:** US prescribing information mein intact capsule swallow na kar paane wale patient ke liye poore prescribed capsule contents ko do tablespoon yani 30 mL applesauce mein mix karke turant oral administration ka option diya gaya hai. Patient ki swallowing safety pehle assess honi chahiye. Nurse poori prescribed quantity administer karne aur current product instructions follow karne ka dhyan rakhti hai. Label ke mutabik dose empty stomach par, khane se kam se kam 1 ghanta pehle ya 2 ghante baad leni hai. Yeh specific product ki guidance hai, har capsule ka general rule nahi.
 
-**C. Incorrect:** Cardiomyopathy risk medicine start hone par disappear nahi hota. Cardiac follow-up important hai.
+**C. Incorrect:** Label prepared mixture ko future use ke liye store karne ki permission nahi deta. Pehle se bana kar rakhne se authorized administration instructions follow nahi hoti. Mixture administration ke samay prepare karo.
 
-**D. Incorrect:** Omaveloxolone antibacterial medicine nahi. FRDA infection se caused nahi hoti.
+**D. Incorrect:** Mouth se safe swallowing aur enteral feeding tube se drug delivery alag routes hain. Is product ki US label mein enteral feeding tube administration excluded hai. Agar oral route safe nahi hai toh pharmacist aur prescriber se suitable plan discuss karo.
 
-**Exam clue:** Disease modification is not cure.
+**Exam clue:** Product-specific capsule handling instructions override assumptions about all capsules or feeding tubes.
 
-**Clinical references:** [G](https://www.ncbi.nlm.nih.gov/books/NBK1281/) · [T](https://frdaguidelines.org/guidelines/chapter-2/2-3/).
+**Clinical reference:** https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2709e870-df3d-f30f-e063-6394a90aeda1 (US label revised April 2026, sections 2.2 and 17 directly retrieved, not Indian approval claim).
 
-**Related video:** [MedicoMedics — Friedreich's Ataxia | FXN Gene, Symptoms, Diagnosis, Treatment & Current Research](https://www.youtube.com/watch?v=eWww12sxzzM) (indexed title, publisher and description; topic-level only; exact playback and timestamps unverified).
+**Related video:** Existing topic-level Bank03 resources only, no specific verified clip.
 
 </details>
 

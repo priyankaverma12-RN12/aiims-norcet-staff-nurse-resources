@@ -250,34 +250,32 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 
 </details>
 
-### Q81. Which term describes inability to recognize a familiar object by touch despite preserved elementary sensation?
+### Q81. Which non-motor finding is listed as a supportive clinical feature of multiple system atrophy in the 2022 Movement Disorder Society diagnostic criteria?
 
-**Question ID:** NLG-B02-081 | **Difficulty:** Easy | **Priority:** High (clinical editorial) | **Topic:** Cortical sensory dysfunction | **Provenance:** Original practice (HP Staff Nurse / HPRCA / NORCET-oriented)
+**Question ID:** NLG-B02-081 | **Difficulty:** Easy | **Priority:** High | **Topic:** MSA peripheral vasomotor features | **Provenance:** Original practice (HP Staff Nurse / HPRCA / NORCET-oriented)
 
-- **A.** Astereognosis
-- **B.** Photophobia
-- **C.** Dysuria
-- **D.** Diplopia
+- **A.** Newly developed cold, discolored hands and feet.
+- **B.** Progressive yellow discoloration of the sclera.
+- **C.** White plaques on the tongue that can be scraped off.
+- **D.** A painful vesicular rash confined to one dermatome.
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Astereognosis**
+**Correct answer: A. Newly developed cold, discolored hands and feet.**
 
-**A. Correct:** Astereognosis mein basic touch sensation detect ho sakti hai, lekin brain object ki shape aur meaning integrate nahi kar pata. Corticobasal syndrome mein higher cortical sensory assessment relevant hoti hai.
+**A. Correct:** MSA mein autonomic nervous system ka control affect ho sakta hai. Skin ke blood vessels ka regulation abnormal hone se haath aur pair thande aur blue-purple dikh sakte hain. Yeh MDS criteria ka supportive feature hai, akela diagnostic proof nahi. Nurse color, temperature aur perfusion assess karti hai. Sudden, painful ya one-sided change ko routine MSA sign maan kar ignore nahi karna chahiye.
 
-**B. Incorrect:** Photophobia light se discomfort hai. Yeh tactile object recognition ka deficit nahi hai.
+**B. Incorrect:** Sclera ka yellow color jaundice ka clue ho sakta hai. Bilirubin aur liver ya biliary causes ka assessment relevant hai. Yeh MSA criteria ka specified peripheral vasomotor feature nahi hai.
 
-**C. Incorrect:** Dysuria urination ke time pain ya difficulty hai. Iska cortical object identification se relation nahi hai.
+**C. Incorrect:** Scrape hone wale white oral plaques candidiasis jaise oral condition ka clue ho sakte hain. Oral examination aur clinical review chahiye. Yeh MSA-related autonomic blood-vessel regulation ka sign nahi hai.
 
-**D. Incorrect:** Diplopia ek object ki do images dikhne ko kehte hain. Yeh touch-based recognition problem nahi hai.
+**D. Incorrect:** Ek dermatome mein painful vesicles herpes zoster ka possible clue hain. Iski separate assessment chahiye. Yeh MDS criteria ka supportive cold-extremity feature nahi hai.
 
-**Exam clue:** Astereognosis is impaired tactile object recognition.
+**Exam clue:** MSA ke autonomic features mein cold discolored extremities supportive clue ho sakte hain, par diagnosis ke liye full clinical assessment chahiye.
 
-**Clinical reference:** [Clinical guidance](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2021.694872/full).
+**Clinical reference:** https://doi.org/10.1002/mds.29005 (MDS 2022 criteria, supportive clinical features and operational definition). https://journals.sagepub.com/doi/10.3233/JPD-223357 (indexed bedside autonomic assessment).
 
-**Related video:** PSP/CBS specific video mapping pending. MCQ-solving evidence pending.
-
-**Exam evidence:** Original practice. No authenticated matching Indian nursing examination item or key established.
+**Related video:** Exact item and timestamp not established.
 
 </details>
 

@@ -1,8 +1,8 @@
 # Neurological System manual chapter claim
 
 State: CLAIMED
-Owner: master-prompt-neurological-pr118-release-20261129
-Scope: PR118 targeted review and release only; no regeneration.
+Owner: master-pr118-targeted-corrections-20261129
+Scope: Only Q66/Q81 saved corrections and final release; preserve archived banks.
 Claimed UTC: 2026-11-29
 Expiry UTC: End of current execution; explicit release
 
@@ -26,3 +26,8 @@ Draft commit afbe3d5d0356e9589af6540c55a264b23250d760, remote blob d44ab318fbd90
 ## Released full Cycle 02 candidate checkpoint
 
 PR118 head 187abd3911f2ea9b9649a63d53fc49501c6f8b0f, five banks / 120 originals / 45-45-30 / 480 rationales, combined unique ID/stem and answer alignment passed. Bank04/05 drafts preserved at 6f8fde18517363f1679ad778e0c841466f3c539e and 9c21e9ad70800a60fa2d6750fe0ae25f132e234f. CI 46254393191/job141319606356. Handoff 7254736221. Final targeted review, exact-head required CI, publication, deployment and actual README counts outstanding. Latest verified 46253007471: 23431 slots,20089 topic,Neurological124. No scored credit, no learner or automation changes. Preserve active PR109/111/113 and separate Fluids history-safe correction.
+
+
+## PR118 reconciled release checkpoint
+
+Own isolated claim released. Additional bounded 28,920 cross-category pairs against 241 mock/PYQ stems, zero exact and one distinct lexical flag; ten additional reported PYQ prompts manually reviewed. Targeted guideline and label key checks documented in PR118 comment 7255086904; prior Q66 adjudication reused. No concrete new key error established in inspected scope, no global semantic or independent clinical certification. Actual guarded reconciliation aa63045e368edfc3a7f21b842a2a71d37c9348ff against main 4d89face4c3a7f503f08080e20fe35abc3496cd8 preserved all seven candidate blobs. PR118 ready and mergeable. Original CI 46254393191 SUCCESS; final CI 46257004872/job141327777734 scripts, units, dependency installation and catalog build passed, desktop/mobile browser gate pending at release. Verify final CI and reconcile any newer disjoint main changes, merge once eligible, verify actual production and synchronize root/chapter counts. Verified baseline 23431 slots/20089 topic/Neurological124; projected 23551/20209/244 subject to concurrent releases. No new generation, repeated audits, mock/PYQ credit, learner data or automation changes.
