@@ -1,10 +1,10 @@
 # Immunology, Allergy and Rheumatology chapter claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: master-immunology-ra-bank01-20261129T1427Z
+Scope: isolated Drafts/Immunology-Allergy-and-Rheumatology/Cycle-03-Bank01-Rheumatoid-Arthritis-Candidates.md only. No scored files, shared navigation or other claims.
+Claimed UTC: 2026-11-29T14:27:00Z
+Expiry UTC: 2026-11-29T14:57:00Z
 
 Preflight: Main chapter README and MCQs directory contain four preserved starter questions, no full mocks and only a past-paper research register. No matching open PR, branch or chapter-specific claim was returned. Other existing scopes and learner history are protected. All candidate work is separate from production until required reviews and integration.
 
