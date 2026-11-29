@@ -1,10 +1,10 @@
 # Psychology and Sociology — manual work claim
 
-State: CLAIMED
-Owner: psychology-cycle02-cognition-20261129T0504Z
-Scope: Draft-only Cycle 02 cognition and language first bank; no shared UI or existing scored question edits.
-Claimed UTC: 2026-11-29T05:04:00Z
-Expiry UTC: End of current execution; release explicitly
+State: FREE
+Owner: none
+Scope: none
+Claimed UTC: none
+Expiry UTC: none
 
 Verified production 46205896970: 22,231 slots, 18,889 topic MCQs, Psychology and Sociology 4 topic/0 mock/0 PYQ. Next standard cycle 45 Easy/45 Medium/30 Difficult. No live credit before verified deployment.
 
@@ -16,3 +16,8 @@ PR101 already merged and published; production 46205896970 and successor 4620611
 ## Completed authorship checkpoint — 29 November 2026
 
 PR103 official Fluids evidence merged a0d8d239e0ae44bcb6c25ee91abd1201cb840ca4; production 46207990134/job 141175196777 SUCCESS. Verified inventory 22351 slots, 19009 topic MCQs, Fluids124, root and Fluids README synchronized at 9e8ef55 or newer. Psychology PR102 exact full-cycle head 7b49b8b97dbe1adbe72a2e80364f5c53ff11810d, tree f995a8ef25777c6d04e4150624d78701001f43ad, parent latest main 9cc63aac117816c1fc551c568074e8f283923159. All 120 originals authored, exact 45 Easy/45 Medium/30 Difficult, 480 aligned Roman Hinglish rationales, 30 each A/B/C/D, 120 unique normalized stems, all seven bank links in candidate chapter README. First 32 preserved unchanged, 88 newly authored, no further authorship needed. Full exact readback and structural checks passed. Bounded targeted screening 2176 + 5280 + 20484 + 43200 comparisons with no exact or lexical candidates at stated threshold; not global semantic certification. Source evidence and blob list in PR102 comment 7248538954. Previous 48-head CI 46208301175 SUCCESS. Actual full-head CI 46209344860/job 141179280413 scripts and candidate catalog SUCCESS, desktop/mobile browser integration running at check. Release scope for publication continuation, not duplicate authorship. Finish final exact-head CI, preserve concurrent main and this claim release, publish existing PR102 and verify actual production counts expected 22471 slots, 19129 topic MCQs, Psychology124 if no concurrent count changes. Sync root and chapter README after deployment. No mock/PYQ scored additions, no learner-history or automation changes.
+
+
+## Cycle 02 Bank08 draft checkpoint — 29 November 2026
+
+16 new original candidates in Drafts/Psychology-and-Sociology/Cycle-02-Bank08-Cognition-Language-and-Problem-Solving-16-Candidates.md: 6 Easy, 6 Medium, 4 Difficult, 64 separate Roman Hinglish rationales, 16 clues, four correct answers per letter. 213 existing related stems from 12 banks screened (3408 cross-pairs), 0 normalized exact and 0 lexical threshold hits (Jaccard >=0.30, at least three shared filtered tokens). Bounded only; lexical adjudication and full semantic/clinical review outstanding. OpenStax 7.1–7.4 verified academic sources; CrashCourse publisher description indexed, exact question video and authenticated PYQ pending. Draft-only, no scored credit or actual candidate build yet. Remaining 104 originals (39 Easy,39 Medium,26 Difficult), 416 rationales. Preserve previous 124 live originals, drafts, learner history and other claims/automations. Release own claim. Verified production 46225027595: 22951 slots,19609 topic MCQs, Psychology124, subject to concurrent changes.
