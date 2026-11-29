@@ -1,5 +1,17 @@
 # Nursing Management and Education manual claim
 
+State: FREE
+Owner: none
+Scope: no active write lease; PR112 merged, production verification and exact count synchronization pending.
+Claimed UTC: none
+Expiry UTC: none
+
+Released nme-cycle02-budget-20261129 after verified merged PR112 commit fa70390eb950745f71175a63c3b7f45384e3c839, final candidate head 7b4ef66b2e530feb557146df731942d454d8b070, CI 46224694674/job141226999353 SUCCESS. 120 originals, 45/45/30 and 480 individual rationales complete, five archived blobs retained, five new bank links and Notes & References on main. Targeted screens and corrections recorded in PR112 comment 7250664398; final merge checkpoint 7250698656. Only remaining release action: actual production deployment verification and exact root/chapter count synchronization; projected NME224, +120 global slots/topic MCQs relative to latest verified actual inventory. No verified live increment yet. No mock/PYQ count increment; video mapping gaps and unscored official paper evidence documented. Do not regenerate or merge again. Preserve other claims, learner history and five automations.
+
+Prior lease history:
+
+# Nursing Management and Education manual claim
+
 State: CLAIMED
 Owner: nme-cycle02-budget-20261129
 Scope: final NME Cycle02 isolated validation branch and chapter-local navigation only. Preserve all five original drafts, PR109/110/111, other claims and learner history. No scored main update before actual CI and eligibility.
