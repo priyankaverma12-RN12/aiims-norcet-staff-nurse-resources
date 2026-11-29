@@ -54,6 +54,10 @@ The previous 784-heading screening covered 184 published Mental Health topic que
 
 Total cumulative bounded headings checked: 862 outside the initial Psychology review. These are not independent global semantic or clinical certification. Preserve all nine source links/keys, use the prior allocation decisions for items 14–16 and do not turn the evidence table into a second question bank. No scored inventory change is authorized by this update.
 
+## Additional official cross-chapter reference index — Kerala PSC 087/2025
+
+[Staff Nurse Grade II / Nurse Grade II, 18 July 2025, booklet A: 33 authenticated paper/item/final-key records](Kerala-PSC-087-2025-Cross-Chapter-Reference-Index.md). This index preserves the 33 previously verified reference pairs with their independently worded objectives, existing-question links, revision clues and clinical holds. Together with the nine 153/2025 records above, this branch contains 42 distinct paper/item reference records. No new scored questions are allocated by either index. Related evidence staged on other research branches must be reconciled by paper code, booklet and original item number, not counted again.
+
 ## Continue studying
 
 - [Chapter](../README.md)
