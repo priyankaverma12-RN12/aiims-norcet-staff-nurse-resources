@@ -1,10 +1,10 @@
 # Pharmacology manual work claim
 
-State: CLAIMED
-Owner: master-pr119-reconciliation-20261129
-Scope: Existing PR119 exact seven-path reconciliation to repaired main; candidate CI only until verified production.
-Claimed UTC: 2026-11-29
-Expiry UTC: End of current execution; explicit release
+State: FREE
+Owner: none
+Scope: Existing PR119 reconciled candidate CI and validated release only.
+Claimed UTC: none
+Expiry UTC: none
 Released after candidate PR119 and regression dispatch; resume existing PR only.
 
 Bank08 first draft df3cf0ceeb49867a06b427c600a9c68c8349c07f; revised draft 3e6feadf1b967ae86dcd5fd81b9381ad2bc314b8, blob 34f80601499416663dd489e0644f9471a7ef345d, 24 candidates, 9/9/6, 96 rationales, no live credit. Q4/Q21/Q22/Q23 replaced, 7,320 initial targeted comparisons zero exact, two distinct lexical hits. Remaining cross-category checks and clinical review pending.
@@ -25,3 +25,7 @@ Bank08 first draft df3cf0ceeb49867a06b427c600a9c68c8349c07f; revised draft 3e6fe
 ## Corrected PR119 release checkpoint — 29 November 2026
 
 Original CI 46255729994 SUCCESS. Corrected candidate 51a0fffa92b294096ee60dceabf3768eb25156c3 reconciled with main e46b1535ce76b003729bdde02a9bb53cda166440. Five confirmed overlapping questions Q20/23/75/92/96 replaced only in candidate, preserve original drafts. New 1735 targeted replacement comparisons (one distinct lexical hit, zero exact) and 115200 additional mock comparisons (zero exact/threshold hits); 120 unique normalized stems,45/45/30,480 rationales,30 each A/B/C/D. Earlier checks reused. Corrected CI 46268877992/job141365012438 FAILED at browser integration only; scripts/units and catalog passed. Shared raw-main chapter index HTTP 404 causes browser-smoke.py:161 daily action timeout despite exact source blob 723b689934a11b2225a81b4bd6e4984c1b91bf58 present. PR118 production also failed twice with same symptom. Handoffs PR119 comment7256786501 and PR118 comment7256787042. No additional unchanged retry, no bypass or shared UI edits. Coordinate source loading repair, reconcile latest main, actual corrected CI then eligible merge and production. Latest verified 46258244984/job141331735557 23431 slots/20089 topic MCQs/Pharmacology144/Neurological124. Candidate catalog23671 slots includes both PR118 and PR119; not live. Preserve all five drafts and concurrent sessions, Fluids handoffs7250729027/7254548324, learner history and five automations. No regeneration, new PR, repeated completed audits or premature README change. Own claim released.
+
+
+## Repaired-main reconciliation checkpoint — 29 Nov 2026
+PR119 actual head 0b474f89ac1d331166b8be1c95597c7f873825d7, tree b5704f51ff1f2456f5f7d74c4acf1398fff00def, parents old 51a0fffa92b294096ee60dceabf3768eb25156c3 and main acd042f6bcc4440de8b365a21d21ea062601080e. All seven candidate blobs exactly overlaid on repaired main, 2684 original main blobs retained except intended README replacement, 2690 total blobs, zero unintended mode/blob changes, no conflicts. Normal expected-head fast-forward only. 120 originals, 480 rationales preserved, no question edits. Fresh CI [{"id":46270833633,"status":"in_progress","conclusion":null}]. Production repair 46270540634 not yet verified at reconciliation. Do not merge until actual successful production and exact-head CI plus remaining material eligibility checks. No new scored credit. Own claim released.
