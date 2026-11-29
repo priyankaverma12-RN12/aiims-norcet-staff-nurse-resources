@@ -729,61 +729,61 @@
 
 </details>
 
-### Q50. In emergency treatment of hyperkalemia with ECG changes, what is the principal immediate role of prescribed intravenous calcium?
+### Q50. An adult with profound hypophosphatemia develops an unexplained fall in hemoglobin, rising indirect bilirubin and laboratory findings consistent with hemolysis. Which mechanism may contribute and should be communicated for further investigation?
 
-**Question ID:** FEA-B01-050 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Hyperkalemia therapy mechanism | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** FEA-B01-050 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Phosphate depletion and erythrocyte integrity | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Stabilize cardiac cell membranes while other measures address potassium
-- **B.** Permanently remove potassium in the urine
-- **C.** Move all potassium into skeletal muscle
-- **D.** Replace blood glucose during insulin therapy
+- **A.** Phosphate depletion directly increases the number of mature red blood cells
+- **B.** Low intracellular ATP can impair red blood cell membrane integrity and promote hemolysis
+- **C.** Phosphate depletion makes all hemoglobin measurements falsely high
+- **D.** Low phosphate alone establishes iron deficiency as the cause of anemia
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Stabilize cardiac cell membranes while other measures address potassium**
+**Correct answer: B. Low intracellular ATP can impair red blood cell membrane integrity and promote hemolysis**
 
-**A. Correct:** Calcium cardiac electrical membrane stability improve karne ke liye use hota hai, taki severe potassium elevation ke dangerous electrical effects temporarily counter ho sakein. Yeh serum potassium remove nahi karta, isliye additional measures required hote hain.
+**A. Incorrect:** Phosphate depletion se red blood cell number automatically nahi badhta. Is patient mein hemoglobin gir raha hai aur hemolysis ke findings hain, isliye red cell destruction ki possibility review karna important hai.
 
-**B. Incorrect:** Calcium ka immediate role renal potassium excretion nahi hai. Potassium removal ke liye other prescribed measures aur selected cases mein dialysis use hota hai.
+**B. Correct:** Red blood cells ko apni membrane maintain karne aur shape preserve karne ke liye ATP ki zaroorat hoti hai. Severe phosphate depletion mein ATP ki availability kam ho sakti hai, jisse red cells fragile ho sakte hain aur tootne ka risk badh sakta hai. Yeh possible contributor hai, final diagnosis nahi. Nurse hemoglobin trend aur hemolysis ke signs clinician ko report karti hai aur prescribed evaluation support karti hai.
 
-**C. Incorrect:** Insulin aur beta-2 agonists potassium ko cells ke andar shift karne mein help kar sakte hain. Calcium ka main emergency role yeh shift nahi hai.
+**C. Incorrect:** Hypophosphatemia har hemoglobin measurement ko falsely high nahi banati. Sample quality verify karna useful ho sakta hai, lekin actual hemolysis ke findings ko sirf laboratory error maan lena unsafe hai.
 
-**D. Incorrect:** Insulin therapy ke dauran glucose hypoglycemia prevent ya treat karne mein help karta hai. Calcium glucose ka substitute nahi hai.
+**D. Incorrect:** Iron deficiency mein hemoglobin synthesis affect hoti hai. Low phosphate akela iron deficiency confirm nahi karta. Hemolysis aur impaired red cell production alag mechanisms hain, aur patient mein dono ko relevant investigations se differentiate karna chahiye.
 
-**Exam clue:** Emergency calcium heart ko stabilize karta hai, potassium level directly kam nahi karta.
+**Exam clue:** Severe phosphate depletion mein muscle weakness ke saath hematological complications bhi ho sakti hain.
 
-**Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hyperkalemia).
+**Clinical reference:** [Merck Manual Professional, Hypophosphatemia](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypophosphatemia).
 
-**Related YouTube practice:** [Fluid Electrolytes Imbalance MCQ Sessions #02 — Ritika Mam, VS Nursing Academy](https://www.youtube.com/watch?v=K55DcDIdgo8) — publisher description indexes sodium, potassium, calcium and magnesium, acid-base and IV fluid topics. Related chapter practice only, not a verified exact-question or timestamp mapping.
+**Related video:** Chapter-level practice resources in [Notes & References](../Concepts/Fluids-Electrolytes-and-Acid-Base-Topic-Coverage-Map.md). Exact-question coverage not established.
 
 </details>
 
-### Q51. Following prescribed insulin and glucose treatment for severe hyperkalemia, which monitoring is especially important even if the initial glucose was normal?
+### Q51. A critically ill adult has profound hypophosphatemia. The team is assessing impaired oxygen delivery to tissues despite an acceptable arterial oxygen saturation. Which phosphate-related mechanism may contribute?
 
-**Question ID:** FEA-B01-051 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Insulin and potassium monitoring | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** FEA-B01-051 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Phosphate depletion and oxygen unloading | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Only a repeat body temperature
-- **B.** Only daily abdominal circumference
-- **C.** No further testing once ECG improves
-- **D.** Serial blood glucose and potassium with ongoing cardiac assessment
+- **A.** Increased erythrocyte 2,3-DPG shifts hemoglobin toward greater oxygen affinity
+- **B.** Reduced erythrocyte 2,3-DPG can increase hemoglobin oxygen affinity and impair oxygen unloading
+- **C.** Low phosphate directly converts all hemoglobin into methemoglobin
+- **D.** Normal arterial oxygen saturation excludes any problem with oxygen delivery
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Serial blood glucose and potassium with ongoing cardiac assessment**
+**Correct answer: B. Reduced erythrocyte 2,3-DPG can increase hemoglobin oxygen affinity and impair oxygen unloading**
 
-**A. Incorrect:** Temperature monitoring general assessment ka part ho sakta hai, lekin insulin-induced hypoglycemia aur potassium response ko measure nahi karta.
+**A. Incorrect:** 2,3-DPG red blood cells mein ek compound hai jo hemoglobin ki oxygen affinity ko influence karta hai. Iska level badhne se hemoglobin aam taur par oxygen ko tissues mein aasani se release karta hai, na ki zyada tightly hold karta hai.
 
-**B. Incorrect:** Abdominal circumference acute insulin effect ka relevant measure nahi hai. Glucose aur potassium trend needed hain.
+**B. Correct:** Profound phosphate deficiency mein red blood cells ke 2,3-DPG ka level kam ho sakta hai. Isse hemoglobin oxygen ko relatively tightly hold karta hai aur tissues mein oxygen release kam ho sakta hai. Yeh mechanism overall oxygen delivery ko affect kar sakta hai, lekin hemoglobin, circulation aur respiratory status bhi assess karne hote hain.
 
-**C. Incorrect:** ECG improvement temporary ho sakta hai aur rebound hyperkalemia develop ho sakti hai. Insulin ke baad low glucose bhi delayed occur kar sakta hai.
+**C. Incorrect:** Methemoglobin ek altered form of hemoglobin hai jo particular oxidizing exposures aur kuch medical conditions se related ho sakta hai. Phosphate deficiency sab hemoglobin ko methemoglobin mein convert nahi karti.
 
-**D. Correct:** Insulin potassium ko cells mein shift karta hai aur blood glucose bhi reduce kar sakta hai. Isliye protocol-based glucose aur K monitoring, cardiac assessment aur treatment response review essential hain.
+**D. Incorrect:** Arterial oxygen saturation hemoglobin binding sites par oxygen occupancy ka estimate hai. Yeh tissue delivery aur unloading ki poori picture nahi batati. Nurse patient ki perfusion, hemoglobin aur clinical deterioration ko bhi review karti hai.
 
-**Exam clue:** Insulin se K shift ke saath glucose bhi gir sakta hai, dono monitor karo.
+**Exam clue:** Saturation oxygen binding batati hai, tissue unloading ek alag physiological step hai.
 
-**Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hyperkalemia).
+**Clinical reference:** [Merck Manual Professional, Hypophosphatemia](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypophosphatemia).
 
-**Related YouTube practice:** [Fluid Electrolytes Imbalance MCQ Sessions #02 — Ritika Mam, VS Nursing Academy](https://www.youtube.com/watch?v=K55DcDIdgo8) — publisher description indexes sodium, potassium, calcium and magnesium, acid-base and IV fluid topics. Related chapter practice only, not a verified exact-question or timestamp mapping.
+**Related video:** Chapter-level practice resources in [Notes & References](../Concepts/Fluids-Electrolytes-and-Acid-Base-Topic-Coverage-Map.md). Exact-question coverage not established.
 
 </details>
 
