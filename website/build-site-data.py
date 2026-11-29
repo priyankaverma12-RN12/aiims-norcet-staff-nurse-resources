@@ -12,6 +12,8 @@ files={p.relative_to(root).as_posix():p for p in (root/"Chapters").rglob("*") if
 files.update({p.relative_to(root).as_posix():p for p in (root/"Assets").rglob("*") if p.is_file()})
 directories=collections.defaultdict(dict)
 assets=[]
+source_cache=site/"source-cache"
+if source_cache.exists(): shutil.rmtree(source_cache)
 for name,p in sorted(files.items()):
     parts=name.split("/")
     for i in range(1,len(parts)):
@@ -39,6 +41,7 @@ for name,p in sorted(files.items()):
         try: ET.parse(p)
         except ET.ParseError as e: invalid_svg.append({"path":name,"error":str(e)})
     if p.suffix.lower()!=".md":continue
+    dest=source_cache/name;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(p,dest)
     md_count+=1;s=p.read_text(encoding="utf-8",errors="replace")
     for m in re.finditer(r"(?m)^ *\x60\x60\x60mermaid[^\n]*\n([\s\S]*?)^ *\x60\x60\x60",s):
         chart_count+=1
