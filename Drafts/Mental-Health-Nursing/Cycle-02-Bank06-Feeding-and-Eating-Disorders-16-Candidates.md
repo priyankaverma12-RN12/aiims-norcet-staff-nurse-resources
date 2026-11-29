@@ -362,27 +362,27 @@
 
 </details>
 
-### Q96. A caregiver reports interpreting every eating-related concern as stubbornness, and the patient has become less willing to attend appointments. Which nursing intervention best addresses this barrier?
+### Q96. A medically vulnerable adult with anorexia nervosa is starting supervised nutritional rehabilitation. The patient develops new edema and marked weakness during the early treatment period. Which action best addresses the possibility of refeeding complications?
 
 **ID:** MH-C02-096 · **Difficulty:** Difficult · **Priority:** HIGH YIELD · Original nursing exam practice
 
-- **A.** Offer non-blaming education about the disorder and help the family practise supportive communication
-- **B.** Confirm that blame is the most effective way to improve treatment engagement
-- **C.** Recommend that the family withdraw all practical support immediately
-- **D.** Tell the patient that caregiver communication is irrelevant to recovery
+- **A.** Promptly escalate for medical assessment and review electrolyte and fluid monitoring under the rehabilitation protocol
+- **B.** Arrange routine psychological review first and defer physical reassessment until the next scheduled visit
+- **C.** Document the edema as evidence of nutritional improvement without reviewing electrolyte results
+- **D.** Request a dietary preference review as the primary response while maintaining the current observation interval
 
 <details><summary>Answer aur easy explanation dekho</summary>
 
-**Correct answer: A. Offer non-blaming education about the disorder and help the family practise supportive communication**
+**Correct answer: A. Promptly escalate for medical assessment and review electrolyte and fluid monitoring under the rehabilitation protocol**
 
-- **A.** Non-blaming education family ko illness-related distress aur behaviour samajhne mein help kar sakti hai. Supportive communication se treatment engagement aur trust improve ho sakta hai.
-- **B.** Blame shame aur avoidance badha sakta hai. Eating disorder treatment mein compassionate evidence-based support important hai.
-- **C.** All practical support withdraw karna safety aur engagement ko worsen kar sakta hai. Family support ko individual treatment plan ke according guide karna chahiye.
-- **D.** Caregiver communication home environment aur follow-up participation influence kar sakti hai. Patient ki preferences ke saath relevant family support discuss karna useful hai.
+- **A.** Nutritional rehabilitation ke early phase mein electrolyte aur fluid shifts se serious complications ho sakti hain. Nayi weakness aur edema ko promptly assess karwana chahiye. Nurse medical team ko alert kare, prescribed monitoring review kare aur specialist plan follow kare.
+- **B.** Psychological review recovery ka important hissa hai, lekin acute physical changes mein medical assessment delay karna unsafe ho sakta hai.
+- **C.** Edema ko sirf recovery ka normal sign maan lena sahi nahi hai. Refeeding complication aur doosre medical causes ko assess karna zaroori hai.
+- **D.** Dietary preferences supportive care mein useful hain, par is waqt physical deterioration ki timely assessment priority hai.
 
-**Exam clue:** Family education blame kam karke supportive engagement promote kare.
+**Exam clue:** Early nutritional rehabilitation mein new physical symptoms ko refeeding risk ke context mein assess karo.
 
-[NICE eating disorder guideline](https://www.nice.org.uk/guidance/ng69/chapter/Recommendations) · [Open RN eating disorders](https://www.ncbi.nlm.nih.gov/books/NBK616963/) · [OpenStax nursing textbook](https://openstax.org/books/psychiatric-mental-health/pages/20-summary) · [Related exam lecture](https://www.youtube.com/watch?v=yMEnQdCko-s) (indexed description only, exact MCQ and timestamp pending).
+[NICE eating disorder guideline](https://www.nice.org.uk/guidance/ng69/chapter/Recommendations) · [NICE nutrition support](https://www.nice.org.uk/guidance/cg32/chapter/Recommendations) · **YouTube practice:** exact mapping pending.
 
 </details>
 
