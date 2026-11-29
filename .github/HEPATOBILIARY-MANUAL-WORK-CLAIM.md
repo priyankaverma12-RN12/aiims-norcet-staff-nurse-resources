@@ -1,10 +1,10 @@
 # Hepatobiliary and Pancreatic System manual chapter claim
 
-State: FREE
-Owner: none
-Scope: Released. PR60 published; isolated follow-up PR113 reserved for coverage reconciliation and residual topic banks. Coordinate before further edits.
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: hepatobiliary-pr113-reconcile-20261129T0538Z
+Scope: PR113 three additive chapter-local files only, reconcile and validate existing four originals; bounded adult jaundice coverage mapping. No mock until certified. Preserve concurrent chapters and learner history.
+Claimed UTC: 2026-11-29T05:38:00Z
+Expiry UTC: 2026-11-29T06:08:00Z
 
 ## Released checkpoint — 28 November 2026
 
