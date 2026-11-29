@@ -2,6 +2,18 @@
 
 State: CLAIMED
 Owner: nme-cycle02-budget-20261129
+Scope: own continuation extended to Bank08 educational assessment draft only, preserve Bank06 and Bank07 exact blobs, PR109/110/111 and all other work.
+Claimed UTC: 2026-11-29T04:06:43.575Z
+Expiry UTC: 2026-11-29T04:36:43.575Z
+
+Bank07 checkpoint e23d951d37236d653c7032ac0e2e20c93604b4f6 blob 7741ecb3b8706dac78e735b0fb44096929db9960; 24/96, bounded 3072 pairs zero exact or threshold matches.
+
+Prior lease history:
+
+# Nursing Management and Education manual claim
+
+State: CLAIMED
+Owner: nme-cycle02-budget-20261129
 Scope: isolated Cycle 02 Bank07 budgeting candidates only, preserve Bank06 and concurrent PR109/110/111.
 Claimed UTC: 2026-11-29T04:03:20.721Z
 Expiry UTC: 2026-11-29T04:33:20.721Z
