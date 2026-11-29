@@ -554,27 +554,27 @@
 
 </details>
 
-### Q120. An adult with alcohol dependence and poor nutritional intake presents with new confusion, gait instability and abnormal eye movements. A withdrawal assessment is also being performed. Which action should the nurse prioritize in addition to immediate medical assessment?
+### Q120. During medication reconciliation before planned naltrexone treatment for alcohol dependence, the nurse discovers that the patient is taking prescribed opioid analgesia after an injury. Which action is most appropriate before the first naltrexone dose?
 
 **ID:** MH-C02-120 · **Difficulty:** Difficult · **Priority:** HIGH YIELD · Original nursing exam practice
 
-- **A.** Focus solely on the withdrawal score until the neurological findings resolve
-- **B.** Arrange a routine memory assessment before seeking acute treatment
-- **C.** Alert the treating team to suspected Wernicke encephalopathy and facilitate prompt prescribed parenteral thiamine
-- **D.** Defer assessment of nutritional causes until the planned addiction counselling session
+- **A.** Obtain routine liver-function results but administer naltrexone without addressing the analgesic interaction
+- **B.** Schedule follow-up for alcohol craving and defer medication reconciliation until that appointment
+- **C.** Withhold the first dose pending urgent prescriber review of opioid exposure, dependence risk and the analgesia plan
+- **D.** Ask the patient to discontinue the prescribed analgesic independently and proceed with naltrexone initiation
 
 <details><summary>Answer aur easy explanation dekho</summary>
 
-**Correct answer: C. Alert the treating team to suspected Wernicke encephalopathy and facilitate prompt prescribed parenteral thiamine**
+**Correct answer: C. Withhold the first dose pending urgent prescriber review of opioid exposure, dependence risk and the analgesia plan**
 
-- **A.** Withdrawal assessment important hai, par confusion, gait instability aur eye movement changes se Wernicke encephalopathy ka suspicion bhi hota hai. Withdrawal score alone neurological emergency ko rule out nahi karta.
-- **B.** Memory assessment baad mein useful ho sakti hai. Suspected acute thiamine deficiency related neurological disorder mein timely treatment delay nahi karna chahiye.
-- **C.** Poor nutritional intake aur alcohol dependence ke context mein ye neurological findings Wernicke encephalopathy ka concern raise karti hain. NICE CG100 suspected cases mein parenteral thiamine recommend karta hai. Nurse urgent medical assessment aur prescribed treatment facilitate kare.
-- **D.** Counselling recovery mein helpful hai, par acute neurological symptoms ki evaluation aur treatment ko counselling tak postpone karna unsafe hai.
+- **A.** Liver assessment naltrexone safety mein relevant hai, lekin current opioid exposure ka interaction separate concern hai. Isse address kiye bina first dose dena unsafe ho sakta hai.
+- **B.** Craving follow-up useful hai, par medication interaction ko initiation se pehle resolve karna chahiye. Later appointment tak wait karna suitable nahi hai.
+- **C.** Naltrexone opioid antagonist hai. Current opioid analgesia ke effects block ho sakte hain aur physical dependence present ho to withdrawal precipitate ho sakta hai. Nurse dose hold karke prescriber se coordinated pain aur addiction treatment plan confirm kare.
+- **D.** Prescribed analgesia independently band karwana safe medication reconciliation nahi hai. Prescriber ko pain needs aur opioid exposure assess karke individualized plan banana chahiye.
 
-**Exam clue:** Suspected Wernicke encephalopathy ko withdrawal alone samajh kar treatment delay mat karo.
+**Exam clue:** Naltrexone initiation se pehle current prescribed opioids bhi reconcile karo.
 
-[NICE physical complications of alcohol-use disorders](https://www.nice.org.uk/guidance/cg100/chapter/Recommendations) · **YouTube practice:** exact mapping pending.
+[NICE alcohol-use guideline CG115](https://www.nice.org.uk/guidance/cg115/chapter/Recommendations) · [UK clinical alcohol-treatment guidance](https://www.gov.uk/guidance/clinical-guidelines-for-alcohol-treatment/10-pharmacological-interventions) · **YouTube practice:** exact mapping pending.
 
 </details>
 
