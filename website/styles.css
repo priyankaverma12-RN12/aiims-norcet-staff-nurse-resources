@@ -1201,3 +1201,53 @@ html[data-theme=dark]{--period-accuracy-bg:#243e53;--period-accuracy-ink:#a6d9ff
 .progress-video-item{display:grid;gap:.2rem;padding:.55rem;border:1px solid var(--line);border-radius:7px;overflow-wrap:anywhere;min-width:0}.progress-video-item>a:first-child{font-weight:650}.progress-video-item>a:last-child,.progress-video-search-links a,.video-evidence-note{font-size:.78rem}.progress-video-search-links a{padding:.35rem;min-height:44px;display:flex;align-items:center}
 .progress-video-summary{border-top:3px solid var(--accent)}.progress-video-summary strong{font-size:1.05rem;overflow-wrap:anywhere}
 @media(max-width:600px){.progress-video-folder>summary,.progress-video-topic>summary{padding:.4rem .45rem}.progress-video-body,.progress-video-links{padding:.3rem}.progress-video-item{padding:.4rem}}
+
+/* V12.18: videos are not scored practice. Keep the video folder first and full-width. */
+.progress-video-folder,.video-resource-divider{grid-column:1/-1}
+.progress-video-folder{--video-accent:#2563eb;--video-tint:#edf4ff;--video-ink:#183d83;border:1px solid var(--line);border-inline-start:4px solid var(--video-accent);border-radius:10px;margin:0;background:var(--paper);overflow:hidden}
+.progress-video-folder[data-video-kind=mcq]{--video-accent:#7c3aed;--video-tint:#f3edff;--video-ink:#593297}
+.progress-video-folder[data-video-kind=pyq]{--video-accent:#c47a12;--video-tint:#fff5e3;--video-ink:#80551c}
+[data-theme=dark] .progress-video-folder{--video-tint:#233650;--video-ink:#c5dcff}
+[data-theme=dark] .progress-video-folder[data-video-kind=mcq]{--video-tint:#382c50;--video-ink:#e2d1ff}
+[data-theme=dark] .progress-video-folder[data-video-kind=pyq]{--video-tint:#45351c;--video-ink:#ffdf9e}
+.progress-video-folder>summary,.progress-video-topic>summary{list-style:none;display:flex;align-items:center;justify-content:flex-start;gap:.5rem;min-height:44px;padding:.5rem .65rem;flex-wrap:wrap}
+.progress-video-folder>summary::-webkit-details-marker,.progress-video-topic>summary::-webkit-details-marker{display:none}
+.progress-video-folder>summary{background:var(--video-tint);color:var(--video-ink)}
+.progress-video-folder>summary strong,.progress-video-topic>summary strong{flex:1 1 125px;min-width:0;line-height:1.35}
+.progress-video-folder>summary small,.progress-video-topic>summary small{white-space:nowrap;color:inherit}
+.youtube-play-icon{width:25px;height:18px;display:inline-block;position:relative;background:#d71920;border-radius:5px;flex:none;vertical-align:middle}
+.youtube-play-icon::after{content:"";position:absolute;left:10px;top:5px;border-left:7px solid white;border-top:4px solid transparent;border-bottom:4px solid transparent}
+.video-chevron{width:9px;height:9px;display:inline-block;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);margin:0 .22rem 0 .1rem;flex:none}
+.progress-video-folder[open]>summary .video-chevron,.progress-video-topic[open]>summary .video-chevron{transform:rotate(45deg)}
+.progress-video-folder>summary:focus-visible,.progress-video-topic>summary:focus-visible,.video-watch-link:focus-visible{outline:2px solid var(--video-accent);outline-offset:-2px}
+.progress-video-topic{margin:0;border-radius:8px;background:var(--paper)}
+.progress-video-body,.progress-video-links{gap:.35rem;padding:.4rem}
+.progress-video-item{display:flex;align-items:center;flex-wrap:wrap;gap:.25rem .65rem;padding:.28rem .5rem;border-radius:7px}
+.progress-video-item .video-watch-link{display:flex;align-items:center;gap:.5rem;flex:1 1 200px;min-width:0;min-height:44px;font-size:.84rem;font-weight:650;color:var(--ink);text-decoration:none}
+.video-watch-link:hover{text-decoration:underline}
+.video-watch-link span:last-child{min-width:0;overflow-wrap:anywhere}
+.video-item-labels{display:flex;align-items:center;flex-wrap:wrap;gap:.25rem}
+.video-item-labels .study-tag,.progress-video-folder>summary .study-tag{margin:0}
+.study-tag[data-kind=video-theory]{--tag-bg:#e9efff;--tag-ink:#234b85;--tag-border:#c3d3ed}
+.study-tag[data-kind=video-mcq]{--tag-bg:#f0e9ff;--tag-ink:#593297;--tag-border:#d9c7fb}
+.study-tag[data-kind=video-pyq]{--tag-bg:#fff1d9;--tag-ink:#80551c;--tag-border:#ead5aa}
+.study-tag[data-kind=video-coaching]{--tag-bg:#e1f5f4;--tag-ink:#126066;--tag-border:#b1dddc}
+[data-theme=dark] .study-tag[data-kind=video-theory]{--tag-bg:#26384f;--tag-ink:#c0d9ff;--tag-border:#425b7d}
+[data-theme=dark] .study-tag[data-kind=video-mcq]{--tag-bg:#3c304e;--tag-ink:#e2d1ff;--tag-border:#67547e}
+[data-theme=dark] .study-tag[data-kind=video-pyq]{--tag-bg:#473820;--tag-ink:#f5dbab;--tag-border:#705833}
+[data-theme=dark] .study-tag[data-kind=video-coaching]{--tag-bg:#213e40;--tag-ink:#b4e7e5;--tag-border:#42666a}
+.video-resource-divider{font-size:.78rem;font-weight:750;color:var(--muted);display:flex;align-items:center;gap:.55rem;padding:.2rem .1rem}
+.video-resource-divider::after{content:"";height:1px;background:var(--line);flex:1}
+.completion-resource{gap:.22rem;padding:.45rem .6rem}
+.completion-resource-meta,.completion-resource-title{display:flex;align-items:center;justify-content:space-between;gap:.35rem;min-width:0}
+.completion-resource-meta{flex-wrap:wrap;margin-bottom:.15rem}
+.completion-resource-meta .study-tag{margin:0}
+.completion-resource-title strong{flex:1;min-width:0;overflow-wrap:anywhere}
+.completion-resource-title .progress-inventory-label{flex:0 1 auto;max-width:42%;text-align:right;font-variant-numeric:tabular-nums;line-height:1.25}
+.completion-resource .completion-meter,.tracked-resource-status .completion-meter{height:6px}
+.completion-control .completion-reset{width:44px;min-width:44px;min-height:44px;padding:.25rem;font-size:1.05rem;color:var(--muted);border-color:var(--line);background:transparent}
+.completion-control .completion-reset:disabled{opacity:.4}
+.completion-control .completion-check{min-height:44px;font-size:.78rem}
+.study-tag[data-kind=mcq]{--tag-bg:#e8edff;--tag-ink:#354b9b;--tag-border:#cbd5fa}
+[data-theme=dark] .study-tag[data-kind=mcq]{--tag-bg:#2b3556;--tag-ink:#cbd7ff;--tag-border:#4b5d8e}
+@media(max-width:600px){.progress-video-folder>summary,.progress-video-topic>summary{gap:.35rem;padding:.45rem}.progress-video-folder>summary strong{flex-basis:112px}.video-item-labels{padding-left:30px}.completion-resource-title .progress-inventory-label{max-width:38%;font-size:.67rem}.completion-resource-title strong{font-size:.85rem}.completion-resource{padding:.4rem .5rem}}
