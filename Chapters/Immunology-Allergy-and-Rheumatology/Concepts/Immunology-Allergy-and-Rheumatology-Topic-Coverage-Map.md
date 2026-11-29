@@ -41,3 +41,15 @@ Vaccine immune system ko antigen pehchanne ka chance deti hai. Memory cells ban 
 
 - [Chapter](../README.md)
 - [MCQs](../MCQs/Immunology-Allergy-and-Rheumatology-Topic-Wise-Starter-MCQs.md)
+
+## Cycle 02 — practice and reference index
+
+All listed questions are original practice, not authenticated past-exam items. Clinical source and related lecture leads are recorded in the individual banks. Video playback and exact-question timestamps remain unverified unless explicitly stated there. No new mock or historical question is scored by this package.
+
+| Topic | Practice | Clinical references | Related teaching leads |
+|---|---|---|---|
+| Vasculitis and polymyalgia rheumatica | [24 MCQs](../MCQs/06-Vasculitis-and-Polymyalgia-Rheumatica-24-MCQs.md) | [NHS temporal arteritis](https://www.nhs.uk/conditions/temporal-arteritis/) · [RCH IgA vasculitis](https://www.rch.org.au/clinicalguide/guideline_index/HenochSchonlein_Purpura/) | [GCA overview](https://www.youtube.com/watch?v=g8S9xA7loVM) |
+| Inflammatory myopathies and spondyloarthritis | [24 MCQs](../MCQs/07-Inflammatory-Myopathies-and-Spondyloarthritis-24-MCQs.md) | [NICE NG65](https://www.nice.org.uk/guidance/NG65/chapter/Recommendations) · [NHS myositis](https://www.nhs.uk/conditions/myositis/) | [Myositis nursing lecture](https://www.youtube.com/watch?v=sEk6TsnRL2o) · [Psoriatic arthritis](https://www.youtube.com/watch?v=sExysM_TR5M) |
+| Urticaria and angioedema | [24 MCQs](../MCQs/08-Urticaria-and-Angioedema-24-MCQs.md) | [International urticaria guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC13466004/) · [Indian HAE consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC10287105/) | [Hives and angioedema](https://www.youtube.com/watch?v=Ahbmf-OkgZw) |
+| Juvenile arthritis and autoinflammatory disorders | [24 MCQs](../MCQs/09-Juvenile-Arthritis-and-Autoinflammatory-Disorders-24-MCQs.md) | [ACR JIA guidelines](https://rheumatology.org/juvenile-idiopathic-arthritis-guideline) · [EULAR/PReS Still disease](https://pmc.ncbi.nlm.nih.gov/articles/PMC11672000/) | [JIA lecture](https://www.youtube.com/watch?v=lCNGEg-SNaw) |
+| Gout and calcium pyrophosphate arthritis | [24 MCQs](../MCQs/10-Gout-and-Calcium-Pyrophosphate-Arthritis-24-MCQs.md) | [NICE gout NG219](https://www.nice.org.uk/guidance/ng219) · [ACR gout guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC10563586/) | See bank-specific Notes & References |
