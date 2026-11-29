@@ -706,8 +706,10 @@ try:
                 assert first_question.bounding_box()["y"]<height, "First MCQ must start in the initial viewport"
                 mobile.locator(".mobile-bank-context > summary").tap()
                 expect(mobile.locator(".mobile-bank-context h1")).to_be_visible()
-                expect(mobile.locator(".bank-reference-table")).to_be_visible()
-                expect(mobile.locator(".bank-reference-table a").first).to_be_visible()
+                expect(mobile.locator(".bank-practice-table")).to_be_visible()
+                expect(mobile.locator(".bank-practice-table a").first).to_be_visible()
+                expect(mobile.locator(".bank-support-table")).to_be_hidden()
+                assert mobile.locator(".bank-supporting-references").evaluate("e=>e===e.parentElement.lastElementChild")
                 mobile.locator(".mobile-bank-context > summary").tap()
                 mobile.locator("#reader-panel-toggle-1").tap()
                 mobile.keyboard.press("Escape")
