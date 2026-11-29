@@ -2,7 +2,7 @@
 
 State: CLAIMED
 Owner: oncology-cycle03-bank05-20261129T1339Z
-Scope: Cycle03 Bank05 cancer-related lymphoedema nursing, draft only.
+Scope: Cycle03 Banks05–06 lymphoedema and lymphoma nursing draft only.
 Claimed UTC: 2026-11-29T13:39:00Z
 Expiry UTC: 2026-11-29T14:09:00Z
 
@@ -31,3 +31,8 @@ Actual draft commit 2a2f5d408553b7e79a49e30a2ddfda2d5c14cf54, exact readback blo
 ## Released Cycle 03 Bank04 checkpoint — 29 November 2026
 
 Actual draft commit 4b968357d1eeadf5bbc64ba49afb82e3c0e0a434, exact readback blob 66f86a6f28346953156275b99834f97eb7f17a4a. Drafts/Oncology-and-Palliative-Care/Cycle-03-Bank04-Multiple-Myeloma-Nursing-24-Candidates.md: 24 English originals (9 Easy/9 Medium/6 Difficult), 96 Roman Hinglish option rationales, 24 clues, IDs ONC-B03-049–072, keys A6/B6/C6/D6, zero structural key/rationale defects. Banks01–03 exact original blobs 337568dd64a84cf24fe715e2cc73543bc984f2bc, 9ead103429e9bc53dcdc90f6dd4694004243be24, c00a41d770dc5d90e78af17fa50d2a092b3a4faf preserved. New-only screen against prior 48 candidates and four published biochemistry, bone tumor, hypercalcemia and transfusion banks: 138 stems, 3,312 cross-pairs, zero normalized exact or filtered Jaccard >=0.30 with >=3 shared tokens. Bounded screen only, not global semantic certification. Review Q55/Q71 MRD definition vs interpretation and Q58/Q72 imaging modality vs diagnostic criterion for distinct learning objectives; improve distractor realism and independent clinical review before integration. Clinical evidence indexed from NCI PDQ, NICE NG35, IMWG diagnostic criteria, approved UK daratumumab/bortezomib/lenalidomide product information and IMF infection consensus. ONS and Voogly YouTube titles indexed; exact playback/timestamps not verified. Targeted Kerala PSC search did not locate a myeloma question with matching official key. Cumulative72 originals (27 Easy/27 Medium/18 Difficult),288 rationales. Remaining48 (18 Easy/18 Medium/12 Difficult),192 rationales. Root last verified 46253007471: 23431 slots/20089 topic MCQs. No new scored credit, candidate-tree CI, or publication. Preserve active PR109/111/113/118, concurrent drafts, Fluids history-safe correction, learner history and five automations. Complete remaining authorship and outstanding targeted semantic/clinical/evidence review, actual CI, safe publication, production verification and README counts. Release own claim.
+
+
+## Bank05 in-progress checkpoint
+
+Draft 9d547e62251f4eadb37dd07e5ff445b446fff11d, blob b8a9a21b5665dc2bf07f61352f2cac08dab12bfa, exact readback 24 originals 9/9/6, 96 rationales. Targeted 3792 comparisons against 158 prior related stems zero exact or threshold hits; four prior draft blobs preserved. 96 cumulative, remaining24 (9/9/6),96 rationales. NCI/NICE/APTA/BIS/AHNS source results, India Lymphedema Foundation video, Kerala PSC 038/2014 reported item and official provisional key index only; official item/final key not paired. No scored credit. Continue Bank06 lymphoma distinct objectives only.
