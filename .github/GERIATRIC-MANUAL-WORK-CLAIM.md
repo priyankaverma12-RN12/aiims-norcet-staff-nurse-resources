@@ -1,10 +1,10 @@
 # Geriatric Nursing manual work claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: geriatric-mock01-manual-20261129
+Scope: Original-only Geriatric Mock 01 candidate questions, isolated draft branch only. No existing topic bank, navigation, deployment, or learner-history edits.
+Claimed UTC: 2026-11-29
+Expiry UTC: Explicit release at end of this execution
 
 Last owner: geriatric-priority-20261128-0540Z. Active write lease released. Geriatric chapter candidate remains reserved under open draft PR #39, branch `geriatric-priority-20261128`. Coordinate before resuming or claiming overlapping work; do not restart or merge an unreviewed candidate.
 
