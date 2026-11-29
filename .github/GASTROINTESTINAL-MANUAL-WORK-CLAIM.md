@@ -2,7 +2,7 @@
 
 State: CLAIMED
 Owner: gi-cycle02-obstruction-20261129
-Scope: Isolated Cycle 02 Bank07 adult bowel obstruction draft only. Preserve Bank06 and all other owners.
+Scope: Isolated Cycle 02 Bank08 abdominal wall hernia draft only. Bank07 committed at 47d0e8109a7fe67372e5a8d8ef623b5c8391eb1c. Preserve Banks06–07 and all other owners.
 Claimed UTC: 2026-11-29
 Expiry UTC: End of this execution, release explicitly
 
