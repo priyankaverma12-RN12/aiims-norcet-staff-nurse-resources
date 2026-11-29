@@ -265,32 +265,32 @@
 
 </details>
 
-### Q10. A patient has a prescribed 1,200 mL total daily fluid allowance. By mid-afternoon, 700 mL oral fluid and 200 mL intravenous fluid have been administered. What remains within the allowance?
+### Q10. A student adds a fixed estimate of water produced by cellular metabolism to the measured oral and intravenous intake column on every routine shift chart. Which correction should the nurse make?
 
-**Question ID:** FEA-B01-010 | **Difficulty:** Medium | **Priority:** High | **Topic:** Fluid restriction | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** FEA-B01-010 | **Difficulty:** Medium | **Priority:** High | **Topic:** Metabolic water versus measured intake | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** 500 mL
-- **B.** 300 mL
-- **C.** 700 mL
-- **D.** 1,000 mL
+- **A.** Record metabolic water as intravenous intake.
+- **B.** Recognize metabolic water as a physiological source but chart measured intake according to the prescribed recording protocol.
+- **C.** Record metabolic water as measured urine output.
+- **D.** Assume that cellular metabolism produces no water while a patient is fasting.
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. 300 mL**
+**Correct answer: B. Recognize metabolic water as a physiological source but chart measured intake according to the prescribed recording protocol.**
 
-**A. Incorrect:** 500 mL tab bachta agar sirf 700 mL oral fluid count kiya jata. Lekin order total fluid allowance ka hai aur IV amount bhi include hoga.
+**A. Incorrect:** IV intake woh fluid hai jo vein ke through patient ko actually diya gaya ho. Cells ke andar nutrients se energy banne ke process mein jo water banta hai, woh IV line se nahi aata. Dono ko ek category mein likhne se chart par diya gaya fluid asal se zyada dikh sakta hai.
 
-**B. Correct:** Total administered fluid 700 plus 200, yani 900 mL hai. 1,200 mein se 900 subtract karne par 300 mL bachta hai, assuming aur koi intake nahi hua.
+**B. Correct:** Jab cells oxygen ki madad se nutrients se energy banate hain, toh kuch water bhi banta hai. Ise metabolic water kehte hain. Yeh body ke total water balance mein contribute karta hai, lekin routine measured intake chart mein ise oral ya IV fluid ki tarah man se estimate karke add nahi karna chahiye. Nurse actual administered fluids ko record karti hai aur agar special balance assessment mein metabolic water ka estimate chahiye, toh approved protocol ke hisab se use separately identify karti hai.
 
-**C. Incorrect:** 700 mL already consumed oral amount hai, remaining allowance nahi. Nurse total intake ko prescribed maximum se compare karti hai.
+**C. Incorrect:** Urine output kidney se bahar nikle urine ki measured quantity hoti hai. Metabolic water body ke andar banta hai aur zaroori nahi ki utni hi quantity turant urine mein nikal jaye. Isliye usko measured output ke column mein likhna galat balance dikha sakta hai.
 
-**D. Incorrect:** 1,000 mL ka result sirf IV amount subtract karne se aayega. Oral intake ignore karna fluid restriction ko exceed karwa sakta hai.
+**D. Incorrect:** Fasting mein bhi body stored nutrients ko use karke energy banati rehti hai aur aerobic metabolism ke dauran water ban sakta hai. Iska matlab yeh nahi hai ki metabolic water patient ki saari water requirement poori kar dega. Nurse prescribed intake plan aur clinical hydration assessment dono follow karti hai.
 
-**Exam clue:** Total allowance mein oral aur IV dono count karo.
+**Exam clue:** Metabolic water body ke andar banta hai, jabki routine measured intake chart actual external fluid administration ko record karta hai.
 
-**Clinical reference:** [Relevant clinical guidance or nursing text](https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes).
+**Clinical references:** [OpenStax Anatomy and Physiology 2e, Water Balance](https://openstax.org/books/anatomy-and-physiology-2e/pages/26-2-water-balance) · [OpenStax Clinical Nursing Skills, Nursing Assessment for Fluid and Electrolytes](https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes).
 
-**Related YouTube practice:** [Fluid Electrolytes Imbalance MCQ Sessions for NORCET 10, RRB, KGMU, SGPGI | Ritika Ma'am](https://www.youtube.com/watch?v=LViv18WFbfs) — VS NURSING ACADEMY (Hindi + English), related topic practice, publisher description verified. Exact question and timestamp not established.
+**Related YouTube practice:** [Fluid Electrolytes Imbalance MCQ Sessions for NORCET 10, RRB, KGMU, SGPGI | Ritika Ma'am](https://www.youtube.com/watch?v=LViv18WFbfs) — existing topic-level reference, not a verified exact-question or timestamp mapping.
 
 </details>
 
