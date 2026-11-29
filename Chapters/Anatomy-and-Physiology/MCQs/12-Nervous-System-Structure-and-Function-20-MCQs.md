@@ -2,6 +2,24 @@
 
 **Original practice | Medium/Difficult | Unattempted.** These are not official previous-year questions. [Chapter](../README.md)
 
+## Notes and references
+
+Supplementary study and exam practice. All 20 existing questions remain original practice; the documented 2021 paper Q1 and bank Q2 test the same concept, but authorship is not attributed to the paper. The official 2021 paper and final key were read as text; visual retrieval of those PDF pages failed. The 2023 final-key page was visually inspected. Videos were selected from published titles, descriptions and chapter markers, not complete playback. Sources checked 29 November 2026.
+
+| Resource type | Source | How to use |
+| --- | --- | --- |
+| Exam evidence – official Staff Nurse question paper | [Kerala PSC Staff Nurse Grade II (Medical Education), 132/2021, 19 December 2021, booklet A, Q1 and Q2](https://www.keralapsc.gov.in/sites/default/files/2021-12/staff_nurse_gr_ii__qp.pdf) | Printed page 3: Q1 tests CNS myelin-producing cells (same concept as bank Q2); Q2 tests the nerve supplying lateral rectus (related cranial nerve practice). Official paper text inspected; page screenshot retrieval failed. |
+| Official final answer key PDF | [Kerala PSC 132/2021 final key, booklet A](https://www.keralapsc.gov.in/sites/default/files/2022-01/132_2021.pdf) | Q1 C (oligodendrocytes), Q2 D (abducens). Official final key text inspected; page screenshot retrieval failed. |
+| Exam evidence – official Staff Nurse final answer key PDF | [Kerala PSC Staff Nurse Grade II (SR for SC/ST), 52/2023/OL, 21 March 2023, alpha code A, Q2](https://www.keralapsc.gov.in/sites/default/files/2023-03/final_answer_key_3.pdf) | PDF page 1 visually verified: Q2 identifies cranial nerve V, final answer D (trigeminal nerve). Related nervous-system practice, not an exact match to an existing bank item. |
+| Concept video | [Nervous System Anatomy, Physiology – Target High Revision EP-13](https://www.youtube.com/watch?v=ONnu-lsovXY) | Nursing exam revision on brain structures and functions, including cerebellum and brainstem; indexed description checked. |
+| MCQ practice video | [Nursing Wallah by PW – RRB Nursing Superintendent / NORCET 10 General Science Part 6](https://www.youtube.com/watch?v=V07AHpfpoZg) | Publisher chapter markers: 03:13 nodes of Ranvier, 14:47 cerebellum, 17:41 medulla, 30:22 neuron structure, 43:50 reflex arc. Exam-style practice, not authenticated PYQs. |
+| Practice questions | [OpenStax chapter 12 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-review-questions) | Publisher practice on nervous tissue, neuroglia and signal transmission. |
+| Practice questions | [OpenStax chapter 13 review questions](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-review-questions) | Publisher practice on central and peripheral nervous system anatomy. |
+| Textbook | [OpenStax 12.1 Basic structure and function of the nervous system](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-1-basic-structure-and-function-of-the-nervous-system) | Functional organization and neural pathways. |
+| Textbook | [OpenStax 12.2 Nervous tissue](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue) | Neurons, neuroglia, myelin and the blood-brain barrier. |
+| Textbook | [OpenStax 12.3 The function of nervous tissue](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-3-the-function-of-nervous-tissue) | Neural signalling, sensory and motor pathways. |
+| Textbook | [OpenStax 13.2 The central nervous system](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system) | Brain, spinal cord and functional neuroanatomy. |
+
 ### Q1. Which part of a typical neuron receives many incoming synaptic signals?
 
 **Difficulty:** Medium | **Priority:** Medium
