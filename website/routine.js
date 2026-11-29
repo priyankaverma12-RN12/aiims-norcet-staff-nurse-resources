@@ -30,15 +30,16 @@ function dailyStudyStats(d,marks,day=localDay()){
 // Keep recorded dates indefinitely; old pruned dates cannot be reconstructed.
 function calendarStudyStats(d,marks,today=localDay()){
  const monday=offsetDay(today,-((new Date(today+'T12:00:00').getDay()+6)%7));
- const month=today.slice(0,7),dates=new Set(Object.keys(d.days||{}));
+ recoverLegacyOutcomes(d);
+ const month=today.slice(0,7),dates=new Set([...Object.keys(d.days||{}),...Object.keys(d.outcomes||{})]);
  for(const m of Object.values(marks||{}))if(m&&m.mode!=='pending'&&typeof m.at==='string'&&Number.isFinite(new Date(m.at).getTime())&&Number.isSafeInteger(m.slots)&&m.slots>0)dates.add(localDay(new Date(m.at)));
- const sum=()=>({answered:0,extra:0,total:0,activeDays:0});
- const add=(a,b)=>{a.answered+=b.answered;a.extra+=b.extra;a.total+=b.total;if(b.total>0)a.activeDays++};
+ const sum=()=>({answered:0,extra:0,total:0,activeDays:0,correct:0,incorrect:0,unanswered:0,unknown:0,graded:0,accuracy:null});
+ const add=(a,b)=>{for(const key of ['answered','extra','total','correct','incorrect','unanswered','unknown'])a[key]+=b[key];if(b.total>0||b.unanswered>0)a.activeDays++;a.graded=a.correct+a.incorrect;a.accuracy=a.graded?100*a.correct/a.graded:null};
  const daily=sum(),weekly=sum(),monthly=sum(),months={};
  for(const date of [...dates].sort()){
   if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||date>today||!Number.isFinite(new Date(date+'T12:00:00').getTime())||localDay(new Date(date+'T12:00:00'))!==date)continue;
-  const stats=dailyStudyStats(d,marks,date);
-  if(!stats.total)continue;
+  const stats={...dailyStudyStats(d,marks,date),...datedOutcomeStats(d,date)};
+  if(!stats.total&&!stats.unanswered)continue;
   const key=date.slice(0,7);add(months[key]||=(sum()),stats);
   if(date===today)add(daily,stats);
   if(date>=monday)add(weekly,stats);
@@ -66,14 +67,8 @@ function recoverLegacyOutcomes(d){
 function outcomePercent(n,total){return total?(100*n/total).toFixed(1)+'%':'—'}
 function recordedAnswerLabel(v,n){return v.unknown&&!v.graded?'Not recorded':n.toLocaleString('en-IN')}
 // Outcomes use the same distinct-question-per-bank-per-day identity as solved counts.
-function performanceStudyStats(d,today=localDay()){
- recoverLegacyOutcomes(d);
- const monday=offsetDay(today,-((new Date(today+'T12:00:00').getDay()+6)%7)),month=today.slice(0,7);
- const fresh=()=>({solved:0,correct:0,incorrect:0,unanswered:0,unknown:0,activeDays:0});
- const daily=fresh(),weekly=fresh(),monthly=fresh();
- for(const day of new Set([...Object.keys(d.days||{}),...Object.keys(d.outcomes||{})])){
-  if(!/^\d{4}-\d{2}-\d{2}$/.test(day)||day>today||!Number.isFinite(new Date(day+'T12:00:00').getTime())||localDay(new Date(day+'T12:00:00'))!==day||(day<monday&&!day.startsWith(month+'-')))continue;
-  const row=fresh(),banks=d.days?.[day]||{},outcomes=d.outcomes?.[day]||{};
+function datedOutcomeStats(d,day){
+  const row={solved:0,correct:0,incorrect:0,unanswered:0,unknown:0,activeDays:0},banks=d.days?.[day]||{},outcomes=d.outcomes?.[day]||{};
   for(const path of new Set([...Object.keys(banks),...Object.keys(outcomes)])){
    const ids=new Set(Array.isArray(banks[path])?banks[path]:[]),record=outcomes[path]||{};
    row.solved+=ids.size;
@@ -81,6 +76,16 @@ function performanceStudyStats(d,today=localDay()){
    for(const [id,result] of Object.entries(record))if(result==='skipped'&&!ids.has(id))row.unanswered++;
   }
   row.activeDays=Number(row.solved>0);
+ return row;
+}
+function performanceStudyStats(d,today=localDay()){
+ recoverLegacyOutcomes(d);
+ const monday=offsetDay(today,-((new Date(today+'T12:00:00').getDay()+6)%7)),month=today.slice(0,7);
+ const fresh=()=>({solved:0,correct:0,incorrect:0,unanswered:0,unknown:0,activeDays:0});
+ const daily=fresh(),weekly=fresh(),monthly=fresh();
+ for(const day of new Set([...Object.keys(d.days||{}),...Object.keys(d.outcomes||{})])){
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(day)||day>today||!Number.isFinite(new Date(day+'T12:00:00').getTime())||localDay(new Date(day+'T12:00:00'))!==day||(day<monday&&!day.startsWith(month+'-')))continue;
+  const row=datedOutcomeStats(d,day);
   for(const target of [day===today?daily:null,day>=monday?weekly:null,day.startsWith(month+'-')?monthly:null].filter(Boolean))for(const key of Object.keys(row))target[key]+=row[key];
  }
  for(const row of [daily,weekly,monthly]){row.graded=row.correct+row.incorrect;row.accuracy=row.graded?100*row.correct/row.graded:null}

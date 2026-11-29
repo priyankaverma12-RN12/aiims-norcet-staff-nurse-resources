@@ -19,6 +19,36 @@ for c in expected["chapters"]:
     print("LIVE INVENTORY CHAPTER:",c["id"],json.dumps(c["totals"],sort_keys=True),flush=True)
 
 
+def verify_month_outcomes(page):
+    # Isolated browser fixture. Restore exact previous history, including absent storage.
+    backup=page.evaluate("()=>localStorage.getItem(routineKey)")
+    year=page.locator("#study-history-year")
+    old_year=year.input_value()
+    disclosure=page.locator("#metrics-personal .history-disclosure").first
+    was_open=disclosure.get_attribute("open") is not None
+    try:
+        page.evaluate("""()=>{const d=emptyRoutine();d.days={'2020-12-01':{fixture:['a','a','b','legacy']},'2020-12-02':{fixture:['c','d']}};d.outcomes={'2020-12-01':{fixture:{a:'correct',b:'incorrect',skip:'skipped'}},'2020-12-02':{fixture:{c:'correct',d:'correct'}},'2020-11-01':{fixture:{skip:'skipped'}}};localStorage.setItem(routineKey,JSON.stringify(d));document.dispatchEvent(new CustomEvent('study-progress-change'))}""")
+        if not was_open:
+            disclosure.locator(":scope > summary").click()
+        year.select_option("2020")
+        month=page.locator('[data-month="2020-12"]')
+        for kind,value in [('total','6'),('solved','5'),('correct','3'),('incorrect','1'),('unanswered','1'),('accuracy','75.0%')]:
+            expect(month.locator(f'.history-outcome[data-kind="{kind}"] .history-outcome-value')).to_have_text(value)
+        for kind,value in [('correct','75.0%'),('incorrect','25.0%'),('unanswered','16.7%')]:
+            expect(month.locator(f'.history-outcome[data-kind="{kind}"] .history-outcome-percent')).to_have_text(value)
+        expect(month.locator(".history-unknown")).to_contain_text("1 solved with no recorded result")
+        skipped=page.locator('[data-month="2020-11"]')
+        expect(skipped.locator('.history-outcome[data-kind="unanswered"] .history-outcome-value')).to_have_text("1")
+        expect(skipped.locator('.history-outcome[data-kind="accuracy"] .history-outcome-value')).to_have_text("—")
+        assert month.locator(".history-outcome-grid").evaluate("e=>e.scrollWidth<=e.clientWidth+2")
+        assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
+    finally:
+        page.evaluate("""raw=>{if(raw===null)localStorage.removeItem(routineKey);else localStorage.setItem(routineKey,raw);document.dispatchEvent(new CustomEvent('study-progress-change'))}""",backup)
+        year.select_option(old_year)
+        if not was_open:
+            disclosure.locator(":scope > summary").click()
+    print("Monthly history: deduplicated counts, weighted accuracy, skips, unknown grades and responsive fit passed",flush=True)
+
 def expand_chapter(page, kind="metric"):
     card=page.locator(".metric-chapter" if kind=="metric" else ".completion-chapter").first
     expect(card).to_be_visible(timeout=30000)
@@ -51,7 +81,7 @@ with sync_playwright() as p:
             raise AssertionError("Published JSON does not exactly match deployment snapshot: "+filename)
         print("Published JSON exact readback:",filename,flush=True)
     # Compare public versioned assets with the exact checked-out deployment bytes.
-    asset_versions={"styles.css":"12.12-practice","app.js":"12.13-bank-versions","titles.js":"12.13-bank-versions","progress.js":"12.13-bank-versions","routine.js":"12.13-bank-versions","study-ui.js":"12.14-section-index","quiz.js":"12.13-bank-versions","media.js":"11.9.2","favicon.svg":"1"}
+    asset_versions={"styles.css":"12.15-history","app.js":"12.13-bank-versions","titles.js":"12.13-bank-versions","progress.js":"12.13-bank-versions","routine.js":"12.15-history","study-ui.js":"12.15-history","quiz.js":"12.13-bank-versions","media.js":"11.9.2","favicon.svg":"1"}
     for filename,version in asset_versions.items():
         response=api.get(urljoin(base,filename)+"?v="+version+"&build="+commit,headers={"Cache-Control":"no-cache"})
         assert response.ok and response.body()==(site/filename).read_bytes(), f"Published asset differs: {filename}"
@@ -626,6 +656,7 @@ with sync_playwright() as p:
         expect(page.locator("#metrics-filter-panel")).to_be_hidden()
         expect(page.locator(".history-period")).to_have_count(3)
         assert page.locator(".history-periods").evaluate("e=>{const r=[...e.children].map(c=>c.getBoundingClientRect());return r.length===3&&Math.max(...r.map(x=>x.top))-Math.min(...r.map(x=>x.top))<2&&Math.max(...r.map(x=>x.width))-Math.min(...r.map(x=>x.width))<2}")
+        verify_month_outcomes(page)
         print(f"V12.6 live alignment passed at {width}x{height}.",flush=True)
         print(f"V12.4 live Metrics filter and compact activity passed at {width}x{height}.",flush=True)
         fit()
