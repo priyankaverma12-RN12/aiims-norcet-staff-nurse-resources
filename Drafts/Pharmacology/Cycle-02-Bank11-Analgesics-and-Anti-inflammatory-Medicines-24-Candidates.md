@@ -31,30 +31,30 @@
 
 </details>
 
-### Q74. Which medicine is specifically intended for brief treatment of moderately severe acute pain, with the cited US label limiting combined systemic treatment to five days?
+### Q74. Which PEGylated recombinant uricase is indicated in selected adults with chronic gout refractory to conventional therapy?
 
-**Question ID:** PHARM-C02-074 | **Difficulty:** Easy | **Priority:** High | **Topic:** Short-term NSAID | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** PHARM-C02-074 | **Difficulty:** Easy | **Priority:** High | **Topic:** Pegloticase classification | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Celecoxib
-- **B.** Allopurinol
-- **C.** Lidocaine 5% patch
-- **D.** Ketorolac
+- **A.** Allopurinol
+- **B.** Colchicine
+- **C.** Febuxostat
+- **D.** Pegloticase
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Ketorolac**
+**Correct answer: D. Pegloticase**
 
-**A. Incorrect:** Celecoxib selected chronic arthritic conditions mein prescribed ho sakta hai; cited five-day combined injection/tablet restriction iska nahi hai.
+**A. Incorrect:** Allopurinol xanthine oxidase inhibitor hai. Yeh urate production kam karta hai, recombinant uricase enzyme nahi hai.
 
-**B. Incorrect:** Allopurinol long-term urate lowering ke liye use hota hai, acute analgesia ke liye nahi.
+**B. Incorrect:** Colchicine crystal-related inflammation reduce karti hai. Yeh urate ko allantoin mein convert nahi karti.
 
-**C. Incorrect:** Lidocaine patch localized neuropathic pain ke liye prescribed ho sakta hai. Ketorolac-specific systemic duration rule apply nahi hota.
+**C. Incorrect:** Febuxostat non-purine xanthine oxidase inhibitor hai. Iska action uric acid formation par hai, direct uricase activity par nahi.
 
-**D. Correct:** Ketorolac systemic therapy short duration ke liye indicated hai. Prolonged use serious GI, bleeding aur renal adverse effects ka risk badha sakta hai.
+**D. Correct:** Pegloticase PEGylated recombinant uricase hai. Yeh uric acid ko more soluble allantoin mein oxidize karta hai. Refractory chronic gout mein specialist-directed therapy ke liye use hota hai, routine acute pain relief ke liye nahi.
 
-**Exam clue:** Ketorolac: short-term systemic course.
+**Exam clue:** Pegloticase = PEGylated uricase for refractory chronic gout.
 
-**Clinical reference:** [Relevant FDA or product-label source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0952d430-2665-4952-ba06-ab99f054f4df).
+**Clinical reference:** [Pegloticase product label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e566303-d93a-4130-b764-25749829aa95).
 
 **Related practice:** Exact question-specific video and authenticated historical item not established.
 
