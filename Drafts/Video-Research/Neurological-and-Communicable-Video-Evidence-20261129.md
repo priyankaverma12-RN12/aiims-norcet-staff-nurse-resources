@@ -54,3 +54,25 @@ PR120 merged 96f1862dd0abcf0c8b55386ca6a341cba73121e1. Owner released claim at e
 ### Outstanding eligibility
 
 WHO dengue candidate direct embed URL cache miss. Public homepage and study-metrics.json could not be retrieved via research web access. No candidate is yet certified embeddable or globally deduplicated against current generated catalog. Preserve all ten candidates and prior research text, no new candidates this checkpoint. No live video credit, no new question slots, no changed main files. Keep the isolated research-only branch and complete remaining gates against the successful production snapshot. No repeated unchanged audits.
+
+
+## Exact catalog duplicate check and production diagnostic
+
+Actual PR120 deploy 46270540634/job141370227635 completed FAILURE. Source snapshot, parser, catalog and browser integration PASSED. New failure at actions/configure-pages@v5, enablement:false, Get Pages site failed / Not Found. Artifact upload, deploy and published verification skipped. PR120 source fix is not to be repeated. Prior user privacy/access choices must be respected; no Pages or visibility mutation, no unchanged retry. PR122 closed unmerged according to PR120 coordination 7257040136. Latest observed main 833503849a2012e06f980251178d32bbc6bfb7a9. Actual built metrics 624 unique video IDs, 1410 links, 35 covered chapters, Neurological 2 theory/2 links, Communicable 0, total 23551 slots (20209 topic, 2730 mock, 442 reported PYQ, 90 imported, 80 embedded). Not live.
+
+Recovered actual last successful production artifact 15309540788 (run 46258244984, artifact zip 863550 bytes). Extracted artifact.tar/./study-metrics.json in local container and parsed full catalog. sourceCommit exactly a38f32a89c1ffd12eb1ed4f5671bdc73d1f0d477, 622 IDs, 1408 links. Tested all ten candidate IDs against all catalog entries. Then compared this baseline commit to pinned 833503849a2012e06f980251178d32bbc6bfb7a9: 40 commits ahead, 27 changed files, seven chapter Markdown paths, no build-metrics.cjs change. Read all seven changed chapter files at pinned head and checked all ten IDs, no matches. Existing nine distinct PR118 raw video references preserved (two recognized by catalog). This is exact catalog duplicate screening through the pinned commit, not a certification of all unclassified raw legacy links or subsequent commits.
+
+| ID | Actual catalog matches | Disposition |
+|---|---|---|
+| OAqcR_fK9Uc | 7 links, Nervous System | Reuse only if a new chapter mapping adds value, never count as new unique video. |
+| _OYQ9sXW2DI | 1 link, Infection Control and Microbiology | Existing MCQ video. Avoid redundant copy. |
+| ICx3rh_PAso | 5 links, Community Health and Infection Control | Existing MCQ video. Avoid redundant copy. |
+| adIZtqtOZss | 0 | New-to-catalog candidate, embed/clinical review pending. |
+| WjRIzsy97hk | 0 | New-to-catalog candidate, previous Mayo transcript and ILAE caveat preserved. |
+| 5OF9qVxx9mo | 0 | New-to-catalog candidate, previous stroke transcript and AHA caveat preserved. |
+| 1ej4LaD5xWg | 0 | New-to-catalog candidate, playback pending. |
+| oYkgGxGhDe0 | 0 | New-to-catalog candidate, playback and clinical review pending. |
+| Fixp7OAYFfA | 0 | New-to-catalog candidate, WHO description and prevention guidance preserved. |
+| owXhSD7XwUk | 0 | New-to-catalog candidate, independently corroborated by IGNOU eGyanKosh first-aid Unit 1 printed p44 reference 9 (https://egyankosh.ac.in/bitstream/123456789/47245/1/Unit-1.pdf, extracted text inspected, screenshot cache miss). Also indexed citation dates Apollo upload 28 Sep 2012 (https://fliphtml5.com/cfndk/mkpi/KNOWLEDGE_TO_LEAD_Volume_4_%7C_Issue_1/544/). This is source corroboration, not video playback or clinical certification. |
+
+Three existing catalog IDs account for 13 reference occurrences. Seven new-to-catalog candidates are absent from exact verified catalog and all seven changed chapter Markdown files. Do not repeat unchanged catalog comparison. After any newer main changes, check only delta. Embedding/playback still unverified; alternate indexed evidence searches returned no confirmed embeddability. No links integrated into live chapter files, no new scored inventory, no new PR or CI. Continue after authorized production restoration with remaining video eligibility checks and disjoint scope. Emergency/Critical Care and Hepatobiliary remain queued after priority chapter publication.
