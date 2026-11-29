@@ -1,8 +1,8 @@
 # Skin, Wounds and Burns
 
-**Verified published inventory (29 November 2026 IST): 64 topic MCQs · 0 mock slots · 1 reported PYQ slot.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46199489078).
+**Verified published inventory (29 November 2026 IST): 184 topic MCQs · 0 mock slots · 1 reported PYQ slot.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46218903322).
 
-Cycle 02 adds 120 original practice questions (45 Easy, 45 Medium, 30 Difficult) in this checkout. The five new topic banks are linked below; the published-inventory snapshot is updated only after verified production.
+Cycle 02 adds 120 original practice questions (45 Easy, 45 Medium, 30 Difficult) now verified in production. The five new topic banks are linked below.
 
 Study expansion in progress; availability does not imply learner completion or full curriculum certification. [Browse all MCQ banks](MCQs/).
 
