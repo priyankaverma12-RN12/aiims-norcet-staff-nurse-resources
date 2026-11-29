@@ -30,3 +30,16 @@ Study expansion in progress; availability does not imply learner completion or f
 - [Drug excretion — 20 MCQs](MCQs/05-Drug-Excretion-20-MCQs.md)
 - [Half-life, steady state and therapeutic drug monitoring — 20 MCQs](MCQs/06-Half-Life-Steady-State-and-Therapeutic-Drug-Monitoring-20-MCQs.md)
 - [Pharmacodynamics and receptors — 20 MCQs](MCQs/07-Pharmacodynamics-and-Receptors-20-MCQs.md)
+
+
+## Cycle 02 — drug classes and medication safety
+
+120 additional original practice questions in five banks. The verified inventory header will be reconciled after successful production verification.
+
+- [Autonomic Drug Actions and Safety — 24 MCQs](MCQs/08-Autonomic-Drug-Actions-and-Safety-24-MCQs.md)
+- [Antibacterial Drug Classes and Safety — 24 MCQs](MCQs/09-Antibacterial-Drug-Classes-and-Safety-24-MCQs.md)
+- [Antiviral and Antifungal Medicines — 24 MCQs](MCQs/10-Antiviral-and-Antifungal-Medicines-24-MCQs.md)
+- [Analgesics and Anti inflammatory Medicines — 24 MCQs](MCQs/11-Analgesics-and-Anti-inflammatory-Medicines-24-MCQs.md)
+- [Gastrointestinal Medicines — 24 MCQs](MCQs/12-Gastrointestinal-Medicines-24-MCQs.md)
+
+- [Notes & References — source coverage, videos and evidence gaps](References.md)
