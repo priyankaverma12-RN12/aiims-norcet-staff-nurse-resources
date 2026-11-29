@@ -1251,3 +1251,16 @@ html[data-theme=dark]{--period-accuracy-bg:#243e53;--period-accuracy-ink:#a6d9ff
 .study-tag[data-kind=mcq]{--tag-bg:#e8edff;--tag-ink:#354b9b;--tag-border:#cbd5fa}
 [data-theme=dark] .study-tag[data-kind=mcq]{--tag-bg:#2b3556;--tag-ink:#cbd7ff;--tag-border:#4b5d8e}
 @media(max-width:600px){.progress-video-folder>summary,.progress-video-topic>summary{gap:.35rem;padding:.45rem}.progress-video-folder>summary strong{flex-basis:112px}.video-item-labels{padding-left:30px}.completion-resource-title .progress-inventory-label{max-width:38%;font-size:.67rem}.completion-resource-title strong{font-size:.85rem}.completion-resource{padding:.4rem .5rem}}
+
+/* Four editorial importance levels, separate from study type, difficulty and progress. */
+.study-tag[data-kind=priority-most]{--tag-bg:#fee8e7;--tag-ink:#a31f26;--tag-border:#efb9bc}
+.study-tag[data-kind=priority-high]{--tag-bg:#fff0df;--tag-ink:#96430b;--tag-border:#efcc9c}
+.study-tag[data-kind=priority-important]{--tag-bg:#e9f0ff;--tag-ink:#284f98;--tag-border:#bfcff1}
+.study-tag[data-kind=priority-foundation]{--tag-bg:#eef0f3;--tag-ink:#4c5565;--tag-border:#cdd3dc}
+[data-theme=dark] .study-tag[data-kind=priority-most]{--tag-bg:#4c272c;--tag-ink:#ffc3c6;--tag-border:#855059}
+[data-theme=dark] .study-tag[data-kind=priority-high]{--tag-bg:#483422;--tag-ink:#ffcf9e;--tag-border:#78583a}
+[data-theme=dark] .study-tag[data-kind=priority-important]{--tag-bg:#293a58;--tag-ink:#c4d7ff;--tag-border:#4a6286}
+[data-theme=dark] .study-tag[data-kind=priority-foundation]{--tag-bg:#333b47;--tag-ink:#d5dbe6;--tag-border:#535d6c}
+.completion-resource-meta [data-role=status]{margin-left:auto}
+.completion-chapter>summary [data-role=priority],.chapter-card [data-role=priority]{display:inline-flex;width:fit-content;margin:.15rem 0}
+.study-ui p>.study-tag[data-role=priority],.study-ui li .study-tag[data-role=priority]{vertical-align:middle;margin-inline:.2rem}
