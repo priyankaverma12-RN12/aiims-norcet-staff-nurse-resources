@@ -2,7 +2,7 @@
 
 State: CLAIMED
 Owner: immunology-cycle02-myopathy-20261129
-Scope: Existing PR110 only, inflammatory myopathy bank IAR-B02-025–048; preserve prior bank, other claims and PR109.
+Scope: Existing PR110 only, final additive Bank10 IAR-B02-097–120 from corrected gout/CPPD handoff; preserve Banks06–09, other claims and PR109.
 Claimed UTC: 2026-11-29T03:48:13.502Z
 Expiry UTC: 2026-11-29T04:18:13.502Z
 
