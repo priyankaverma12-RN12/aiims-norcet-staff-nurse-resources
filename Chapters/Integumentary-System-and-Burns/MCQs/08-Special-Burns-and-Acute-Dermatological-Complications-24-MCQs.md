@@ -194,30 +194,30 @@ Official paper match and exact-question video mapping not verified.
 
 </details>
 
-### Q103. Which serum enzyme commonly rises with significant skeletal muscle breakdown after electrical injury?
+### Q103. Which effect of alternating electrical current can prevent a person from releasing an energized object?
 
-**Question ID:** SWB-C02-103 | **Difficulty:** Easy | **Priority:** High | **Topic:** Electrical muscle marker | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** SWB-C02-103 | **Difficulty:** Easy | **Priority:** High | **Topic:** Alternating current muscle effect | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Amylase only
-- **B.** Alkaline phosphatase only
-- **C.** Creatine kinase
-- **D.** Thyroid-stimulating hormone
+- **A.** Immediate relaxation of all skeletal muscles
+- **B.** Temporary loss of all skin pigmentation
+- **C.** Sustained involuntary muscle contraction
+- **D.** Increased bone length
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Creatine kinase**
+**Correct answer: C. Sustained involuntary muscle contraction**
 
-**A. Incorrect:** Amylase digestive enzyme hai; skeletal muscle breakdown ka primary marker nahi.
+**A. Incorrect:** Alternating current repeated muscle stimulation cause kar sakta hai. Complete relaxation assume karna unsafe hai.
 
-**B. Incorrect:** Alkaline phosphatase liver aur bone conditions mein rise ho sakta hai. Rhabdomyolysis ke liye CK useful hai.
+**B. Incorrect:** Pigment changes grip release mechanism explain nahi karti. Immediate concern electrical exposure hai.
 
-**C. Correct:** Muscle cell damage se creatine kinase blood mein release hoti hai. Electrical injury mein deep muscle damage evaluate karne ke liye CK trend useful ho sakta hai.
+**C. Correct:** Sustained involuntary muscle contraction grip ko locked rakh sakti hai. Rescuer ko electrical source isolated aur scene safe hone se pehle person ko touch nahi karna chahiye.
 
-**D. Incorrect:** TSH thyroid regulation assess karta hai, acute skeletal muscle injury marker nahi.
+**D. Incorrect:** Bone length acute electrical contact se increase nahi hoti. Muscle stimulation relevant mechanism hai.
 
-**Exam clue:** Muscle breakdown mein CK monitor hoti hai.
+**Exam clue:** Alternating current can produce a sustained grip; isolate the source safely.
 
-**Clinical reference:** [electric](https://www.merckmanuals.com/professional/injuries-poisoning/electrical-and-lightning-injuries/electrical-injuries).
+**Clinical reference:** [Clinical guidance](https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/electrical-injuries).
 
 **Related video:** Exact-question mapping not verified.
 
@@ -252,30 +252,30 @@ Official paper match and exact-question video mapping not verified.
 
 </details>
 
-### Q105. Which electrolyte can fall dangerously after significant hydrofluoric acid exposure?
+### Q105. Which statement about pain after hydrofluoric acid skin exposure is correct?
 
-**Question ID:** SWB-C02-105 | **Difficulty:** Easy | **Priority:** High | **Topic:** Fluoride-associated electrolyte | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** SWB-C02-105 | **Difficulty:** Easy | **Priority:** High | **Topic:** Delayed chemical burn symptoms | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Calcium
-- **B.** Hemoglobin
-- **C.** Albumin
-- **D.** Bilirubin
+- **A.** Pain can be delayed even after a significant exposure
+- **B.** Absence of immediate pain always proves safety
+- **C.** Pain must begin before contact occurs
+- **D.** Pain timing eliminates the need for medical assessment
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Calcium**
+**Correct answer: A. Pain can be delayed even after a significant exposure**
 
-**A. Correct:** Fluoride ions calcium bind kar sakte hain aur systemic hypocalcemia cause ho sakti hai. Significant exposure emergency toxicology assessment require karta hai.
+**A. Correct:** Hydrofluoric acid exposure mein initial pain delay ho sakti hai, especially certain dilute exposures mein. Bina symptoms ka wait kiye urgent professional assessment required hai.
 
-**B. Incorrect:** Hemoglobin oxygen-carrying protein hai, electrolyte nahi.
+**B. Incorrect:** Immediate pain absent hone se tissue penetration aur systemic toxicity exclude nahi hoti. Exposure history important hai.
 
-**C. Incorrect:** Albumin plasma protein hai. Fluoride-associated primary electrolyte risk calcium depletion ho sakta hai.
+**C. Incorrect:** Pain exposure se pehle start hona required nahi. Symptoms chemical concentration aur contact duration se vary karte hain.
 
-**D. Incorrect:** Bilirubin heme breakdown product hai, electrolyte nahi.
+**D. Incorrect:** Pain ka timing assessment replace nahi karta. Trained decontamination aur medical evaluation urgently arrange karo.
 
-**Exam clue:** HF exposure systemic calcium disturbance cause kar sakta hai.
+**Exam clue:** HF injury can be deceptively painless initially.
 
-**Clinical reference:** [hf](https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=1142&toxid=250).
+**Clinical reference:** [Clinical guidance](https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=1142&toxid=250).
 
 **Related video:** Exact-question mapping not verified.
 
@@ -513,30 +513,30 @@ Official paper match and exact-question video mapping not verified.
 
 </details>
 
-### Q114. A worker arrives with potentially contaminated clothing after a hydrofluoric acid splash. What is the first receiving-team safety concern?
+### Q114. Which prescribed treatment may be used by a specialist to address fluoride binding after hydrofluoric acid skin exposure?
 
-**Question ID:** SWB-C02-114 | **Difficulty:** Medium | **Priority:** High | **Topic:** Fluoride decontamination safety | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** SWB-C02-114 | **Difficulty:** Medium | **Priority:** High | **Topic:** Specific treatment in hydrofluoric acid burns | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Handle the contaminated fabric with bare hands
-- **B.** Prevent secondary exposure using appropriate chemical-protective precautions and the facility's decontamination pathway
-- **C.** Move all contaminated items to a clean general ward
-- **D.** Use the same gloves for unrelated patients
+- **A.** Routine topical corticosteroid as the sole treatment
+- **B.** Calcium gluconate according to the toxicology protocol
+- **C.** Unsupervised application of household alkali
+- **D.** Ordinary skin moisturizer as the only therapy
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Prevent secondary exposure using appropriate chemical-protective precautions and the facility's decontamination pathway**
+**Correct answer: B. Calcium gluconate according to the toxicology protocol**
 
-**A. Incorrect:** Bare hands chemical contact ka risk increase karti hain. Proper trained decontamination staff aur PPE required hain.
+**A. Incorrect:** Steroid alone fluoride toxicity neutralize nahi karta. Specific exposure urgent specialist treatment require karta hai.
 
-**B. Correct:** Contaminated fabric residual chemical carry kar sakta hai. Staff facility hazardous-material protocol, suitable protection aur urgent medical care coordinate karte hain, taaki patient aur responders dono safe rahein.
+**B. Correct:** Calcium gluconate fluoride bind karne mein help kar sakta hai. Formulation aur route exposure site aur severity ke hisaab se trained clinician decide karta hai; emergency assessment aur monitoring continue hoti hai.
 
-**C. Incorrect:** Clean ward mein contaminated material le jaane se others expose ho sakte hain. Designated decontamination route use karo.
+**C. Incorrect:** Household alkali se uncontrolled reaction aur further injury ho sakti hai. Chemical-specific approved decontamination protocol follow karo.
 
-**D. Incorrect:** Contaminated gloves se cross-exposure ho sakta hai. PPE removal aur replacement approved protocol ke according honi chahiye.
+**D. Incorrect:** Moisturizer routine healed skin comfort ke liye ho sakti hai, acute systemic fluoride toxicity treat nahi karti.
 
-**Exam clue:** Chemical burn mein secondary contamination prevent karo.
+**Exam clue:** HF exposure needs urgent specialist calcium-directed care, not routine burn cream alone.
 
-**Clinical reference:** [hf](https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=1142&toxid=250).
+**Clinical reference:** [Clinical guidance](https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/hydrogen-fluoride.html).
 
 **Related video:** Exact-question mapping not verified.
 

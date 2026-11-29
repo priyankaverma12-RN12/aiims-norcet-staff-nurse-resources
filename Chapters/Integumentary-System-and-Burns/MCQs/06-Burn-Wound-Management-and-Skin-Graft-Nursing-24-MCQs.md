@@ -365,30 +365,30 @@ Official question match and exact video mapping not verified.
 
 </details>
 
-### Q61. A split-thickness donor site is healing without another graft. Which feature supports this process?
+### Q61. A burn surgeon compares thin split-thickness and full-thickness grafts for a functional site. Which long-term tendency is important in the selection?
 
-**Question ID:** SWB-C02-061 | **Difficulty:** Medium | **Priority:** High | **Topic:** Donor-site healing | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** SWB-C02-061 | **Difficulty:** Medium | **Priority:** High | **Topic:** Secondary graft contraction | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Residual dermal appendages can supply epithelial cells
-- **B.** All dermis and underlying fat were removed
-- **C.** The donor wound receives no blood supply
-- **D.** The donor dressing creates new epidermal cells
+- **A.** Thin split-thickness grafts can undergo more secondary contraction during healing
+- **B.** Full-thickness grafts always undergo more secondary contraction
+- **C.** All graft types have identical contraction during healing
+- **D.** Graft thickness determines only the dressing color
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Residual dermal appendages can supply epithelial cells**
+**Correct answer: A. Thin split-thickness grafts can undergo more secondary contraction during healing**
 
-**A. Correct:** Hair follicles aur other dermal appendages ke viable epithelial cells surface ko re-cover karne mein help kar sakte hain. Split-thickness harvest kuch dermis leave karta hai.
+**A. Correct:** Thin split-thickness graft mein less dermis hoti hai aur healing ke dauran secondary contraction relatively greater ho sakti hai. Functional site par movement aur appearance consider karke surgeon graft select karta hai.
 
-**B. Incorrect:** Complete dermal removal se spontaneous re-epithelialization limited ho sakti hai; full-thickness donor closure ka plan alag hota hai.
+**B. Incorrect:** Full-thickness graft immediately after harvest more primary contraction show kar sakta hai, lekin secondary contraction generally less hoti hai. Dono phases confuse mat karo.
 
-**C. Incorrect:** Viable blood supply healing ke liye important hai. Avascular tissue heal normally nahi karta.
+**C. Incorrect:** Graft thickness aur tissue properties contraction affect karte hain. Patient aur wound factors bhi matter karte hain.
 
-**D. Incorrect:** Dressing protective environment maintain karti hai, lekin epithelial cells patient ke surviving tissue se aate hain.
+**D. Incorrect:** Thickness graft durability, donor availability aur contraction se related hai, sirf dressing color se nahi.
 
-**Exam clue:** Split-thickness donor site residual epithelial structures se heal kar sakta hai.
+**Exam clue:** Primary contraction at harvest differs from secondary contraction during healing.
 
-**Clinical reference:** [wound](https://msktc.org/burn/factsheets/wound-care-after-burn-injury).
+**Clinical reference:** [Clinical guidance](https://www.ncbi.nlm.nih.gov/sites/books/NBK551561/).
 
 **Related video:** Exact-question mapping not verified.
 
@@ -591,7 +591,7 @@ Official question match and exact video mapping not verified.
 
 **Exam clue:** Initial graft nutrition = plasmatic imbibition.
 
-**Clinical reference:** [consensus](https://academic.oup.com/burnstrauma/article/doi/10.1093/burnst/tkad061/7604422).
+**Clinical reference:** [Split-thickness graft clinical review](https://www.ncbi.nlm.nih.gov/sites/books/NBK551561/).
 
 **Related video:** Exact-question mapping not verified.
 

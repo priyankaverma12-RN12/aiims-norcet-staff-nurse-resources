@@ -42,3 +42,16 @@ Skin aur neeche ke tissues mein infection spread ho sakta hai. Nurse redness ki 
 
 - [Chapter](../README.md)
 - [MCQs](../MCQs/Integumentary-System-and-Burns-Topic-Wise-Starter-MCQs.md)
+
+
+## Cycle 02 — burn and acute dermatology practice resources
+
+The following are original practice, not authenticated historical questions. Prior wound and pressure injury archive remains outside scored inventory. Exact-question video and official paper mapping pending.
+
+| Topic bank | Practice | Academic reference |
+| --- | --- | --- |
+| Burn depth, extent and initial assessment | [24 original MCQs](../MCQs/04-Burn-Depth-Extent-and-Initial-Assessment-24-MCQs.md) | [Reference](https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral) |
+| Burn resuscitation, inhalation and metabolic care | [24 original MCQs](../MCQs/05-Burn-Resuscitation-Inhalation-and-Metabolic-Care-24-MCQs.md) | [Reference](https://academic.oup.com/jbcr/article/45/3/565/7458089) |
+| Burn wound management and skin graft nursing | [24 original MCQs](../MCQs/06-Burn-Wound-Management-and-Skin-Graft-Nursing-24-MCQs.md) | [Reference](https://msktc.org/burn/factsheets/wound-care-after-burn-injury) |
+| Burn rehabilitation, scar care and participation | [24 original MCQs](../MCQs/07-Burn-Rehabilitation-Scar-Care-and-Participation-24-MCQs.md) | [Reference](https://aci.health.nsw.gov.au/networks/burn-injury/resources/allied-health-and-burn-injuries) |
+| Special burns and acute dermatological complications | [24 original MCQs](../MCQs/08-Special-Burns-and-Acute-Dermatological-Complications-24-MCQs.md) | [Reference](https://dermnetnz.org/topics/stevens-johnson-syndrome-toxic-epidermal-necrolysis) |

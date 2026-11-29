@@ -191,30 +191,30 @@ Exact examination and video question mapping pending. Related chapter-level prac
 
 </details>
 
-### Q31. What does enteral nutrition mean in burn care?
+### Q31. For a medically stable major-burn patient with a suitable functioning gastrointestinal tract, when is enteral nutrition generally considered?
 
-**Question ID:** SWB-C02-031 | **Difficulty:** Easy | **Priority:** High | **Topic:** Burn nutrition route | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** SWB-C02-031 | **Difficulty:** Easy | **Priority:** High | **Topic:** Early burn nutrition timing | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Nutrition delivered only by an IV catheter
-- **B.** Nutrition given by intramuscular injection
-- **C.** Nutrition supplied through the gastrointestinal tract
-- **D.** Nutrition absorbed from a wound dressing
+- **A.** Only after every graft has healed
+- **B.** Only after discharge
+- **C.** Early in the acute care phase, when clinically feasible
+- **D.** Only when every serum protein value is normal
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Nutrition supplied through the gastrointestinal tract**
+**Correct answer: C. Early in the acute care phase, when clinically feasible**
 
-**A. Incorrect:** IV nutrition parenteral kehlati hai. Yeh gastrointestinal tract ko bypass karti hai.
+**A. Incorrect:** Graft healing mein several days ya weeks lag sakte hain. Nutrition ko itna delay karna acute catabolic needs miss kar sakta hai.
 
-**B. Incorrect:** Intramuscular injection routine nutrition route nahi hai.
+**B. Incorrect:** Discharge ka wait major burn ke early nutritional requirements address nahi karta. Inpatient team feeding safety assess karti hai.
 
-**C. Correct:** Enteral feeding GI tract use karti hai, oral ya suitable feeding tube route se. Major burn patients mein functioning gut ko use karna nutrition plan ka important part ho sakta hai.
+**C. Correct:** Burn guidelines early enteral feeding favor karti hain jab clinical condition permit kare. Hemodynamic stability, gut function aur aspiration risk review karke treating team timing decide karti hai. Early nutrition recovery support karti hai.
 
-**D. Incorrect:** Dressing wound protect karti hai; nutrition deliver karne ka normal route nahi.
+**D. Incorrect:** Serum protein values inflammation aur fluid shifts se influence hoti hain. Har value normalize hone tak nutrition delay karna necessary nahi.
 
-**Exam clue:** Enteral = gut route.
+**Exam clue:** Early enteral feeding when clinically feasible, not a fixed order for unstable patients.
 
-**Clinical reference:** [merck](https://www.merckmanuals.com/professional/injuries-poisoning/burns/burns).
+**Clinical reference:** [Clinical guidance](https://doi.org/10.1002/ams2.739).
 
 **Related video:** Exact-question mapping not verified.
 
@@ -365,30 +365,30 @@ Exact examination and video question mapping pending. Related chapter-level prac
 
 </details>
 
-### Q37. A catheterized burn patient suddenly has no urine in the collection bag. The drainage tubing is visibly kinked beneath the bedrail. What should the nurse do first?
+### Q37. A clinician-directed adult burn protocol uses an initial urine output goal of 0.5 mL/kg/hour. What is the corresponding hourly goal for a 76-kg adult?
 
-**Question ID:** SWB-C02-037 | **Difficulty:** Medium | **Priority:** High | **Topic:** Unexpected urine drainage fault | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** SWB-C02-037 | **Difficulty:** Medium | **Priority:** High | **Topic:** Urine output weight-based target | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Correct the external kink safely and reassess drainage while continuing clinical assessment
-- **B.** Independently double the IV fluid rate
-- **C.** Remove the catheter without an order
-- **D.** Assume permanent renal failure
+- **A.** 38 mL/hour
+- **B.** 76 mL/hour
+- **C.** 152 mL/hour
+- **D.** 380 mL/hour
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Correct the external kink safely and reassess drainage while continuing clinical assessment**
+**Correct answer: A. 38 mL/hour**
 
-**A. Correct:** Visible kink urine flow ko mechanically obstruct kar sakta hai. Nurse safe drainage restore karke output reassess karti hai aur persistent oliguria ya deterioration report karti hai.
+**A. Correct:** 76 ko 0.5 se multiply karne par 38 mL/hour aata hai. Yeh specified protocol ka teaching target hai, actual resuscitation decision clinical perfusion aur serial assessment se hota hai.
 
-**B. Incorrect:** Fluid automatically double karne se overload ho sakta hai, especially agar measured output mechanical problem se low hai.
+**B. Incorrect:** 76 mL/hour tab milega jab 1 mL/kg/hour coefficient use karein, jo question mein stated nahi hai.
 
-**C. Incorrect:** Catheter removal independent first step nahi hai; existing indication aur local policy follow karni chahiye.
+**C. Incorrect:** 152 mL/hour 2 mL/kg/hour coefficient se aata hai. Given goal se yeh four times zyada hai.
 
-**D. Incorrect:** Sudden absent drainage se permanent renal failure prove nahi hota. Tubing patency aur patient status dono assess karo.
+**D. Incorrect:** 380 mL/hour 5 mL/kg/hour coefficient se aata hai. Stated decimal ko galat read karne se target ten times ho jaayega.
 
-**Exam clue:** Low measured output mein drainage system check bhi zaroori hai.
+**Exam clue:** Hourly goal = prescribed coefficient × kg.
 
-**Clinical reference:** [ut](https://med.uth.edu/surgery/burn-resuscitation-protocol/).
+**Clinical reference:** [Clinical guidance](https://med.uth.edu/surgery/burn-resuscitation-protocol/).
 
 **Related video:** Exact-question mapping not verified.
 
