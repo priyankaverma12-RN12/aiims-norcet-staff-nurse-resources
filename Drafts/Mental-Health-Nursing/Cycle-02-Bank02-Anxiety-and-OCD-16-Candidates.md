@@ -326,30 +326,27 @@
 
 </details>
 
-### Q29. A patient with obsessive fears silently repeats a phrase until it feels safe, but has no visible repetitive behaviour. Which treatment formulation is most accurate?
+### Q29. A patient with obsessive-compulsive disorder reports washing their hands repeatedly until the skin becomes cracked and painful. What is the most appropriate nursing plan alongside psychiatric treatment?
 
 **ID:** MH-C02-029 · **Difficulty:** Difficult · **Priority:** HIGH YIELD · Original nursing exam practice
 
-- **A.** The absence of visible rituals excludes compulsions
-- **B.** A visible handwashing ritual must be induced before treatment can begin
-- **C.** The mental repetition may be a compulsion and should be assessed in the ERP formulation
-- **D.** The phrase proves a thought disorder regardless of its function
+- **A.** Restrict all access to handwashing regardless of clinical need
+- **B.** Recommend stronger detergent to shorten each ritual
+- **C.** Assess the skin injury, provide indicated skin care and coordinate an individualized plan distinguishing necessary hygiene from compulsive washing
+- **D.** Delay skin assessment until every psychiatric symptom resolves
 
 <details><summary>Answer aur easy explanation dekho</summary>
 
-**Correct answer: C. The mental repetition may be a compulsion and should be assessed in the ERP formulation**
+**Correct answer: C. Assess the skin injury, provide indicated skin care and coordinate an individualized plan distinguishing necessary hygiene from compulsive washing**
 
-- **A.** Visible behaviour absent hone par bhi mental compulsion ho sakti hai. Assessment mein private rituals ko sensitively explore karna zaroori hai.
+- **A.** Hand hygiene infection prevention ke liye necessary ho sakti hai. Blanket restriction safe hygiene aur agreed psychiatric treatment dono ko compromise kar sakti hai.
+- **B.** Stronger detergent damaged skin ko further irritate kar sakta hai. Compulsive washing ka treatment stronger chemical use nahi hai.
+- **C.** Repeated washing se skin barrier damage ho sakta hai, isliye physical assessment aur indicated wound ya skin care important hain. Psychiatric team ke agreed plan se appropriate hygiene aur ritual ko distinguish karke dono needs address ki ja sakti hain.
+- **D.** Painful cracks ko psychiatric recovery tak ignore karna infection ya further injury ka risk badha sakta hai. Physical aur psychological care parallel chal sakti hai.
 
-- **B.** ERP existing symptom pattern ko target karti hai. Naya visible ritual induce karna treatment ka requirement nahi hai.
+**Exam clue:** OCD ritual se physical injury ho toh skin care aur psychiatric plan ko integrate karo.
 
-- **C.** Compulsions sirf visible actions nahi hote. Silent mental ritual distress neutralize karne ke liye repeat ho sakta hai, isliye clinician ko uska function assess karna chahiye.
-
-- **D.** Mental phrase ka function aur context samjhe bina thought disorder conclude nahi kar sakte. Obsession-related neutralization possible explanation hai.
-
-**Exam clue:** Mental rituals bhi compulsions ho sakte hain.
-
-[Clinical reference](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations) · [Nursing textbook](https://openstax.org/books/psychiatric-mental-health/pages/17-3-obsessive-compulsive-and-related-disorders) · **YouTube MCQ practice:** exact item and timestamp evidence pending.
+[Clinical reference](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations) · [Nursing textbook](https://openstax.org/books/psychiatric-mental-health/pages/17-3-obsessive-compulsive-and-related-disorders) · **YouTube practice:** exact mapping pending.
 
 </details>
 
