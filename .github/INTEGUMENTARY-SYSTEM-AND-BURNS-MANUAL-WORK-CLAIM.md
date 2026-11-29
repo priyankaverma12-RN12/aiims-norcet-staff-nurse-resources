@@ -1,5 +1,17 @@
 # Integumentary System and Burns manual chapter claim
 
+State: FREE
+Owner: none
+Scope: Cycle 03 existing PR123 continuation; no active write lease.
+Claimed UTC: none
+Expiry UTC: none
+
+Released after actual candidate PR123 opened: https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/pull/123. Candidate head 11a76ec8b1c783e43eaa88be92e0bb1138041acf, main observed 184671570c09cb94bdd4cae8cc663302679dd96c. All five banks authored, structurally validated 120 unique IDs/stems, 45 Easy/45 Medium/30 Difficult, 480 aligned option rationales and exact readback. Preserved all five source drafts and separate Q16/Q47 replacement handoff. Candidate blobs 09 d2dcbba7cb2458990f835b74267292ba47071094; 10 9c828ffa06c7946d8b46f4def0c80ed275c41d4e; 11 f14b658ac40b4967abf3f1a79f82aac09a0dd158; 12 e28daa263e565b3b65ea541b5705828409d88bc1; 13 8d834a64544edf5f281f75384a36c71a95f6a553. README e4d1978d185bf8c9f3e5f026e58ad96ef046afb3 and topic map 0c27d13e68229ba5a3e6585d5b0f02101153d9e8. Exactly seven chapter-local paths in PR. Earlier 35,040 bounded comparisons retained, zero exact; Q16 leprosy overlap resolved, Q47 nail referral duplicate resolved, Q72 SCC definition overlap resolved via Marjolin ulcer, Q88 ocular urgency duplicate replaced with ocular vs skin severity, Q117 compensatory sweating, Q119 iodine-starch mapping, Q98 absence vs reduction corrected. Additional focused heading review 224 old Skin/held and 64 Oncology including PR121 malignant fungating wound plus 60 Eye/ENT (blepharitis and assessment) found no equivalent revised objective by inspected terms; ocular rosacea manifestation/severity independent differs from MGD tear physiology/association/treatment. Not exhaustive semantic certification. Official 52/2023/OL Q30 burn urine output verified paper/key and image; 138/2016 Q80 chloasma related concept, degraded official OCR and official final key supported by secondary transcription, rendered source cache miss; 87/2025 key only. No added scored PYQ/mock or exact video playback claim. Required CI 46271086006 job 141371922033 in progress; checks/scripts, installation, catalog/metrics passed, browser integration still running. Latest main has disjoint website/navigation and pharmacology claim changes; reconcile and ensure actual final CI on applicable head before publication. Do not recreate PR, regenerate, or repeat completed screens. Check any outstanding focused semantic/clinical gaps, current concurrent PRs and navigation publication lease. Merge only eligible existing PR after actual CI success and final source/tree reconciliation. Verify production and synchronize exact counts. Last verified baseline 46253007471 23431 slots/20089 topic MCQs/Skin184. Expected Skin304 and +120 topic slots to actual latest baseline, not yet published. Preserve all other chapters, prior PRs, held archives, learner history and five automations.
+
+Prior lease:
+
+# Integumentary System and Burns manual chapter claim
+
 State: CLAIMED
 Owner: skin-cycle03-hair-nails-20261129
 Scope: own final isolated Cycle03 validation branch, seven chapter-local paths, targeted correction copies only. No untested scored main changes. Preserve Bank01–05 archive and concurrent PRs.
