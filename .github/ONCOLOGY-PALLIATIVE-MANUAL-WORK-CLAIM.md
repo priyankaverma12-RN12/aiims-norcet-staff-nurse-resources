@@ -1,10 +1,10 @@
 # Oncology and Palliative Care — manual work claim
 
-State: CLAIMED
-Owner: oncology-cycle03-bank05-20261129T1339Z
-Scope: Cycle03 Banks05–06 lymphoedema and lymphoma nursing draft only.
-Claimed UTC: 2026-11-29T13:39:00Z
-Expiry UTC: 2026-11-29T14:09:00Z
+State: FREE
+Owner: none
+Scope: Existing PR121 validation and release continuation only. No new authorship.
+Claimed UTC: none
+Expiry UTC: none
 
 Baseline production 46209877729/job 141180972078 SUCCESS: 22471 slots, 19129 topic MCQs; Oncology44, zero mock/PYQ. No open overlapping PR at selection. No live credit before deployment. Preserve learner history and five automations.
 
@@ -36,3 +36,8 @@ Actual draft commit 4b968357d1eeadf5bbc64ba49afb82e3c0e0a434, exact readback blo
 ## Bank05 in-progress checkpoint
 
 Draft 9d547e62251f4eadb37dd07e5ff445b446fff11d, blob b8a9a21b5665dc2bf07f61352f2cac08dab12bfa, exact readback 24 originals 9/9/6, 96 rationales. Targeted 3792 comparisons against 158 prior related stems zero exact or threshold hits; four prior draft blobs preserved. 96 cumulative, remaining24 (9/9/6),96 rationales. NCI/NICE/APTA/BIS/AHNS source results, India Lymphedema Foundation video, Kerala PSC 038/2014 reported item and official provisional key index only; official item/final key not paired. No scored credit. Continue Bank06 lymphoma distinct objectives only.
+
+
+## Released full Cycle03 candidate checkpoint — 29 November 2026
+
+Bank05 actual archive commit 9d547e62251f4eadb37dd07e5ff445b446fff11d, blob b8a9a21b5665dc2bf07f61352f2cac08dab12bfa; Bank06 actual archive commit 0ddca22e2951d10f17ac099ef7c82d0bbd4ac236, blob 8156022ba1c04ef19092ffe35b0e8d2f3b648730. Each has 24 originals (9 Easy/9 Medium/6 Difficult), 96 option rationales, exact readback and no key mismatch. All six source drafts preserved; all 120 IDs and normalized stems unique, 45/45/30, 480 rationales. No further generation. Integrated candidate PR121, head 47e97af9ceb1be37709feafd0ce0121fd4fbe633, tree 77564b0b076df348c880c471b5adcac5255e41e5, parent 4069adb1330fc6eab89855bc7dbcb16c93d33d4c. Seven intended chapter paths only. Candidate-only Q74 and Q81 replaced near published edema objectives with garment donning aid and lymphovenous anastomosis, Q110 replaced repeated drenching-sweat objective with negative peripheral blood flow cytometry limitation. Archived source banks unchanged. Three replacements screened against 134 related headings (402 cross-pairs zero exact/threshold); all 120 integrated stems against nine published Foundations/Respiratory/Endocrine mocks (1080 stems, 129600 comparisons, zero exact/threshold). New Bank05/06 prior-draft and related-bank comparisons 3792+4080 zero threshold. Bounded lexical/targeted semantic screening, not exhaustive global certification. Q38/Q41 microbial mechanism vs treatment, Q34 nonhealable wound-specific outcome vs general palliative goals, Q55/Q71 MRD term vs sampling interpretation, Q58/Q72 imaging selection vs specific diagnostic criterion are related but distinct tasks. Check only outstanding clinically material or semantic defects, no unchanged audit repeat. NCI/NICE/APTA/BIS/AHNS/ESR/EHA/Indian expert consensus evidence indexed; India Lymphedema Foundation video verified title/producer on its own resource page; lymphoma review and Voogly indexed titles, exact playback not verified. Kerala PSC 038/2014 mastectomy-related reported lead and official provisional key indexed, direct reported paper cache miss, original item/final booklet key not paired; no new scored PYQ/mock. Actual CI 46269642454/job 141367422414 running at last check, script/unit success, dependency install underway; do not claim full pass. Latest main at check 9eb5ee29b5ce8578cedd953a3c7f0716f58da2ef adds only disjoint shared reader claim relative to tested base. Reconcile current main including this release of own claim; preserve other owners. PR121 open draft, mergeable at last check. Verify actual final exact-head CI before eligible merge; no duplicate PR. Expected chapter284 only after deployment, prior root recorded23431 slots/20089 topics at46253007471, concurrent PR118 already merged and PR109 no longer open, check newer production for exact actual counts. Preserve PR111/113/119, reader scope, concurrent skin and other drafts, Fluids history-safe correction, learner history and five automations. No further authorship, no new scored credit yet. Next action final targeted eligibility review and existing PR121 publication, deploy and synchronize counts. Own claim released.
