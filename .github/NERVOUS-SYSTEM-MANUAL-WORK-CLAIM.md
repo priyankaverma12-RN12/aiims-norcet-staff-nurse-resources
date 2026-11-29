@@ -1,8 +1,10 @@
 # Nervous System manual chapter claim
 
-State: FREE
-Owner: none
-Scope: none
+State: CLAIMED
+Owner: nervous-cycle02-epilepsy-20261129
+Scope: isolated Bank10 epilepsy diagnostic and care draft; no live bank edits.
+Claimed UTC: 2026-11-29T04:36:51Z
+Expiry UTC: 2026-11-29T05:36:51.000Z
 
 ## Cycle 02 checkpoint — 29 November 2026
 Last owner: nervous-cycle02-diagnostic-care-20261129T0427Z
