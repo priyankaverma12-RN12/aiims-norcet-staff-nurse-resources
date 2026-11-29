@@ -303,6 +303,37 @@ try:
         # A chapter overview uses Assets/... relative to its own directory.
         page.goto(base + "?" + urlencode({"doc":"Chapters/Respiratory-System/README.md"}))
         ready(page)
+        # A section-specific index only presents its own resource category.
+        for scoped_path,kind in [
+            ("Chapters/Nursing-Foundations/Concepts/Nursing-Foundations-Topic-Coverage-Map.md","theory"),
+            ("Chapters/Nursing-Foundations/MCQs/Nursing-Foundations-Topic-Wise-MCQ-Index.md","mcq"),
+            ("Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-Test-Plan.md","mock"),
+            ("Chapters/Nursing-Foundations/Previous-Year-Questions/Nursing-Foundations-Previous-Year-Questions-Index.md","pyq"),
+            ("Chapters/Respiratory-System/External-Practice-MCQs/README.md","external"),
+        ]:
+            page.goto(base+"?"+urlencode({"doc":scoped_path}))
+            ready(page)
+            expect(page.locator(".compact-index")).to_have_attribute("data-scope",kind)
+            expect(page.locator(".index-resource-group")).to_have_count(1)
+            expect(page.locator(".index-resource-group")).to_have_attribute("data-kind",kind)
+            expect(page.locator("#original-index")).not_to_have_attribute("open","")
+            group=page.locator(".index-resource-group")
+            group.locator("summary").click()
+            assert group.locator(".index-link-list a[href]").evaluate_all("(els,kind)=>els.every(a=>{const p=new URL(a.href).searchParams.get('doc');return p&&indexLinkKind(p,getResourceMeta(p))===kind})",kind), scoped_path
+            if kind=="external":
+                expect(group.locator(".index-link-list a[href*=Medical-Surgical-Test-01-Imported-60]")).to_be_visible()
+            no_overflow(page)
+        page.goto(base+"?"+urlencode({"doc":"Chapters/Nursing-Foundations/Concepts/Nursing-Foundations-Topic-Coverage-Map.md"}))
+        ready(page)
+        expect(page.locator("#original-index a[href*='MCQs']").first).to_be_attached()
+        expect(page.locator(".compact-index a[href*='MCQs']")).to_have_count(0)
+        page.goto(base+"?"+urlencode({"doc":"Chapters/Respiratory-System/Revision/"}))
+        ready(page)
+        expect(page.locator(".file-card").first).to_be_visible()
+        assert page.locator(".file-card").evaluate_all("(els)=>els.every(a=>new URL(a.href).searchParams.get('doc').includes('/Revision/'))")
+        no_overflow(page)
+        page.goto(base+"?"+urlencode({"doc":"Chapters/Respiratory-System/README.md"}))
+        ready(page)
         verify_chapter_folders(page)
         original_index=page.locator("#original-index")
         if original_index.count():
