@@ -1,10 +1,10 @@
 # Gastrointestinal System manual chapter claim
 
-State: FREE
-Owner: none
-Scope: none; resume existing GI Cycle 02 PR115 only after acquiring claim.
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: gi-cycle02-final-release-20261129T051548Z
+Scope: Existing PR115 only, final targeted eligibility and reconcile/publish after actual CI; no new authorship.
+Claimed UTC: 2026-11-29T05:15:48Z
+Expiry UTC: 2026-11-29T05:45:48Z
 
 Last owner: gi-cycle02-obstruction-20261129
 Last checkpoint: af1dd0c61985fd6a29e8963a5076b6af8dcb9e76 (validation candidate)
