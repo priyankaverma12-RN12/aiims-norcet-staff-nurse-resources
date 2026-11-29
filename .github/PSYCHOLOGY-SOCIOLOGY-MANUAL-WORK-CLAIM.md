@@ -1,10 +1,10 @@
 # Psychology and Sociology — manual work claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: manual-psych-cycle02-social-change-20261129
+Scope: Reuse existing Bank08 draft and author new Cycle02 social change and collective behavior candidates only. No live publication before required build. Disjoint from all open PRs.
+Claimed UTC: 2026-11-29T05:15:00Z
+Expiry UTC: 2026-11-29T05:45:00Z
 
 Verified production 46205896970: 22,231 slots, 18,889 topic MCQs, Psychology and Sociology 4 topic/0 mock/0 PYQ. Next standard cycle 45 Easy/45 Medium/30 Difficult. No live credit before verified deployment.
 
