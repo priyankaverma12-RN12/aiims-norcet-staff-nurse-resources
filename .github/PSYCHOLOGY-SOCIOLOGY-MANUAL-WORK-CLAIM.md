@@ -1,10 +1,10 @@
 # Psychology and Sociology — manual work claim
 
-State: CLAIMED
-Owner: master-prompt-psych-pr116-release-20261129T0741Z
-Scope: PR116 release only, no new authorship.
-Claimed UTC: 2026-11-29T07:41:00Z
-Expiry UTC: End of current execution; explicit release
+State: FREE
+Owner: none
+Scope: PR116 merged; verify production and synchronize counts only.
+Claimed UTC: none
+Expiry UTC: none
 
 Verified production 46205896970: 22,231 slots, 18,889 topic MCQs, Psychology and Sociology 4 topic/0 mock/0 PYQ. Next standard cycle 45 Easy/45 Medium/30 Difficult. No live credit before verified deployment.
 
@@ -31,3 +31,8 @@ Preserved prior Bank08 draft blob 595ec082fba5b52ffecf133c51261f7d7b321ed3 (16 o
 ## Cycle 02 complete authorship and publication checkpoint — 29 November 2026
 
 All 120 originals authored, 45 Easy/45 Medium/30 Difficult, 480 individual Roman Hinglish rationales, 30 keys of each A/B/C/D, 120 unique IDs and normalized stems, all option/answer/rationale associations checked. Preserved Bank08/09 original drafts and new Bank10/11/12 drafts. Added 80 questions (30/30/20) in this run. Corrected one redundant IQ-scale objective PSY-C02-093 to historical Stanford-Binet adaptation. Final candidate PR116 head b7b64c467054bb3b9ed4e22066ca20b34ab7a442, tree f91dc8f2d87e9dc46c84d566f7aacf606068a0be, parent 76187380337d346f7503375da777d94306f022a9. Exact published-candidate bank blobs 2a3a3e9745b7230314e855a23c1312156f0d6101, a56766c5cc7031a55da2f9b6a63e9f880c241c11, e5ec5bb618f935f66b79c8e5f7cbfc9627c0c59b, 4a5d8cf2e6a85f8e93e5faa8010ea5c57a70b4ee, 0865157ed17ec758f6140df0fd03de20ec921f7f. All five remote readbacks match, question blocks preserved from final drafts. Chapter README 8ee0892cb063aa6378f7c450e863bb8b48b9ac24 and Notes & References 627a81ad25aaefc4c66781b51af8c4f8aecd13ed. Final chapter comparisons 14,880 plus 7,140 internal pairs zero exact or lexical Jaccard >=0.35 with >=3 shared filtered tokens. 80 new vs 126 related cross-chapter stems 10,080 pairs zero threshold hits, developmental 3,600 additional pairs zero hits. Earlier Bank08/09 screens retained. Bounded semantic screening, not repository-wide certification. Official Kerala PSC Staff Nurse Gr II 132/2021, A Q12 final D, related Erikson theory (already covered in child health), not a new scored PYQ. OpenStax, INC, WHO and APA guidance and indexed videos included, PDF visual screenshots and exact video playback unavailable. Actual CI 46230959107/job 141246411994 running at checkpoint. No authoring remains. Reconcile latest main and merge eligible PR116 only after required checks and concrete defects resolved. Latest verified baseline 23071 slots/19729 topic MCQs/Psychology124; expected 23191/19849/Psychology244 absent concurrent additions. Verify production and synchronize root/chapter README. Preserve PR109/111/113/115 and concurrent Informatics draft work. No mock/PYQ scored additions, no learner-history or automation changes. Own claim released for publication continuation.
+
+
+## Final PR116 merge checkpoint
+
+Exact reconciled head bb461e2fbc200e628ec5686fab104b82ff8fd888 required CI 46239288497/job141272221832 SUCCESS. Latest intervening main changes disjoint from seven Psychology candidate paths. Guarded merge succeeded at 883484027fd7068bc0600095e3e65bfcb933256e. Own release claim relinquished. Production verification and root/Psychology README synchronization pending. Baseline verified 23311 slots/19969 topic MCQs/Psychology124; expected 23431/20089/Psychology244 absent concurrent additions. No regeneration, repeated audit, learner history or automation edits.
