@@ -65,7 +65,7 @@
 **Difficulty:** Easy | **Topic:** National telemedicine service | **Priority:** High | **Provenance:** Original practice
 
 - **A.** National Health Mission financial accounting alone
-- **B.** eSanjeevani is not a clinical consultation service
+- **B.** CoWIN vaccination platform
 - **C.** e-Hospital appointment scheduling alone
 - **D.** eSanjeevani
 
@@ -74,7 +74,7 @@
 **Correct: D. eSanjeevani**
 
 - **A. Kyun galat?** Financial accounting funding records manage kar sakti hai. Clinician-patient remote interaction iska defining purpose nahi hai.
-- **B. Kyun galat?** eSanjeevani ka actual role teleconsultation facilitate karna hai. Is role ko deny karna incorrect hai.
+- **B. Kyun galat?** CoWIN vaccination registration aur related vaccination records se juda platform hai. Ye general remote medical consultation ke liye eSanjeevani ka replacement nahi hai.
 - **C. Kyun galat?** Appointment scheduling visit arrange karne ka administrative function hai. Scheduling alone remote medical consultation nahi hoti.
 - **D. Kyun sahi?** eSanjeevani national telemedicine service remote clinician consultations facilitate karti hai. Remote access travel barriers kam kar sakta hai jab case telemedicine ke liye suitable ho.
 
