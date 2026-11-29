@@ -1,10 +1,10 @@
 # Psychology and Sociology — manual work claim
 
 State: CLAIMED
-Owner: manual-psych-cycle02-social-change-20261129
-Scope: Reuse existing Bank08 draft and author new Cycle02 social change and collective behavior candidates only. No live publication before required build. Disjoint from all open PRs.
-Claimed UTC: 2026-11-29T05:15:00Z
-Expiry UTC: 2026-11-29T05:45:00Z
+Owner: manual-psych-cycle02-development-20261129
+Scope: Preserve Bank08/09, author developmental psychology and related uncovered objectives, no live release before CI.
+Claimed UTC: 2026-11-29T05:40:00Z
+Expiry UTC: 2026-11-29T06:10:00Z
 
 Verified production 46205896970: 22,231 slots, 18,889 topic MCQs, Psychology and Sociology 4 topic/0 mock/0 PYQ. Next standard cycle 45 Easy/45 Medium/30 Difficult. No live credit before verified deployment.
 
@@ -21,3 +21,8 @@ PR103 official Fluids evidence merged a0d8d239e0ae44bcb6c25ee91abd1201cb840ca4; 
 ## Cycle 02 Bank08 draft checkpoint — 29 November 2026
 
 16 new original candidates in Drafts/Psychology-and-Sociology/Cycle-02-Bank08-Cognition-Language-and-Problem-Solving-16-Candidates.md: 6 Easy, 6 Medium, 4 Difficult, 64 separate Roman Hinglish rationales, 16 clues, four correct answers per letter. 213 existing related stems from 12 banks screened (3408 cross-pairs), 0 normalized exact and 0 lexical threshold hits (Jaccard >=0.30, at least three shared filtered tokens). Bounded only; lexical adjudication and full semantic/clinical review outstanding. OpenStax 7.1–7.4 verified academic sources; CrashCourse publisher description indexed, exact question video and authenticated PYQ pending. Draft-only, no scored credit or actual candidate build yet. Remaining 104 originals (39 Easy,39 Medium,26 Difficult), 416 rationales. Preserve previous 124 live originals, drafts, learner history and other claims/automations. Release own claim. Verified production 46225027595: 22951 slots,19609 topic MCQs, Psychology124, subject to concurrent changes.
+
+
+## Cycle 02 Bank09 checkpoint — 29 November 2026
+
+Preserved prior Bank08 draft blob 595ec082fba5b52ffecf133c51261f7d7b321ed3 (16 originals, 6/6/4, 64 rationales). Added 24 original candidates in Drafts/Psychology-and-Sociology/Cycle-02-Bank09-Social-Change-Deviance-and-Collective-Behavior-24-Candidates.md exact blob 90b8bb15cdb114027a2307683827cdc554d2a865, prepared commit afd754056e6fd8d4e10d108904e37a22665c114a. New 9 Easy, 9 Medium, 6 Difficult, 96 individual Roman Hinglish rationales, 24 unique stems, IDs PSY-C02-017–040, six answer keys per letter. Parsed 24 answer blocks, correct option text and all four rationale labels aligned. New vs 140 existing chapter and draft stems: 3360 comparisons, zero normalized exact and zero Jaccard >=0.35 with three shared filtered tokens. This is bounded screening, not global semantic certification. Academic sources OpenStax Sociology 3e, official Kerala PSC syllabus and IGNOU BNS-105 Dec 2012 text extracted, PDF screenshots unavailable. No authenticated recruitment MCQ match, no exact video timestamp/channel verification. Further cross-category objective review and build remain outstanding. Cumulative 40 candidates (15 Easy,15 Medium,10 Difficult),160 rationales; remaining 80 (30/30/20),320 rationales. Latest verified production 46227781371:23071 slots,19729 topic MCQs,Psychology124. Draft-only, no live count credit. Preserve PR109/111/113/115, PR112/114 releases, all drafts, learner history, five automations. Release own claim. Continue existing Cycle 02 without regeneration or duplicate PR.
