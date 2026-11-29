@@ -2,6 +2,18 @@
 
 State: CLAIMED
 Owner: skin-cycle03-hair-nails-20261129
+Scope: own extension to final Bank05 sweat disorders and photosensitivity draft. Preserve Bank01–04 and correction handoff. No scored change.
+Claimed UTC: 2026-11-29T13:52:59.670Z
+Expiry UTC: 2026-11-29T14:22:59.670Z
+
+Bank04 ffed527b6e8c01b5b078734c27a62a39ff08ebc3 blob 88bfc54f64d1ab48f474cf7aefa0a1abe7bc7ccf. Total 96 candidates/384 rationales. Bank04 7428 comparisons including internal, zero exact, Q88 flag vs shingles ocular urgency for adjudication.
+
+Prior lease:
+
+# Integumentary System and Burns manual chapter claim
+
+State: CLAIMED
+Owner: skin-cycle03-hair-nails-20261129
 Scope: own extension to isolated Bank04 inflammatory facial and papulosquamous dermatoses. Preserve Bank01–03 and targeted replacement handoff. No live content edit.
 Claimed UTC: 2026-11-29T13:48:20.389Z
 Expiry UTC: 2026-11-29T14:18:20.389Z
