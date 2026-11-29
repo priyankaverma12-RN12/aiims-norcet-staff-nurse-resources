@@ -1,10 +1,10 @@
 # Gastrointestinal System manual chapter claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: gi-cycle02-obstruction-20261129
+Scope: Isolated Cycle 02 Bank07 adult bowel obstruction draft only. Preserve Bank06 and all other owners.
+Claimed UTC: 2026-11-29
+Expiry UTC: End of this execution, release explicitly
 
 Last owner: gi-b01-20261128-074752Z
 Last checkpoint: c5531a07dd395d711dc9389d472e34b1f2d6e2dc
