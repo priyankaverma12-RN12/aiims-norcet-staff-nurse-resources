@@ -2,6 +2,18 @@
 
 State: CLAIMED
 Owner: nme-cycle02-budget-20261129
+Scope: final NME Cycle02 isolated validation branch and chapter-local navigation only. Preserve all five original drafts, PR109/110/111, other claims and learner history. No scored main update before actual CI and eligibility.
+Claimed UTC: 2026-11-29T04:20:01.251Z
+Expiry UTC: 2026-11-29T04:50:01.251Z
+
+Bank10 checkpoint 23c71f0fcf2360bf837060ccd98fc9592b9019ec blob ab6be3247aa87963df476c4cb00cf98ac3833587. All 120 authored and 480 rationales. Known cross-chapter overlaps Q3, Q73, Q81 and Q95 to be corrected only in candidate copies, archive intact.
+
+Prior lease history:
+
+# Nursing Management and Education manual claim
+
+State: CLAIMED
+Owner: nme-cycle02-budget-20261129
 Scope: own continuation extended to Bank10 organizational management draft only; preserve Banks06–09 exact blobs and concurrent PRs.
 Claimed UTC: 2026-11-29T04:13:55.892Z
 Expiry UTC: 2026-11-29T04:43:55.892Z
