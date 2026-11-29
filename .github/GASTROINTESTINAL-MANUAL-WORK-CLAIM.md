@@ -2,7 +2,7 @@
 
 State: CLAIMED
 Owner: gi-cycle02-obstruction-20261129
-Scope: Isolated Cycle 02 Bank10 esophageal motility and achalasia draft only. Bank09 committed 12c01b9660185d7d085bf0a91d98307d0c0844a1. Preserve Banks06–09 and other owners.
+Scope: Cycle 02 isolated validation branch and PR; all 120 drafts preserved. Correct known overlaps, validate publication copies and coordinate main without modifying other owners.
 Claimed UTC: 2026-11-29
 Expiry UTC: End of this execution, release explicitly
 
