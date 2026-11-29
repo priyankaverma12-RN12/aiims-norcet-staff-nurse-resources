@@ -407,30 +407,27 @@
 
 </details>
 
-### Q16. A rehabilitation programme reports that eight of ten participants completed supervised meal preparation, but only three later prepared a meal independently at home. Which evaluation is most defensible?
+### Q16. A rehabilitation service reports fewer hospital admissions but a patient says the programme has not helped them reconnect with personally meaningful activities. Which evaluation approach is most appropriate?
 
 **ID:** MH-C02-016 · **Difficulty:** Difficult · **Priority:** HIGH YIELD · Original nursing exam practice
 
-- **A.** Supervised skill acquisition is promising, but real-world independence requires further assessment and transfer support
-- **B.** The programme has achieved independent living in eighty percent of participants
-- **C.** The home results prove that supervised practice has no value
-- **D.** The programme should report thirteen successful participants by adding both outcomes
+- **A.** Assess patient-reported recovery alongside service-use outcomes
+- **B.** Treat reduced admissions as proof that every personal recovery goal was achieved
+- **C.** Replace the patient's recovery assessment with staff attendance records only
+- **D.** Discontinue evaluation because hospitalization is the only relevant outcome
 
 <details><summary>Answer aur easy explanation dekho</summary>
 
-**Correct answer: A. Supervised skill acquisition is promising, but real-world independence requires further assessment and transfer support**
+**Correct answer: A. Assess patient-reported recovery alongside service-use outcomes**
 
-- **A.** Eight participants ka supervised task completion ek positive process outcome hai. Home independence sirf three mein documented hai, isliye transfer barriers assess karke real-world support plan karna chahiye.
+- **A.** Hospital admissions kam hona service-level improvement dikha sakta hai, lekin personal recovery mein meaningful activities, hope aur participation bhi important hain. Patient ka own experience include karne se team ko pata chalta hai ki kaunse outcomes abhi unmet hain.
+- **B.** Reduced admissions useful indicator hai, lekin isse har individual goal achieve hona prove nahi hota. Recovery ke different dimensions separately assess karne chahiye.
+- **C.** Attendance records session participation batate hain, patient ko life mein kya benefit mila yeh directly nahi batate. Patient-reported outcomes ko replace karna incomplete evaluation hoga.
+- **D.** Hospitalization important outcome hai, par community functioning aur personal recovery bhi rehabilitation ke goals hain. Evaluation mein meaningful outcomes continue karne chahiye.
 
-- **B.** Eighty percent supervised completion ko independent living kehna outcome definitions ko mix karta hai. Independent home task ka observed proportion thirty percent hai.
+**Exam clue:** Service-use measures aur personal recovery outcomes ko separately assess karo.
 
-- **C.** Home outcome low hona supervised practice ko worthless prove nahi karta. Skill transfer, environment aur support factors evaluate karne chahiye.
-
-- **D.** Dono outcomes same ten participants par measure hue hain. Inko add karke thirteen successful people report karna double counting hoga.
-
-**Exam clue:** Supervised performance aur independent real-world outcome separately report karo.
-
-[Clinical reference](https://www.nice.org.uk/guidance/ng181/chapter/Recommendations) · [Additional rehabilitation guidance](https://www.nice.org.uk/guidance/ng181/chapter/Recommendations) · **YouTube practice:** exact question match and timestamp not verified. [Related topic lecture](https://www.youtube.com/watch?v=9uNVZB9i7Eo) (indexed description, not playback verified).
+[Clinical reference](https://www.nice.org.uk/guidance/ng181/chapter/Recommendations) · **YouTube practice:** exact question and timestamp pending.
 
 </details>
 
