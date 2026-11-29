@@ -61,23 +61,30 @@ async function showMetrics(){
  select.onchange=()=>{const u=new URL(location.href);if(select.value)u.searchParams.set('chapter',select.value);else u.searchParams.delete('chapter');history.replaceState(history.state,'',u.href);draw()};draw();
 }
 function isIndexDocument(p){return /\/(?:README|[^/]*[- ]Index|[^/]*-Topic-Coverage-Map|[^/]*-Mock-Test-Plan)\.md$/i.test(p)&&!p.includes('/Mock-Tests/Original-Only-')}
+// A chapter overview can aggregate categories; a section index must not.
+const indexSectionKinds=Object.freeze({'Concepts':'theory','MCQs':'mcq','Mock-Tests':'mock','Previous-Year-Questions':'pyq','External-Practice-MCQs':'external','Revision':'revision'});
+function indexScopeKind(p){return indexSectionKinds[p.split('/')[2]]||null}
+function indexLinkKind(target,meta){const folder=target.split('/')[2];return meta.type==='Mock test'||meta.type==='Draft question set'?'mock':indexSectionKinds[folder]||'other'}
+function indexKindLabel(kind){return ({external:'External practice',revision:'Revision'}[kind]||studyFolderLabel(kind))}
 function compactIndex(content,p,catalog){
  if(!isIndexDocument(p)||!catalog)return;
  // Preserve the existing rendered DOM and named anchors; put long index notes behind a disclosure.
  const title=content.querySelector('h1');if(!title||title.parentElement!==content)return;
- const groups=new Map(),seen=new Set();
+ const scope=indexScopeKind(p),groups=new Map(),seen=new Set();
  for(const a of content.querySelectorAll('a[href]')){
   let target;try{const u=new URL(a.href);if(u.origin!==location.origin||!u.searchParams.has('doc'))continue;target=u.searchParams.get('doc')}catch{continue}
   if(!safe(target)||target===p||seen.has(a.href)||!a.textContent.trim())continue;
-  const folder=target.split('/')[2]||'Overview',meta=getResourceMeta(target),label=meta.type==='Mock test'||meta.type==='Draft question set'?'mock':({'Concepts':'theory','MCQs':'mcq','Mock-Tests':'mock','Previous-Year-Questions':'pyq'}[folder]||'other');
+  const label=indexLinkKind(target,getResourceMeta(target));
+  if(scope&&label!==scope)continue;
   seen.add(a.href);if(!groups.has(label))groups.set(label,[]);groups.get(label).push({text:linkTitle(target,a.href,a.textContent.trim()),href:a.href,path:target});
  }
- if(!groups.size)return;
+ if(!groups.size&&!scope)return;
  const panel=node('section',undefined,'compact-index');
+ if(scope){panel.dataset.scope=scope;const guide=node('p','Showing '+indexKindLabel(scope).toLowerCase()+' resources only. Use the chapter tabs for other study sections. Original notes and cross-references are preserved below.','muted');panel.append(guide)}
  const filter=node('input');filter.type='search';filter.placeholder='Find a topic or study resource…';filter.setAttribute('aria-label','Find a topic in this index');panel.append(filter);mountInlineSearch(filter);const groupList=node('div',undefined,'index-resource-groups');panel.append(groupList);
- function draw(){groupList.replaceChildren();const query=filter.value.trim().toLowerCase();for(const kind of ['theory','mcq','mock','pyq','other']){const links=groups.get(kind)||[],label=studyFolderLabel(kind),matches=links.filter(l=>!query||(l.text+' '+label).toLowerCase().includes(query));if(!matches.length&&(query||kind==='other'||!/^Chapters\/[^/]+\/README\.md$/.test(p)))continue;const section=node('details',undefined,'index-resource-group');section.dataset.kind=kind;const summary=node('summary');summary.append(node('strong',label));if(kind==='theory'){const unique=new Set(matches.map(l=>l.path).filter(path=>getResourceMeta(path).type==='Theory'&&!getResourceMeta(path).draft));summary.append(node('span',theoryCountText(unique.size)+' linked here'))}else summary.append(node('span',countPhrase(matches.length,'study item')));const status=node('small',undefined,'index-study-status'),paths=new Set(matches.map(l=>l.path));summary.querySelector('strong').append(bindScopeStatus(status,(progressCatalog||[]).filter(r=>paths.has(r.path)),' · '));section.append(summary);const list=node('div',undefined,'index-link-list');for(const l of matches){const a=node('a',l.text);a.href=l.href;list.append(resourceCardWithProgress(a,l.path))}if(!matches.length)list.append(node('p','No linked resources yet.','muted'));section.append(list);groupList.append(section)}if(!groupList.children.length)groupList.append(node('p','No matching resources.','muted'))}
+ function draw(){groupList.replaceChildren();const query=filter.value.trim().toLowerCase();for(const kind of (scope?[scope]:['theory','mcq','mock','pyq','external','revision','other'])){const links=groups.get(kind)||[],label=indexKindLabel(kind),matches=links.filter(l=>!query||(l.text+' '+label).toLowerCase().includes(query));if(!matches.length&&(query||!scope&&(!['theory','mcq','mock','pyq'].includes(kind)||!/^Chapters\/[^/]+\/README\.md$/.test(p))))continue;const section=node('details',undefined,'index-resource-group');section.dataset.kind=kind;const summary=node('summary');summary.append(node('strong',label));if(kind==='theory'){const unique=new Set(matches.map(l=>l.path).filter(path=>getResourceMeta(path).type==='Theory'&&!getResourceMeta(path).draft));summary.append(node('span',theoryCountText(unique.size)+' linked here'))}else summary.append(node('span',countPhrase(matches.length,'study item')));const status=node('small',undefined,'index-study-status'),paths=new Set(matches.map(l=>l.path));summary.querySelector('strong').append(bindScopeStatus(status,(progressCatalog||[]).filter(r=>paths.has(r.path)),' · '));section.append(summary);const list=node('div',undefined,'index-link-list');for(const l of matches){const a=node('a',l.text);a.href=l.href;list.append(resourceCardWithProgress(a,l.path))}if(!matches.length)list.append(node('p','No linked resources yet.','muted'));section.append(list);groupList.append(section)}if(!groupList.children.length)groupList.append(node('p','No matching resources.','muted'))}
  filter.oninput=draw;draw();
- const original=node('details',undefined,'original-index');original.id='original-index';original.append(node('summary','Full original index and study notes'));const nodes=[...content.childNodes];for(const n of nodes)if(n!==title)original.append(n);content.append(panel,original);
+ const original=node('details',undefined,'original-index');original.id='original-index';original.append(node('summary',scope?'Original study notes and cross-references':'Full original index and study notes'));const nodes=[...content.childNodes];for(const n of nodes)if(n!==title)original.append(n);content.append(panel,original);
 }
 function openAnchor(hash){
  if(!hash)return;

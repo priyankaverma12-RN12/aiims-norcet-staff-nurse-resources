@@ -51,7 +51,7 @@ with sync_playwright() as p:
             raise AssertionError("Published JSON does not exactly match deployment snapshot: "+filename)
         print("Published JSON exact readback:",filename,flush=True)
     # Compare public versioned assets with the exact checked-out deployment bytes.
-    asset_versions={"styles.css":"12.12-practice","app.js":"12.12-practice","titles.js":"11.4.1","progress.js":"12.11","routine.js":"12.11-personal","study-ui.js":"12.11","quiz.js":"12.12-practice","media.js":"11.9.2","favicon.svg":"1"}
+    asset_versions={"styles.css":"12.12-practice","app.js":"12.12-practice","titles.js":"11.4.1","progress.js":"12.11","routine.js":"12.11-personal","study-ui.js":"12.14-section-index","quiz.js":"12.12-practice","media.js":"11.9.2","favicon.svg":"1"}
     for filename,version in asset_versions.items():
         response=api.get(urljoin(base,filename)+"?v="+version+"&build="+commit,headers={"Cache-Control":"no-cache"})
         assert response.ok and response.body()==(site/filename).read_bytes(), f"Published asset differs: {filename}"
@@ -409,6 +409,24 @@ with sync_playwright() as p:
         expect(page.locator("#original-index")).to_have_attribute("open","")
         assert page.locator("#original-index a[href]").count()>0
         fit()
+        # Published section isolation at both desktop and mobile viewports.
+        for scoped_path,kind in [
+            ("Chapters/Nursing-Foundations/Concepts/Nursing-Foundations-Topic-Coverage-Map.md","theory"),
+            ("Chapters/Nursing-Foundations/MCQs/Nursing-Foundations-Topic-Wise-MCQ-Index.md","mcq"),
+            ("Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-Test-Plan.md","mock"),
+            ("Chapters/Nursing-Foundations/Previous-Year-Questions/Nursing-Foundations-Previous-Year-Questions-Index.md","pyq"),
+        ]:
+            go({"doc":scoped_path})
+            ready()
+            expect(page.locator(".compact-index")).to_have_attribute("data-scope",kind)
+            expect(page.locator(".index-resource-group")).to_have_count(1)
+            expect(page.locator(".index-resource-group")).to_have_attribute("data-kind",kind)
+            expect(page.locator("#original-index")).not_to_have_attribute("open","")
+            group=page.locator(".index-resource-group")
+            group.locator("summary").click()
+            assert group.locator(".index-link-list a[href]").evaluate_all("(els,kind)=>els.every(a=>{const p=new URL(a.href).searchParams.get('doc');return p&&indexLinkKind(p,getResourceMeta(p))===kind})",kind), scoped_path
+            fit()
+        print(f"Section-specific index isolation passed at {width}x{height}.",flush=True)
         go({"doc":"Chapters/Nursing-Foundations/Previous-Year-Questions/01-Nursing-Process-Reported-Evidence.md"})
         ready()
         card=page.locator(".pyq-card").first
