@@ -1,6 +1,6 @@
 # Pharmacology Cycle 02 — autonomic drug actions and safety (24 candidates)
 
-**DRAFT — not scored or publication-ready.** 24 independently authored original English practice questions for HP Staff Nurse, HPRCA and NORCET, 9 Easy / 9 Medium / 6 Difficult, 96 individual Roman Hinglish rationales. No verified PYQ claim. Clinical scenarios are educational and do not authorize independent medication changes. Full targeted and cross-category screening, clinical review, final candidate build and live integration pending.
+**DRAFT — not scored or publication-ready.** 24 independently authored original English practice questions for HP Staff Nurse, HPRCA and NORCET, 9 Easy / 9 Medium / 6 Difficult, 96 individual Roman Hinglish rationales. No verified PYQ claim. Clinical scenarios are educational and do not authorize independent medication changes. Initial bounded screen: 24 candidates versus 305 numbered headings in 12 related banks (7,320 comparisons), zero exact matches and two lexical hits concerning different objectives (Q6 beta blocker identification versus beta-2 signaling, Q7 prazosin identification versus alpha-1 signaling). This screen was on the first draft. Q4, Q21, Q22 and Q23 then replaced to remove answer cueing and repeated reflex, onset and reversal objectives. Screen replacements and remaining corpus before eligibility. Full cross-category screening, clinical review, final candidate build and live integration pending.
 
 ### Q1. Which pharmacological term describes a drug that reproduces the effects of parasympathetic stimulation at its target?
 
@@ -89,32 +89,32 @@
 
 </details>
 
-### Q4. Pilocarpine belongs to which drug class when used as a muscarinic agonist in eye treatment?
+### Q4. Which direct-acting cholinergic drug may be prescribed to increase salivary secretion in Sjögren syndrome-associated dry mouth?
 
-**Question ID:** PHARM-C02-004 | **Difficulty:** Easy | **Priority:** High | **Topic:** Ophthalmic cholinergic classification | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** PHARM-C02-004 | **Difficulty:** Easy | **Priority:** High | **Topic:** Oral pilocarpine indication | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Beta blocker
-- **B.** Alpha blocker
-- **C.** Osmotic diuretic
-- **D.** Direct-acting cholinergic agonist
+- **A.** Prazosin
+- **B.** Propranolol
+- **C.** Glycopyrrolate
+- **D.** Pilocarpine
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Direct-acting cholinergic agonist**
+**Correct answer: D. Pilocarpine**
 
-**A. Incorrect:** Beta blockers adrenergic beta receptors block karte hain. Pilocarpine ka target muscarinic receptor hai.
+**A. Incorrect:** Prazosin alpha-1 adrenergic receptor block karta hai. Iska intended role saliva secretion badhana nahi hai.
 
-**B. Incorrect:** Alpha blockers adrenergic receptors par action karte hain, pilocarpine ki classification nahi.
+**B. Incorrect:** Propranolol beta adrenergic receptor blocker hai. Salivary glands ke muscarinic receptor stimulation ka kaam nahi karta.
 
-**C. Incorrect:** Osmotic diuretics water movement par osmotic effect produce karte hain. Pilocarpine directly cholinergic receptor stimulate karta hai.
+**C. Incorrect:** Glycopyrrolate muscarinic receptor block karta hai aur dry mouth ko worsen kar sakta hai. Isliye xerostomia ke liye salivary stimulant nahi.
 
-**D. Correct:** Pilocarpine receptor par directly act karta hai. Eye mein pupil aur ciliary muscle ke muscarinic effects clinically useful ho sakte hain.
+**D. Correct:** Oral pilocarpine muscarinic receptors stimulate karke salivary secretion badha sakta hai. Sjögren syndrome mein dry mouth ke selected patients ke liye clinician is treatment ko consider kar sakta hai. Nurse suitability aur cholinergic adverse effects monitor karti hai.
 
-**Exam clue:** Pilocarpine = direct muscarinic agonist.
+**Exam clue:** Saliva stimulate karna hai, muscarinic blocker nahi agonist.
 
-**Clinical reference:** [Relevant academic or product-label source](https://openstax.org/books/pharmacology/pages/10-2-cholinergic-drugs).
+**Clinical reference:** [Relevant academic or product-label source](https://www.ncbi.nlm.nih.gov/books/NBK548815/).
 
-**Related practice video:** [Drugs acting on Autonomic Nervous System (ANS) MCQs part-1](https://www.youtube.com/watch?v=BOUFvCR-BlY). Indexed topic coverage only, exact item or timestamp not verified.
+**Related practice video:** [ANS MCQ practice](https://www.youtube.com/watch?v=BOUFvCR-BlY), chapter-level lead, exact item or timestamp not verified.
 
 </details>
 
@@ -582,90 +582,90 @@
 
 </details>
 
-### Q21. During a controlled pharmacology demonstration, phenylephrine is given to a preparation with an intact arterial baroreflex. The same intervention is then modeled without that reflex while vascular alpha-1 responsiveness remains unchanged. Which change is most likely in the second model?
+### Q21. A patient recently received phenoxybenzamine and the clinical team is assessing a prolonged alpha-blocking effect after the drug has been discontinued. Which property best explains the persistence?
 
-**Question ID:** PHARM-C02-021 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Mixed adrenergic and reflex effects | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** PHARM-C02-021 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Persistent irreversible alpha blockade | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Vascular contraction may persist but reflex heart-rate slowing is attenuated
-- **B.** Alpha-1 receptors automatically become beta-2 receptors
-- **C.** The direct vascular effect necessarily disappears
-- **D.** All autonomic drug effects become identical
+- **A.** Covalent alpha-receptor binding can prolong blockade until functional receptors are replaced
+- **B.** The drug only blocks muscarinic receptors reversibly
+- **C.** Its entire pharmacological effect ends when oral absorption stops
+- **D.** It permanently activates beta-2 receptors
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Vascular contraction may persist but reflex heart-rate slowing is attenuated**
+**Correct answer: A. Covalent alpha-receptor binding can prolong blockade until functional receptors are replaced**
 
-**A. Correct:** Direct alpha-1 vascular stimulation aur baroreflex mediated pulse response separate mechanisms hain. Reflex absent hone par vascular response persist kar sakta hai, jabki reflex slowing kam ho sakti hai.
+**A. Correct:** Phenoxybenzamine alpha receptors ke saath covalent binding karta hai. Isliye receptor blockade ka duration sirf plasma se free drug hatne par depend nahi karta. Functional receptors ki recovery ke dauran BP aur orthostatic symptoms ka clinician-directed monitoring important rehta hai.
 
-**B. Incorrect:** Reflex circuit change hone se receptor identity convert nahi hoti. Alpha-1 receptor pharmacology same assumption ke under preserved hai.
+**B. Incorrect:** Phenoxybenzamine adrenergic alpha blocker hai, muscarinic blocker nahi. Iski prolonged action irreversible receptor interaction se related hai.
 
-**C. Incorrect:** Vascular contraction direct receptor response hai. Reflex remove hone se direct effect necessarily disappear nahi hota.
+**C. Incorrect:** Oral absorption stop hone se nayi drug entry ruk sakti hai, lekin pehle se inactivated receptors ka effect persist kar sakta hai.
 
-**D. Incorrect:** Autonomic drugs alag receptor targets aur mechanisms use karte hain. Ek reflex circuit remove hone se sab effects identical nahi ho jaate.
+**D. Incorrect:** Drug alpha receptors block karta hai, beta-2 ko permanently activate nahi karta. Beta responses ka relatively unopposed hona direct beta agonism nahi hai.
 
-**Exam clue:** Direct drug action aur physiological reflex ko separate rakho.
+**Exam clue:** Irreversible receptor action ka duration plasma level se alag ho sakta hai.
 
-**Clinical reference:** [Relevant academic or product-label source](https://www.ncbi.nlm.nih.gov/sites/books/NBK538180/).
+**Clinical reference:** [Relevant academic or product-label source](https://accesspharmacy.mhmedical.com/content.aspx?bookid=3461&sectionid=285590454).
 
-**Related practice video:** [Drugs acting on Autonomic Nervous System (ANS) MCQs part-1](https://www.youtube.com/watch?v=BOUFvCR-BlY). Indexed topic coverage only, exact item or timestamp not verified.
+**Related practice video:** [ANS MCQ practice](https://www.youtube.com/watch?v=BOUFvCR-BlY), chapter-level lead, exact item or timestamp not verified.
 
 </details>
 
-### Q22. A patient receives a newly prescribed clonidine patch after a clinician has discontinued prior antihypertensive therapy. The patient has persistently elevated blood pressure within the first few hours, without new symptoms. Which response best reflects the formulation-specific issue?
+### Q22. An adult wearing a clonidine transdermal system with an aluminum backing is scheduled for MRI. Which product-specific action supports safe preparation without interrupting treatment unsafely?
 
-**Question ID:** PHARM-C02-022 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Clonidine transdermal timing | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** PHARM-C02-022 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Aluminized clonidine patch and MRI | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Apply several extra patches without authorization
-- **B.** Recognize delayed therapeutic onset, reassess and promptly clarify the transition plan with the prescriber
-- **C.** Declare the medicine permanently ineffective from this observation
-- **D.** Assume blood pressure measurement is unnecessary for the next three days
+- **A.** Cover the patch with additional metal foil
+- **B.** Alert MRI and prescribing teams, arrange removal as required by the product instructions and coordinate a replacement plan
+- **C.** Assume the patch is safe because it contains no implanted electronics
+- **D.** Cut the patch into pieces and leave them attached
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Recognize delayed therapeutic onset, reassess and promptly clarify the transition plan with the prescriber**
+**Correct answer: B. Alert MRI and prescribing teams, arrange removal as required by the product instructions and coordinate a replacement plan**
 
-**A. Incorrect:** Extra patches systemic exposure badha sakte hain aur later excessive effect ka risk create karte hain. Nurse independent dose escalation nahi karti.
+**A. Incorrect:** Additional metal foil MRI-related heating risk ko reduce karne ka approved method nahi hai. Product instructions aur MRI safety protocol follow karna chahiye.
 
-**B. Correct:** Initial transdermal clonidine therapeutic concentration attain karne mein time le sakta hai. Early BP reading ko patient status aur transition plan ke saath review karna chahiye. Severe BP ya warning symptoms par urgent protocol follow karo.
+**B. Correct:** Aluminized backing MRI mein skin burn ka risk create kar sakti hai. Is product ki instructions scan se pehle removal recommend karti hain. Nurse MRI team aur prescriber ke saath medication continuity, replacement timing aur BP monitoring coordinate karti hai.
 
-**C. Incorrect:** First few hours patch ka full effect judge karne ke liye sufficient nahi ho sakte. Clinical response aur timing dono assess karo.
+**C. Incorrect:** Implanted electronics absent hone se metallic patch automatically MRI-safe nahi ho jata. Backing material aur label warning verify karna important hai.
 
-**D. Incorrect:** Delayed onset ka matlab monitoring delay karna nahi. BP aur symptoms ka timely follow-up important hai.
+**D. Incorrect:** Patch cut karne se drug delivery system damage ho sakta hai aur metal pieces ka risk remain kar sakta hai. Manufacturer guidance ke bina modification mat karo.
 
-**Exam clue:** Delayed onset ko early failure samajh kar extra patch mat lagao.
+**Exam clue:** MRI se pehle patch material aur removal-replacement plan verify karo.
 
 **Clinical reference:** [Relevant academic or product-label source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=05d520bf-3ab7-4337-9f38-4418e5e7e1e9).
 
-**Related practice video:** [Drugs acting on Autonomic Nervous System (ANS) MCQs part-1](https://www.youtube.com/watch?v=BOUFvCR-BlY). Indexed topic coverage only, exact item or timestamp not verified.
+**Related practice video:** [ANS MCQ practice](https://www.youtube.com/watch?v=BOUFvCR-BlY), chapter-level lead, exact item or timestamp not verified.
 
 </details>
 
-### Q23. In a monitored anesthetic recovery setting, a patient has residual nondepolarizing neuromuscular blockade. A trainee suggests substituting atropine alone for prescribed neostigmine-based reversal. Which distinction explains why that substitution is inappropriate?
+### Q23. A child could access a used clonidine patch discarded after its prescribed wearing period. Why does the nurse still teach secure disposal according to the product instructions?
 
-**Question ID:** PHARM-C02-023 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Muscarinic versus nicotinic medication action | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
+**Question ID:** PHARM-C02-023 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Used transdermal system residual medicine | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)
 
-- **A.** Atropine increases acetylcholine at all synapses by enzyme inhibition
-- **B.** Neostigmine directly blocks every muscarinic receptor
-- **C.** Atropine antagonizes muscarinic receptors, whereas neostigmine increases acetylcholine available at the neuromuscular junction
-- **D.** Both drugs are interchangeable because they are classified as autonomic medicines
+- **A.** A used patch necessarily contains no clonidine
+- **B.** Only an unused patch can cause drug exposure
+- **C.** Residual clonidine may remain in the used system and accidental exposure can be harmful
+- **D.** Folding or securing the patch increases its intended delivery to the patient
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Atropine antagonizes muscarinic receptors, whereas neostigmine increases acetylcholine available at the neuromuscular junction**
+**Correct answer: C. Residual clonidine may remain in the used system and accidental exposure can be harmful**
 
-**A. Incorrect:** Atropine acetylcholinesterase inhibitor nahi. Yeh muscarinic receptor antagonist hai, isliye acetylcholine availability ko neostigmine jaisa increase nahi karta.
+**A. Incorrect:** Transdermal system ka intended delivery period end hone ka matlab reservoir mein drug zero hona nahi hai. Used patch ko harmless samajhna unsafe ho sakta hai.
 
-**B. Incorrect:** Neostigmine acetylcholinesterase inhibit karta hai. Muscarinic receptor blockade iska direct mechanism nahi.
+**B. Incorrect:** Used patch mein remaining medicine ho sakti hai. Accidental skin contact ya mouthing se child ko drug exposure ka risk ho sakta hai.
 
-**C. Correct:** Nondepolarizing blockade nicotinic neuromuscular transmission se related hai. Neostigmine acetylcholine availability increase karke selected blockade reversal mein help kar sakta hai. Atropine alone equivalent reversal nahi. Clinician-directed dosing aur objective recovery monitoring required hai.
+**C. Correct:** Used clonidine patch mein residual active drug remain kar sakti hai. Product-specific disposal instructions follow karo, children aur pets ki access se door rakho. Suspected exposure mein urgent medical advice lo.
 
-**D. Incorrect:** Broad drug category same hone se mechanisms interchangeable nahi ho jaate. Exact drug, indication aur monitoring verify karna chahiye.
+**D. Incorrect:** Secure disposal ka purpose unintended exposure prevent karna hai. Discarded system ko patient treatment continue karne ke liye use nahi karna chahiye.
 
-**Exam clue:** Reversal drug aur muscarinic adverse-effect blocker interchangeable nahi.
+**Exam clue:** Used patch bhi active drug retain kar sakta hai.
 
-**Clinical reference:** [Relevant academic or product-label source](https://openstax.org/books/pharmacology/pages/10-2-cholinergic-drugs).
+**Clinical reference:** [Relevant academic or product-label source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=05d520bf-3ab7-4337-9f38-4418e5e7e1e9).
 
-**Related practice video:** [Drugs acting on Autonomic Nervous System (ANS) MCQs part-1](https://www.youtube.com/watch?v=BOUFvCR-BlY). Indexed topic coverage only, exact item or timestamp not verified.
+**Related practice video:** [ANS MCQ practice](https://www.youtube.com/watch?v=BOUFvCR-BlY), chapter-level lead, exact item or timestamp not verified.
 
 </details>
 
