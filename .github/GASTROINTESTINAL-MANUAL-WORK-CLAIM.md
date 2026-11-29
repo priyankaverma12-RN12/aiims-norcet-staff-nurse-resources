@@ -2,7 +2,7 @@
 
 State: CLAIMED
 Owner: gi-cycle02-obstruction-20261129
-Scope: Isolated Cycle 02 Bank09 anorectal disorders draft only. Bank08 committed 572fdeb12e1da67d1bbcecba897b1d87a33c9fd6. Preserve Banks06–08 and all other owners.
+Scope: Isolated Cycle 02 Bank10 esophageal motility and achalasia draft only. Bank09 committed 12c01b9660185d7d085bf0a91d98307d0c0844a1. Preserve Banks06–09 and other owners.
 Claimed UTC: 2026-11-29
 Expiry UTC: End of this execution, release explicitly
 
