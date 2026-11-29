@@ -1,5 +1,17 @@
 # Nursing Management and Education manual claim
 
+State: CLAIMED
+Owner: nme-cycle02-education-20261129T0314Z
+Scope: Cycle 02 new original nursing education curriculum and teaching methods draft only, 120 target 45/45/30. No live navigation, other chapter or learner-storage edits. PR40 merged; preserve its 100 originals.
+Claimed UTC: 2026-11-29T03:14:00Z
+Expiry UTC: 2026-11-29T03:44:00Z
+
+Pinned main: 5ad7e24b70e955ea17a8365e3fcb647e9a27e8f0
+
+Prior lease history:
+
+# Nursing Management and Education manual claim
+
 State: FREE
 Owner: none
 Scope: no active write lease; continuation reserved at PR40.
