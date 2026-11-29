@@ -106,18 +106,45 @@ def verify_video_folders(page):
             group.locator(":scope > summary").click()
         folder=group.locator(f'.progress-video-folder[data-video-kind="{kind}"]')
         expect(folder).to_be_visible()
+        expect(folder.locator(":scope > summary .youtube-play-icon")).to_be_visible()
+        expect(folder.locator(":scope > summary .video-chevron")).to_be_visible()
+        expect(folder.locator(f':scope > summary .study-tag[data-kind="video-{kind}"]')).to_be_visible()
         folder.locator(":scope > summary").click()
         topic=folder.locator(".progress-video-topic").first
         expect(topic).to_be_visible()
         topic.locator(":scope > summary").click()
         expect(topic.locator(".progress-video-item a[href^='https://www.youtube.com/watch?v=']").first).to_be_visible()
         assert folder.locator(".progress-video-item").count()>0
+        expect(topic.locator(".video-watch-link .youtube-play-icon").first).to_be_visible()
+        expect(topic.locator(f'.video-item-labels .study-tag[data-kind="video-{kind}"]').first).to_be_visible()
+        expect(folder.locator('a[href*="youtube.com/results"]')).to_have_count(0)
+        expect(folder.locator(".progress-video-discovery,.video-evidence-note")).to_have_count(0)
+        expect(folder.get_by_text("Existing topic-linked reference",exact=False)).to_have_count(0)
         expect(group.locator(".completion-resource")).to_have_count(0)
         assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
     toggle.click()
     page.locator("#progress-kind").select_option("")
     if not originally_open: toggle.click()
-    print("Topic-linked YouTube folders isolated and responsive; completion counts unchanged.",flush=True)
+    card=page.locator('.completion-chapter[data-chapter="Nursing-Foundations"]')
+    if card.get_attribute("open") is None: card.locator(":scope > summary").click()
+    group=card.locator('.completion-category[data-kind="mcq"]')
+    if group.get_attribute("open") is None: group.locator(":scope > summary").click()
+    expect(group.locator(":scope > .completion-resources > :first-child")).to_have_class("progress-video-folder")
+    expect(group.locator(".video-resource-divider")).to_have_text("Practice questions")
+    resource=group.locator(".completion-resource").first
+    expect(resource.locator(".completion-resource-meta [data-role=status]")).to_be_visible()
+    expect(resource.locator(".completion-resource-title .progress-inventory-label")).to_be_visible()
+    expect(card.locator(":scope > summary [data-kind=priority-most]")).to_be_visible()
+    assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
+    # Reset the filter-driven lazy view after inspecting the mixed folder.
+    # Subsequent tests must still verify genuinely unopened resource groups.
+    if toggle.get_attribute("aria-expanded")!="true": toggle.click()
+    page.locator("#progress-kind").select_option("videos")
+    page.locator("#progress-kind").select_option("")
+    if not originally_open: toggle.click()
+    expect(page.locator(".completion-category[open]")).to_have_count(0)
+    expect(page.locator(".completion-resource")).to_have_count(0)
+    print("Polished YouTube folders, direct links, compact question cards and priority badges passed.",flush=True)
 
 def expand_chapter(page, kind="metric"):
     card=page.locator(".metric-chapter" if kind=="metric" else ".completion-chapter").first
