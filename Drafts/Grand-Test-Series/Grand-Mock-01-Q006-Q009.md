@@ -67,7 +67,7 @@ Draft only. Original nursing-only practice. Foundations, safety, procedures and 
 - **A.** The nurse sends an unacknowledged text to the laboratory
 - **B.** The nurse records that the result was received without further confirmation
 - **C.** The technologist confirms the repeated information or corrects it and obtains a new read-back
-- **D.** The nurse asks a different patient to confirm the result
+- **D.** The nurse asks a second nurse to check the written value without contacting the technologist
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
@@ -79,7 +79,7 @@ Draft only. Original nursing-only practice. Foundations, safety, procedures and 
 
 **C. Correct:** Check-back mein sender message deta hai, receiver usko repeat karta hai aur sender accuracy confirm karta hai. Agar mismatch ho toh corrected information dubara repeat aur confirm hoti hai. Iske saath patient assessment aur urgent clinical escalation local policy ke hisaab se promptly karni chahiye.
 
-**D. Incorrect:** Doosre patient ko confidential result verify karne ke liye involve nahi karna chahiye. Correct identity aur laboratory sender ke saath verification se communication error kam hota hai.
+**D. Incorrect:** Second nurse written value check kar sakti hai, lekin agar pehle nurse ne value galat suni ho toh dono ek hi galat entry dekh sakte hain. Original sender se verification hi is communication loop ko complete karta hai.
 
 **Exam clue:** Read-back is not closed-loop confirmation until the original sender verifies it.
 
@@ -91,7 +91,7 @@ Draft only. Original nursing-only practice. Foundations, safety, procedures and 
 
 ### Q009. While preparing a sterile dressing field, the nurse sees that a sealed instrument pack has an appropriately changed external process indicator. On opening the pack, the internal chemical indicator shows inadequate processing. What is the safest action?
 
-**Candidate ID:** GRAND-M01-009 | **Subject:** Nursing-Foundations | **Blueprint cluster:** Foundations, safety, procedures, ethics | **Difficulty:** Difficult | **Priority:** High (editorial patient-safety relevance) | **Provenance:** Original mock candidate
+**Candidate ID:** GRAND-M01-009 | **Subject:** Nursing-Foundations | **Blueprint cluster:** Foundations, safety, procedures, ethics | **Difficulty:** Medium | **Priority:** High (editorial patient-safety relevance) | **Provenance:** Original mock candidate
 
 - **A.** Do not use the instruments, isolate the affected pack and notify the responsible reprocessing service according to policy
 - **B.** Use the instruments because the external process indicator has changed
