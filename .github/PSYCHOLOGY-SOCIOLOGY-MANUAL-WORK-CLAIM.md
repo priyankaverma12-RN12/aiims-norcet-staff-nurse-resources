@@ -1,10 +1,10 @@
 # Psychology and Sociology — manual work claim
 
-State: FREE
-Owner: none
-Scope: none
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: master-prompt-psych-pr116-release-20261129T0741Z
+Scope: PR116 release only, no new authorship.
+Claimed UTC: 2026-11-29T07:41:00Z
+Expiry UTC: End of current execution; explicit release
 
 Verified production 46205896970: 22,231 slots, 18,889 topic MCQs, Psychology and Sociology 4 topic/0 mock/0 PYQ. Next standard cycle 45 Easy/45 Medium/30 Difficult. No live credit before verified deployment.
 
