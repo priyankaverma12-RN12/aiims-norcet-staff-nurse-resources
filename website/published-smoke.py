@@ -705,6 +705,10 @@ with sync_playwright() as p:
         expect(page.locator("#content h1")).to_contain_text("Cardiovascular System")
         assert page.evaluate("""async()=>{const d=await getMetrics();return Object.values(d.resources).every(m=>m.type!=='Theory'||!m.slots)}""")
         fit()
+        go({"doc":"Chapters/Renal-and-Urinary-System/Concepts/Acute-Kidney-Injury.md"})
+        ready()
+        expect(page.locator("#practice")).to_have_count(0)
+        expect(page.locator("#content h1")).to_be_visible()
         print("Mixed guides isolated from Theory; original reader path and interactive practice retained.",flush=True)
         # Published section isolation at both desktop and mobile viewports.
         for scoped_path,kind in [
