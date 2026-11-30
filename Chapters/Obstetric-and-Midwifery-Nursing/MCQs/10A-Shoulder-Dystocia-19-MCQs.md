@@ -458,29 +458,29 @@ D. Assess active and passive movement and reflexes, examine for skeletal injury 
 
 </details>
 
-### Q16. Following shoulder dystocia, a newborn has poor respiratory effort and a heart rate of 80/min after initial assessment, although paired cord gases appear reassuring. Which plan best addresses the discordant information?
+### Q16. After a shoulder dystocia birth, a neonatal clinician is investigating encephalopathy. Paired umbilical cord gas values appear reassuring despite the infant's abnormal neurological condition. Which interpretation best guides the review of the birth record?
 
 **Difficulty:** Difficult · **Priority:** Very important · **Original practice**
 
-A. Start indicated neonatal ventilation and reassess the clinical response while reviewing the cord gas results separately
-B. Repeat the cord samples before starting ventilation to clarify whether the depression is due to hypoxia
-C. Continue stimulation and observation, using the reassuring gases to guide the decision about ventilation
-D. Start neonatal assessment for possible birth trauma and defer ventilation until the cause of poor effort is established
+A. Review sampling reliability and possible cord compression, retain both gas results and interpret them alongside the neonatal findings
+B. Accept paired normal gas results as sufficient to exclude intrapartum hypoxia and attribute the findings to another cause
+C. Use the venous result alone because it represents the fetal tissue response more directly than the arterial result
+D. Record the abnormal neonatal examination as proof that both cord specimens were collected incorrectly
 
 <details>
 <summary>Show answer and explanation</summary>
 
 **Correct answer: A.**
 
-- **A — Correct:** Poor breathing aur heart rate 100 se kam hone par neonatal resuscitation algorithm ke mutabik ventilation indicated hai. Cord gas review parallel ho sakta hai, lekin urgent breathing support ka substitute nahi hai.
+- **A — Correct:** Shoulder dystocia ke baad clinical condition aur cord gases mein mismatch ho sakta hai. Sampling problem ya cord compression possible explanations hain, lekin confirmed cause nahi. Dono results preserve karke neonatal assessment ke saath interpret karna chahiye.
 
-- **B — Incorrect:** Sample accuracy review useful ho sakta hai, lekin is newborn mein ventilation ka decision current breathing aur heart rate se hota hai. Repeat report ke liye delay unsafe hai.
+- **B — Incorrect:** Reassuring gases useful information hain, lekin is situation mein intrapartum hypoxia exclude karne ke liye sufficient nahi hain. Dusre possible causes evaluate karna bhi important hai.
 
-- **C — Incorrect:** Initial stimulation ka role hai, lekin persistent poor breathing aur low heart rate mein sirf observation adequate nahi hai. Reassuring gas result clinical signs ko override nahi karta.
+- **C — Incorrect:** Venous sample placental taraf se aane wale blood ki information deta hai. Arterial sample fetal status ke liye important hai, isliye ek sample ko akela decisive nahi maana chahiye.
 
-- **D — Incorrect:** Birth trauma assessment important hai, lekin pehle breathing aur circulation support karna zaroori hai. Cause ki full investigation resuscitation delay kiye bina karte hain.
+- **D — Incorrect:** Abnormal examination sampling error ka proof nahi hai. Sampling quality aur clinical history review karna chahiye bina records ko invalid declare kiye.
 
-**Exam clue:** Clinical breathing and heart rate guide resuscitation, not cord gases alone.
+**Exam clue:** Cord gases can disagree with neonatal condition after shoulder dystocia.
 
 **Clinical references:** [RCOG Green-top Guideline 42, third edition, first published 27 August 2026](https://obgyn.onlinelibrary.wiley.com/doi/10.1111/1471-0528.70258) · [StatPearls, Shoulder Dystocia, updated 2 November 2026](https://www.ncbi.nlm.nih.gov/sites/books/NBK470427/). · [American Heart Association neonatal resuscitation guidelines](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/neonatal-resuscitation).
 
@@ -488,59 +488,59 @@ D. Start neonatal assessment for possible birth trauma and defer ventilation unt
 
 </details>
 
-### Q17. During a shoulder dystocia response, one nurse records events live while another prepares a post-event summary. The team disagrees later about when help arrived and when an internal manoeuvre began. Which documentation approach provides the most reliable record?
+### Q17. A shoulder dystocia record already contains head and body birth times, staff arrival times and the manoeuvre sequence. Later review must establish which fetal shoulder was anterior when the obstruction occurred. Which additional observation is most useful to record at birth?
 
 **Difficulty:** Difficult · **Priority:** Very important · **Original practice**
 
-A. Use the post-event consensus timeline as the primary record and replace the live notes once everyone agrees
-B. Use electronic birth timestamps as the entire timeline and add the names of manoeuvres without their observed sequence
-C. Retain contemporaneous times and actions, document uncertainties explicitly and add a separately dated clarification if needed
-D. Use each team member's retrospective estimates to calculate a single averaged time for the disputed manoeuvre
+A. The direction of the newborn's face after the whole body has been delivered
+B. The maternal position used during the final successful release manoeuvre
+C. The direction the fetal face or back was oriented relative to the mother at the time of impaction
+D. The fetal occiput position documented during the earlier first-stage examination
 
 <details>
 <summary>Show answer and explanation</summary>
 
 **Correct answer: C.**
 
-- **A — Incorrect:** Team discussion se missing information clarify ho sakti hai, lekin real-time notes replace karne se original evidence lose ho sakta hai. Retrospective clarification alag se add karte hain.
+- **A — Incorrect:** Body deliver hone ke baad baby ki orientation change ho sakti hai. Isse impaction ke time ka anterior shoulder reliably identify nahi hota.
 
-- **B — Incorrect:** Electronic timestamps useful hain, lekin unse har manoeuvre aur team arrival ka time automatically establish nahi hota. Actual observed sequence bhi record karna chahiye.
+- **B — Incorrect:** Final maternal position procedure ka context batati hai, lekin fetal left ya right shoulder ki actual position isse alone establish nahi hoti.
 
-- **C — Correct:** Head aur body birth times, team arrival aur key actions contemporaneously record karne se reliable timeline milti hai. Uncertain detail ko uncertain likhna aur later clarification separately date karna record ki integrity preserve karta hai.
+- **C — Correct:** Impaction ke waqt fetal face ya back ki mother ke relative orientation note karne se anterior aur posterior shoulder identify karne mein help milti hai. RCOG is specific observation ko documentation mein important maanta hai.
 
-- **D — Incorrect:** Estimates average karne se actual event time prove nahi hota. Different accounts aur uncertainty ko clearly record karna better hai.
+- **D — Incorrect:** Earlier occiput position useful background hai, lekin descent aur rotation ke baad orientation change ho sakti hai. Birth ke time ka observation zyada relevant hai.
 
-**Exam clue:** Keep the live event record and distinguish later clarification from observation.
+**Exam clue:** Record fetal orientation at impaction, not just elapsed time.
 
-**Clinical references:** [RCOG Green-top Guideline 42, third edition, first published 27 August 2026](https://obgyn.onlinelibrary.wiley.com/doi/10.1111/1471-0528.70258) · [StatPearls, Shoulder Dystocia, updated 2 November 2026](https://www.ncbi.nlm.nih.gov/sites/books/NBK470427/).
+**Clinical references:** [RCOG Green-top Guideline 42, third edition, first published 27 August 2026](https://obgyn.onlinelibrary.wiley.com/doi/10.1111/1471-0528.70258) · [StatPearls, Shoulder Dystocia, updated 2 November 2026](https://www.ncbi.nlm.nih.gov/sites/books/NBK470427/). · [AHRQ shoulder dystocia documentation checklist](https://www.ahrq.gov/patient-safety/settings/labor-delivery/perinatal-care/modules/strategies/labor-delivery-unit/tool-shoulder-dystocia.html).
 
 **YouTube MCQ practice:** [Topic research and exact-item gaps](../Previous-Year-Questions/10A-Shoulder-Dystocia-Evidence.md).
 
 </details>
 
-### Q18. After shoulder dystocia, the mother is stable, remembers conflicting instructions and is worried the event was her fault. Her newborn is undergoing assessment. Which nursing plan best supports an informed post-event discussion?
+### Q18. Two women have had shoulder dystocia. In the first birth the obstruction resolved with initial external manoeuvres, while the second required internal manoeuvres. Both women currently have stable observations. Which approach to postpartum maternal assessment is best supported by RCOG guidance?
 
 **Difficulty:** Difficult · **Priority:** Very important · **Original practice**
 
-A. Arrange a factual discussion only after all neonatal results are final so the team can provide a definitive explanation
-B. Offer a timely explanation of known events, acknowledge uncertainty, address her concerns and agree follow-up when results are available
-C. Provide the standard written information leaflet now and reserve individual discussion for the routine six-week visit
-D. Discuss the manoeuvre sequence with her now, but leave questions about recurrence and newborn follow-up to separate appointments without a coordinated plan
+A. Use routine observations alone for the first woman and arrange a detailed perineal assessment only for the second
+B. Maintain vigilance for postpartum haemorrhage and severe perineal injury in both, irrespective of the manoeuvre sequence
+C. Prioritize perineal injury assessment in the second woman and bleeding surveillance in the first based on the release technique
+D. Reduce maternal surveillance in both women once the newborns have reassuring neonatal examinations
 
 <details>
 <summary>Show answer and explanation</summary>
 
 **Correct answer: B.**
 
-- **A — Incorrect:** Final results se discussion update ho sakti hai, lekin initial explanation ko unnecessarily delay karne se anxiety badh sakti hai. Jo facts available hain unhe uncertainty ke saath share kar sakte hain.
+- **A — Incorrect:** Initial manoeuvres se release ho jana maternal injury risk ko eliminate nahi karta. Stable observations ke saath bhi blood loss aur indicated perineal assessment important hain.
 
-- **B — Correct:** Patient ko known events simple language mein explain karna, blame avoid karna aur questions sunna supportive care hai. Pending neonatal results aur further discussion ke liye clear follow-up arrange karna chahiye.
+- **B — Correct:** Shoulder dystocia ke baad PPH aur severe perineal tear ka risk badha rehta hai. RCOG mein number ya type of manoeuvres se in risks ke clearly kam hone ka evidence nahi hai. Dono women ki appropriate postpartum assessment karni chahiye.
 
-- **C — Incorrect:** Leaflet revision ke liye useful hai, lekin personal concerns aur individual birth experience ko address karne ke liye timely conversation bhi chahiye.
+- **C — Incorrect:** Release technique alone se yeh decide nahi kar sakte ki kis woman mein sirf bleeding ya sirf perineal injury check karni hai. Dono complications possible hain.
 
-- **D — Incorrect:** Manoeuvre sequence batana useful hai, lekin patient ke questions aur pending baby assessment ke liye coordinated follow-up plan na ho toh care fragmented ho sakti hai.
+- **D — Incorrect:** Newborn ka reassuring examination maternal blood loss ya perineal trauma ko exclude nahi karta. Mother ki assessment independently complete karni chahiye.
 
-**Exam clue:** Explain what is known now and arrange follow-up for what remains uncertain.
+**Exam clue:** Successful first-line release does not remove maternal complication risk.
 
 **Clinical references:** [RCOG Green-top Guideline 42, third edition, first published 27 August 2026](https://obgyn.onlinelibrary.wiley.com/doi/10.1111/1471-0528.70258) · [StatPearls, Shoulder Dystocia, updated 2 November 2026](https://www.ncbi.nlm.nih.gov/sites/books/NBK470427/).
 
