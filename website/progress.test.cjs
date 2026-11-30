@@ -81,3 +81,13 @@ console.log('Video completion IDs are deduplicated and malformed saved values ar
 const {parseVideoRecent}=require('./progress.js');
 assert.deepEqual(parseVideoRecent('[{"id":"W3PHS7Akq4k","title":"Neurological practice","kind":"mcq","chapter":"Neurological-System"},{"id":"bad","kind":"theory"}]'),[{id:'W3PHS7Akq4k',title:'Neurological practice',kind:'mcq',chapter:'Neurological-System'}]);
 assert.deepEqual(parseVideoRecent('invalid'),[]);
+
+const {uniqueVideoCount,scopedVideoCounts,sectionResourceText}=require('./progress.js');
+const videoData={...data,resources:{},videoCatalog:{X:[{id:'W3PHS7Akq4k',kind:'theory',source:t},{id:'W3PHS7Akq4k',kind:'theory',source:p},{id:'A_Y7DtgZbyg',kind:'mcq',source:t},{id:'XRu9B06VJgY',kind:'pyq',source:t}]}};
+assert.equal(uniqueVideoCount(videoData.videoCatalog.X,'theory'),1);
+assert.deepEqual(scopedVideoCounts(videoData,'Chapters/X/MCQs/'),{theory:0,mcq:1,pyq:0});
+assert.deepEqual(scopedVideoCounts(videoData,'Chapters/X/Concepts/'),{theory:1,mcq:0,pyq:0});
+assert.deepEqual(inventoryLabelParts('Chapters/X/Concepts/',videoData).map(x=>x.text),['1 YouTube theory lecture']);
+assert.equal(sectionResourceText('theory',0,1),'1 YouTube theory lecture');
+assert.equal(sectionResourceText('mcq',604,2),'604 available questions · 2 YouTube MCQ practice videos');
+assert.equal(sectionResourceText('pyq',0,1),'1 YouTube PYQ discussion video');
