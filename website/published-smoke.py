@@ -109,7 +109,28 @@ def verify_ambient_cards(page,selector,count,distinct=True):
         finally:
             page.evaluate("theme=>document.documentElement.dataset.theme=theme",previous)
 
+def verify_daily_palette(page):
+    cards=page.locator("#daily-study .daily-action")
+    verify_ambient_cards(page,"#daily-study .daily-action",cards.count())
+    for theme in ("light","dark"):
+        previous=page.evaluate("document.documentElement.dataset.theme")
+        try:
+            page.evaluate("theme=>document.documentElement.dataset.theme=theme",theme)
+            assert cards.evaluate_all("""els=>els.every(e=>{const c={quick:'violet',revision:'amber',mistakes:'rose',continue:'green'}[e.dataset.actionKind];const s=getComputedStyle(e);return c&&s.getPropertyValue('--surface-edge').trim()===s.getPropertyValue('--edge-'+c).trim()&&e.scrollWidth<=e.clientWidth+2&&e.getBoundingClientRect().height>=44})""")
+            if page.viewport_size["width"]<=600:
+                assert cards.evaluate_all("els=>els.every((e,i)=>i===0||e.getBoundingClientRect().top>=els[i-1].getBoundingClientRect().bottom-1)")
+        finally:
+            page.evaluate("theme=>document.documentElement.dataset.theme=theme",previous)
+
+def verify_inventory_donut(page):
+    donut=page.locator(".inventory-donut")
+    expect(donut).to_be_visible()
+    expect(page.locator(".inventory-distribution")).to_have_count(0)
+    assert donut.evaluate("""e=>{const r=e.getBoundingClientRect();const sum=[...document.querySelectorAll('.inventory-tile-count')].reduce((n,x)=>n+Number(x.textContent.replace(/,/g,'')),0);return Math.abs(r.width-r.height)<2&&Number(e.querySelector('strong').textContent.replace(/,/g,''))===sum&&(sum?getComputedStyle(e).backgroundImage.includes('conic-gradient'):e.dataset.empty==='true'&&getComputedStyle(e).backgroundImage==='none')}""")
+    assert page.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
+
 def verify_video_folders(page):
+    verify_inventory_donut(page)
     verify_ambient_cards(page,".progress-video-summary .video-library-tile",3)
     verify_ambient_cards(page,".progress-inventory .inventory-tile",5)
     expect(page.locator(".progress-video-summary .video-library-tile")).to_have_count(3)
@@ -127,6 +148,8 @@ def verify_video_folders(page):
         card.locator(":scope > summary").click()
     for kind in ("theory","mcq","pyq"):
         group=card.locator(f'.completion-category[data-kind="{kind}"]')
+        verify_ambient_cards(page,f'.completion-chapter[data-chapter="Nursing-Foundations"] .completion-category[data-kind="{kind}"]',1)
+        assert group.evaluate("e=>{const s=getComputedStyle(e),key={theory:'blue',mcq:'violet',pyq:'amber'}[e.dataset.kind];return s.getPropertyValue('--surface-edge').trim()===s.getPropertyValue('--edge-'+key).trim()}")
         video_count=page.evaluate("async kind=>{const d=await getMetrics();return new Set(d.videoCatalog['Nursing-Foundations'].filter(v=>v.kind===kind).map(v=>v.id)).size}",kind)
         count_label={"theory":"YouTube theory lecture","mcq":"YouTube MCQ practice video","pyq":"YouTube PYQ discussion video"}[kind]
         expect(group.locator(":scope > summary .section-count-title .study-tag")).to_have_text({"theory":"Theory","mcq":"MCQ","pyq":"PYQ"}[kind])
@@ -336,6 +359,7 @@ with sync_playwright() as p:
         personal.close()
         page.goto(base+"?build="+commit)
         expect(page.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
+        verify_daily_palette(page)
         assert page.locator(".hero").evaluate("e=>getComputedStyle(e).animationName==='none'")
         assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
         assert page.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == ["Home", "My Progress", "Library", "Metrics", "More"]
