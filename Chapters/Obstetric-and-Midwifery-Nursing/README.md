@@ -1,6 +1,6 @@
 # Obstetric and Midwifery Nursing
 
-**Study-ready, not studied.** Ab is chapter mein 901 indexed original questions hain. Inmein 4 preserved starters, 20 ANC, 20 Pregnancy Diagnosis, 20 physiology overview, 30 cardiovascular/hematological, 19 cardiorespiratory/hematological, 17 renal, 18 gastrointestinal, 19 endocrine, 19 breast, 19 musculoskeletal, 19 skin adaptation, 20 embryonic development, 20 fetal growth, 20 placental, 20 fetal membrane, 20 amniotic fluid, 20 umbilical cord aur 20 fetal movement assessment, 20 fetal heart rate, 20 NST, 20 CST, 20 CTG, 20 BPP, 20 ultrasound aur 20 Doppler aur 20 normal labour physiology aur 20 signs and onset of labour aur 20 stages of labour aur 20 powers of labour aur 20 passenger fetal factors aur 20 passage maternal pelvis aur 20 mechanism and cardinal movements aur 20 maternal-fetal intrapartum assessment aur 20 partograph aur 20 WHO Labour Care Guide aur 20 nursing management aur 20 hypertensive disorders classification aur 20 pre-eclampsia aur 20 eclampsia aur 20 HELLP syndrome aur 20 hypertensive treatment aur nursing management aur 20 placenta praevia aur low-lying placenta aur 20 APH assessment aur classification aur 20 placental abruption aur 17 additional vasa praevia MCQs hain. Chapter abhi complete nahi hai.
+**Study-ready, not studied.** Ab is chapter mein 920 indexed original questions hain. Inmein 4 preserved starters, 20 ANC, 20 Pregnancy Diagnosis, 20 physiology overview, 30 cardiovascular/hematological, 19 cardiorespiratory/hematological, 17 renal, 18 gastrointestinal, 19 endocrine, 19 breast, 19 musculoskeletal, 19 skin adaptation, 20 embryonic development, 20 fetal growth, 20 placental, 20 fetal membrane, 20 amniotic fluid, 20 umbilical cord aur 20 fetal movement assessment, 20 fetal heart rate, 20 NST, 20 CST, 20 CTG, 20 BPP, 20 ultrasound aur 20 Doppler aur 20 normal labour physiology aur 20 signs and onset of labour aur 20 stages of labour aur 20 powers of labour aur 20 passenger fetal factors aur 20 passage maternal pelvis aur 20 mechanism and cardinal movements aur 20 maternal-fetal intrapartum assessment aur 20 partograph aur 20 WHO Labour Care Guide aur 20 nursing management aur 20 hypertensive disorders classification aur 20 pre-eclampsia aur 20 eclampsia aur 20 HELLP syndrome aur 20 hypertensive treatment aur nursing management aur 20 placenta praevia aur low-lying placenta aur 20 APH assessment aur classification aur 20 placental abruption aur 17 additional vasa praevia aur 19 additional shoulder dystocia MCQs hain. Chapter abhi complete nahi hai.
 
 | Section | Open |
 |---|---|
@@ -46,6 +46,7 @@
 | APH assessment and classification | [Concepts](Concepts/09B-APH-Assessment-and-Classification.md) · [20 original MCQs](MCQs/09B-APH-Assessment-and-Classification-20-MCQs.md) · [Evidence and gaps](Previous-Year-Questions/09B-APH-Assessment-and-Classification-Evidence.md) |
 | Placental abruption | [Concepts and diagrams](Concepts/09C-Placental-Abruption.md) · [20 original MCQs](MCQs/09C-Placental-Abruption-20-MCQs.md) · [Evidence and gaps](Previous-Year-Questions/09C-Placental-Abruption-Evidence.md) |
 | Vasa praevia | [17 additional originals](MCQs/09D-Vasa-Praevia-17-MCQs.md) · [3 existing originals Q07–Q09](MCQs/05D-Umbilical-Cord-20-MCQs.md) · [Evidence and allocation](Previous-Year-Questions/09D-Vasa-Praevia-Evidence.md) |
+| Shoulder dystocia | [19 additional originals](MCQs/10A-Shoulder-Dystocia-19-MCQs.md) · [Existing 07G Q18](MCQs/07G-Mechanism-and-Cardinal-Movements-20-MCQs.md) · [Evidence and allocation](Previous-Year-Questions/10A-Shoulder-Dystocia-Evidence.md) |
 | Chapter-only mocks | [Mock plan](Mock-Tests/Obstetric-and-Midwifery-Nursing-Mock-Test-Plan.md) |
 | Previous Year Questions | [Research register](Previous-Year-Questions/Obstetric-and-Midwifery-Nursing-Past-Paper-Research-Register.md) |
 
@@ -223,3 +224,8 @@ Is bank mein 20 original questions, 80 individual explanations aur 20 exam clues
 ## Vasa praevia — 30 November 2026
 
 17 additional originals, 68 individual Roman Hinglish explanations aur 17 clues. Existing 05D Q07–Q09 ko repeat nahi kiya gaya hai. Total direct coverage 20 original questions hai. Chapter ka prospective indexed total 901 hai, production verification ke baad live count confirm hoga. Reported RRB item pehle se allocated hai, no new PYQ or mock count.
+
+
+## Shoulder dystocia — 30 November 2026 candidate
+
+19 additional originals aur 76 individual explanations. Existing 07G Q18 recognition question unchanged. Prospective indexed total 920, live only after successful deployment. No new PYQ or mock slots.

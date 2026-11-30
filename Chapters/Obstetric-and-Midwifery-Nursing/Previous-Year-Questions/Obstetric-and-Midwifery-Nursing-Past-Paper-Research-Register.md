@@ -180,3 +180,8 @@ Total indexed reported adaptations: 5. These are not authenticated verbatim offi
 ## Vasa praevia — 30 November 2026
 
 [09D evidence and allocation](09D-Vasa-Praevia-Evidence.md). RRB 21 July 2019 Shift I reported definition verified at third-party source, already allocated to 05D. No new historical or mock credit. Mandatory five provider searches and two held indexed video leads documented; exact-item coverage unresolved.
+
+
+## Shoulder dystocia — 30 November 2026
+
+[10A evidence and allocation](10A-Shoulder-Dystocia-Evidence.md). Reported NORCET 9 recognition lead overlaps 07G Q18. No newly authenticated historical or mock credit. Coaching lead and verification gaps documented.
