@@ -82,7 +82,7 @@ assert.equal(resourceEditorialPriority('# Topic\n\n## Q1. Example\n**Priority:**
 assert.equal(resourceEditorialPriority('# Topic\n\nPriority: High yield'),'high');
 assert.equal(resourceEditorialPriority('# Topic\n\nPriority: Very important'),'high');
 assert.equal(resourceEditorialPriority('# Topic\n\nPriority: Basic'),'foundation');
-const chapterRoot=path.join(root,'Chapters'),chapters=[],resources={},historicalRecords=[],conceptPracticeAudit=[];
+const chapterRoot=path.join(root,'Chapters'),chapters=[],resources={},historicalRecords=[],draftRecords=[],conceptPracticeAudit=[];
 for(const ent of fs.readdirSync(chapterRoot,{withFileTypes:true})){
  if(!ent.isDirectory()||!fs.existsSync(path.join(chapterRoot,ent.name,'README.md')))continue;
  const records=[],totals=blank(),banks=blank();let evidenceFiles=0;const evidencePaths=[];
@@ -102,6 +102,7 @@ for(const ent of fs.readdirSync(chapterRoot,{withFileTypes:true})){
   const heading=md.match(/^#\s+(.+)$/m)?.[1]||path.basename(f,'.md').replace(/-/g,' ');
   const record={path:rel,title:meta.title,category:kind,slots,scoreable,questionKeys,signature};
   if(successorBankPath(rel)){historicalRecords.push({...record,successor:successorBankPath(rel)});continue}
+  if(meta.draft||meta.type==='Draft question set'){draftRecords.push(record);continue}
   records.push(record);totals[kind]+=slots;banks[kind]++;
  }
  records.sort((a,b)=>a.path.localeCompare(b.path,undefined,{numeric:true}));
@@ -109,6 +110,8 @@ for(const ent of fs.readdirSync(chapterRoot,{withFileTypes:true})){
 }
 for(const ent of fs.readdirSync(chapterRoot,{withFileTypes:true})){if(!ent.isFile()||!ent.name.endsWith('.md'))continue;const rel='Chapters/'+ent.name,md=fs.readFileSync(path.join(chapterRoot,ent.name),'utf8');resources[rel]=resourceMeta(rel,md.match(/^#\s+(.+)$/m)?.[1]||'',0)}
 const totals=blank(),banks=blank();for(const c of chapters)for(const k of cats){totals[k]+=c.totals[k];banks[k]+=c.banks[k];assert.equal(c.totals[k],c.records.filter(x=>x.category===k).reduce((s,x)=>s+x.slots,0))}
+assert(chapters.every(c=>c.records.every(r=>!resources[r.path].draft&&resources[r.path].type!=='Draft question set')),'Draft question records must not inflate published inventory');
+assert.equal(draftRecords.reduce((n,r)=>n+r.slots,0),Object.values(resources).filter(m=>m.draft||m.type==='Draft question set').reduce((n,m)=>n+m.slots,0),'Draft slots remain separately recorded');
 const respiratory=chapters.find(c=>c.id==='Respiratory-System');
 const externalFull=respiratory.records.find(f=>f.path==='Chapters/Respiratory-System/External-Practice-MCQs/Respiratory-High-Yield-External-Test-03-30.md');
 assert(externalFull&&externalFull.category==='imported'&&externalFull.slots===30&&externalFull.scoreable===30,'External Test 03 must expose 30 imported scoreable questions');
@@ -153,7 +156,7 @@ assert.deepEqual(new Set(categorizedVideos.map(v=>v.id)),originalVideoIds,'All v
 for(const list of Object.values(videoCatalog))list.sort((a,b)=>a.kind.localeCompare(b.kind)||a.source.localeCompare(b.source)||a.title.localeCompare(b.title));
 console.log('VIDEO CATALOG:',JSON.stringify({chapters:Object.values(videoCatalog).filter(v=>v.length).length,links:Object.values(videoCatalog).reduce((n,v)=>n+v.length,0),uniqueVideos:new Set(Object.values(videoCatalog).flat().map(v=>v.id)).size,byKind:Object.fromEntries(['theory','mcq','pyq'].map(k=>[k,new Set(Object.values(videoCatalog).flat().filter(v=>v.kind===k).map(v=>v.id)).size]))}));
 for(const c of chapters){const list=videoCatalog[c.id]||[];console.log('VIDEO CHAPTER:',JSON.stringify({chapter:c.id,unique:new Set(list.map(v=>v.id)).size,links:list.length,byKind:Object.fromEntries(['theory','mcq','pyq'].map(k=>[k,new Set(list.filter(v=>v.kind===k).map(v=>v.id)).size]))}));}
-const output={schema:1,videoCatalog,historicalRecords,generatedAt:new Date().toISOString(),sourceCommit:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),method:'Counts include questions with four answer choices in the study files. Some questions appear in both topic practice and mock tests. Reported exam questions may not be official papers. Theory counts use published theory documents, one topic per document; indexes, research notes and drafts are excluded. Notes without questions do not add to question counts.',chapters,totals,banks,resources};
+const output={schema:1,videoCatalog,historicalRecords,draftRecords,generatedAt:new Date().toISOString(),sourceCommit:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),method:'Counts include questions with four answer choices in published study files, excluding unfinished draft question sets. Draft records remain separately available. Some questions appear in both topic practice and mock tests. Reported exam questions may not be official papers. Theory counts use published theory documents, one topic per document; indexes, research notes and drafts are excluded. Notes without questions do not add to question counts.',chapters,totals,banks,resources};
 fs.writeFileSync(path.join(__dirname,'study-metrics.json'),JSON.stringify(output));
 console.log('STUDY METRICS:',JSON.stringify({chapters:chapters.length,totals,banks}), 'all per-file sums verified.');
 console.log('RESOURCE TITLES:',Object.keys(resources).length,'Markdown documents indexed with consistent display metadata.');
