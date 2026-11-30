@@ -47,7 +47,11 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
   - Eclampsia: [Concepts](08C-Eclampsia.md) · [20 originals](../MCQs/08C-Eclampsia-20-MCQs.md) · [Evidence](../Previous-Year-Questions/08C-Eclampsia-Evidence.md). Published, independent review pending.
   - HELLP syndrome: [Concepts](08D-HELLP-Syndrome.md) · [20 originals](../MCQs/08D-HELLP-Syndrome-20-MCQs.md) · [Reported adaptation and evidence](../Previous-Year-Questions/08D-HELLP-Syndrome-Evidence.md). Published, independent review pending.
   - Hypertension management and nursing monitoring: [Concepts](08E-Hypertensive-Treatment-and-Nursing-Management.md) · [20 originals](../MCQs/08E-Hypertensive-Treatment-and-Nursing-Management-20-MCQs.md) · [Evidence](../Previous-Year-Questions/08E-Hypertensive-Treatment-Evidence.md). Independent review pending.
-- antepartum hemorrhage
+- Antepartum haemorrhage
+  - [Placenta praevia and low-lying placenta](09A-Placenta-Praevia-and-Low-Lying-Placenta.md) · [20 originals](../MCQs/09A-Placenta-Praevia-and-Low-Lying-Placenta-20-MCQs.md).
+  - [APH assessment and classification](09B-APH-Assessment-and-Classification.md) · [20 originals](../MCQs/09B-APH-Assessment-and-Classification-20-MCQs.md) · [Evidence](../Previous-Year-Questions/09B-APH-Assessment-and-Classification-Evidence.md). Candidate, release and independent review pending.
+  - [Placental abruption](09C-Placental-Abruption.md) · [20 originals](../MCQs/09C-Placental-Abruption-20-MCQs.md) · [Evidence](../Previous-Year-Questions/09C-Placental-Abruption-Evidence.md). Independent review pending.
+  - Vasa praevia: [17 additional originals](../MCQs/09D-Vasa-Praevia-17-MCQs.md) · [3 existing direct originals in 05D Q07–Q09](../MCQs/05D-Umbilical-Cord-20-MCQs.md) · [Evidence and allocation](../Previous-Year-Questions/09D-Vasa-Praevia-Evidence.md). Existing cord concepts retained; independent review pending.
 - obstetric emergencies
 - PPH
 - postpartum care
