@@ -26,7 +26,7 @@ console.log('Automatic completion, exact current-question matching, manual overr
 const {mockSummary,mockCountText,inventoryLabelParts,progressTagInfo}=require('./progress.js');
 assert.deepEqual(mockSummary(data,data.chapters[0].records),{tests:1,questions:120,drafts:1,draftQuestions:10,otherQuestions:0});
 assert.equal(mockCountText(mockSummary(data,data.chapters[0].records)),'1 mock test · 120 questions');
-assert.deepEqual(inventoryLabelParts('Chapters/X/Mock-Tests/',data).map(x=>x.text),['1 mock test · 120 questions','1 unfinished mock section · 10 questions']);
+assert.deepEqual(inventoryLabelParts('Chapters/X/Mock-Tests/',data).map(x=>x.text),['1 mock test · 120 questions']);
 assert.equal(mockCountText(mockSummary(data,[])),'0 mock tests · 0 questions');
 assert.deepEqual(progressTagInfo({done:false,checked:1}),['In progress','active']);
 assert.deepEqual(progressTagInfo({done:true}),['Completed','done']);
@@ -69,3 +69,11 @@ assert.deepEqual(priorityNames,{most:'Most important',high:'Very important',impo
 assert.ok(Object.values(chapterStudyPriority).every(x=>Object.hasOwn(priorityNames,x)));
 assert.equal(chapterStudyPriority['Emergency-and-Critical-Care-Nursing'],'most');
 console.log('All chapter directories have one plain-English study priority label.');
+
+const {parseVideoDone,validVideoId}=require('./progress.js');
+assert.equal(validVideoId('W3PHS7Akq4k'),true);
+assert.equal(validVideoId('bad'),false);
+assert.deepEqual([...parseVideoDone('["W3PHS7Akq4k","W3PHS7Akq4k","bad",null]')],['W3PHS7Akq4k']);
+assert.equal(parseVideoDone('{broken').size,0);
+assert.equal(parseVideoDone('{}').size,0);
+console.log('Video completion IDs are deduplicated and malformed saved values are safe.');
