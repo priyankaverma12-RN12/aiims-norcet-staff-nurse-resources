@@ -91,3 +91,15 @@ assert.deepEqual(inventoryLabelParts('Chapters/X/Concepts/',videoData).map(x=>x.
 assert.equal(sectionResourceText('theory',0,1),'1 YouTube theory lecture');
 assert.equal(sectionResourceText('mcq',604,2),'604 available questions · 2 YouTube MCQ practice videos');
 assert.equal(sectionResourceText('pyq',0,1),'1 YouTube PYQ discussion video');
+
+const mixedPath='Chapters/X/Concepts/Mixed.md',mixedRecord={path:mixedPath,category:'embedded',slots:40,scoreable:40,questionKeys:['a'],signature:'original'};
+const mixedData={...data,chapters:[{id:'X',records:[...data.chapters[0].records,mixedRecord]}],resources:{...data.resources,[mixedPath]:{type:'Mixed theory and MCQ practice',title:'Mixed',slots:40}}};
+const {resourceInScope,scopedInventoryRecords}=require('./progress.js');
+assert.equal(theoryRecords(mixedData,'Chapters/X/Concepts/').length,1);
+assert(!scopedInventoryRecords('Chapters/X/Concepts/',mixedData).some(r=>r.path===mixedPath));
+assert(scopedInventoryRecords('Chapters/X/MCQs/',mixedData).some(r=>r.path===mixedPath));
+assert(!resourceInScope(mixedPath,'Chapters/Y/MCQs/',mixedData));
+const mixedProgress=completionRecords(mixedData).find(r=>r.path===mixedPath);
+assert.equal(mixedProgress.kind,'embedded');assert.equal(mixedProgress.signature,'original');assert.equal(mixedProgress.path,mixedPath);
+assert(completionState(mixedProgress,{[mixedPath]:{slots:40,signature:'original'}},{banks:{}}).done);
+console.log('Mixed concept MCQs correctly scoped with original completion identity retained.');
