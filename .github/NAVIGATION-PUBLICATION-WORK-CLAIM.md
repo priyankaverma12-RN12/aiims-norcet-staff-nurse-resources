@@ -1,10 +1,10 @@
 # Navigation publication claim
 
-State: FREE
-Owner: none
-Scope: none; 09C production and root inventory synchronization verified.
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: obg-09d-root-count-20261130T0905Z
+Scope: root README inventory only after successful 09D production 46387185279; no website, policy or other PR edits.
+Claimed UTC: 2026-11-30T09:05:00Z
+Expiry UTC: 2026-11-30T09:23:00Z
 
 PR7 documentation reconciliation 07ccf9d8d7919cfcb5fda88954a4de983f2c02fd verified as 24 updated chapter README paths, exact old historical archive and updated checkpoint, all other pinned main paths unchanged. Original root/UI/workflow proposals deferred with old head preserved as parent. No new questions. New CI required.
 
