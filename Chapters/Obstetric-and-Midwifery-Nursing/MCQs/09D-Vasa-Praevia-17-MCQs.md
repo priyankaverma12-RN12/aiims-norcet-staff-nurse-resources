@@ -21,7 +21,7 @@ D. Cord prolapse
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: C.**
 
 - **A — Incorrect:** Type II mein usually placenta ke do lobes ko connect karne wale exposed vessels cervix ke paas hote hain. Yahan cord ka membranous insertion main finding hai.
 
@@ -54,7 +54,7 @@ D. Type II
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: B.**
 
 - **A — Incorrect:** Type I usually velamentous insertion se associated hai. Is case mein cord directly normal site par insert hoti hai.
 
@@ -87,7 +87,7 @@ D. Prior routine folic acid supplementation
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: A.**
 
 - **A — Correct:** SMFM guidance mein IVF pregnancy vasa praevia ke increased risk se associated hai, especially type I. Isliye placental aur cord anatomy par appropriate attention useful hai.
 
@@ -120,7 +120,7 @@ D. Inspect placental cord insertion and sweep the cervical region with color Dop
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: D**
+**Correct answer: D.**
 
 - **A — Incorrect:** Pelvic outlet measurement fetal membranous vessels locate nahi karti. Screening mein placental anatomy aur cervix ke relation par focus hota hai.
 
@@ -153,7 +153,7 @@ D. The placental edge and the course of exposed fetal vessels are different anat
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: D**
+**Correct answer: D.**
 
 - **A — Incorrect:** Placenta ki lower location ka resolve hona uterine rupture ka proof nahi hai. Vasa praevia ka concern exposed fetal vessels ke course se related hai.
 
@@ -188,7 +188,7 @@ D. Presence of a posterior placenta
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: B.**
 
 - **A — Incorrect:** Color red ya blue probe ke relative flow direction aur machine settings batata hai. Color alone fetal ya maternal origin confirm nahi karta.
 
@@ -221,7 +221,7 @@ D. Fixed type II vasa praevia
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: A.**
 
 - **A — Correct:** Funic presentation mein intact cord ka free loop cervix ke paas aa sakta hai aur maternal position ya repeat scan ke saath move kar sakta hai. Specialist ko suspected vasa praevia definitively exclude karni chahiye.
 
@@ -254,7 +254,7 @@ D. The finding can be ignored if fetal growth is normal
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: C.**
 
 - **A — Incorrect:** Distance vessel ke os se relation ko batati hai. Fetal ya maternal origin ke liye Doppler waveform aur anatomical course assess karte hain.
 
@@ -287,7 +287,7 @@ D. Increase maternal blood volume before every delivery
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: A.**
 
 - **A — Correct:** Persistent vasa praevia mein planned caesarean ka aim membranes rupture aur labour se pehle birth karwana hai. Saath hi unnecessary early delivery ke neonatal risks ko balance karte hain.
 
@@ -322,7 +322,7 @@ D. Only after spontaneous membrane rupture
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: C.**
 
 - **A — Incorrect:** 28 se 30 weeks par routine birth bahut early prematurity ka risk la sakti hai. Named consensus mein asymptomatic patient ke liye yeh range nahi hai.
 
@@ -355,7 +355,7 @@ D. Request specialist reassessment because vessel compression or incomplete visu
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: D**
+**Correct answer: D.**
 
 - **A — Incorrect:** Fetal head cervix ke against hone par vessel compress ho sakti hai aur Doppler signal temporarily absent lag sakta hai. Incomplete view ko complete resolution ka proof nahi maante.
 
@@ -388,7 +388,7 @@ D. Use fetal lung maturity testing to decide whether emergency delivery can be d
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: B.**
 
 - **A — Incorrect:** Har week routine repeat course dena standard recommendation nahi hai. Repeat dosing ki specific eligibility aur risks clinician assess karti hai.
 
@@ -421,7 +421,7 @@ D. Discharge if maternal blood pressure remains normal
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: A.**
 
 - **A — Correct:** Confirmed persistent vasa praevia mein viable gestation par PPROM ho toh SMFM caesarean delivery recommend karti hai. Nurse obstetric team ko promptly alert karke indicated preparation aur surveillance coordinate karti hai.
 
@@ -456,7 +456,7 @@ D. Activate urgent obstetric and neonatal response without waiting for the blood
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: D**
+**Correct answer: D.**
 
 - **A — Incorrect:** Initial maternal haemoglobin fetal blood loss ka reliable measure nahi hai. Is result ka wait emergency fetal care delay kar sakta hai.
 
@@ -489,7 +489,7 @@ D. A bilirubin screening device as the sole emergency resource
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: C.**
 
 - **A — Incorrect:** Immunization records routine newborn care mein useful hain. Acute fetal blood loss ko treat karne ke liye in records se resuscitation support nahi milega.
 
@@ -522,7 +522,7 @@ D. Confirm that a classical uterine incision is mandatory for every case
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: B.**
 
 - **A — Incorrect:** Ultrasound fetal vessel course show kar sakti hai, lekin maternal ABO group laboratory blood typing se establish hota hai.
 
@@ -555,7 +555,7 @@ D. Maternal appetite before admission
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: A.**
 
 - **A — Correct:** Placenta aur membranes mein exposed vessels ka course, cord insertion, accessory lobes aur rupture ke signs record karna diagnosis ko support kar sakta hai. Clinician indicated pathology aur consent/local policy ke hisaab se photographs arrange kar sakti hai.
 
