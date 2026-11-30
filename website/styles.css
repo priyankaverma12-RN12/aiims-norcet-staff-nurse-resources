@@ -1313,3 +1313,14 @@ html[data-theme=dark]{--period-accuracy-bg:#243e53;--period-accuracy-ink:#a6d9ff
 #progress-page .video-library-tile span{font-size:.78rem;line-height:1.35;color:var(--muted);overflow-wrap:anywhere}
 .video-library-note{color:var(--muted);font-size:.75rem;line-height:1.45}
 @media(max-width:600px){#marks,#resume-page .recent-grid{grid-template-columns:minmax(0,1fr)}.video-library-grid{grid-template-columns:minmax(0,1fr);gap:.4rem}.video-library-tile{grid-template-columns:auto minmax(0,1fr);align-items:center;gap:.65rem;padding:.65rem}.personal-page .personal-heading{gap:.4rem}}
+
+/* Smooth interaction: keep the correct background and route from the first paint.
+   Avoid touch flashes and transient movement, while retaining keyboard focus and deliberate rewards. */
+html{background:var(--bg)}
+html[data-initial-page="inner"] #home{display:none}
+a,button,summary,input,select,textarea,label{-webkit-tap-highlight-color:transparent}
+button:active,.cta:active,.recent-card:active,.daily-action:active{transform:none}
+.hero,.hero-copy,.reader-head,.metric-tile,.result-hero,.daily-study,.study-mode-guide,.filter-summary,
+.metric-chapter[open]>.metric-records,.completion-chapter[open]>.completion-resources,
+.completion-category[open]>.completion-resources,.library-overview[open]>.stats,
+.nav-more[open]>.nav-more-links,.daily-week-details[open]>.study-week,.metric-category[open]>.metric-records{animation:none}

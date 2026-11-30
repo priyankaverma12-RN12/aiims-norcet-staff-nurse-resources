@@ -188,6 +188,17 @@ try:
         # Dedicated personal routes; existing storage and Home panels remain intact.
         personal = desktop.new_page()
         personal.goto(base + "?saved=1")
+        # First-paint guard must work even before deferred app initialization.
+        personal.evaluate("localStorage.setItem('nursing-theme','dark')")
+        personal.route("**/app.js?*", lambda route: route.abort())
+        personal.goto(base + "?resume=1")
+        expect(personal.locator("html")).to_have_attribute("data-theme","dark")
+        expect(personal.locator("html")).to_have_attribute("data-initial-page","inner")
+        expect(personal.locator("#home")).to_be_hidden()
+        assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(16, 30, 35)'")
+        personal.unroute("**/app.js?*")
+        personal.evaluate("localStorage.removeItem('nursing-theme')")
+        personal.goto(base + "?saved=1")
         expect(personal.locator("#saved-page")).to_be_visible(timeout=30000)
         expect(personal.locator("#home")).to_be_hidden()
         expect(personal.locator("#marks .empty-state")).to_be_visible()
@@ -219,6 +230,9 @@ try:
         page.goto(base)
         cards = page.locator("#chapters .chapter")
         expect(page.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
+        assert page.locator(".hero").evaluate("e=>getComputedStyle(e).animationName==='none'")
+        assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
+        assert page.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == ["Home", "My Progress", "Library", "Metrics", "More"]
         expect(page.locator("#library")).to_be_hidden()
         expect(page.locator("#home #library")).to_have_count(0)
         expect(cards).to_have_count(0)
@@ -705,6 +719,9 @@ try:
             mobile = ctx.new_page()
             mobile.goto(base)
             expect(mobile.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
+            assert mobile.locator(".hero-copy").evaluate("e=>getComputedStyle(e).animationName==='none'")
+            assert mobile.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
+            assert mobile.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == ["Home", "My Progress", "Library", "Metrics", "More"]
             expect(mobile.locator("#home-question-inventory")).to_have_count(0)
             expect(mobile.locator("#library")).to_be_hidden()
             expect(mobile.locator("#home #library")).to_have_count(0)
