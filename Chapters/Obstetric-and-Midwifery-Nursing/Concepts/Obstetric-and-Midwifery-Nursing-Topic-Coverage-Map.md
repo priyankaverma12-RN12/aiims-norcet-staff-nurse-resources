@@ -51,7 +51,7 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
   - [Placenta praevia and low-lying placenta](09A-Placenta-Praevia-and-Low-Lying-Placenta.md) · [20 originals](../MCQs/09A-Placenta-Praevia-and-Low-Lying-Placenta-20-MCQs.md).
   - [APH assessment and classification](09B-APH-Assessment-and-Classification.md) · [20 originals](../MCQs/09B-APH-Assessment-and-Classification-20-MCQs.md) · [Evidence](../Previous-Year-Questions/09B-APH-Assessment-and-Classification-Evidence.md). Candidate, release and independent review pending.
   - [Placental abruption](09C-Placental-Abruption.md) · [20 originals](../MCQs/09C-Placental-Abruption-20-MCQs.md) · [Evidence](../Previous-Year-Questions/09C-Placental-Abruption-Evidence.md). Independent review pending.
-  - Vasa praevia individual expansion remains next, after reconciling existing cord-bank allocation.
+  - Vasa praevia: [17 additional originals](../MCQs/09D-Vasa-Praevia-17-MCQs.md) · [3 existing direct originals in 05D Q07–Q09](../MCQs/05D-Umbilical-Cord-20-MCQs.md) · [Evidence and allocation](../Previous-Year-Questions/09D-Vasa-Praevia-Evidence.md). Existing cord concepts retained; independent review pending.
 - obstetric emergencies
 - PPH
 - postpartum care
