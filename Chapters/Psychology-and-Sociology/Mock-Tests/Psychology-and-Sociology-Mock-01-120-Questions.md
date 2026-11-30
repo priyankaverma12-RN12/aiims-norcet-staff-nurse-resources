@@ -1170,9 +1170,9 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 **Candidate ID:** PSY-M01-042 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate
 
 - **A.** The response supports understanding another person's false belief on this task, but does not establish complete social competence
-- **B.** The child believes the hidden toy ceased to exist
-- **C.** The child has mastered every aspect of social cognition
-- **D.** The child has forgotten the current location
+- **B.** The response primarily establishes object permanence because the child tracks the toy even when it is hidden from view
+- **C.** The response establishes a general ability to interpret other people's intentions across unfamiliar social situations and developmental tasks
+- **D.** The response primarily reflects recall of the initial toy location, without evidence that the child can distinguish current reality
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
@@ -1180,11 +1180,11 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 
 **A. Correct:** Theory of mind mein samajhte hain ki doosre person ki knowledge, belief ya intention hamari knowledge se alag ho sakti hai. Pehle puppet ne transfer nahi dekha, isliye uska purana belief drawer hai. Child ne isi belief ke hisab se prediction ki. Dono locations correctly batane se kuch memory-related alternative explanations kam plausible hoti hain. Phir bhi ek task se complete developmental judgement nahi banana chahiye.
 
-**B. Incorrect:** Object permanence ka matlab hai ki object dikh nahi raha ho tab bhi exist karta hai. Child ko dono locations pata hain. Question ka focus doosre person ki knowledge par hai.
+**B. Incorrect:** Object permanence mein hidden object ka existence samajhte hain. Child ne toy ki locations batayi hain, lekin drawer prediction specifically doosre puppet ke outdated belief ko use karti hai; object tracking alone best explanation nahi hai.
 
-**C. Incorrect:** Ek task correctly complete karna poori social cognition ka assessment nahi hai. Language, attention aur context bhi performance ko affect karte hain. Is single activity se diagnosis ya complete developmental certification nahi hoti.
+**C. Incorrect:** Ek false-belief task ka result general social competence ya har situation mein intention samajhne ki ability prove nahi karta. Language, attention aur context bhi performance ko affect kar sakte hain.
 
-**D. Incorrect:** Child ne control question mein current location basket correctly batayi hai. Isliye drawer prediction ko current location bhoolne ka result maan lena given information se match nahi karta.
+**D. Incorrect:** Child ne current basket aur original drawer dono sahi bataye. Isliye sirf initial location recall kehna belief-based prediction aur current reality ke distinction ko ignore karta hai.
 
 **Exam clue:** False-belief reasoning separates what I know from what another person believes.
 
@@ -1855,20 +1855,20 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 
 **Candidate ID:** PSY-M01-066 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate
 
-- **A.** Analyze disability alone and assume the same intervention meets every person's needs
-- **B.** Withdraw accessible rooms because attendance has not improved for this subgroup
-- **C.** Attribute missed visits to a shared lack of motivation without asking patients
+- **A.** Expand wheelchair-accessible transport for all patients with mobility disabilities, using one standard travel schedule regardless of household caregiving demands
+- **B.** Expand the transport subsidy according to household income while keeping current vehicle specifications and appointment schedules unchanged for all patients
+- **C.** Offer flexible appointments to patients with caregiving commitments while retaining existing transport arrangements for all patients with mobility disabilities
 - **D.** Examine how disability, economic constraints and gendered caregiving arrangements interact, then co-design accessible transport and flexible appointments with affected patients
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
 **Correct answer: D. Examine how disability, economic constraints and gendered caregiving arrangements interact, then co-design accessible transport and flexible appointments with affected patients**
 
-**A. Incorrect:** Disability ek important factor hai, lekin sirf disability category dekhne se transport cost aur caregiving responsibilities ke saath uska interaction miss ho sakta hai. Har patient ko same support chahiye aisa assume nahi karna chahiye.
+**A. Incorrect:** Wheelchair-accessible transport ek barrier address karta hai. Lekin same schedule impose karne se caregiving aur financial constraints ka interaction miss ho sakta hai; individual needs bhi assess karni chahiye.
 
-**B. Incorrect:** Accessible examination rooms ki need attendance data se automatically khatam nahi hoti. Clinic ke andar accessibility aur clinic tak pahunchne ki accessibility dono alag barriers ho sakte hain. Existing support hata dena problem ko aur badha sakta hai.
+**B. Incorrect:** Financial support cost barrier reduce kar sakti hai, par inaccessible vehicles aur caregiving conflicts unchanged rahenge. Sirf income category dekhna interacting barriers ko address nahi karta.
 
-**C. Incorrect:** Missed visits ke peeche actual barriers diye gaye hain. Patient ki motivation ke baare mein bina assessment ke judgement banana unfair hai aur practical problem ko solve nahi karta.
+**C. Incorrect:** Flexible timing useful partial response hai, lekin inaccessible transport aur cost constraints unchanged ho sakte hain. Intersecting barriers ko saath mein evaluate karna zaroori hai.
 
 **D. Correct:** Intersectional approach mein multiple social positions aur unse judi institutional barriers ke interaction ko samajhte hain. Is situation mein inaccessible vehicles, limited resources aur caregiving schedule milkar access restrict kar sakte hain. Affected patients ke saath planning karne se accessible transport aur flexible appointments jaise relevant solutions identify kiye ja sakte hain. Individual preference aur actual needs assess karna zaroori hai.
 
@@ -2084,19 +2084,19 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 
 **Question ID:** PSY-M01-074 | **Difficulty:** Difficult | **Topic:** Measurement precision and standard error of measurement | **Priority:** Important
 
-- **A.** Both SEM values are 10 points because the observed-score standard deviations are identical
-- **B.** Assessment X has SEM 1.6 points and assessment Y has SEM 0.4 points
+- **A.** Assessment X has SEM 10 points and assessment Y has SEM 10 points, indicating equal estimated measurement precision for both
+- **B.** Assessment X has SEM 1.6 points and assessment Y has SEM 0.4 points, indicating greater estimated measurement precision for Y
 - **C.** Assessment X has SEM 4 points and assessment Y has SEM 2 points, indicating greater estimated measurement precision for Y
-- **D.** Assessment Y has SEM 4 points and assessment X has SEM 2 points
+- **D.** Assessment X has SEM 2 points and assessment Y has SEM 4 points, indicating greater estimated measurement precision for X
 
 <details><summary>Answer aur explanation</summary>
 
 **Correct: C. Assessment X has SEM 4 points and assessment Y has SEM 2 points, indicating greater estimated measurement precision for Y**
 
-- **A.** Galat: observed-score standard deviation dono assessments mein equal hai, lekin reliability coefficients different hain. Isliye given formula ke according random measurement error ki estimated spread equal hona zaroori nahi hai.
-- **B.** Galat: 1.6 aur 0.4 values 10 ko directly 1 minus reliability se multiply karne par aati hain. Formula mein square root lena required hai. Is step ko skip karne se calculation incorrect ho jaati hai.
+- **A.** Galat: Observed-score standard deviation dono mein 10 hai, par SEM reliability par bhi depend karta hai. Dono ka SEM 10 maan lena square root of (1 minus reliability) factor ignore karta hai.
+- **B.** Galat: 1.6 aur 0.4 values SD ko seedha (1 minus reliability) se multiply karne par aati hain. Formula mein square root required hai; direction sahi hone ke bawajood numerical values galat hain.
 - **C.** Sahi: X ka SEM 4 aur Y ka SEM 2 points hai. Classical test theory ke stated assumptions mein lower SEM greater estimated score precision indicate karta hai. Isse Y ki diagnostic validity, fairness ya clinical usefulness automatically prove nahi hoti.
-- **D.** Galat: assessment X ke liye 10 × square root of 0.16 = 4 points hai. Assessment Y ke liye 10 × square root of 0.04 = 2 points hai. Yeh option dono values ko reverse kar raha hai.
+- **D.** Galat: X ka SEM 10 × square root of 0.16 = 4 hai; Y ka SEM 10 × square root of 0.04 = 2 hai. Values aur precision conclusion dono reverse hain.
 
 **Basic concept and nursing relevance:** Psychological ya educational score ko exact individual ability ki guarantee nahi samajhna chahiye. Standardized assessment ke results qualified interpretation aur appropriate context ke saath use hone chahiye.
 
@@ -2893,22 +2893,22 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 
 **Candidate ID:** PSY-M01-102 | **Difficulty:** Difficult | **Priority:** Moderate | **Provenance:** Original mock candidate
 
-- **A.** Physical capability is absent, so repeat a strength assessment
-- **B.** Physical opportunity is absent, so remove the available hand hygiene supplies
+- **A.** Physical capability is the primary target, so repeat supervised practice of the hand hygiene movements separately from the ward routine
+- **B.** Physical opportunity is the primary target, so increase supply availability without changing the sequence or its existing environmental cues
 - **C.** Automatic motivation is a plausible target, so redesign the routine with a timely cue and practise the revised sequence
-- **D.** Reflective motivation is absent, so assume staff have no intention to comply
+- **D.** Reflective motivation is the primary target, so ask staff to renew their conscious commitment without changing the habitual routine
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
 **Correct answer: C. Automatic motivation is a plausible target, so redesign the routine with a timely cue and practise the revised sequence**
 
-**A. Incorrect:** Physical capability mein behavior perform karne ke liye required physical skill aur capacity aati hai. Staff ne required skill demonstrate ki hai. Given scenario mein physical weakness ko main explanation maan lena justified nahi hai.
+**A. Incorrect:** Physical capability behavior perform karne ki skill aur capacity hai. Staff already required skill demonstrate kar chuke hain. Routine se alag motor practice automatically continuing old sequence ko directly target nahi karti.
 
-**B. Incorrect:** Physical opportunity mein external resources aur environmental conditions behavior ko possible banate hain. Supplies available hain. Unhe remove karne se safe practice aur difficult ho sakti hai. Real setting mein location aur accessibility phir bhi assess karni chahiye.
+**B. Incorrect:** Physical opportunity resources aur environment se related hai. Reliable supplies already available hain; sirf quantity badhana described habit mechanism ko directly address nahi karta. Actual clinical setting mein location aur accessibility bhi assess karni chahiye.
 
 **C. Correct:** COM-B mein automatic motivation habit aur automatic responses se related hai. Staff ka conscious intention present hai, lekin familiar old sequence automatically continue ho raha hai. Required moment par suitable cue add karke aur revised sequence practise karke new safe routine develop karne mein help mil sakti hai. Real clinical setting mein workload, layout, supplies aur adherence ko bhi assess karna zaroori hai.
 
-**D. Incorrect:** Reflective motivation mein conscious planning aur evaluations aati hain. Yahan staff explicitly intention report karte hain. Sirf omission dekhkar unhe unwilling declare karna justified nahi hai. Intention aur actual behavior ko separately assess karna chahiye.
+**D. Incorrect:** Reflective motivation conscious plans aur evaluations se related hai. Staff already intention report karte hain; commitment repeat karna automatic omission ko directly target nahi karta. Intention aur actual behavior separately assess karna useful hai.
 
 **Exam clue:** COM-B mein habit aur automatic response ko automatic motivation se relate karte hain, jabki conscious plans reflective motivation se related hote hain.
 
