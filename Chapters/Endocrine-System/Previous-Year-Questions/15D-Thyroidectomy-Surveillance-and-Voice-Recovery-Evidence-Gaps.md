@@ -1,9 +1,0 @@
-# 15D thyroidectomy surveillance — evidence register
-
-Original practice only, no historical exam or PYQ attribution.
-
-- [2022 DAS/BAETS/ENT-UK hematoma guideline](https://doi.org/10.1111/anae.15585): indexed journal and PubMed/PMC excerpts retrieved. Q04, Q06, Q08–10, Q15, Q17, Q20. Minimum hourly observations for six hours, drain limitations, bedside box, training and day-case observation explicitly source-specific. Direct PMC full text returned browser verification.
-- [AAO-HNS voice guideline](https://doi.org/10.1177/0194599813487301): indexed official journal and PubMed recommendation text retrieved. Q01–02, Q05, Q07, Q11–12, Q14, Q18. Q14 and Q18 apply the guidance to occupational voice and swallowing safety, not a claimed numerical recommendation.
-- [ATA postoperative hypoparathyroidism statement 2018](https://doi.org/10.1089/thy.2017.0309): indexed abstract and full-text excerpts retrieved. Q03, Q13, Q16, early PTH risk and rebound hypercalcemia. No universal treatment threshold inferred.
-- [ATA multidisciplinary ambulatory thyroid surgery consensus 2026](https://doi.org/10.1177/10507256261442596): indexed journal excerpt on delayed postoperative hypocalcemia, Q19. Full direct source review remains pending.
-- Bounded screen: prior Endocrine legacy banks, 12C thyroid cancer, 12B Graves, 10C chronic hypoparathyroidism stems and active Perioperative and Oncology draft path inventories. Avoided stridor priority recall, recurrent/superior laryngeal nerve identification, routine drain use, tingling and QT recall, chronic calcium targets and generic drain care. Full adjacent question-level semantic screening, independent clinical/difficulty review, explicit INC competency mapping, video verification and visual rendering remain pending. No invented exam evidence or video timestamps.
