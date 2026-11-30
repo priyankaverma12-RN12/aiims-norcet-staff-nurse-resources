@@ -1,6 +1,6 @@
 # Musculoskeletal System — Mock 01 same-ID corrective candidates Q005 and Q006
 
-**Non-live draft only.** Original nursing practice, not official previous-year questions. Original Q005/Q006 preserved in their earlier file, flagged as duplicate by Issue 72 comment 7263908644. Replace only after review, never count twice. Same difficulty and key preserved. Editorial priority is based on clinical relevance, not claimed historical frequency.
+**Non-live draft only.** Original nursing practice, not official previous-year questions. Original Q005/Q006 preserved in their earlier file, flagged as duplicate by Issue 72 comment 7263908644. Replace only after review, never count twice. Same difficulty preserved. Q005 key C retained and Q006 key B retained by option order. Editorial priority is based on clinical relevance, not claimed historical frequency.
 
 ### Q005. A patient is in the early protected phase of nonoperative treatment for Achilles tendon rupture. The prescribed walking boot contains three heel wedges. The patient asks to remove all wedges today because walking feels comfortable. Which teaching is appropriate?
 
@@ -30,17 +30,17 @@
 
 **Difficulty:** Difficult | **Topic:** Hip abductor repair protection | **Priority:** High | **Provenance:** Original mock question
 
-- **A.** Withhold both proposed exercises and coordinate a rehabilitation plan within the documented repair restrictions
-- **B.** Permit both because a repaired tendon benefits from immediate maximal loading
+- **A.** Permit both because a repaired tendon benefits from immediate maximal loading
+- **B.** Withhold both proposed exercises and coordinate a rehabilitation plan within the documented repair restrictions
 - **C.** Permit passive adduction because only active muscle contraction can load a healing tendon
 - **D.** Apply routine hip arthroplasty instructions without reviewing the tendon-repair protocol
 
 <details><summary>Answer aur easy explanation dekho</summary>
 
-**Correct: A. Withhold both proposed exercises and coordinate a rehabilitation plan within the documented repair restrictions**
+**Correct: B. Withhold both proposed exercises and coordinate a rehabilitation plan within the documented repair restrictions**
 
-- **A. Correct.** Active abduction repair par contraction force daalti hai aur passive adduction repaired abductor tissue ko stretch kar sakti hai. Dono restrictions respect karke physiotherapist se safe exercise plan clarify karo.
-- **B. Incorrect.** Immediate maximal loading healing repair ko damage kar sakta hai. Progression surgeon ke protocol par depend karti hai.
+- **A. Incorrect.** Immediate maximal loading healing repair ko damage kar sakta hai. Progression surgeon ke protocol par depend karti hai.
+- **B. Correct.** Active abduction repair par contraction force daalti hai aur passive adduction repaired abductor tissue ko stretch kar sakti hai. Dono restrictions respect karke physiotherapist se safe exercise plan clarify karo.
 - **C. Incorrect.** Passive movement bhi tendon ko stretch kar sakti hai. Is patient ke documented plan mein passive adduction explicitly prohibited hai.
 - **D. Incorrect.** Hip arthroplasty aur abductor tendon repair ke goals aur restrictions alag ho sakte hain. Individual written protocol follow karna zaroori hai.
 
