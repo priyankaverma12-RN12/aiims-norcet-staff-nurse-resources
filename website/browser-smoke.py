@@ -112,7 +112,39 @@ def verify_ambient_cards(page,selector,count,distinct=True):
         finally:
             page.evaluate("theme=>document.documentElement.dataset.theme=theme",previous)
 
+def verify_daily_palette(page):
+    cards=page.locator("#daily-study .daily-action")
+    verify_ambient_cards(page,"#daily-study .daily-action",cards.count())
+    for theme in ("light","dark"):
+        previous=page.evaluate("document.documentElement.dataset.theme")
+        try:
+            page.evaluate("theme=>document.documentElement.dataset.theme=theme",theme)
+            assert cards.evaluate_all("""els=>els.every(e=>{const c={quick:'violet',revision:'amber',mistakes:'rose',continue:'green'}[e.dataset.actionKind];const s=getComputedStyle(e);return c&&s.getPropertyValue('--surface-edge').trim()===s.getPropertyValue('--edge-'+c).trim()&&e.scrollWidth<=e.clientWidth+2&&e.getBoundingClientRect().height>=44})""")
+            if page.viewport_size["width"]<=600:
+                assert cards.evaluate_all("els=>els.every((e,i)=>i===0||e.getBoundingClientRect().top>=els[i-1].getBoundingClientRect().bottom-1)")
+        finally:
+            page.evaluate("theme=>document.documentElement.dataset.theme=theme",previous)
+
+def verify_inventory_donut(page):
+    donut=page.locator(".inventory-donut")
+    expect(donut).to_be_visible()
+    expect(page.locator(".inventory-distribution")).to_have_count(0)
+    assert donut.evaluate("""e=>{const r=e.getBoundingClientRect();const sum=[...document.querySelectorAll('.inventory-tile-count')].reduce((n,x)=>n+Number(x.textContent.replace(/,/g,'')),0);return Math.abs(r.width-r.height)<2&&Number(e.querySelector('strong').textContent.replace(/,/g,''))===sum&&(sum?getComputedStyle(e).backgroundImage.includes('conic-gradient'):e.dataset.empty==='true'&&getComputedStyle(e).backgroundImage==='none')}""")
+    assert page.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
+
 def verify_video_folders(page):
+    verify_inventory_donut(page)
+    # Exercise zero inventory even if every real chapter has questions. Restore the
+    # in-memory fixture immediately; never change learner storage or source data.
+    page.evaluate("""async()=>{const d=await getMetrics();window.__donutTotals=d.chapters.map(c=>[c,c.totals]);for(const c of d.chapters)c.totals=Object.fromEntries(Object.keys(c.totals).map(k=>[k,0]));document.querySelector('#progress-chapter').dispatchEvent(new Event('change'))}""")
+    try:
+        expect(page.locator(".inventory-donut")).to_have_attribute("data-empty","true")
+        expect(page.locator(".inventory-donut-center strong")).to_have_text("0")
+        expect(page.locator(".inventory-donut")).to_have_attribute("aria-label","No available questions")
+        verify_inventory_donut(page)
+    finally:
+        page.evaluate("""()=>{for(const [c,t] of window.__donutTotals)c.totals=t;delete window.__donutTotals;document.querySelector('#progress-chapter').dispatchEvent(new Event('change'))}""")
+    verify_inventory_donut(page)
     verify_ambient_cards(page,".progress-video-summary .video-library-tile",3)
     verify_ambient_cards(page,".progress-inventory .inventory-tile",5)
     expect(page.locator(".progress-video-summary .video-library-tile")).to_have_count(3)
@@ -130,6 +162,8 @@ def verify_video_folders(page):
         card.locator(":scope > summary").click()
     for kind in ("theory","mcq","pyq"):
         group=card.locator(f'.completion-category[data-kind="{kind}"]')
+        verify_ambient_cards(page,f'.completion-chapter[data-chapter="Nursing-Foundations"] .completion-category[data-kind="{kind}"]',1)
+        assert group.evaluate("e=>{const s=getComputedStyle(e),key={theory:'blue',mcq:'violet',pyq:'amber'}[e.dataset.kind];return s.getPropertyValue('--surface-edge').trim()===s.getPropertyValue('--edge-'+key).trim()}")
         video_count=page.evaluate("async kind=>{const d=await getMetrics();return new Set(d.videoCatalog['Nursing-Foundations'].filter(v=>v.kind===kind).map(v=>v.id)).size}",kind)
         count_label={"theory":"YouTube theory lecture","mcq":"YouTube MCQ practice video","pyq":"YouTube PYQ discussion video"}[kind]
         expect(group.locator(":scope > summary .section-count-title .study-tag")).to_have_text({"theory":"Theory","mcq":"MCQ","pyq":"PYQ"}[kind])
@@ -314,6 +348,7 @@ try:
         page.goto(base)
         cards = page.locator("#chapters .chapter")
         expect(page.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
+        verify_daily_palette(page)
         assert page.locator(".hero").evaluate("e=>getComputedStyle(e).animationName==='none'")
         assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
         assert page.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == ["Home", "My Progress", "Library", "Metrics", "More"]
@@ -509,7 +544,7 @@ try:
         chapter=next(c for c in metrics["chapters"] if c["id"]=="Nursing-Foundations")
         expect(page.locator('#metrics-totals [data-category=mcq] strong')).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",chapter["totals"]["mcq"]))
         page.goto(base+"?progress=1&chapter=Nursing-Foundations")
-        expect(page.locator(".progress-inventory strong")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(chapter["totals"][k] for k in kinds)))
+        expect(page.locator(".progress-inventory .inventory-heading strong")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(chapter["totals"][k] for k in kinds)))
         expect(page.locator(".inventory-note, .video-library-note")).to_have_count(0)
         expect(page.locator("#progress-summary")).not_to_contain_text("completion excludes drafts")
         expect(page.locator(".completion-chapter > summary .progress-inventory-label")).to_contain_text("available question")
@@ -837,6 +872,7 @@ try:
             mobile = ctx.new_page()
             mobile.goto(base)
             expect(mobile.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
+            verify_daily_palette(mobile)
             assert mobile.locator(".hero-copy").evaluate("e=>getComputedStyle(e).animationName==='none'")
             assert mobile.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
             assert mobile.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == ["Home", "My Progress", "Library", "Metrics", "More"]
