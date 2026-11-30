@@ -2,7 +2,7 @@
 
 State: CLAIMED
 Owner: obg-aph-assessment-20261130T0732Z
-Scope: isolated Obstetrics APH assessment candidate branch and chapter-local files only. Excludes 09A, Gynecology, mocks and all other owners. No main content publication until required checks pass.
+Scope: isolated Obstetrics 09C placental abruption candidate only, branch-local drafting; excludes 09A/09B published material, Gynecology, mocks and other owners; no main content publication without required checks.
 Claimed UTC: 2026-11-30T07:32:00Z
 Expiry UTC: 2026-11-30T08:02:00Z
 
@@ -252,3 +252,9 @@ Inventory: Obstetrics 784 indexed originals and 28 adaptations. Gynecology uncha
 ## Learner-authorized 08E publication continuation — 28 November 2026
 
 - Learner explicitly approved merging and deployment, recorded in PR43 comment 7242794073. Isolated ownership acquired 023aa57174b6cbddda5eb93a7feaace6e68ed04d, exact remote readback. Applied seven prepared corrections in 87c73b0330762436a79184b93cdd2472771ccf94; exact three-file readbacks. Reconciled latest main 1ae7a062b2328d7f5c81781f355696ec0b8ac08d at candidate 4458e206902dcce8ebf04a958962babf17d9adc8; exactly six expected Obstetrics paths differ, all exact readbacks passed. 20 staged originals, 80 individual rationales, two diagrams and Q06 preserved. Prospective 824 Obstetrics/1388 combined allocated originals not live. Gynecology 564 allocated and 59 preserved physical slots at latest README, no edit. Exact-head regression 46169088923 in progress at last check. Independent clinical/semantic sign-off and mandatory integration gates outstanding, no claim of live publication. Released only own claim. Preserve all other work and five schedules.
+
+
+## 09B verified production checkpoint — 30 November 2026
+
+- PR151 merged at 2b68453fab436bc8abd7d1edb51fc1606887e21d; candidate 8baaaef9d3d90157d5b2be2298f3af4c47deb82f. All six blobs exact on main; MCQ blob 7930dbd6cbddb4b568449abd4fe2d1dac6564820; 09A preserved at 71c6b1d10106d8289ac023e4646b9f18b19a9468. 20 originals, 80 rationales, 20 clues, 7E/7M/6D. Existing 844 stems screened, no exact normalized matches after targeted corrections. No independent clinician certification; cross-chapter semantic completeness not established. Seven coaching provider searches; two topic-level leads; all 20 exact video mappings unresolved. No new historical or mock credit.
+- Regression 46374957090 successful; production 46375514583 / job 141701989571 successful including live homepage and study UI. Actual Pages artifact 15355843702 sourceCommit 2b68453fab436bc8abd7d1edb51fc1606887e21d: Obstetrics 864 MCQ slots / 44 banks, 30 reported PYQ slots / 26 banks; overall 20613 MCQ, 2730 mock, 442 reported PYQ, 90 imported, 80 embedded slots. Existing count distinctions preserved. Other jobs, workflows and automation schedules not edited. Next 09C placental abruption, isolate draft until validated.
