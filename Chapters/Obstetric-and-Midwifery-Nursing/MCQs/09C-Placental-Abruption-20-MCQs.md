@@ -507,34 +507,34 @@ D. Increased cervical mucus production
 
 ## Part 4
 
-### Q16. A patient with severe abruption has serial fibrinogen results falling from 4.5 to 2.1 g/L. Which interpretation is safest?
+### Q16. During major haemorrhage from abruption, the specialist team has access to rapid viscoelastic testing such as ROTEM or TEG. What is its useful role?
 
 **Difficulty:** Difficult · **Priority:** Very important · **Original practice**
 
-A. The fall is concerning for evolving haemostatic impairment and needs urgent team review
+A. Assess clot formation and strength to help guide haemostatic treatment within the local haemorrhage protocol
 
-B. Pregnancy normally requires progressively falling fibrinogen during haemorrhage
+B. Directly determine the percentage of placenta separated
 
-C. No further assessment is needed because the result is above zero
+C. Replace every maternal physiological assessment
 
-D. The trend proves haemorrhage has stopped
+D. Establish the fetal blood group
 
 <details>
 <summary>Show answer and explanation</summary>
 
 **Correct answer: A**
 
-- **A — Correct:** Marked downward trend major abruption mein consumption ka concern raise karta hai; obstetric and transfusion team ko urgently inform karein.
+- **A — Correct:** Viscoelastic testing clot banne aur clot strength jaise dynamic parameters assess karti hai. Major haemorrhage mein specialist team local protocol ke saath haemostatic treatment guide kar sakti hai.
 
-- **B — Incorrect:** Pregnancy mein fibrinogen generally elevated hota hai; acute downward trend reassuring nahi.
+- **B — Incorrect:** ROTEM aur TEG placenta ki anatomical separation ka percentage measure nahi karte.
 
-- **C — Incorrect:** Zero se upar hona clinically sufficient reassurance nahi. Serial findings aur active bleeding assess karni chahiye.
+- **C — Incorrect:** Maternal vital signs, ongoing bleeding aur resuscitation response ko assess karna ab bhi essential hai.
 
-- **D — Incorrect:** Fibrinogen fall haemorrhage control prove nahi karta.
+- **D — Incorrect:** Fetal blood group establish karna viscoelastic coagulation testing ka purpose nahi hai.
 
-**Exam clue:** Interpret fibrinogen trend in pregnancy, not a single nonpregnant threshold.
+**Exam clue:** ROTEM/TEG assesses clot dynamics, not placental anatomy.
 
-**Clinical references:** [Brandt and Ananth, AJOG 2023, near-term and term abruption](https://pubmed.ncbi.nlm.nih.gov/37164498/) · [BJA Education 2024: Placental abruption](https://pmc.ncbi.nlm.nih.gov/articles/PMC11368588/).
+**Clinical references:** [BJA Education 2024: Placental abruption](https://pmc.ncbi.nlm.nih.gov/articles/PMC11368588/).
 
 **YouTube MCQ practice:** Exact question-level mapping pending; existing 09B topic-level leads are not new video credit.
 
