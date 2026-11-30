@@ -24,7 +24,7 @@ D. 37 weeks
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: B.**
 
 - **A — Incorrect:** India ke NHM CEmONC curriculum mein 20 weeks ki definition milti hai. Lekin is question mein specifically RCOG guideline poochhi gayi hai.
 
@@ -58,7 +58,7 @@ D. 36 weeks
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: C.**
 
 - **A — Incorrect:** 12 weeks early pregnancy ka samay hai. NHM ki APH definition yahan se shuru nahi hoti.
 
@@ -92,7 +92,7 @@ D. A large volume of clotted blood
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: A.**
 
 - **A — Correct:** Underwear par halki blood streaks spotting ke description mein aati hain. Iska matlab yeh nahi ki assessment ki zaroorat nahi hai.
 
@@ -126,7 +126,7 @@ D. Concealed haemorrhage
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: D**
+**Correct answer: D.**
 
 - **A — Incorrect:** External haemorrhage mein blood bahar dikh sakta hai. Yahan blood andar jama hai.
 
@@ -160,7 +160,7 @@ D. Gestational age and expected delivery date only
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: B.**
 
 - **A — Incorrect:** Fundal height pregnancy assessment mein useful hai. Lekin yeh circulation aur breathing ki stability nahi batata.
 
@@ -196,7 +196,7 @@ D. The time of her first fetal movement only
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: A.**
 
 - **A — Correct:** Earlier bleeding episodes ka record batata hai ki APH ek baar hua hai ya repeat ho raha hai. Repeat bleeding future care planning mein important hai.
 
@@ -230,7 +230,7 @@ D. It proves the patient is in established labour
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: C.**
 
 - **A — Incorrect:** Intercourse ke baad bleeding cervix se ho sakti hai. Lekin bina assessment serious obstetric cause ko exclude karna safe nahi hai.
 
@@ -264,7 +264,7 @@ D. Massive haemorrhage
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: B.**
 
 - **A — Incorrect:** Spotting underwear ya pad par halki staining ko describe karta hai. 300 mL us description se zyada hai.
 
@@ -298,7 +298,7 @@ D. Clinical evidence of circulatory compromise
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: D**
+**Correct answer: D.**
 
 - **A — Incorrect:** Visible amount actual loss ko underestimate kar sakta hai. Sirf 40 mL par focus karne se shock miss ho sakta hai.
 
@@ -332,7 +332,7 @@ D. To establish placental location
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: A.**
 
 - **A — Correct:** Pads aur materials ko protocol ke hisaab se assess karne se visible blood loss ka better estimate aur trend mil sakta hai. Concealed loss phir bhi miss ho sakta hai.
 
@@ -368,7 +368,7 @@ D. The fetal acid-base status
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: C.**
 
 - **A — Incorrect:** Placenta ke edge aur cervix ki opening ke beech distance ultrasound se measure ki jaati hai. Speculum se uterine cavity ke andar placenta ki location nahi dikhti.
 
@@ -402,7 +402,7 @@ D. Ultrasound replaces maternal assessment
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: B.**
 
 - **A — Incorrect:** Abruption mein ultrasound normal bhi aa sakta hai. Isliye normal report se diagnosis ko reliably exclude nahi kar sakte.
 
@@ -436,7 +436,7 @@ D. Continue indicated CTG and reassess maternal and fetal condition
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: D**
+**Correct answer: D.**
 
 - **A — Incorrect:** Pehla reassuring trace sirf us waqt ki condition batata hai. Ongoing bleeding ke saath fetal oxygen supply baad mein badal sakti hai, isliye monitoring band karna safe nahi hai.
 
@@ -470,7 +470,7 @@ D. No pretransfusion sample because there is no clinical shock
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: A.**
 
 - **A — Correct:** Is named pathway mein 50 mL se zyada APH ya clinical shock ke liye group aur crossmatch arrange karte hain. Blood bank compatible units prepare kar sakta hai agar bleeding badhe. Emergency treatment ko sample result ke liye delay nahi karte.
 
@@ -504,7 +504,7 @@ D. Emergency reassessment should stop
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: C.**
 
 - **A — Incorrect:** Acute blood loss mein red cells aur plasma dono lose ho sakte hain. Early Hb normal ke paas hone se haemorrhage exclude nahi hota.
 
@@ -540,7 +540,7 @@ D. Isolated low-lying placenta without acute complication
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: B.**
 
 - **A — Incorrect:** Cervical ectropion mein cervix ki surface se halka contact bleeding ho sakta hai. Yeh loss of fetal station aur persistent fetal bradycardia ke combination ko explain nahi karta.
 
@@ -574,7 +574,7 @@ D. The bleeding episode may require event-specific anti-D and fetomaternal haemo
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: D**
+**Correct answer: D.**
 
 - **A — Incorrect:** Routine prophylaxis ke baad bhi sensitising event alag se assess karna pad sakta hai. Nurse ko assume nahi karna chahiye ki routine dose har episode cover karegi.
 
@@ -608,7 +608,7 @@ D. Arrange transport solely on the basis of gestational age, without considering
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: A.**
 
 - **A — Correct:** Mother ki circulation aur breathing ko support karna immediate priority hai. Team referral centre se communication karti hai aur patient ki condition, available treatment aur safe transport ke hisaab se transfer plan banati hai. Resuscitation ko transport planning ke chakkar mein delay nahi karna chahiye.
 
@@ -642,7 +642,7 @@ D. Only the suspected diagnostic label
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: C.**
 
 - **A — Incorrect:** Expected date of birth context deta hai. Lekin current deterioration samajhne ke liye repeated physiological findings chahiye.
 
@@ -676,7 +676,7 @@ D. Schedule no review because the bleeding has stopped
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: B.**
 
 - **A — Incorrect:** Unexplained bleeding ka cause confirm nahi hua hai. Harmless label dene se patient recurrence ya warning signs ignore kar sakti hai.
 

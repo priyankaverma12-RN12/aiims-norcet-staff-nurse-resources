@@ -1,10 +1,10 @@
 # Navigation publication claim
 
-State: CLAIMED
-Owner: obg-09d-root-count-20261130T0905Z
-Scope: root README inventory only after successful 09D production 46387185279; no website, policy or other PR edits.
-Claimed UTC: 2026-11-30T09:05:00Z
-Expiry UTC: 2026-11-30T09:23:00Z
+State: FREE
+Owner: none
+Scope: none; 09D root inventory synchronized to verified slot totals.
+Claimed UTC: none
+Expiry UTC: none
 
 PR7 documentation reconciliation 07ccf9d8d7919cfcb5fda88954a4de983f2c02fd verified as 24 updated chapter README paths, exact old historical archive and updated checkpoint, all other pinned main paths unchanged. Original root/UI/workflow proposals deferred with old head preserved as parent. No new questions. New CI required.
 
@@ -24,3 +24,8 @@ Learner explicitly authorized takeover. Claim acquired a6506b6b3cc6f69cdcca54c97
 ## OBG 09C exact root inventory — 30 November 2026
 
 Production 46381975231/job141722997103 completed success, Pages artifact 15358981951 parsed sourceCommit 48ddd9a277b585b5449b86c8aefd11daae5b8f5e. Totals 23,975 slots, 20,633 topic MCQs, 2,730 mock, 442 reported PYQ, 90 imported, 80 embedded. Obstetrics 884 topic slots in 45 banks, 30 reported PYQ slots, no scored mock. Compared previous artifact: +20 MCQs only, every other chapter total unchanged, no resource removed. Root README exact count-only commit 91695892e08f08d6dc1bc89408fd572e5b0a9765/blob d32568ab2556e72b678506f7cec9554eae322f58, exact readback verified. No website, policy, learner history or automation edits. Released own root-only claim.
+
+
+## 09D slot inventory checkpoint
+
+Production 46387185279 success, exact Pages artifact 15360434766 sourceCommit bbc2444891e279dd8cf6558590e8f4459d7fa53b. Parsed 23992 slots,20650 topic MCQs,2730 mock,442 reported PYQ,90 imported,80 embedded. Obstetrics 901 topic slots,46 banks; 17 new slots, no other chapter delta. Root README commit 72e29df42c730bcaf9afd7e722d73c63e25248d3/blob 2e9aa45a7dd0c05356f3c0f83d5c50d5450aa554 exact readback. Counts are slots, not scoreable. PR154 fixes new bank answer markers, pending final current-base CI/publication. No other jobs or schedules changed.
