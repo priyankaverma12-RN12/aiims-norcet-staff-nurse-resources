@@ -203,10 +203,12 @@ function liveProgressRefresh(fn,element){fn();for(const el of progressRefreshers
 if(typeof document!=='undefined')document.addEventListener('study-progress-change',()=>{for(const [el,fn] of progressRefreshers){if(el.isConnected)fn();else progressRefreshers.delete(el)}});
 function resourceCardWithProgress(anchor,p,options={}){
  if(!anchor.querySelector('.study-tag[data-role=type]')){const tag=resourceTypeTag(p);tag.dataset.role='type';anchor.append(tag)}
+ const [,surfaceKind]=typeTagInfo(p);anchor.dataset.resourceKind=surfaceKind;
  const priority=resourcePriorityTag(p);if(priority&&!anchor.querySelector('[data-role=priority]'))anchor.append(priority);
  const r=progressCatalog?.find(x=>x.path===p);
  if(!r){if(options.count!==false)addInventoryCount(anchor,p);return anchor}
  const card=node('div',undefined,'tracked-resource-card'),status=node('div',undefined,'tracked-resource-status'),line=node('div',undefined,'tracked-resource-line'),text=node('span'),percent=node('strong'),meter=completionMeter(0,r.title+' progress'),control=completionControl(r);
+ card.dataset.resourceKind=surfaceKind;
  if(options.count!==false)addInventoryCount(anchor,p);
  const stateTag=studyTag('Not started');stateTag.dataset.role='status';line.append(text,percent);status.append(stateTag,line,meter,control);card.append(anchor,status);
  const refresh=()=>{const x=completionState(r,loadCompletion(),loadRoutine()),value=resourceProgressPercent(x);
@@ -301,17 +303,21 @@ const marks=loadCompletion(),routine=loadRoutine(),scoped=scope(),s=completionSu
   const total=categories.reduce((n,c)=>n+c.count,0);
   const heading=node('div',undefined,'inventory-heading');
   heading.append(node('span','Available questions'),node('strong',total.toLocaleString('en-IN')));
-  const distribution=node('div',undefined,'inventory-distribution');
-  distribution.setAttribute('aria-hidden','true');
+  const distribution=node('div',undefined,'inventory-donut');
+  distribution.setAttribute('role','img');distribution.setAttribute('aria-label',total?categories.map(c=>c.label+': '+c.count.toLocaleString('en-IN')).join('; '):'No available questions');
+  const colors={mcq:'violet',mock:'teal',pyq:'amber',imported:'rose',embedded:'slate'};let offset=0;const stops=[];
+  for(const {key,count} of categories){if(!count||!total)continue;const start=offset;offset+=count/total*100;stops.push('var(--edge-'+colors[key]+') '+start+'% '+Math.min(100,offset)+'%')}
+  if(stops.length)distribution.style.backgroundImage='conic-gradient('+stops.join(',')+')';
+  distribution.dataset.empty=String(!total);
+  const center=node('div',undefined,'inventory-donut-center');center.append(node('strong',total.toLocaleString('en-IN')),node('small','questions'));distribution.append(center);
+  const inventoryBody=node('div',undefined,'inventory-body');
   const tiles=node('div',undefined,'inventory-tiles');
   for(const {key,label,count} of categories){
-   const segment=node('span',undefined,'inventory-segment');segment.dataset.kind=key;segment.style.flexGrow=String(count);distribution.append(segment);
    const tile=node('div',undefined,'inventory-tile');tile.dataset.kind=key;
    const caption=node('span',label,'inventory-tile-label');
    tile.append(node('span',count.toLocaleString('en-IN'),'inventory-tile-count'),caption);tiles.append(tile);
   }
-  distribution.hidden=!total;
-  inv.append(heading,distribution,tiles);summary.append(inv);const videos=inventoryChapters.flatMap(c=>data.videoCatalog?.[c.id]||[]),videoSummary=node('section',undefined,'completion-stat progress-video-summary');const videoHead=node('div',undefined,'video-library-head'),videoTitle=node('div',undefined,'video-library-title'),videoTotal=node('div',undefined,'video-library-total');videoTitle.append(youtubeIcon(),node('h3','YouTube video library'));videoTotal.append(node('strong',new Set(videos.map(v=>v.id)).size.toLocaleString('en-IN')),node('span','linked videos'));videoHead.append(videoTitle,videoTotal);const videoGrid=node('div',undefined,'video-library-grid');for(const type of Object.keys(videoSectionNames)){const tile=node('div',undefined,'video-library-tile');tile.dataset.kind=type;tile.append(node('strong',new Set(videos.filter(v=>v.kind===type).map(v=>v.id)).size.toLocaleString('en-IN')),node('span',videoSectionNames[type]));videoGrid.append(tile)}videoGrid.title='Videos may appear in more than one category';videoSummary.append(videoHead,videoGrid);summary.append(videoSummary);
+  inventoryBody.append(distribution,tiles);inv.append(heading,inventoryBody);summary.append(inv);const videos=inventoryChapters.flatMap(c=>data.videoCatalog?.[c.id]||[]),videoSummary=node('section',undefined,'completion-stat progress-video-summary');const videoHead=node('div',undefined,'video-library-head'),videoTitle=node('div',undefined,'video-library-title'),videoTotal=node('div',undefined,'video-library-total');videoTitle.append(youtubeIcon(),node('h3','YouTube video library'));videoTotal.append(node('strong',new Set(videos.map(v=>v.id)).size.toLocaleString('en-IN')),node('span','linked videos'));videoHead.append(videoTitle,videoTotal);const videoGrid=node('div',undefined,'video-library-grid');for(const type of Object.keys(videoSectionNames)){const tile=node('div',undefined,'video-library-tile');tile.dataset.kind=type;tile.append(node('strong',new Set(videos.filter(v=>v.kind===type).map(v=>v.id)).size.toLocaleString('en-IN')),node('span',videoSectionNames[type]));videoGrid.append(tile)}videoGrid.title='Videos may appear in more than one category';videoSummary.append(videoHead,videoGrid);summary.append(videoSummary);
 
   const search=query.value.trim().toLowerCase(),selected=kind.value,show=filter.value;
   list.replaceChildren();let visible=0;
