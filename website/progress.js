@@ -210,6 +210,15 @@ const nursingVideoProviders=[['Nursing Wallah',/\bnursing wallah\b/i],['Utkarsh 
 function videoProvider(v){const title=v.title||'';return nursingVideoProviders.find(([name,pattern])=>pattern.test(title))?.[0]||''}
 function youtubeIcon(){const icon=node('span',undefined,'youtube-play-icon');icon.setAttribute('aria-hidden','true');return icon}
 function videoChevron(){const icon=node('span',undefined,'video-chevron');icon.setAttribute('aria-hidden','true');return icon}
+// Video completion is independent of question and topic completion, keyed by YouTube ID.
+const videoDoneKey='nursing-video-done-v1';
+function validVideoId(id){return typeof id==='string'&&/^[A-Za-z0-9_-]{11}$/.test(id)}
+function parseVideoDone(raw){try{const ids=JSON.parse(raw||'[]');return new Set(Array.isArray(ids)?ids.filter(validVideoId):[])}catch{return new Set()}}
+function loadVideoDone(){return parseVideoDone(storage(videoDoneKey))}
+function setVideoDone(id,done){if(!validVideoId(id))return false;const ids=loadVideoDone();if(done)ids.add(id);else ids.delete(id);const saved=storage(videoDoneKey,JSON.stringify([...ids]));refreshVideoDone();return parseVideoDone(saved).has(id)===done}
+function refreshVideoDone(){const ids=loadVideoDone();for(const button of document.querySelectorAll('button[data-video-done]')){const done=ids.has(button.dataset.videoDone);button.setAttribute('aria-pressed',String(done));button.textContent=done?'✓ Done':'○ Done';button.title=done?'Mark as not done':'Mark video as done';button.setAttribute('aria-label',(done?'Mark as not done: ':'Mark video as done: ')+button.dataset.videoTitle)}}
+if(typeof window!=='undefined')window.addEventListener('storage',e=>{if(e.key===videoDoneKey||e.key===null)refreshVideoDone()});
+function videoDoneButton(v){const button=node('button',undefined,'video-done-toggle');button.type='button';button.dataset.videoDone=v.id;button.dataset.videoTitle=v.title;const update=()=>{const done=loadVideoDone().has(v.id);button.setAttribute('aria-pressed',String(done));button.textContent=done?'✓ Done':'○ Done';button.title=done?'Mark as not done':'Mark video as done';button.setAttribute('aria-label',(done?'Mark as not done: ':'Mark video as done: ')+v.title)};update();button.onclick=()=>{setVideoDone(v.id,!loadVideoDone().has(v.id));update()};return button}
 function youtubeVideoFolder(chapter,type,videos,records,search=''){
  const section=node('details',undefined,'progress-video-folder');section.dataset.videoKind=type;
  const selected=videos.filter(v=>v.kind===type&&(!search||(v.title+' '+v.topic+' '+v.source+' '+chapter.name).toLowerCase().includes(search))).sort((a,b)=>Number(Boolean(videoProvider(b)))-Number(Boolean(videoProvider(a))));
@@ -221,7 +230,7 @@ function youtubeVideoFolder(chapter,type,videos,records,search=''){
   for(const [source,links] of topics){
    const group=node('details',undefined,'progress-video-topic'),title=getResourceMeta(source).title||links[0].topic,summary=node('summary');summary.append(youtubeIcon(),node('strong',title),node('small',countPhrase(new Set(links.map(v=>v.id)).size,'video')),videoChevron());group.append(summary);
    const list=node('div',undefined,'progress-video-links');const used=new Set();
-   for(const v of links){if(used.has(v.id)||! /^[A-Za-z0-9_-]{11}$/.test(v.id))continue;used.add(v.id);const item=node('div',undefined,'progress-video-item'),watch=node('a',undefined,'video-watch-link');watch.href='https://www.youtube.com/watch?v='+v.id;watch.target='_blank';watch.rel='noopener noreferrer';watch.append(youtubeIcon(),node('span',v.title));const labels=node('div',undefined,'video-item-labels');labels.append(studyTag(videoLabels[type],'video-'+type));const provider=videoProvider(v);if(provider)labels.append(studyTag(provider,'video-coaching'));item.append(watch,labels);list.append(item)}
+   for(const v of links){if(used.has(v.id)||! /^[A-Za-z0-9_-]{11}$/.test(v.id))continue;used.add(v.id);const item=node('div',undefined,'progress-video-item'),watch=node('a',undefined,'video-watch-link');watch.href='https://www.youtube.com/watch?v='+v.id;watch.target='_blank';watch.rel='noopener noreferrer';watch.append(youtubeIcon(),node('span',v.title));const labels=node('div',undefined,'video-item-labels');labels.append(studyTag(videoLabels[type],'video-'+type));const provider=videoProvider(v);if(provider)labels.append(studyTag(provider,'video-coaching'));item.append(watch,labels,videoDoneButton(v));list.append(item)}
    group.append(list);body.append(group);
   }
   if(!selected.length)body.append(node('p','No videos added yet.','muted completion-empty'));
@@ -307,4 +316,4 @@ const marks=loadCompletion(),routine=loadRoutine(),scoped=scope(),s=completionSu
  $('reset-progress').onclick=()=>resetCompletionScope(scope(),chapter.value?'this chapter':'all tracked chapters');
  document.addEventListener('study-progress-change',()=>draw());draw(true);
 }
-if(typeof module!=='undefined')module.exports={videoProvider,chapterStudyPriority,priorityNames,completionRecords,completionState,completionSummary,clearScope,countSlots,mockSummary,mockCountText,inventoryLabelParts,progressTagInfo,resourceProgressPercent,aggregateProgress,theoryRecords,theoryCountText};
+if(typeof module!=='undefined')module.exports={parseVideoDone,validVideoId,videoProvider,chapterStudyPriority,priorityNames,completionRecords,completionState,completionSummary,clearScope,countSlots,mockSummary,mockCountText,inventoryLabelParts,progressTagInfo,resourceProgressPercent,aggregateProgress,theoryRecords,theoryCountText};
