@@ -96,18 +96,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 
 **Question ID:** PSY-M01-004 | **Difficulty:** Difficult | **Topic:** Dramaturgical analysis | **Priority:** High
 
-- **A.** Both locations demonstrate biological maturation.
-- **B.** Private rehearsal represents downward social mobility.
-- **C.** The public role necessarily reveals the volunteers' entire private identity.
+- **A.** The private rehearsal illustrates anticipatory socialization into a future status outside their current volunteer role.
+- **B.** The contrast illustrates role conflict between incompatible expectations attached to two distinct statuses.
+- **C.** The private discussion illustrates role exit as volunteers disengage from an established social identity.
 - **D.** The public interaction and private preparation illustrate front-stage and back-stage regions respectively.
 
 <details><summary>Answer aur explanation</summary>
 
 **Correct: D. The public interaction and private preparation illustrate front-stage and back-stage regions respectively.**
 
-- **A.** Galat: Biological maturation physical ya developmental change ko kehte hain. Scenario mein social presentation badal rahi hai.
-- **B.** Galat: Downward mobility social position ke lower level par jane ko kehte hain. Private rehearsal se social rank change nahi dikhaya gaya.
-- **C.** Galat: Public role ek specific audience ke samne presentation hai. Isse poori private identity establish nahi hoti.
+- **A.** Galat: Anticipatory socialization mein future group ya status ke norms pehle se seekhe jaate hain. Yahan volunteers current role ke liye private preparation kar rahe hain, naye status ki entry ka evidence nahi hai.
+- **B.** Galat: Role conflict mein alag roles ki incompatible demands takraati hain. Yahan same volunteer role mein audience ke saamne performance aur private preparation dikhayi gayi hai, do conflicting statuses nahi.
+- **C.** Galat: Role exit mein person established role ya identity se disengage karta hai. Private discussion ke baad bhi volunteers apna role continue kar rahe hain, isliye role exit ka evidence nahi hai.
 - **D.** Sahi: Goffman social interaction ko stage se compare karte hain. Front stage audience ke samne performance hai, back stage us performance ki private preparation ka region hai.
 
 **Basic concept and clinical importance:** Professional demeanor aur private preparation ka difference samajhna useful hai, lekin honesty aur patient confidentiality dono settings mein compulsory hain.
@@ -824,18 +824,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 
 **Question ID:** PSY-M01-030 | **Difficulty:** Difficult | **Topic:** Learned helplessness and controllability | **Priority:** Important
 
-- **A.** The group has necessarily lost all procedural memory
-- **B.** The group has received positive reinforcement for solving the new task
-- **C.** The group has demonstrated permanent intellectual disability
+- **A.** Repeated exposure to the earlier task cues has produced habituation to those specific stimuli
+- **B.** A previously reinforced action has undergone extinction after its learned consequence was withdrawn
+- **C.** The group has generalized an acquired avoidance response from the earlier task to the new task
 - **D.** Prior uncontrollability may have reduced attempts to act when control became available
 
 <details><summary>Answer aur explanation</summary>
 
 **Correct: D. Prior uncontrollability may have reduced attempts to act when control became available**
 
-- **A.** Galat: Procedural memory practice se seekhi skills ko retain karne se related hai. Question mein dono groups ki skills demonstrated aur comparable hain. Kam attempts se yeh prove nahi hota ki pehle group ki saari procedural memory khatam ho gayi hai.
-- **B.** Galat: Positive reinforcement mein kisi response ke baad consequence us response ki probability badhata hai. Question mein first group ke new task solve karne par reward milne aur response badhne ka evidence nahi hai.
-- **C.** Galat: Intellectual disability ke assessment mein intellectual aur adaptive functioning ke saath developmental history ki zaroorat hoti hai. Ek simulation mein kam attempts kisi permanent disorder ka diagnosis nahi kar sakte.
+- **A.** Galat: Habituation mein repeated stimulus par response kam hota hai. Yahan critical difference earlier outcomes par action ka control tha, aur later task naya aur solvable hai. Sirf specific cues ki repeated exposure se pattern explain karne ka evidence nahi hai.
+- **B.** Galat: Operant extinction mein pehle reinforced response ka consequence milna band hota hai. Earlier task mein kisi action se outcome change hi nahi hota tha. Previously effective response aur uski reinforcement withdraw hone ka evidence nahi hai.
+- **C.** Galat: Generalized avoidance mein pehle acquired avoidance response similar situation mein transfer ho sakta hai. Scenario mein kisi successful avoidance response ki acquisition nahi dikhayi gayi hai. Prior uncontrollability ke baad available control use na karne ka pattern zyada directly relevant hai.
 - **D.** Sahi: Repeated uncontrollable outcomes ke baad person kabhi-kabhi available control ko use karne ki koshish kam kar sakta hai. Yeh learned helplessness ke classical interpretation ke saath compatible pattern hai. Lekin fatigue, task understanding aur motivation jaise alternative explanations bhi evaluate karne chahiye. Isse patient ya learner ka diagnosis nahi banaya ja sakta.
 
 **Basic concept and clinical importance:** Nurse ko learner ya patient ki participation kam hone par blame karne ke bajay barriers samajhne chahiye. Safe achievable tasks, real choices aur appropriate support se person ko apni available ability use karne ka mauka mil sakta hai.
