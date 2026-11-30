@@ -23,7 +23,7 @@ D. Endocervical mucus glands
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: B.**
 
 - **A — Incorrect:** Amniotic epithelium amnion ki inner lining hai. Yeh mother ki placental attachment par maujood blood vessels ka usual bleeding source nahi hai.
 
@@ -56,7 +56,7 @@ D. Separation of attached placenta from the uterine wall
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: D**
+**Correct answer: D.**
 
 - **A — Incorrect:** Cervical mucus cervix se nikalta hai. Yeh placenta ki functioning attachment ko directly kam nahi karta.
 
@@ -89,7 +89,7 @@ D. Previous normal anatomy ultrasound
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: A.**
 
 - **A — Correct:** Agar pichhli pregnancy mein abruption hua ho, toh agli pregnancy mein recurrence ka risk badhta hai. Is history ko booking par record karke early obstetric review arrange karna useful hai.
 
@@ -122,7 +122,7 @@ D. Adequate dietary iron
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: C.**
 
 - **A — Incorrect:** Folic acid supplementation indicated pregnancy care ka hissa hai. Yeh abruption ka established harmful exposure nahi hai.
 
@@ -155,7 +155,7 @@ D. By determining fetal presentation at 36 weeks
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: C.**
 
 - **A — Incorrect:** Glucose screening gestational diabetes ki evaluation mein madad karti hai. Yeh delivered placenta par retrospective clot ki finding ko establish nahi karti.
 
@@ -190,7 +190,7 @@ D. Uterine inversion
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: A.**
 
 - **A — Correct:** Couvelaire uterus, jise uteroplacental apoplexy bhi kehte hain, mein placental bed se nikla blood myometrium yani uterine muscle mein infiltrate kar sakta hai. Yeh severe abruption ki complication ho sakti hai.
 
@@ -223,7 +223,7 @@ D. Chronic abruption may present with recurrent light-to-moderate bleeding episo
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: D**
+**Correct answer: D.**
 
 - **A — Incorrect:** Placental abruption fetus ke birth se pehle placental separation ko kehte hain. Chronic form bhi antenatal period mein present ho sakti hai.
 
@@ -256,7 +256,7 @@ D. Fetal renal maturation
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: B.**
 
 - **A — Incorrect:** Insulin blood glucose regulate karne mein help karta hai. Yeh membranes rupture hone ke baad placental attachment par sudden mechanical stress ka direct explanation nahi hai.
 
@@ -289,7 +289,7 @@ D. Treat contractions as normal labour without evaluating trauma
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: A.**
 
 - **A — Correct:** Trauma ke baad uterine tenderness aur frequent contractions placental injury ka concern raise karte hain. Nurse ko urgent obstetric assessment aur gestation ke hisaab se fetal surveillance arrange karni chahiye.
 
@@ -322,7 +322,7 @@ D. Painless postpartum lochia only
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: C.**
 
 - **A — Incorrect:** Delivery ke baad incidental clot milna aur pehle symptoms na hona traditional class 0 se match karta hai. Yeh class 2 ka expected symptomatic pattern nahi hai.
 
@@ -357,7 +357,7 @@ D. It directly measures maternal fibrinogen
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: B.**
 
 - **A — Incorrect:** Uterine contractions ko clinical assessment aur appropriate monitoring se evaluate karte hain. Kleihauer–Betke test contraction strength measure nahi karta.
 
@@ -390,7 +390,7 @@ D. Risk factors indicate associations; abruption may occur without a clear preci
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: D**
+**Correct answer: D.**
 
 - **A — Incorrect:** Abruption har case mein preventable nahi hota. Patient ko blame karna clinical evidence se supported nahi hai aur emotional distress badha sakta hai.
 
@@ -423,7 +423,7 @@ D. Serial fetal growth assessment with indicated antenatal surveillance
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: D**
+**Correct answer: D.**
 
 - **A — Incorrect:** Fetal lung maturity testing har routine surveillance visit ka part nahi hoti. Chronic abruption mein growth aur fetal wellbeing ka individualized assessment zyada relevant hai.
 
@@ -456,7 +456,7 @@ D. Because maternal glucose always falls
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: B.**
 
 - **A — Incorrect:** Infection uterine contractions ka ek possible cause ho sakti hai. Lekin abruption mein blood-related irritation ko samjhane ke liye har patient mein infection hona zaroori nahi hai.
 
@@ -489,7 +489,7 @@ D. Increased cervical mucus production
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: C.**
 
 - **A — Incorrect:** Haemoglobin red cells mein oxygen transport karta hai. Sirf haemoglobin synthesis badhne se clotting factors consume hone ka mechanism explain nahi hota.
 
@@ -524,7 +524,7 @@ D. Establish the fetal blood group
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: A.**
 
 - **A — Correct:** ROTEM aur TEG viscoelastic tests hain jo blood clot ke banne aur uski strength ke baare mein rapid information dete hain. Specialist team in findings ko ongoing bleeding aur local transfusion protocol ke saath use karke haemostatic treatment guide kar sakti hai.
 
@@ -557,7 +557,7 @@ D. Wait for ultrasound to demonstrate a haematoma before escalating
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: B.**
 
 - **A — Incorrect:** Routine outpatient review se acute severe fetal compromise mein urgent care delay ho jaayegi. Yeh stable follow-up situation nahi hai.
 
@@ -590,7 +590,7 @@ D. Vaginal birth is often preferred, with close maternal monitoring and individu
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: D**
+**Correct answer: D.**
 
 - **A — Incorrect:** Fetal death confirm hona apne aap caesarean ki mandatory indication nahi hai. Maternal bleeding, surgical risk aur vaginal delivery ki feasibility ko saath mein assess karna hota hai.
 
@@ -623,7 +623,7 @@ D. All maternal observations can immediately cease
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: A.**
 
 - **A — Correct:** Couvelaire uterus mein muscle ki appearance abnormal ho sakti hai, lekin uterus contract kar sakta hai. Agar bleeding control mein hai toh uterine preservation possible hai. Operative team haemostasis aur maternal status se decision leti hai.
 
@@ -656,7 +656,7 @@ D. Use uterine tone as the sole measure of maternal haemorrhage
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: C.**
 
 - **A — Incorrect:** Placenta deliver hone ke baad bhi uterine atony aur pehle se hui clotting abnormality ke effects reh sakte hain. Postpartum haemorrhage ke liye monitoring continue karni chahiye.
 
