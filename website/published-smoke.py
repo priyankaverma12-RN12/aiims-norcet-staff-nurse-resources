@@ -254,6 +254,7 @@ with sync_playwright() as p:
         expect(page.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
         assert page.locator(".hero").evaluate("e=>getComputedStyle(e).animationName==='none'")
         assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
+        assert page.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == ["Home", "My Progress", "Library", "Metrics", "More"]
         expect(page.locator("#library")).to_be_hidden()
         expect(page.locator("#home #library")).to_have_count(0)
         expect(page.locator("#chapters .chapter")).to_have_count(0)
