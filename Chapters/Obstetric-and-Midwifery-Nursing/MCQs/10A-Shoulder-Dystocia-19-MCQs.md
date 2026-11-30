@@ -398,29 +398,29 @@ D. Give a rapid additional bolus to force shoulder descent
 
 </details>
 
-### Q14. A woman with an earlier shoulder dystocia asks whether a caesarean is obligatory for her next pregnancy. What counselling is appropriate under RCOG 2026?
+### Q14. A woman previously had shoulder dystocia requiring internal manoeuvres, with temporary neonatal arm weakness. At 36 weeks she prefers vaginal birth, but estimated fetal weight is greater than in her previous pregnancy. Which counselling plan best integrates the available information?
 
 **Difficulty:** Difficult · **Priority:** Very important · **Original practice**
 
-A. Guarantee vaginal birth will be uncomplicated if the prior infant recovered
-B. Discuss individualized risks and benefits of planned caesarean and vaginal birth
-C. Require caesarean for every previous episode regardless of circumstances
-D. Exclude the prior birth history from mode-of-birth discussion
+A. Recommend vaginal birth based mainly on the infant's eventual recovery and her current preference
+B. Review the previous event and current risk factors, discuss both birth options and agree a documented individualized plan
+C. Recommend planned caesarean based mainly on the increase in estimated weight without revisiting her previous birth experience
+D. Defer discussion of birth options until admission in labour when estimated fetal size can be reassessed
 
 <details>
 <summary>Show answer and explanation</summary>
 
 **Correct answer: B.**
 
-- **A — Incorrect:** Previous infant recovery reassuring history ho sakti hai, par next birth ki guarantee nahi deti.
+- **A — Incorrect:** Recovery ek reassuring factor hai, lekin pehle event ki severity aur current estimated size bhi risk discussion mein aate hain. Sirf recovery par decision incomplete hai.
 
-- **B — Correct:** Prior event recurrence risk badha sakta hai, lekin har patient ke liye one mandatory route nahi hai. Previous severity, neonatal outcome, current pregnancy aur informed preference discuss karte hain.
+- **B — Correct:** Previous dystocia ki severity, neonatal injury, current growth estimate aur patient ki preference saath mein consider karte hain. Dono delivery options ke benefits aur risks explain karke shared plan document karna appropriate hai.
 
-- **C — Incorrect:** RCOG 2026 planned caesarean aur vaginal birth dono ko individualized circumstances mein appropriate maanta hai. Blanket mandate nahi hai.
+- **C — Incorrect:** Estimated weight uncertain hota hai. Planned caesarean reasonable option ho sakta hai, lekin past event aur informed preference ko ignore karke ek factor se final recommendation dena incomplete hai.
 
-- **D — Incorrect:** Prior event important history hai. Use ignore karna informed counselling ko incomplete bana dega.
+- **D — Incorrect:** Labour admission par plan review ho sakta hai, lekin antenatal discussion se patient ko pehle se informed choice aur team ko preparation ka time milta hai.
 
-**Exam clue:** Previous dystocia: individualized choice, not automatic caesarean.
+**Exam clue:** Past severity + current risk + informed preference: make an antenatal plan.
 
 **Clinical references:** [RCOG Green-top Guideline 42, third edition, first published 27 August 2026](https://obgyn.onlinelibrary.wiley.com/doi/10.1111/1471-0528.70258) · [StatPearls, Shoulder Dystocia, updated 2 November 2026](https://www.ncbi.nlm.nih.gov/sites/books/NBK470427/).
 
@@ -428,91 +428,89 @@ D. Exclude the prior birth history from mode-of-birth discussion
 
 </details>
 
-### Q15. A neonatal clinician finds an asymmetric spontaneous upper-limb movement after birth complicated by shoulder dystocia. What is the appropriate next assessment priority?
+### Q15. After shoulder dystocia, a newborn has symmetrical chest movement and a reassuring Apgar score. The right arm moves less at the shoulder and elbow, with preserved finger movement and tenderness over the clavicle. Which assessment plan best distinguishes the possible causes?
 
 **Difficulty:** Difficult · **Priority:** Very important · **Original practice**
 
-A. Limit assessment to the lower limbs
-B. Attribute the asymmetry to normal sleep without examination
-C. Assume a normal Apgar score excludes nerve injury
-D. Evaluate for brachial plexus injury and associated skeletal injury
+A. Document an upper plexus injury based on preserved finger movement and arrange physiotherapy before assessing the bone
+B. Prioritize a clavicular fracture assessment and defer neurological assessment until tenderness resolves
+C. Use the reassuring Apgar score and repeat a general examination at the next routine visit
+D. Assess active and passive movement and reflexes, examine for skeletal injury and arrange indicated neonatal evaluation
 
 <details>
 <summary>Show answer and explanation</summary>
 
 **Correct answer: D.**
 
-- **A — Incorrect:** Upper limb finding present hai. Sirf lower limbs assess karne se relevant injury miss ho sakti hai.
+- **A — Incorrect:** Finger movement preserved hona upper plexus injury ka clue ho sakta hai, lekin fracture se pain-related kam movement bhi ho sakta hai. Bone assessment ke bina final attribution jaldi hoga.
 
-- **B — Incorrect:** Sleep movement ko affect kar sakti hai, lekin dystocia ke baad focal asymmetry ko bina exam ignore nahi karte.
+- **B — Incorrect:** Clavicle tenderness fracture ka suspicion badhati hai. Saath mein nerve injury bhi possible hai, isliye neurological examination postpone karna useful nahi hai.
 
-- **C — Incorrect:** Apgar overall transition assess karta hai. Normal score focal nerve ya bone injury exclude nahi karta.
+- **C — Incorrect:** Apgar cardiorespiratory transition ki information deta hai. Focal arm weakness ko exclude nahi karta, isliye targeted examination abhi chahiye.
 
-- **D — Correct:** Asymmetric arm movement neonatal BPI ya clavicle/humerus injury ka sign ho sakta hai. Neonatal examination aur indicated referral chahiye.
+- **D — Correct:** Movement, reflexes aur bone tenderness ko saath assess karne se nerve injury aur pain-related pseudoparalysis differentiate karne mein help milti hai. Neonatal clinician zarurat ke hisaab se imaging aur follow-up arrange karta hai.
 
-**Exam clue:** Examine arm asymmetry for nerve and skeletal injury.
+**Exam clue:** After difficult birth, assess both nerve and bone causes of focal arm weakness.
 
-**Clinical references:** [RCOG Green-top Guideline 42, third edition, first published 27 August 2026](https://obgyn.onlinelibrary.wiley.com/doi/10.1111/1471-0528.70258) · [StatPearls, Shoulder Dystocia, updated 2 November 2026](https://www.ncbi.nlm.nih.gov/sites/books/NBK470427/).
+**Clinical references:** [RCOG Green-top Guideline 42, third edition, first published 27 August 2026](https://obgyn.onlinelibrary.wiley.com/doi/10.1111/1471-0528.70258) · [StatPearls, Shoulder Dystocia, updated 2 November 2026](https://www.ncbi.nlm.nih.gov/sites/books/NBK470427/). · [Canadian Paediatric Society neonatal brachial plexus palsy](https://cps.ca/en/documents/position/neonatal-brachial-plexus-palsy).
 
 **YouTube MCQ practice:** [Topic research and exact-item gaps](../Previous-Year-Questions/10A-Shoulder-Dystocia-Evidence.md).
 
 </details>
 
-## Part 4
-
-### Q16. Following a shoulder dystocia birth, the infant is clinically depressed despite apparently reassuring paired cord blood gases. What is the safest interpretation under RCOG 2026?
+### Q16. Following shoulder dystocia, a newborn has poor respiratory effort and a heart rate of 80/min after initial assessment, although paired cord gases appear reassuring. Which plan best addresses the discordant information?
 
 **Difficulty:** Difficult · **Priority:** Very important · **Original practice**
 
-A. Do not allow reassuring gases to override the newborn's clinical condition and need for resuscitation
-B. Exclude hypoxic injury solely from the gas result
-C. Delay neonatal assessment until the gas test is repeated
-D. Assume the low clinical responsiveness is due to maternal anxiety
+A. Start indicated neonatal ventilation and reassess the clinical response while reviewing the cord gas results separately
+B. Repeat the cord samples before starting ventilation to clarify whether the depression is due to hypoxia
+C. Continue stimulation and observation, using the reassuring gases to guide the decision about ventilation
+D. Start neonatal assessment for possible birth trauma and defer ventilation until the cause of poor effort is established
 
 <details>
 <summary>Show answer and explanation</summary>
 
 **Correct answer: A.**
 
-- **A — Correct:** Cord gas aur neonatal clinical condition discordant ho sakte hain. Newborn ki actual condition ke hisaab se neonatal team urgent assessment aur resuscitation karti hai.
+- **A — Correct:** Poor breathing aur heart rate 100 se kam hone par neonatal resuscitation algorithm ke mutabik ventilation indicated hai. Cord gas review parallel ho sakta hai, lekin urgent breathing support ka substitute nahi hai.
 
-- **B — Incorrect:** Normal appearing gas result hypoxic injury ko definitively exclude nahi karta, especially is context mein.
+- **B — Incorrect:** Sample accuracy review useful ho sakta hai, lekin is newborn mein ventilation ka decision current breathing aur heart rate se hota hai. Repeat report ke liye delay unsafe hai.
 
-- **C — Incorrect:** Repeat testing indicated ho sakti hai, lekin clinically depressed infant ka assessment delay nahi hona chahiye.
+- **C — Incorrect:** Initial stimulation ka role hai, lekin persistent poor breathing aur low heart rate mein sirf observation adequate nahi hai. Reassuring gas result clinical signs ko override nahi karta.
 
-- **D — Incorrect:** Maternal anxiety neonatal depressed condition ka established explanation nahi hai. Clinical evaluation zaroori hai.
+- **D — Incorrect:** Birth trauma assessment important hai, lekin pehle breathing aur circulation support karna zaroori hai. Cause ki full investigation resuscitation delay kiye bina karte hain.
 
-**Exam clue:** Treat the infant, not the gas result alone.
+**Exam clue:** Clinical breathing and heart rate guide resuscitation, not cord gases alone.
 
-**Clinical references:** [RCOG Green-top Guideline 42, third edition, first published 27 August 2026](https://obgyn.onlinelibrary.wiley.com/doi/10.1111/1471-0528.70258) · [StatPearls, Shoulder Dystocia, updated 2 November 2026](https://www.ncbi.nlm.nih.gov/sites/books/NBK470427/).
+**Clinical references:** [RCOG Green-top Guideline 42, third edition, first published 27 August 2026](https://obgyn.onlinelibrary.wiley.com/doi/10.1111/1471-0528.70258) · [StatPearls, Shoulder Dystocia, updated 2 November 2026](https://www.ncbi.nlm.nih.gov/sites/books/NBK470427/). · [American Heart Association neonatal resuscitation guidelines](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/neonatal-resuscitation).
 
 **YouTube MCQ practice:** [Topic research and exact-item gaps](../Previous-Year-Questions/10A-Shoulder-Dystocia-Evidence.md).
 
 </details>
 
-### Q17. During an emergency shoulder dystocia response, which documentation role is most useful for a designated recorder?
+### Q17. During a shoulder dystocia response, one nurse records events live while another prepares a post-event summary. The team disagrees later about when help arrived and when an internal manoeuvre began. Which documentation approach provides the most reliable record?
 
 **Difficulty:** Difficult · **Priority:** Very important · **Original practice**
 
-A. Replace the manoeuvre sequence with a generic statement that delivery was difficult
-B. Record only the final diagnosis once the shift ends
-C. Record the head and body birth times, manoeuvre sequence and team arrival times contemporaneously
-D. Estimate event timing from the newborn's weight later
+A. Use the post-event consensus timeline as the primary record and replace the live notes once everyone agrees
+B. Use electronic birth timestamps as the entire timeline and add the names of manoeuvres without their observed sequence
+C. Retain contemporaneous times and actions, document uncertainties explicitly and add a separately dated clarification if needed
+D. Use each team member's retrospective estimates to calculate a single averaged time for the disputed manoeuvre
 
 <details>
 <summary>Show answer and explanation</summary>
 
 **Correct answer: C.**
 
-- **A — Incorrect:** Generic statement detailed management describe nahi karti. Specific manoeuvres aur their sequence clinically relevant hain.
+- **A — Incorrect:** Team discussion se missing information clarify ho sakti hai, lekin real-time notes replace karne se original evidence lose ho sakta hai. Retrospective clarification alag se add karte hain.
 
-- **B — Incorrect:** Sirf final diagnosis se actual actions aur timings miss ho jaate hain. Contemporaneous documentation better hai.
+- **B — Incorrect:** Electronic timestamps useful hain, lekin unse har manoeuvre aur team arrival ka time automatically establish nahi hota. Actual observed sequence bhi record karna chahiye.
 
-- **C — Correct:** Designated recorder emergency ke time key actions, head aur body birth times, team arrival aur sequence record karta hai. Accurate record subsequent care aur review mein useful hai.
+- **C — Correct:** Head aur body birth times, team arrival aur key actions contemporaneously record karne se reliable timeline milti hai. Uncertain detail ko uncertain likhna aur later clarification separately date karna record ki integrity preserve karta hai.
 
-- **D — Incorrect:** Birthweight event timing establish nahi karti. Real-time record se accurate interval assess hota hai.
+- **D — Incorrect:** Estimates average karne se actual event time prove nahi hota. Different accounts aur uncertainty ko clearly record karna better hai.
 
-**Exam clue:** Document real times and manoeuvre sequence.
+**Exam clue:** Keep the live event record and distinguish later clarification from observation.
 
 **Clinical references:** [RCOG Green-top Guideline 42, third edition, first published 27 August 2026](https://obgyn.onlinelibrary.wiley.com/doi/10.1111/1471-0528.70258) · [StatPearls, Shoulder Dystocia, updated 2 November 2026](https://www.ncbi.nlm.nih.gov/sites/books/NBK470427/).
 
@@ -520,29 +518,29 @@ D. Estimate event timing from the newborn's weight later
 
 </details>
 
-### Q18. After a shoulder dystocia event, the mother is stable and asks what happened. What is the most appropriate post-event nursing approach?
+### Q18. After shoulder dystocia, the mother is stable, remembers conflicting instructions and is worried the event was her fault. Her newborn is undergoing assessment. Which nursing plan best supports an informed post-event discussion?
 
 **Difficulty:** Difficult · **Priority:** Very important · **Original practice**
 
-A. Avoid any discussion unless litigation is initiated
-B. Arrange an explanation with opportunity for questions and an individualized follow-up plan
-C. State that maternal actions necessarily caused the event
-D. Give only a technical manoeuvre list without checking understanding
+A. Arrange a factual discussion only after all neonatal results are final so the team can provide a definitive explanation
+B. Offer a timely explanation of known events, acknowledge uncertainty, address her concerns and agree follow-up when results are available
+C. Provide the standard written information leaflet now and reserve individual discussion for the routine six-week visit
+D. Discuss the manoeuvre sequence with her now, but leave questions about recurrence and newborn follow-up to separate appointments without a coordinated plan
 
 <details>
 <summary>Show answer and explanation</summary>
 
 **Correct answer: B.**
 
-- **A — Incorrect:** Discussion ko legal complaint tak delay karna appropriate patient-centred care nahi hai. Explanation routine post-event care mein offer karte hain.
+- **A — Incorrect:** Final results se discussion update ho sakti hai, lekin initial explanation ko unnecessarily delay karne se anxiety badh sakti hai. Jo facts available hain unhe uncertainty ke saath share kar sakte hain.
 
-- **B — Correct:** Post-event explanation, questions aur follow-up plan patient aur family ko situation samajhne mein help karte hain. Supportive debrief RCOG recommended care ka part hai.
+- **B — Correct:** Patient ko known events simple language mein explain karna, blame avoid karna aur questions sunna supportive care hai. Pending neonatal results aur further discussion ke liye clear follow-up arrange karna chahiye.
 
-- **C — Incorrect:** Dystocia often unpredictable hai. Maternal blame evidence ke bina inaccurate aur distressing ho sakta hai.
+- **C — Incorrect:** Leaflet revision ke liye useful hai, lekin personal concerns aur individual birth experience ko address karne ke liye timely conversation bhi chahiye.
 
-- **D — Incorrect:** Technical details useful ho sakti hain, lekin patient ki understanding aur concerns address karna bhi zaroori hai.
+- **D — Incorrect:** Manoeuvre sequence batana useful hai, lekin patient ke questions aur pending baby assessment ke liye coordinated follow-up plan na ho toh care fragmented ho sakti hai.
 
-**Exam clue:** Debrief with understandable information and follow-up.
+**Exam clue:** Explain what is known now and arrange follow-up for what remains uncertain.
 
 **Clinical references:** [RCOG Green-top Guideline 42, third edition, first published 27 August 2026](https://obgyn.onlinelibrary.wiley.com/doi/10.1111/1471-0528.70258) · [StatPearls, Shoulder Dystocia, updated 2 November 2026](https://www.ncbi.nlm.nih.gov/sites/books/NBK470427/).
 
@@ -550,29 +548,29 @@ D. Give only a technical manoeuvre list without checking understanding
 
 </details>
 
-### Q19. Which maternity staff education approach is specifically recommended in RCOG 2026 for maintaining shoulder dystocia competency?
+### Q19. A maternity unit's recent shoulder dystocia review finds that staff know the mnemonic but hesitate during role allocation, escalation and internal manoeuvre practice. Which education plan most directly addresses the identified performance gap under RCOG 2026?
 
 **Difficulty:** Difficult · **Priority:** Very important · **Original practice**
 
-A. Annual local multiprofessional simulation with opportunities to practise release manoeuvres on a high-fidelity model
-B. A one-time written examination without practical drills
-C. Training only new obstetricians, excluding nurses and midwives
-D. Replacing practical training entirely with memorization of a mnemonic
+A. Annual local multiprofessional high-fidelity drills including role allocation, manoeuvre practice and structured feedback
+B. Annual multidisciplinary case discussion with written knowledge testing and individualized reading recommendations
+C. Annual individual high-fidelity technical skills assessment with team communication reviewed separately in lectures
+D. Regular low-fidelity communication exercises and online videos, with hands-on manoeuvre practice limited to new starters
 
 <details>
 <summary>Show answer and explanation</summary>
 
 **Correct answer: A.**
 
-- **A — Correct:** RCOG 2026 annual local team-based practice recommend karta hai. High-fidelity model par coordinated skills aur communication rehearse kar sakte hain.
+- **A — Correct:** Is scenario mein team coordination aur practical skills dono weak hain. Annual local multiprofessional high-fidelity simulation se actual roles, escalation aur release skills ko together practise karke feedback mil sakta hai.
 
-- **B — Incorrect:** Written exam knowledge assess kar sakta hai, par practical emergency competency maintain karne ka complete substitute nahi hai.
+- **B — Incorrect:** Case discussion aur knowledge tests understanding improve karte hain, lekin real-time team coordination aur hands-on skills ka practical gap directly assess nahi karte.
 
-- **C — Incorrect:** Shoulder dystocia multiprofessional emergency hai. Nurses, midwives aur relevant team members ko practice mein include karna important hai.
+- **C — Incorrect:** Individual skills assessment useful hai, lekin team ke saath actual communication practise na hone se role allocation aur escalation ka observed gap remain kar sakta hai.
 
-- **D — Incorrect:** Mnemonic memory aid ho sakta hai, lekin actual safe manoeuvres, algorithm aur coordinated skills simulation se practise karte hain.
+- **D — Incorrect:** Communication drills useful hain, lekin existing staff ko bhi practical manoeuvres rehearse karne chahiye. Sirf new staff ke liye hands-on practice sufficient nahi hai.
 
-**Exam clue:** Annual team simulation, not mnemonic alone.
+**Exam clue:** Practise the team response and technical skills together, not knowledge alone.
 
 **Clinical references:** [RCOG Green-top Guideline 42, third edition, first published 27 August 2026](https://obgyn.onlinelibrary.wiley.com/doi/10.1111/1471-0528.70258) · [StatPearls, Shoulder Dystocia, updated 2 November 2026](https://www.ncbi.nlm.nih.gov/sites/books/NBK470427/).
 
