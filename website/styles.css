@@ -852,9 +852,9 @@ body{font-family:var(--ui-font)}
 #metrics .history-heading{margin:0 0 .35rem}
 #metrics .history-heading h2{font-size:1rem;font-weight:750;letter-spacing:-.015em;margin:0}
 #metrics .history-periods{grid-template-columns:repeat(3,minmax(0,1fr));gap:.35rem;margin:0}
-#metrics .history-period{grid-column:auto;display:flex;flex-direction:column;gap:.1rem;background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--count-solved);border-radius:9px;padding:.55rem .55rem .45rem;min-width:0}
-#metrics .history-period[data-period=week]{border-top-color:var(--count-week)}
-#metrics .history-period[data-period=month]{border-top-color:var(--count-month)}
+#metrics .history-period{grid-column:auto;display:flex;flex-direction:column;gap:.1rem;background:var(--paper);border:1px solid var(--line);border-top:1px solid var(--line);border-radius:9px;padding:.55rem .55rem .45rem;min-width:0}
+#metrics .history-period[data-period=week]{border-top-color:var(--line)}
+#metrics .history-period[data-period=month]{border-top-color:var(--line)}
 #metrics .history-period>span{font-size:.78rem;font-weight:700;color:var(--muted);line-height:1.25}
 #metrics .history-solved{font-size:clamp(1.4rem,3.2vw,2.2rem);line-height:1.15;letter-spacing:-.04em;color:var(--count-solved);font-weight:800}
 #metrics [data-period=week] .history-solved{color:var(--count-week)}
@@ -1199,7 +1199,7 @@ html[data-theme=dark]{--period-accuracy-bg:#243e53;--period-accuracy-ink:#a6d9ff
 .progress-video-folder>summary strong,.progress-video-topic>summary strong{flex:1;min-width:0}.progress-video-folder>summary small,.progress-video-topic>summary small{color:var(--muted);font-size:.72rem}
 .progress-video-body,.progress-video-links,.progress-video-search-links{display:grid;gap:.35rem;padding:.45rem;min-width:0}
 .progress-video-item{display:grid;gap:.2rem;padding:.55rem;border:1px solid var(--line);border-radius:7px;overflow-wrap:anywhere;min-width:0}.progress-video-item>a:first-child{font-weight:650}.progress-video-item>a:last-child,.progress-video-search-links a,.video-evidence-note{font-size:.78rem}.progress-video-search-links a{padding:.35rem;min-height:44px;display:flex;align-items:center}
-.progress-video-summary{border-top:3px solid var(--accent)}.progress-video-summary strong{font-size:1.05rem;overflow-wrap:anywhere}
+.progress-video-summary{border-top:1px solid var(--line)}.progress-video-summary strong{font-size:1.05rem;overflow-wrap:anywhere}
 @media(max-width:600px){.progress-video-folder>summary,.progress-video-topic>summary{padding:.4rem .45rem}.progress-video-body,.progress-video-links{padding:.3rem}.progress-video-item{padding:.4rem}}
 
 /* V12.18: videos are not scored practice. Keep the video folder first and full-width. */
@@ -1400,7 +1400,7 @@ html[data-theme=dark]{
  --surface-tint:var(--card-teal);--surface-edge:var(--edge-teal);
  background:var(--surface-tint);
  background:linear-gradient(145deg,var(--surface-tint),color-mix(in srgb,var(--surface-tint) 28%,var(--paper)));
- border-top:3px solid var(--surface-edge);
+ border-top:1px solid var(--line);
  border-radius:var(--panel-radius);
  box-shadow:none;
 }
@@ -1461,11 +1461,11 @@ html[data-theme=dark]{
 #progress-page .video-library-title h3{font-size:.95rem}
 #progress-page .video-library-head{gap:.35rem}
 #library .stats{gap:.3rem;padding:.3rem}
-#library .stats>.stat{border:1px solid var(--line);border-top:3px solid var(--surface-edge);padding:.35rem .45rem;min-width:0}
+#library .stats>.stat{border:1px solid var(--line);border-top:1px solid var(--line);padding:.35rem .45rem;min-width:0}
 #library .chapter-card .chapter{background:transparent}
 #home .recent-entry .recent-card,#resume-page .recent-entry .recent-card{background:transparent}
 #resume-page .recent-card{min-height:0;padding:.65rem;gap:.25rem}
-#home .daily-week-details{border-top:3px solid var(--edge-blue);border-radius:var(--panel-radius);padding-top:.15rem}
+#home .daily-week-details{border-top:1px solid var(--line);border-radius:var(--panel-radius);padding-top:.15rem}
 @media(max-width:600px){
  #metrics .history-period,#metrics .metric-tile,#metrics .history-month{padding:.35rem .4rem}
  #metrics .history-periods,#metrics .metrics-totals{gap:.3rem}
@@ -1541,12 +1541,12 @@ html[data-theme=dark]{--ink-blue:#c0d9ff;--ink-violet:#e2d1ff;--ink-teal:#a6e5dc
 .file-card[data-resource-kind],.index-link-list>a[data-resource-kind]{
  background:var(--surface-tint);
  background:linear-gradient(145deg,var(--surface-tint),color-mix(in srgb,var(--surface-tint) 35%,var(--paper)));
- border:1px solid var(--line);border-top:3px solid var(--surface-edge);border-radius:var(--panel-radius)
+ border:1px solid var(--line);border-top:1px solid var(--line);border-radius:var(--panel-radius)
 }
 .study-ui .index-resource-group>summary strong,#progress-page .completion-category>summary strong,#metrics .metric-category>summary strong{color:var(--surface-ink)}
 .tracked-resource-card[data-resource-kind]>.file-card,.tracked-resource-card[data-resource-kind]>a{background:transparent;border:0}
-.completion-category .completion-resource{background:var(--paper);border-top-color:var(--surface-edge)}
-.completion-category .completion-resource.is-completed{background:var(--card-green);border-top-color:var(--edge-green)}
+.completion-category .completion-resource{background:var(--paper);border-top-color:var(--line)}
+.completion-category .completion-resource.is-completed{background:var(--card-green);border-top-color:var(--line)}
 .index-resource-group .tracked-resource-card{background:color-mix(in srgb,var(--surface-tint) 58%,var(--paper))}
 .tabs a[data-study-section][aria-current=page]{box-shadow:inset 0 0 0 1px var(--surface-edge);color:var(--surface-ink)}
 .study-tag[data-kind=theory],.study-tag[data-kind=video-theory]{--tag-bg:var(--card-blue);--tag-ink:var(--ink-blue);--tag-border:var(--edge-blue)}
@@ -1591,7 +1591,74 @@ html[data-theme=dark] :is(.study-tag[data-kind=theory],.study-tag[data-kind=vide
 html[data-theme=dark] :is(.study-tag[data-kind=mcq],.study-tag[data-kind=video-mcq]){--tag-bg:var(--card-violet);--tag-ink:var(--ink-violet);--tag-border:var(--edge-violet)}
 html[data-theme=dark] .study-tag[data-kind=mock]{--tag-bg:var(--card-teal);--tag-ink:var(--ink-teal);--tag-border:var(--edge-teal)}
 html[data-theme=dark] :is(.study-tag[data-kind=pyq],.study-tag[data-kind=video-pyq],.study-tag[data-kind=revision]){--tag-bg:var(--card-amber);--tag-ink:var(--ink-amber);--tag-border:var(--edge-amber)}
-#progress-page .completion-category .completion-resource:not(.is-completed){background:color-mix(in srgb,var(--surface-tint) 45%,var(--paper));border-top:3px solid var(--surface-edge)}
+#progress-page .completion-category .completion-resource:not(.is-completed){background:color-mix(in srgb,var(--surface-tint) 45%,var(--paper));border-top:1px solid var(--line)}
 /* Keep actual topic rows lighter than their colored section panel. */
 .study-ui .index-resource-group .tracked-resource-card[data-resource-kind]{background:color-mix(in srgb,var(--surface-tint) 40%,var(--paper))}
 .study-ui .index-resource-group .index-link-list>a[data-resource-kind]{background:color-mix(in srgb,var(--surface-tint) 40%,var(--paper))}
+
+/* V12.29 — learner preference: quiet card edges, clear weekly hierarchy.
+   Preserve category tints, progress indicators and accessible focus outlines. */
+#home .daily-week-details{border:0;border-radius:0;padding-top:.3rem}
+#home .daily-week-details>.daily-week-total{background:var(--paper);border:1px solid var(--line);border-radius:var(--panel-radius);padding:.6rem .75rem;margin:0 0 .5rem}
+#home .week-summary-title{font-size:1.05rem}
+#home .week-summary-meta{gap:.25rem .55rem}
+#home .week-summary-count,#home .week-summary-days{padding:0;background:transparent;color:var(--muted)}
+#home .week-summary-count{font-weight:750;color:var(--ink)}
+#home .week-breakdown-title{font-size:.82rem;font-weight:750;color:var(--muted);margin:.7rem 0 .3rem}
+#home .study-week .study-day{background:var(--paper);border:1px solid var(--line);box-shadow:none}
+#home .study-week .study-day.today{background:color-mix(in srgb,var(--card-green) 35%,var(--paper))}
+#home .study-week .study-day.today .week-day-label>span:first-child{color:var(--ink-green)}
+#home .study-week .study-day.no-activity:not(.today){background:var(--paper)}
+
+/* V12.30: lightweight home previews, explicit interactive affordances,
+   readable mobile disclosures, and consistent open-section navigation rails. */
+#home #recent{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:.4rem}
+#home .recent-entry{background:var(--paper);border:1px solid var(--line)}
+#home .recent-card{min-height:0;padding:.55rem .65rem;gap:.25rem;height:100%}
+#home .recent-title{font-size:.9rem;line-height:1.4}
+#home .recent-continue{font-size:.75rem;color:var(--link);margin-top:auto}
+#home #marks{grid-template-columns:minmax(0,1fr);gap:.35rem}
+#home #marks .mark-row{padding:.5rem .65rem;gap:.2rem}
+#home #marks .saved-question-copy{gap:.2rem}
+#home #marks .saved-stem{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;line-height:1.4}
+#home #saved-panel-count{margin-left:auto}
+#home #saved-panel>summary::after{margin-left:.25rem}
+#saved-page #marks{gap:.5rem}
+#saved-page #marks .mark-row{padding:.7rem .8rem;gap:.35rem;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start}
+#saved-page #marks .saved-question-copy{gap:.35rem}
+#saved-page #marks .saved-stem{font-size:.9rem}
+#saved-page #marks .saved-practice-link{display:inline-flex;align-items:center;padding:.25rem .55rem;border:1px solid var(--line);border-radius:7px;background:var(--accent-bg);text-decoration:none}
+#saved-page #marks .mark-row>button{color:var(--muted);white-space:nowrap}
+#saved-page .saved-tools{margin-bottom:.5rem}
+:where(.study-panel,.completion-chapter,.completion-category,.metric-category,.index-resource-group,.progress-video-folder,.progress-video-topic,.chapter-card-details,.daily-week-details)>summary{cursor:pointer}
+:where(.chapter,.chapter-links a,.tabs a,.recent-card,.saved-stem,.saved-practice-link,.completion-resource-link,.tracked-resource-card>a,.video-watch-link,.panel-text-link,.daily-action){cursor:pointer}
+:where(.study-panel,.completion-chapter,.completion-category,.metric-category,.index-resource-group,.progress-video-folder,.progress-video-topic,.chapter-card-details,.daily-week-details)>summary:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+@media(hover:hover){
+ :where(.study-panel,.completion-chapter,.completion-category,.metric-category,.index-resource-group,.progress-video-folder,.progress-video-topic,.chapter-card-details,.daily-week-details)>summary:hover{background:color-mix(in srgb,var(--accent-bg) 65%,var(--paper));border-radius:7px}
+ :where(.chapter,.chapter-links a,.tabs a,.recent-card,.saved-stem,.saved-practice-link,.completion-resource-link,.tracked-resource-card>a,.video-watch-link,.panel-text-link,.daily-action):hover{color:var(--link);text-decoration:underline;text-underline-offset:3px}
+}
+#home .recent-entry:focus-within,#marks .mark-row:focus-within{border-color:var(--accent)}
+#progress-page .completion-chapter[open],#progress-page .completion-category[open],#reader .index-resource-group[open],#reader #reader-sections-panel[open],#library .chapter-card-details[open]{border-inline-start:4px solid var(--surface-edge,var(--accent))}
+#progress-page .completion-category>summary,#reader .index-resource-group>summary{min-height:44px}
+#progress-page .progress-video-folder>summary strong,#progress-page .progress-video-topic>summary strong{word-break:normal;overflow-wrap:break-word}
+#progress-page .section-video-count>span:last-child,#progress-page .section-video-status{white-space:nowrap;word-break:normal;overflow-wrap:normal}
+@media(max-width:600px){
+ #home #recent,#saved-page #marks{grid-template-columns:minmax(0,1fr)}
+ #saved-page #marks .mark-row{grid-template-columns:minmax(0,1fr) auto;padding:.6rem;gap:.3rem}
+ #saved-page #marks .mark-row>button{padding:.25rem .4rem}
+ #progress-page .completion-category-copy{grid-template-columns:minmax(0,1fr);gap:.25rem}
+ #progress-page .section-count-title,#progress-page .section-count-inventory,#progress-page .section-count-status{grid-column:1/-1}
+ #progress-page .section-count-inventory{justify-content:flex-start;text-align:left;gap:.25rem .55rem}
+ #progress-page .section-count-status .section-video-status{margin-left:0;text-align:left}
+ #progress-page .video-library-grid{grid-template-columns:minmax(0,1fr)}
+ #progress-page .video-library-tile{grid-template-columns:minmax(2.5rem,auto) minmax(0,1fr);align-items:center;gap:.5rem;padding:.4rem .5rem}
+ #progress-page .video-library-tile span{font-size:.78rem;overflow-wrap:normal;word-break:normal}
+ #progress-page .progress-video-folder>summary,#progress-page .progress-video-topic>summary{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.25rem .4rem;align-items:center}
+ #progress-page .progress-video-folder>summary strong,#progress-page .progress-video-topic>summary strong{grid-column:2;min-width:0}
+ #progress-page .progress-video-folder>summary .video-chevron,#progress-page .progress-video-topic>summary .video-chevron{grid-column:3;grid-row:1}
+ #progress-page .progress-video-folder>summary .study-tag{grid-column:2;grid-row:2;justify-self:start}
+ #progress-page .progress-video-folder>summary small{grid-column:3;grid-row:2}
+ #progress-page .progress-video-topic>summary small{grid-column:2;grid-row:2;justify-self:start}
+ #progress-page .video-library-title h3{word-break:normal;overflow-wrap:normal}
+ #progress-page .completion-resources,#progress-page .progress-video-body,#progress-page .progress-video-links{padding:.25rem;gap:.3rem}
+}
