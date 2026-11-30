@@ -1421,7 +1421,7 @@ html[data-theme=dark]{
  --surface-tint:var(--card-violet);--surface-edge:var(--edge-violet)
 }
 #metrics .metric-tile[data-category=mock],#progress-page .inventory-tile[data-kind=mock]{
- --surface-tint:var(--card-blue);--surface-edge:var(--edge-blue)
+ --surface-tint:var(--card-teal);--surface-edge:var(--edge-teal)
 }
 #metrics .metric-tile[data-category=pyq],#progress-page .inventory-tile[data-kind=pyq],#progress-page .video-library-tile[data-kind=pyq]{
  --surface-tint:var(--card-amber);--surface-edge:var(--edge-amber)
@@ -1481,3 +1481,13 @@ html[data-theme=dark]{
  #progress-page .video-library-grid{grid-template-columns:minmax(0,1fr)}
  #progress-page .video-library-tile{grid-template-columns:auto minmax(0,1fr);align-items:center;gap:.4rem}
 }
+
+/* Match category numbers to each surface while retaining theme contrast. */
+#metrics .metric-tile[data-category=mcq]>strong{color:var(--count-mock)}
+#metrics .metric-tile[data-category=mock]>strong{color:var(--accent)}
+#progress-page .inventory-tile[data-kind=mcq]{--inventory-color:var(--edge-violet)}
+#progress-page .inventory-segment[data-kind=mcq]{--inventory-color:var(--edge-violet)}
+#progress-page .inventory-tile[data-kind=mock],#progress-page .inventory-segment[data-kind=mock]{--inventory-color:var(--edge-teal)}
+#progress-page .inventory-tile[data-kind=pyq],#progress-page .inventory-segment[data-kind=pyq]{--inventory-color:var(--edge-amber)}
+#progress-page .inventory-tile[data-kind=imported],#progress-page .inventory-segment[data-kind=imported]{--inventory-color:var(--edge-rose)}
+#progress-page .inventory-tile[data-kind=embedded],#progress-page .inventory-segment[data-kind=embedded]{--inventory-color:var(--edge-slate)}
