@@ -340,34 +340,34 @@ D. Only after spontaneous membrane rupture
 
 </details>
 
-### Q11. Two asymptomatic women with diagnosed vasa praevia are being assessed for outpatient care. Which factor most strongly favors considering admission in addition to individual obstetric risk?
+### Q11. At 30 weeks a previously documented exposed fetal vessel is no longer visible because the presenting head is closely applied to the cervix and the entire region cannot be assessed. Which interpretation is appropriate?
 
 **Difficulty:** Medium · **Priority:** Very important · **Original practice**
 
-A. Preferred color of hospital clothing
+A. Confirm complete resolution based only on the absent color signal
 
-B. Normal dietary calcium intake
+B. Diagnose maternal arterial origin without a waveform
 
-C. Availability of an antenatal education brochure
+C. Replace the targeted examination with routine fetal weight estimation
 
-D. A long unreliable journey to a hospital with emergency maternity services
+D. Request specialist reassessment because vessel compression or incomplete visualization may produce a false-negative result
 
 <details>
 <summary>Show answer and explanation</summary>
 
 **Correct answer: D**
 
-- **A — Incorrect:** Clothing preference emergency access ko affect nahi karti. Is basis par care setting decide karna clinically useful nahi hai.
+- **A — Incorrect:** Fetal head cervix ke against hone par vessel compress ho sakti hai aur Doppler signal temporarily absent lag sakta hai. Incomplete view ko complete resolution ka proof nahi maante.
 
-- **B — Incorrect:** Adequate calcium nutrition ke liye useful hai, par acute vessel rupture risk ke time hospital access decide nahi karta.
+- **B — Incorrect:** Maternal ya fetal origin identify karne ke liye vessel ka course aur appropriate Doppler waveform assess karte hain. Signal absent hone se maternal origin prove nahi hota.
 
-- **C — Incorrect:** Education brochure counselling ko support kar sakta hai, lekin emergency mein timely arrival ka substitute nahi hai.
+- **C — Incorrect:** Fetal weight estimation baby ki growth assess karti hai. Yeh cervix ke paas exposed vessels ki complete visualization ka substitute nahi hai.
 
-- **D — Correct:** Agar hospital tak pahunchne mein long ya unreliable travel lagta hai, toh emergency delivery mein delay ho sakta hai. SMFM guidance symptoms, preterm birth history aur logistics ko individual admission decision mein consider karti hai.
+- **D — Correct:** Closely applied presenting head exposed vessels ko compress kar sakta hai aur imaging incomplete ho sakti hai. Specialist ko cautious targeted reassessment arrange karni chahiye, aur complete cervical region visualize hone se pehle resolution declare nahi karni chahiye.
 
-**Exam clue:** Admission automatic nahi; emergency access aur preterm risk matter.
+**Exam clue:** Compressed vessel may disappear from Doppler without true resolution.
 
-**Clinical references:** [SMFM Consult 37, reaffirmed 2024](https://publications.smfm.org/publications/215-society-for-maternal-fetal-medicine-consult-series-37/) · [International expert consensus, 2024](https://pubmed.ncbi.nlm.nih.gov/38494071/).
+**Clinical references:** [Oyelese, Obstet Gynecol 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10424826/).
 
 **YouTube MCQ practice:** [Topic research and exact-item gap](../Previous-Year-Questions/09D-Vasa-Praevia-Evidence.md).
 
