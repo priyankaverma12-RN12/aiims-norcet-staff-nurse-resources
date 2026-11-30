@@ -335,6 +335,7 @@ try:
         for kind in kinds:
             expect(page.locator("#question-count-"+kind)).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",totals[kind]))
         expect(page.locator("#question-breakdown")).to_be_visible()
+        expect(page.locator("#question-breakdown")).not_to_contain_text("practice slots")
         assert page.locator(".stats>.stat").count()==7
         assert page.locator(".stats").evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")==7
         assert page.locator(".stats").bounding_box()["height"]<=110
@@ -395,6 +396,8 @@ try:
         print(f"All {count} chapter pages loaded in Chromium", flush=True)
         page.goto(base+"?metrics=1&chapter=Nursing-Foundations")
         expect(page.locator("#metrics-totals .metric-tile")).to_have_count(6,timeout=30000)
+        expect(page.locator(".mock-draft-total")).to_have_count(0)
+        expect(page.locator("#metrics-method")).to_have_count(0)
         expect(page.locator("#metrics-chapter")).to_have_value("Nursing-Foundations")
         expect(page.locator("#metrics-personal .history-month")).to_have_count(12)
         expect(page.locator("#metrics-personal .history-period")).to_have_count(3)
@@ -432,6 +435,8 @@ try:
         expect(page.locator('#metrics-totals [data-category=mcq] strong')).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",chapter["totals"]["mcq"]))
         page.goto(base+"?progress=1&chapter=Nursing-Foundations")
         expect(page.locator(".progress-inventory strong")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(chapter["totals"][k] for k in kinds)))
+        expect(page.locator(".inventory-note, .video-library-note")).to_have_count(0)
+        expect(page.locator("#progress-summary")).not_to_contain_text("completion excludes drafts")
         expect(page.locator(".completion-chapter > summary .progress-inventory-label")).to_contain_text("available question")
         expand_folders(page,"progress","mcq")
         expect(page.locator(".completion-category[data-kind=mcq] > summary .progress-inventory-label")).to_contain_text("available question")
