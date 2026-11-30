@@ -115,6 +115,12 @@ def verify_video_folders(page):
         card.locator(":scope > summary").click()
     for kind in ("theory","mcq","pyq"):
         group=card.locator(f'.completion-category[data-kind="{kind}"]')
+        video_count=page.evaluate("async kind=>{const d=await getMetrics();return new Set(d.videoCatalog['Nursing-Foundations'].filter(v=>v.kind===kind).map(v=>v.id)).size}",kind)
+        count_label={"theory":"YouTube theory lecture","mcq":"YouTube MCQ practice video","pyq":"YouTube PYQ discussion video"}[kind]
+        expect(group.locator(":scope > summary .section-count-title .study-tag")).to_have_text({"theory":"Theory","mcq":"MCQ","pyq":"PYQ"}[kind])
+        expect(group.locator(":scope > summary .progress-inventory-label")).to_contain_text(f"{video_count} {count_label}{'s' if video_count!=1 else ''}")
+        expect(group.locator(":scope > summary .section-video-status")).to_have_text(f"0 / {video_count} videos done")
+
         if group.get_attribute("open") is None:
             group.locator(":scope > summary").click()
         folder=group.locator(f'.progress-video-folder[data-video-kind="{kind}"]')
