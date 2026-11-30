@@ -19,7 +19,13 @@ assert.equal(resourceMeta('Chapters/Example/MCQs/Asthma-30-MCQs.md','MCQs',30).t
 assert.equal(resourceMeta('Chapters/NORCET-Full-Chapter-Index.md','NORCET Full Chapter Index').type,'Study index');
 console.log('Folder names and generic heading fallbacks passed.');
 
-assert.equal(resourceMeta('Chapters/Cardiovascular-System/Concepts/Cardiovascular-System-Master-Guide.md','Cardiovascular System — Master Study Guide').type,'Theory');
+const mixedPath='Chapters/Cardiovascular-System/Concepts/Cardiovascular-System-Master-Guide.md';
+assert.equal(resourceMeta(mixedPath,'Cardiovascular System — Master Study Guide',0).type,'Theory');
+const mixedMeta=resourceMeta(mixedPath,'Cardiovascular System — Master Study Guide',40);
+assert.equal(mixedMeta.type,'Mixed theory and MCQ practice');
+assert.equal(require('./titles.js').logicalResourceFolder(mixedPath,mixedMeta),'MCQs');
+assert.equal(resourceMeta('Chapters/Cardiovascular-System/Concepts/Extra-High-Yield-Concepts-and-MCQs.md','Extra high-yield concepts',40).type,'Mixed theory and MCQ practice');
+assert.equal(resourceMeta('Chapters/X/Concepts/Lecture.md','Lecture',0).type,'Theory');
 assert.equal(resourceMeta('Chapters/Endocrine-System/Concepts/Endocrine-System-Master-Guide.md','Complete Concepts Index').type,'Study guide');
 assert.equal(resourceMeta('Chapters/Nursing-Foundations/Concepts/05-IPC-Cross-Chapter-Allocation.md','Legacy allocation').type,'Study guide');
 
