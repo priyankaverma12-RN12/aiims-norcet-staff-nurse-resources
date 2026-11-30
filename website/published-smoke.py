@@ -131,6 +131,17 @@ def verify_inventory_donut(page):
 
 def verify_video_folders(page):
     verify_inventory_donut(page)
+    # Exercise zero inventory even if every real chapter has questions. Restore the
+    # in-memory fixture immediately; never change learner storage or source data.
+    page.evaluate("""async()=>{const d=await getMetrics();window.__donutTotals=d.chapters.map(c=>[c,c.totals]);for(const c of d.chapters)c.totals=Object.fromEntries(Object.keys(c.totals).map(k=>[k,0]));document.querySelector('#progress-chapter').dispatchEvent(new Event('change'))}""")
+    try:
+        expect(page.locator(".inventory-donut")).to_have_attribute("data-empty","true")
+        expect(page.locator(".inventory-donut-center strong")).to_have_text("0")
+        expect(page.locator(".inventory-donut")).to_have_attribute("aria-label","No available questions")
+        verify_inventory_donut(page)
+    finally:
+        page.evaluate("""()=>{for(const [c,t] of window.__donutTotals)c.totals=t;delete window.__donutTotals;document.querySelector('#progress-chapter').dispatchEvent(new Event('change'))}""")
+    verify_inventory_donut(page)
     verify_ambient_cards(page,".progress-video-summary .video-library-tile",3)
     verify_ambient_cards(page,".progress-inventory .inventory-tile",5)
     expect(page.locator(".progress-video-summary .video-library-tile")).to_have_count(3)
@@ -654,7 +665,7 @@ with sync_playwright() as p:
         assert page.locator(".metric-tile strong").all_text_contents()==expected_values
         assert page.locator("#study-history-year option").count()>=5
         go({"progress":"1","chapter":chapter["id"]})
-        expect(page.locator(".progress-inventory strong")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(chapter["totals"][k] for k in kinds)))
+        expect(page.locator(".progress-inventory .inventory-heading strong")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(chapter["totals"][k] for k in kinds)))
         expect(page.locator(".inventory-note, .video-library-note")).to_have_count(0)
         expect(page.locator("#progress-summary")).not_to_contain_text("completion excludes drafts")
         expand_folders(page,"progress","theory")
