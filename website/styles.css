@@ -1609,3 +1609,56 @@ html[data-theme=dark] :is(.study-tag[data-kind=pyq],.study-tag[data-kind=video-p
 #home .study-week .study-day.today{background:color-mix(in srgb,var(--card-green) 35%,var(--paper))}
 #home .study-week .study-day.today .week-day-label>span:first-child{color:var(--ink-green)}
 #home .study-week .study-day.no-activity:not(.today){background:var(--paper)}
+
+/* V12.30: lightweight home previews, explicit interactive affordances,
+   readable mobile disclosures, and consistent open-section navigation rails. */
+#home #recent{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:.4rem}
+#home .recent-entry{background:var(--paper);border:1px solid var(--line)}
+#home .recent-card{min-height:0;padding:.55rem .65rem;gap:.25rem;height:100%}
+#home .recent-title{font-size:.9rem;line-height:1.4}
+#home .recent-continue{font-size:.75rem;color:var(--link);margin-top:auto}
+#home #marks{grid-template-columns:minmax(0,1fr);gap:.35rem}
+#home #marks .mark-row{padding:.5rem .65rem;gap:.2rem}
+#home #marks .saved-question-copy{gap:.2rem}
+#home #marks .saved-stem{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;line-height:1.4}
+#home #saved-panel-count{margin-left:auto}
+#home #saved-panel>summary::after{margin-left:.25rem}
+#saved-page #marks{gap:.5rem}
+#saved-page #marks .mark-row{padding:.7rem .8rem;gap:.35rem;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start}
+#saved-page #marks .saved-question-copy{gap:.35rem}
+#saved-page #marks .saved-stem{font-size:.9rem}
+#saved-page #marks .saved-practice-link{display:inline-flex;align-items:center;padding:.25rem .55rem;border:1px solid var(--line);border-radius:7px;background:var(--accent-bg);text-decoration:none}
+#saved-page #marks .mark-row>button{color:var(--muted);white-space:nowrap}
+#saved-page .saved-tools{margin-bottom:.5rem}
+:where(.study-panel,.completion-chapter,.completion-category,.metric-category,.index-resource-group,.progress-video-folder,.progress-video-topic,.chapter-card-details,.daily-week-details)>summary{cursor:pointer}
+:where(.chapter,.chapter-links a,.tabs a,.recent-card,.saved-stem,.saved-practice-link,.completion-resource-link,.tracked-resource-card>a,.video-watch-link,.panel-text-link,.daily-action){cursor:pointer}
+:where(.study-panel,.completion-chapter,.completion-category,.metric-category,.index-resource-group,.progress-video-folder,.progress-video-topic,.chapter-card-details,.daily-week-details)>summary:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+@media(hover:hover){
+ :where(.study-panel,.completion-chapter,.completion-category,.metric-category,.index-resource-group,.progress-video-folder,.progress-video-topic,.chapter-card-details,.daily-week-details)>summary:hover{background:color-mix(in srgb,var(--accent-bg) 65%,var(--paper));border-radius:7px}
+ :where(.chapter,.chapter-links a,.tabs a,.recent-card,.saved-stem,.saved-practice-link,.completion-resource-link,.tracked-resource-card>a,.video-watch-link,.panel-text-link,.daily-action):hover{color:var(--link);text-decoration:underline;text-underline-offset:3px}
+}
+#home .recent-entry:focus-within,#marks .mark-row:focus-within{border-color:var(--accent)}
+#progress-page .completion-chapter[open],#progress-page .completion-category[open],#reader .index-resource-group[open],#reader #reader-sections-panel[open],#library .chapter-card-details[open]{border-inline-start:4px solid var(--surface-edge,var(--accent))}
+#progress-page .completion-category>summary,#reader .index-resource-group>summary{min-height:44px}
+#progress-page .progress-video-folder>summary strong,#progress-page .progress-video-topic>summary strong{word-break:normal;overflow-wrap:break-word}
+#progress-page .section-video-count>span:last-child,#progress-page .section-video-status{white-space:nowrap;word-break:normal;overflow-wrap:normal}
+@media(max-width:600px){
+ #home #recent,#saved-page #marks{grid-template-columns:minmax(0,1fr)}
+ #saved-page #marks .mark-row{grid-template-columns:minmax(0,1fr) auto;padding:.6rem;gap:.3rem}
+ #saved-page #marks .mark-row>button{padding:.25rem .4rem}
+ #progress-page .completion-category-copy{grid-template-columns:minmax(0,1fr);gap:.25rem}
+ #progress-page .section-count-title,#progress-page .section-count-inventory,#progress-page .section-count-status{grid-column:1/-1}
+ #progress-page .section-count-inventory{justify-content:flex-start;text-align:left;gap:.25rem .55rem}
+ #progress-page .section-count-status .section-video-status{margin-left:0;text-align:left}
+ #progress-page .video-library-grid{grid-template-columns:minmax(0,1fr)}
+ #progress-page .video-library-tile{grid-template-columns:minmax(2.5rem,auto) minmax(0,1fr);align-items:center;gap:.5rem;padding:.4rem .5rem}
+ #progress-page .video-library-tile span{font-size:.78rem;overflow-wrap:normal;word-break:normal}
+ #progress-page .progress-video-folder>summary,#progress-page .progress-video-topic>summary{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.25rem .4rem;align-items:center}
+ #progress-page .progress-video-folder>summary strong,#progress-page .progress-video-topic>summary strong{grid-column:2;min-width:0}
+ #progress-page .progress-video-folder>summary .video-chevron,#progress-page .progress-video-topic>summary .video-chevron{grid-column:3;grid-row:1}
+ #progress-page .progress-video-folder>summary .study-tag{grid-column:2;grid-row:2;justify-self:start}
+ #progress-page .progress-video-folder>summary small{grid-column:3;grid-row:2}
+ #progress-page .progress-video-topic>summary small{grid-column:2;grid-row:2;justify-self:start}
+ #progress-page .video-library-title h3{word-break:normal;overflow-wrap:normal}
+ #progress-page .completion-resources,#progress-page .progress-video-body,#progress-page .progress-video-links{padding:.25rem;gap:.3rem}
+}
