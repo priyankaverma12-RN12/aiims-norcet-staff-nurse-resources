@@ -82,7 +82,7 @@ assert.equal(resourceEditorialPriority('# Topic\n\n## Q1. Example\n**Priority:**
 assert.equal(resourceEditorialPriority('# Topic\n\nPriority: High yield'),'high');
 assert.equal(resourceEditorialPriority('# Topic\n\nPriority: Very important'),'high');
 assert.equal(resourceEditorialPriority('# Topic\n\nPriority: Basic'),'foundation');
-const chapterRoot=path.join(root,'Chapters'),chapters=[],resources={},historicalRecords=[];
+const chapterRoot=path.join(root,'Chapters'),chapters=[],resources={},historicalRecords=[],conceptPracticeAudit=[];
 for(const ent of fs.readdirSync(chapterRoot,{withFileTypes:true})){
  if(!ent.isDirectory()||!fs.existsSync(path.join(chapterRoot,ent.name,'README.md')))continue;
  const records=[],totals=blank(),banks=blank();let evidenceFiles=0;const evidencePaths=[];
@@ -90,6 +90,13 @@ for(const ent of fs.readdirSync(chapterRoot,{withFileTypes:true})){
   const rel=path.relative(root,f).split(path.sep).join('/'),md=fs.readFileSync(f,'utf8'),kind=category(rel),slots=countSlots(md);
   const sourceHeading=md.match(/^#\s+(.+)$/m)?.[1]||'';const meta=resourceMeta(rel,sourceHeading,slots);const anchors={};const used=new Map();let named='';for(const line of md.split(/\r?\n/)){const explicit=line.match(/<a\s+[^>]*name=["']([^"']+)["']/i);if(explicit)named=explicit[1];const h=line.match(/^#{1,6}\s+(.+)$/);if(!h)continue;if(/^Q(?:uestion)?\s*\d+[.):]/i.test(h[1])){named='';continue}const label=h[1].trim().replace(/[*_\x60]/g,'');const slug=label.toLowerCase().replace(/[^\p{L}\p{N}_ -]/gu,'').replace(/ /g,'-');const n=used.get(slug)||0;used.set(slug,n+1);if(slug)anchors[slug+(n?'-'+n:'')]=label;if(named){anchors[named]=label;named=''}}meta.anchors=anchors;const priority=resourceEditorialPriority(md);if(priority)meta.priority=priority;resources[rel]=meta;assert(meta.title&&meta.type&&meta.subtitle,'Missing display metadata: '+rel);
   collectVideos(ent.name,rel,md,meta);
+  if(rel.split('/')[2]==='Concepts'){
+   const parsed=parseBank(md),clean=md.replace(/<!--[\s\S]*?-->/g,'').replace(/<details\b[^>]*>[\s\S]*?<\/details>/gi,'');
+   const optionMarkers=[...clean.matchAll(/^\s*(?:[-*+]\s+)?(?:\*\*)?[A-D][.)](?:\*\*)?\s+\S/gim)].length;
+   const practiceHeadings=clean.split(/\r?\n/).filter(line=>/^#{1,6}\s+/.test(line)&&/\b(?:MCQs?|question bank|practice questions|quiz|mock test)\b/i.test(line)).length;
+   const row={path:rel,type:meta.type,slots,scoreable:parsed.items.length,questionHeadings:parsed.total,rejected:parsed.rejected.length,optionMarkers,practiceHeadings,draft:meta.draft};conceptPracticeAudit.push(row);
+   assert(meta.type!=='Theory'||slots===0,'Question-bearing document cannot remain pure Theory: '+rel);
+  }
   if(!slots){if(kind==='pyq'){evidenceFiles++;evidencePaths.push(rel)}continue}
   const items=parseBank(md).items,scoreable=items.length,questionKeys=items.map(practiceKey),signature=bankSignature(items);
   const heading=md.match(/^#\s+(.+)$/m)?.[1]||path.basename(f,'.md').replace(/-/g,' ');
@@ -150,6 +157,12 @@ const output={schema:1,videoCatalog,historicalRecords,generatedAt:new Date().toI
 fs.writeFileSync(path.join(__dirname,'study-metrics.json'),JSON.stringify(output));
 console.log('STUDY METRICS:',JSON.stringify({chapters:chapters.length,totals,banks}), 'all per-file sums verified.');
 console.log('RESOURCE TITLES:',Object.keys(resources).length,'Markdown documents indexed with consistent display metadata.');
+const mixedConcepts=conceptPracticeAudit.filter(x=>x.slots>0),reviewConcepts=conceptPracticeAudit.filter(x=>!x.slots&&(x.questionHeadings||x.optionMarkers>=4||x.practiceHeadings));
+const conceptAudit={sourceCommit:output.sourceCommit,documents:conceptPracticeAudit.length,chapters:new Set(conceptPracticeAudit.map(x=>x.path.split('/')[1])).size,embeddedSlots:mixedConcepts.reduce((n,x)=>n+x.slots,0),scoreable:mixedConcepts.reduce((n,x)=>n+x.scoreable,0),mixed:mixedConcepts,review:reviewConcepts,documentsReviewed:conceptPracticeAudit};
+fs.writeFileSync(path.join(__dirname,'concept-practice-audit.json'),JSON.stringify(conceptAudit));
+console.log('CONCEPT PRACTICE AUDIT:',JSON.stringify({documents:conceptAudit.documents,chapters:conceptAudit.chapters,embeddedSlots:conceptAudit.embeddedSlots,scoreable:conceptAudit.scoreable,mixed:mixedConcepts.length,review:reviewConcepts.length}));
+for(const row of mixedConcepts)console.log('CONCEPT MIXED:',JSON.stringify(row));
+for(const row of reviewConcepts)console.log('CONCEPT REVIEW:',JSON.stringify(row));
 
 const issues=[],typeCounts={},sameTitles=new Map();
 for(const [file,m] of Object.entries(resources)){
