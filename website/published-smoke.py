@@ -126,6 +126,31 @@ def verify_video_folders(page):
         expect(topic.locator(".progress-video-item a[href^='https://www.youtube.com/watch?v=']").first).to_be_visible()
         assert folder.locator(".progress-video-item").count()>0
         expect(topic.locator(".video-watch-link .youtube-play-icon").first).to_be_visible()
+        row=topic.locator(".progress-video-item").first
+        done=row.locator(".video-done-toggle")
+        expect(done).to_be_visible()
+        expect(done).to_have_attribute("aria-pressed","false")
+        vid=done.get_attribute("data-video-done")
+        height=row.bounding_box()["height"]
+        assert done.bounding_box()["height"]>=43
+        assert row.evaluate("e=>Math.abs(e.querySelector('.video-watch-link').getBoundingClientRect().top-e.querySelector('.video-done-toggle').getBoundingClientRect().top)<e.querySelector('.video-watch-link').getBoundingClientRect().height")
+        saved_before=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>k!=='nursing-video-done-v1'))")
+        done.click()
+        expect(done).to_have_attribute("aria-pressed","true")
+        assert page.evaluate("id=>JSON.parse(localStorage.getItem('nursing-video-done-v1')).includes(id)",vid)
+        assert abs(row.bounding_box()["height"]-height)<2
+        # A new page in the same browser restores the saved video state.
+        if kind=="theory":
+            other=page.context.new_page()
+            other.goto(page.url)
+            expect(other.locator("#progress-summary .progress-video-summary")).to_be_visible(timeout=30000)
+            assert other.evaluate("id=>loadVideoDone().has(id)",vid)
+            other.close()
+        done.click()
+        expect(done).to_have_attribute("aria-pressed","false")
+        assert not page.evaluate("id=>JSON.parse(localStorage.getItem('nursing-video-done-v1')).includes(id)",vid)
+        assert page.evaluate("()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>k!=='nursing-video-done-v1'))")==saved_before
+
         expect(topic.locator(f'.video-item-labels .study-tag[data-kind="video-{kind}"]').first).to_be_visible()
         expect(folder.locator('a[href*="youtube.com/results"]')).to_have_count(0)
         expect(folder.locator(".progress-video-discovery,.video-evidence-note")).to_have_count(0)
