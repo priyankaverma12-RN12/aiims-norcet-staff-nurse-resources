@@ -39,8 +39,8 @@ function videoKind(label,prefix=''){
  const l=label.toLowerCase(),p=prefix.toLowerCase(),explicit=l+' '+p;
  if(/\b(?:pyqs?|previous[- ]year(?: questions?)?|past[- ]paper(?: questions?)?|memory[- ]based questions?)\b/i.test(l))return 'pyq';
  if(/\b(?:mcqs?|question[- ](?:solving|practice)|practice questions?|question(?:s)? and answers?|qotw|quiz|mock test|question discussion|scenario questions?|nclex prep)\b/i.test(l))return 'mcq';
- if(/\b(?:mcqs?|question practice|practice|quiz)\s*(?:[:—–-]\s*)?$/i.test(p))return 'mcq';
  if(/\b(?:pyqs?|previous[- ]year(?: questions?)?)\s*[:—–-]\s*$/i.test(p))return 'pyq';
+ if(/\b(?:mcqs?|question practice|practice|quiz)\s*(?:[:—–-]\s*)?$/i.test(p))return 'mcq';
  if(/\b(?:teaching|lecture|concepts?|explained|demonstration|procedure|tutorial|anatomy|physiology|quick revision)\b/i.test(l)||/\b(?:teaching|lecture|concepts?)\s*[:—–-]\s*$/i.test(p))return 'theory';
  return null;
 }
@@ -117,6 +117,32 @@ for(const [legacy,current] of Object.entries(historicalBankVersions)){
 }
 const curatedVideos=[["Nursing-Foundations","td6n7bkBW1I","theory","Fundamentals of Nursing — complete lecture (Pari Ma'am)","Fundamentals of Nursing","Chapters/Nursing-Foundations/Concepts/Nursing-Foundations-Video-and-Research-Guide.md","Public title and description reviewed; full playback not reviewed"],["Anatomy-and-Physiology","XRu9B06VJgY","mcq","Important anatomy and physiology questions for NORCET — Sneha E Medical Classes","Anatomy and physiology revision","Chapters/Anatomy-and-Physiology/README.md","Public title and description reviewed; full playback not reviewed"],["Anatomy-and-Physiology","XRu9B06VJgY","pyq","Anatomy and physiology — reported NORCET previous-year questions","Anatomy and physiology revision","Chapters/Anatomy-and-Physiology/README.md","Publisher description advertises previous-year questions; exact original questions unverified"]];
 for(const [chapter,id,kind,title,topic,source,evidence] of curatedVideos){assert(resources[source],'Video source chapter missing: '+source);const list=videoCatalog[chapter]||=[];if(!list.some(v=>v.id===id&&v.kind===kind&&v.source===source))list.push({id,kind,title,topic,source,url:'https://www.youtube.com/watch?v='+id,evidence});}
+// A video explicitly classified as question practice anywhere must not be filed as theory.
+// Keep each source association and explicit MCQ/PYQ category, without duplicating a source entry.
+function separatePracticeVideos(catalog){
+ const practice=new Map();
+ for(const list of Object.values(catalog))for(const v of list)if(v.kind==='mcq'||v.kind==='pyq'){
+  const kinds=practice.get(v.id)||new Map();if(!kinds.has(v.kind))kinds.set(v.kind,v);practice.set(v.id,kinds);
+ }
+ for(const [chapter,list] of Object.entries(catalog)){
+  const seen=new Set(),clean=[];
+  for(const v of list){
+   const kinds=practice.get(v.id),preferred=kinds?.get('mcq')||kinds?.get('pyq');
+   const entry=v.kind==='theory'&&preferred?{...v,kind:preferred.kind,title:preferred.title,evidence:preferred.evidence}:v;
+   const key=entry.id+'|'+entry.kind+'|'+entry.source;
+   if(!seen.has(key)){seen.add(key);clean.push(entry)}
+  }
+  catalog[chapter]=clean;
+ }
+ return catalog;
+}
+const sampleCatalog={A:[{id:'example',kind:'theory',source:'a',title:'lecture'},{id:'example',kind:'mcq',source:'b',title:'MCQ'}],B:[{id:'example',kind:'theory',source:'c',title:'lecture'}]};
+separatePracticeVideos(sampleCatalog);assert(sampleCatalog.A.every(v=>v.kind==='mcq'));assert.equal(sampleCatalog.B[0].kind,'mcq');
+const originalVideoIds=new Set(Object.values(videoCatalog).flat().map(v=>v.id));
+separatePracticeVideos(videoCatalog);
+const categorizedVideos=Object.values(videoCatalog).flat(),practiceIds=new Set(categorizedVideos.filter(v=>v.kind!=='theory').map(v=>v.id));
+assert(categorizedVideos.every(v=>v.kind!=='theory'||!practiceIds.has(v.id)),'Practice video must not appear in Theory');
+assert.deepEqual(new Set(categorizedVideos.map(v=>v.id)),originalVideoIds,'All video IDs retained');
 for(const list of Object.values(videoCatalog))list.sort((a,b)=>a.kind.localeCompare(b.kind)||a.source.localeCompare(b.source)||a.title.localeCompare(b.title));
 console.log('VIDEO CATALOG:',JSON.stringify({chapters:Object.values(videoCatalog).filter(v=>v.length).length,links:Object.values(videoCatalog).reduce((n,v)=>n+v.length,0),uniqueVideos:new Set(Object.values(videoCatalog).flat().map(v=>v.id)).size,byKind:Object.fromEntries(['theory','mcq','pyq'].map(k=>[k,new Set(Object.values(videoCatalog).flat().filter(v=>v.kind===k).map(v=>v.id)).size]))}));
 for(const c of chapters){const list=videoCatalog[c.id]||[];console.log('VIDEO CHAPTER:',JSON.stringify({chapter:c.id,unique:new Set(list.map(v=>v.id)).size,links:list.length,byKind:Object.fromEntries(['theory','mcq','pyq'].map(k=>[k,new Set(list.filter(v=>v.kind===k).map(v=>v.id)).size]))}));}
