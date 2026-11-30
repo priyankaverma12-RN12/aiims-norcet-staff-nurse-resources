@@ -3352,7 +3352,7 @@ https://pubmed.ncbi.nlm.nih.gov/37079822/
 
 **Correct answer: A. Integrating mutually dependent information may reduce split-attention demands on working memory, so consider this layout for novices and assess learning**
 
-**A. Correct:** Working memory mein hum ek samay par limited information ko actively process kar paate hain. Jab diagram aur usko samajhne ke liye zaroori explanation alag jagah ho, toh learner ko dono ke beech baar-baar dekh kar matching karni padti hai. Yeh extra mental effort split-attention effect se related hai. Required explanation ko relevant component ke paas rakhne se unnecessary effort kam ho sakta hai. Educator ko actual understanding check karni chahiye, kyunki ek design har task ya expert learner ke liye equally useful nahi hota.
+**A. Correct:** Working memory mein hum ek samay par limited information ko actively process kar paate hain. Jab diagram aur usko samajhne ke liye zaroori explanation alag jagah ho, toh learner ko dono ke beech baar-baar dekh kar matching karni padti hai. Yeh extra mental effort split-attention effect se related hai. Required explanation ko relevant component ke paas rakhne se unnecessary effort kam ho sakta hai. Educator ko actual understanding check karni chahiye, kyunki ek design har task ya expert learner ke liye equally useful nahi hota. Research mein integrated layout ka benefit har experiment mein nahi mila hai, aur sirf better performance se mental load kam hone ka mechanism prove nahi hota.
 
 **B. Incorrect:** Equipment ke components aur unke relationships dono groups mein same hain. Task ki underlying complexity ko badla nahi gaya. Sirf information present karne ka format badla hai, jo unnecessary processing demand ko affect kar sakta hai.
 
@@ -3362,7 +3362,7 @@ https://pubmed.ncbi.nlm.nih.gov/37079822/
 
 **Exam clue:** Jab do zaroori sources ko mentally jodna extra effort maangta hai, toh split-attention effect aur integrated layout ka benefit consider karo.
 
-**Academic reference:** https://doi.org/10.1177/0963721420922183 and https://pmc.ncbi.nlm.nih.gov/articles/PMC7482702/
+**Academic reference:** https://doi.org/10.1177/0963721420922183 and https://pmc.ncbi.nlm.nih.gov/articles/PMC7482702/ and https://eric.ed.gov/?id=EJ1240932
 
 **Video evidence:** Dedicated MCQ coverage and timestamp pending.
 
