@@ -530,6 +530,27 @@ try:
         # A chapter overview uses Assets/... relative to its own directory.
         page.goto(base + "?" + urlencode({"doc":"Chapters/Respiratory-System/README.md"}))
         ready(page)
+        # Mixed source documents must appear in MCQ practice, not the Theory folder.
+        mixed_prefix="Chapters/Cardiovascular-System/Concepts/"
+        mixed_names=("Cardiovascular-System-Master-Guide.md","Extra-High-Yield-Concepts-and-MCQs.md")
+        page.goto(base+"?"+urlencode({"doc":mixed_prefix}))
+        ready(page)
+        for name in mixed_names:
+            expect(page.locator(".file-card[href*='"+name+"']")).to_have_count(0)
+        expect(page.locator(".file-card").first).to_be_visible()
+        page.goto(base+"?"+urlencode({"doc":"Chapters/Cardiovascular-System/MCQs/"}))
+        ready(page)
+        for name in mixed_names:
+            expect(page.locator(".file-card[href*='"+name+"']")).to_be_visible()
+        page.goto(base+"?"+urlencode({"doc":mixed_prefix+mixed_names[0]}))
+        ready(page)
+        expect(page.locator("#reader-kind")).to_have_text("MIXED THEORY AND MCQ PRACTICE")
+        expect(page.locator("#sections [aria-current=page]")).to_have_attribute("data-study-section","MCQs")
+        expect(page.locator("#practice")).to_be_attached()
+        expect(page.locator("#content h1")).to_contain_text("Cardiovascular System")
+        assert page.evaluate("""async()=>{const d=await getMetrics();return Object.values(d.resources).every(m=>m.type!=='Theory'||!m.slots)}""")
+        no_overflow(page)
+        print("Mixed guides isolated from Theory; original reader path and interactive practice retained.",flush=True)
         # A section-specific index only presents its own resource category.
         for scoped_path,kind in [
             ("Chapters/Nursing-Foundations/Concepts/Nursing-Foundations-Topic-Coverage-Map.md","theory"),
