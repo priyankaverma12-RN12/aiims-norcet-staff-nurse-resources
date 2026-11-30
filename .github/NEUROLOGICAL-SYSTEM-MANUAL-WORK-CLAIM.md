@@ -1,0 +1,43 @@
+# Neurological System manual chapter claim
+
+State: FREE
+Owner: none
+Scope: none; PR118 merged, verify production and synchronize exact counts only.
+Claimed UTC: none
+Expiry UTC: none
+
+Baseline main 07f43859eb2f482396660d194abc985003cb963b; production 46227781371 SUCCESS, 23071 slots, 19729 topic MCQs, Neurological System 124 existing topic MCQs. Start Cycle 02 at 45 Easy/45 Medium/30 Difficult target. No regeneration of existing banks or mocks.
+
+## Released Cycle 02 checkpoint — 29 November 2026
+
+Draft commit 91af0107db12e75745a31d16bb1b2e21a6cbc626; blob 4b5d9438cbe0e3e2b6c28eb6fd85c8caf89ceeab exact readback. Drafts/Neurological-System/Cycle-02-Bank01-Huntington-Disease-Care-24-Candidates.md: 24 originals (9 Easy,9 Medium,6 Difficult), 96 individual rationales, 24 clues, stable IDs NLG-B02-001–024. Structural generation and exact readback passed. Seven existing neurological/nervous files actually retrieved, 307 numbered stems, 7368 cross-pairs, zero normalized exact or filtered token Jaccard >=0.30 with >=3 shared tokens. Bounded screen only, not global certification. Existing Nervous System HD inheritance item intentionally not repeated. GeneReviews retrieved, international guideline indexed, PMC blocked, concept and related NCLEX practice video metadata and published section timestamps included, no exact playback or Indian historical item/key confirmed. No new scored mock/PYQ or live slot. Remaining 96 (36 Easy,36 Medium,24 Difficult), 384 rationales. Select distinct disease-specific neurological care objectives after comparing newly deployed Nervous System banks, staged work and active scopes. Finish candidate integration, global targeted screening, actual required CI and production verification. Existing chapter 124 live at last verified 46227781371. Fluids deferred for separate history-safe correction scope, Psychology/GI/Pharmacology concurrent ownership preserved. No workflow, learner history or automation edits. No duplicate PR.
+
+
+## Released Cycle 02 Bank02 checkpoint — 29 November 2026
+
+Actual draft commit 66f2a2442184f8f6a99159b097249ea6e62668b0; remote readback blob 89ad7d66ee5b1fd38df43e53d2f668fa6d791f30. Bank02 prion disease diagnosis and supportive care: 24 new original English MCQs, 9 Easy/9 Medium/6 Difficult, 96 individual Roman Hinglish rationales, IDs NLG-B02-025–048; answer/option/rationale alignment passed. Seven related pinned files, 213 headings, 5,112 cross-pairs, zero normalized exact and zero filtered Jaccard >=0.30 pairs with >=3 shared tokens. Existing IPC prion reprocessing objective excluded; bounded screen, not global certification. CDC classic/variant and infection control, NHS diagnosis/treatment and UW laboratory pages retrieved; related lecture metadata indexed, exact video/timestamp and official exam item/key unavailable. Cumulative 48 originals (18 Easy/18 Medium/12 Difficult), 192 rationales. Remaining 72 (27 Easy/27 Medium/18 Difficult), 288 rationales. Preserve both draft banks, current live 124 Neurological questions, learner history, active sessions and five automations. Fluids separate history-safe correction deferred; GI/Psychology/Informatics/Pharmacology concurrent work preserved. No scored change, no mock/PYQ credit, no actual candidate build yet. Continue remaining distinct objectives then integration, targeted cross-category screening, actual required CI and production verification.
+
+
+## Released Cycle 02 Bank03 checkpoint — 29 November 2026
+
+Draft commit afbe3d5d0356e9589af6540c55a264b23250d760, remote blob d44ab318fbd903233a5c545ac7d0c91010d07564, remote structural readback 24/9-9-6/96 rationales/24 clues, keys A6/B6/C6/D6, no answer mapping errors. Bank03 Friedreich ataxia and multisystem care, IDs NLG-B02-049–072. Eight related pinned files, 240 headings, 5760 comparisons, zero normalized exact and one threshold pair: Q66 vs Nervous bank12 Q85. Direct key comparison distinguishes disease-specific omaveloxolone disease-modification from ALS NIV supportive respiratory therapy, but both test treatment/cure distinction; retain as semantic-review flag, not global certification. GeneReviews directly retrieved; FRDA guidelines, MedlinePlus, DailyMed US labeling and topic video indexed, exact playback and authentic item/key not established. Preserve Bank01 and Bank02 exact prior blobs. Cumulative 72 originals (27 Easy/27 Medium/18 Difficult), 288 rationales. Remaining 48 (18 Easy/18 Medium/12 Difficult), 192 rationales. No live credit, no new mock or verified PYQ, no candidate build executed. Latest verified successor production 46232464146: 23191 slots/19849 topic MCQs, Neurological124 and GI224; root README synchronized. PR115 already merged; PR116 active, preserve all concurrent work, learner history, Fluids history-safe correction and five automations. Complete remaining topics and targeted review, actual required CI and safe publication before next batch.
+
+
+## Released full Cycle 02 candidate checkpoint
+
+PR118 head 187abd3911f2ea9b9649a63d53fc49501c6f8b0f, five banks / 120 originals / 45-45-30 / 480 rationales, combined unique ID/stem and answer alignment passed. Bank04/05 drafts preserved at 6f8fde18517363f1679ad778e0c841466f3c539e and 9c21e9ad70800a60fa2d6750fe0ae25f132e234f. CI 46254393191/job141319606356. Handoff 7254736221. Final targeted review, exact-head required CI, publication, deployment and actual README counts outstanding. Latest verified 46253007471: 23431 slots,20089 topic,Neurological124. No scored credit, no learner or automation changes. Preserve active PR109/111/113 and separate Fluids history-safe correction.
+
+
+## PR118 reconciled release checkpoint
+
+Own isolated claim released. Additional bounded 28,920 cross-category pairs against 241 mock/PYQ stems, zero exact and one distinct lexical flag; ten additional reported PYQ prompts manually reviewed. Targeted guideline and label key checks documented in PR118 comment 7255086904; prior Q66 adjudication reused. No concrete new key error established in inspected scope, no global semantic or independent clinical certification. Actual guarded reconciliation aa63045e368edfc3a7f21b842a2a71d37c9348ff against main 4d89face4c3a7f503f08080e20fe35abc3496cd8 preserved all seven candidate blobs. PR118 ready and mergeable. Original CI 46254393191 SUCCESS; final CI 46257004872/job141327777734 scripts, units, dependency installation and catalog build passed, desktop/mobile browser gate pending at release. Verify final CI and reconcile any newer disjoint main changes, merge once eligible, verify actual production and synchronize root/chapter counts. Verified baseline 23431 slots/20089 topic/Neurological124; projected 23551/20209/244 subject to concurrent releases. No new generation, repeated audits, mock/PYQ credit, learner data or automation changes.
+
+
+## PR118 targeted correction checkpoint
+
+Prior reconciled CI 46257004872 SUCCESS. Integrated only saved Q66 and Q81 replacements from Issue72 7254638558 and PR118 7255065652. See checkpoint 7255259677. Corrected publication blobs 74a32066e567ac36ce7eb6d0fef937e365d1f7a3 and fb78a01f47a7689726fcb7d9dddd0d95773d10a3, same IDs, difficulty, answer keys and 4 rationales each; archived originals intact. Additional bounded replacement-specific checks completed; no full global certification. Reconciled head f5a0036d538d7023bfe55845ff571a9887363baa against main a38f32a89c1ffd12eb1ed4f5671bdc73d1f0d477, exact seven intended chapter paths. Corrected-head CI 46258277465/job141331842496 running; scripts and regression units passed, remaining gates pending. Own claim released. Next ONLY verify actual corrected CI, reconcile latest disjoint changes, safe single merge, actual production and exact README counts. Baseline 23431 slots/20089 topic/Neurological124. No regeneration, duplicate PRs, repeated review, learner history or automation changes.
+
+
+## PR118 final merge checkpoint
+
+Corrected-head CI 46258277465/job141331842496 SUCCESS. Exclusive release acquired a2d027ea58550683ad119fef19c6fb6a96e4d496. Intervening main changes only Skin draft and claim metadata, disjoint from tested seven paths. Expected-head normal merge e5d11eff88c137d33255914e0db2550efe88649a SUCCESS; merged PR readback confirmed all seven blobs match corrected tested candidate, including Q66/Q81. Reconciliation 46268613578/job141364189803 SUCCESS. Actual production 46268613537/job141364189777 running at checkpoint; no live credit yet. Own claim released. Next ONLY verify deployment or successful successor and synchronize root/chapter README actual counts. Baseline 23431 slots/20089 topic/Neurological124; expected 23551/20209/244 absent concurrent additions. No repeat merge, regeneration, audits, learner data or automation changes.
