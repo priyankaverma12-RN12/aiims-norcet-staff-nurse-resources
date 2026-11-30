@@ -28,6 +28,8 @@ function resourceMeta(p,sourceHeading='',slots=null){
  else if(folder==='MCQs'){type='Topic MCQs'}
  else if(folder==='Previous-Year-Questions'){type='Previous year questions';if(/Reported|Memory-Based|Adaptation/i.test(name+' '+sourceHeading))type='Reported exam practice'}
  else if(folder==='Concepts'){type='Theory'}
+ // A Concept folder is not proof that a document is pure theory. Keep original URLs and bank keys.
+ if(!isFolder&&folder==='Concepts'&&!draft&&Number.isInteger(slots)&&slots>0)type='Mixed theory and MCQ practice';
  // Remove only mechanical trailing counts, not clinical concepts, exam dates, mock number or status.
  if(!isFolder&&type!=='Chapter overview'&&name!=='README.md'){
   title=title.replace(/(?:\s*[:—–-]\s*|\s+)\d[\d,]*\s+(?:(?:new|original|practice|topic-wise|clinical)\s+)*(?:MCQs?|questions?|slots?)(?:\s+slots?)?(?:\s*\([^)]*\))?$/i,'').replace(/\s*\(\d[\d,]*\s+(?:questions?|MCQs?)\)$/i,'').trim();
@@ -42,4 +44,5 @@ function resourceMeta(p,sourceHeading='',slots=null){
  const subtitle=[type,Number.isInteger(slots)&&slots>0?slots.toLocaleString('en-IN')+(slots===1?' question':' questions'):''].filter(Boolean).join(' · ');
  return {title,chapter,type,subtitle,sourceTitle:cleanTitle(sourceHeading),draft,historical,slots:Number.isInteger(slots)?slots:null};
 }
-if(typeof module!=='undefined')module.exports={cleanTitle,resourceMeta,successorBankPath,previousBankPath,historicalBankVersions};
+function logicalResourceFolder(p,meta){return meta?.type==='Mixed theory and MCQ practice'?'MCQs':p.split('/')[2]||''}
+if(typeof module!=='undefined')module.exports={logicalResourceFolder,cleanTitle,resourceMeta,successorBankPath,previousBankPath,historicalBankVersions};
