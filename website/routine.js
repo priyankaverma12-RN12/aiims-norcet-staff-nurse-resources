@@ -190,7 +190,7 @@ function drawRoutine(data){
   if(v.extra||v.unknown||v.topics){const foot=node('small',[v.extra?fmt(v.extra)+' marked done (extra)':null,v.unknown?fmt(v.unknown)+' answers with no saved result':null,v.topics?fmt(v.topics)+' topics marked done':null].filter(Boolean).join(' · '),'week-day-note');cell.append(foot)}
   week.append(cell)
  }
- weekly.append(week,node('p','Accuracy uses answers with saved results. Unanswered means questions left blank in submitted tests. Studied also includes questions you marked done.','study-week-note'));
+ weekly.append(node('h3','Day-by-day activity','week-breakdown-title'),week,node('p','Accuracy uses answers with saved results. Unanswered means questions left blank in submitted tests. Studied also includes questions you marked done.','study-week-note'));
 
  const records=(data?.chapters||[]).flatMap(c=>c.records).filter(f=>f.scoreable>0&&!data.resources?.[f.path]?.draft);
  const allowed=new Map(records.map(f=>[f.path,f]));const recent=getRecent().find(x=>allowed.has(x.path)&&allowed.get(x.path).category!=='mock');
