@@ -2661,20 +2661,20 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 
 **Candidate ID:** PSY-M01-094 | **Difficulty:** Difficult | **Priority:** Important | **Topic:** Confirmation bias and balanced evidence collection | **Provenance:** Original mock candidate — HP Staff Nurse / HPRCA / AIIMS NORCET / PGIMER-oriented
 
-- **A.** Increase the number of favorable responses collected while retaining the same selection rule
-- **B.** Ask only the staff who originally designed the leaflet to predict patient understanding
-- **C.** Treat every unfavorable response as proof that the leaflet fails
+- **A.** Randomly sample patients from the favorable-feedback list and use an independent reviewer to score their responses
+- **B.** Invite all eligible patients anonymously but use the proportion of favorable comments as the only evidence in the final evaluation
+- **C.** Ask an independent reviewer to apply uniform scoring criteria to the feedback already selected by the leaflet design team
 - **D.** Invite eligible respondents using a predefined neutral method and examine both supportive and contradictory evidence against the same criteria
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
 **Correct answer: D. Invite eligible respondents using a predefined neutral method and examine both supportive and contradictory evidence against the same criteria**
 
-**A. Incorrect:** Sirf favorable responses ki number badhane se selection problem solve nahi hoti. Agar contradictory experiences ko exclude kar diya jaaye, toh large sample bhi biased picture de sakta hai.
+**A. Incorrect:** Random selection favorable-feedback list ke andar chance imbalance kam kar sakta hai, aur independent scoring reviewer bias reduce kar sakti hai. Lekin contradictory patient feedback recruitment se hi exclude rahega, isliye confirmation bias ka main source persist karega.
 
-**B. Incorrect:** Leaflet designers ke predictions useful planning information ho sakte hain, lekin patient understanding ka substitute nahi hain. Sirf unhi logon ki opinion lena initial belief ko aur reinforce kar sakta hai.
+**B. Incorrect:** Anonymous feedback candor improve kar sakta hai, lekin final evaluation mein unfavorable experiences ko ignore karne se existing belief ko test karne ka purpose miss ho jaata hai. Positive aur negative evidence same predefined criteria se assess karna chahiye.
 
-**C. Incorrect:** Har unfavorable response ko automatic failure proof maan lena bhi balanced evaluation nahi hai. Nurse ko response ka context aur quality same criteria se assess karna chahiye, chahe response positive ho ya negative.
+**C. Incorrect:** Uniform scoring aur independent reviewer measurement bias reduce kar sakte hain, par pehle se favorably selected responses ko score karne se excluded contradictory evidence recover nahi hoti. Recruitment rule ko bhi neutral banana zaroori hai.
 
 **D. Correct:** Confirmation bias mein person apni existing expectation ko support karne wali evidence seek kar sakta hai aur contrary evidence miss kar sakta hai. Predefined neutral recruitment aur consistent evaluation criteria se supportive aur contradictory feedback dono consider honge. Isse bias reduce karne mein help mil sakti hai, lekin study design aur nonresponse jaise limitations phir bhi assess karne honge.
 
@@ -3354,20 +3354,20 @@ https://pubmed.ncbi.nlm.nih.gov/37079822/
 
 **Candidate ID:** PSY-M01-118 | **Difficulty:** Difficult | **Priority:** Important (editorial curriculum relevance) | **Provenance:** Original mock candidate
 
-- **A.** The individual relationship is established by the district result
-- **B.** The finding proves a causal effect of household income
-- **C.** The district data must be discarded as scientifically useless
+- **A.** The main concern is sampling precision; weighting districts by population would justify the proposed household-level inference
+- **B.** The principal problem is uncontrolled confounding; adjusting for district service access would establish the household-level association
+- **C.** The result indicates a demonstrated reversal of the income association when district data are separated into household subgroups
 - **D.** The conclusion risks an ecological fallacy because group-level associations do not establish individual-level relationships
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
 **Correct answer: D. The conclusion risks an ecological fallacy because group-level associations do not establish individual-level relationships**
 
-**A. Incorrect:** District average group ki summary hai. Isse har individual household ka vaccination behavior automatically establish nahi hota.
+**A. Incorrect:** Population weighting district-level estimate ko change kar sakti hai aur precision relevant ho sakti hai. Lekin weighting se missing household-level income aur vaccination records nahi milte, isliye individual inference justified nahi hota.
 
-**B. Incorrect:** Income aur coverage ka association causal effect prove nahi karta. Confounding factors jaise service access bhi role play kar sakte hain.
+**B. Incorrect:** Service access important possible confounder hai aur district-level adjustment useful ho sakta hai. Lekin adjusted aggregate association bhi individual household relationship establish nahi karti, kyunki analysis aur conclusion ke levels alag hain.
 
-**C. Incorrect:** District data service planning aur district-level comparison ke liye useful ho sakta hai. Limitation individual inference mein hai, data ko completely discard karne mein nahi.
+**C. Incorrect:** Aggregation ke baad association direction reverse ho sakti hai, lekin is report mein household subgroup data hi available nahi hain. Reversal establish nahi hua; specific error group-level result se individual conclusion nikalna hai.
 
 **D. Correct:** Ecological fallacy tab hoti hai jab group-level pattern se unsupported individual-level conclusion nikalte hain. Nurse ko patient ki actual circumstances independently assess karni chahiye aur district average ko individual diagnosis nahi banana chahiye.
 
