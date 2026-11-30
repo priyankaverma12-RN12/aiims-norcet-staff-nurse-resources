@@ -99,7 +99,22 @@ def verify_month_outcomes(page):
             disclosure.locator(":scope > summary").click()
     print("Monthly history: deduplicated counts, weighted accuracy, skips, unknown grades and responsive fit passed",flush=True)
 
+def verify_ambient_cards(page,selector,count,distinct=True):
+    cards=page.locator(selector)
+    expect(cards).to_have_count(count)
+    # Verify actual computed colors, top-edge contrast, and no clipped horizontal layout.
+    for theme in ("light","dark"):
+        previous=page.evaluate("document.documentElement.dataset.theme")
+        try:
+            page.evaluate("theme=>document.documentElement.dataset.theme=theme",theme)
+            assert cards.evaluate_all("""(els,distinct)=>{const styles=els.map(e=>getComputedStyle(e));return styles.every(s=>parseFloat(s.borderTopWidth)>=3&&s.borderTopStyle==='solid'&&s.backgroundImage.includes('gradient')&&s.backgroundColor!==s.borderTopColor)&&(!distinct||new Set(styles.map(s=>s.borderTopColor)).size===els.length)}""",distinct),selector+" "+theme
+            assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
+        finally:
+            page.evaluate("theme=>document.documentElement.dataset.theme=theme",previous)
+
 def verify_video_folders(page):
+    verify_ambient_cards(page,".progress-video-summary .video-library-tile",3)
+    verify_ambient_cards(page,".progress-inventory .inventory-tile",5)
     expect(page.locator(".progress-video-summary .video-library-tile")).to_have_count(3)
     assert page.locator(".progress-video-summary .video-library-tile").evaluate_all("els=>els.map(e=>e.dataset.kind).join() === 'theory,mcq,pyq'")
     assert page.locator(".video-library-total strong").evaluate("e=>Number(e.textContent.replace(/,/g,''))>0")
@@ -334,6 +349,7 @@ try:
         expect(page.locator("#library-overview")).to_be_hidden()
         expect(page.locator("#performance-panel")).to_have_attribute("open","")
         expect(page.locator(".performance-period")).to_have_count(3)
+        verify_ambient_cards(page,".performance-period",3)
         expect(page.locator(".performance-detail")).to_have_count(0)
         expect(page.locator(".performance-period[data-period=daily] .period-accuracy .period-badge-value")).to_have_text("—")
         assert page.locator(".performance-period").evaluate_all("""cards=>{const labels=['Accuracy','Correct','Incorrect','Unanswered'];const rows=cards.map(c=>[...c.querySelectorAll('.period-badge')]);return cards.length===3&&rows.every(r=>r.map(x=>x.querySelector('.period-badge-label').textContent).join('|')===labels.join('|'))&&rows[0].every((x,i)=>rows.every(r=>Math.abs(r[i].getBoundingClientRect().top-x.getBoundingClientRect().top)<2&&Math.abs(r[i].getBoundingClientRect().height-x.getBoundingClientRect().height)<2&&getComputedStyle(r[i]).backgroundColor===getComputedStyle(x).backgroundColor))}""")
@@ -358,6 +374,7 @@ try:
         expect(page.locator(".daily-week-details")).to_have_attribute("open","")
         expect(page.locator(".study-day.today")).to_be_visible()
         expect(page.locator(".week-highlights .week-highlight")).to_have_count(3)
+        verify_ambient_cards(page,".week-highlights .week-highlight",3)
         expect(page.locator(".week-summary-title")).to_have_text("Last 7 days")
         expect(page.locator(".week-summary-days")).to_contain_text("/ 7 days studied")
         expect(page.locator(".week-summary-count")).to_contain_text("MCQs studied")
@@ -453,6 +470,7 @@ try:
         print(f"All {count} chapter pages loaded in Chromium", flush=True)
         page.goto(base+"?metrics=1&chapter=Nursing-Foundations")
         expect(page.locator("#metrics-totals .metric-tile")).to_have_count(6,timeout=30000)
+        verify_ambient_cards(page,"#metrics-totals .metric-tile",6)
         expect(page.locator(".mock-draft-total")).to_have_count(0)
         expect(page.locator("#metrics-method")).to_have_count(0)
         expect(page.locator("#metrics-chapter")).to_have_value("Nursing-Foundations")
@@ -810,6 +828,7 @@ try:
                 expect(mobile.locator("#library-overview")).to_be_hidden()
                 expect(mobile.locator("#performance-panel")).to_have_attribute("open","")
                 expect(mobile.locator(".performance-period")).to_have_count(3)
+                verify_ambient_cards(mobile,".performance-period",3)
                 assert mobile.locator(".performance-period").evaluate_all("""cards=>{const labels=['Accuracy','Correct','Incorrect','Unanswered'];const rows=cards.map(c=>[...c.querySelectorAll('.period-badge')]);return cards.length===3&&rows.every(r=>r.map(x=>x.querySelector('.period-badge-label').textContent).join('|')===labels.join('|'))&&rows[0].every((x,i)=>rows.every(r=>Math.abs(r[i].getBoundingClientRect().top-x.getBoundingClientRect().top)<2&&Math.abs(r[i].getBoundingClientRect().height-x.getBoundingClientRect().height)<2&&getComputedStyle(r[i]).backgroundColor===getComputedStyle(x).backgroundColor))}""")
                 expect(mobile.locator(".performance-detail")).to_have_count(0)
                 print(f"V11.7 measured narrow hero at {width}: {mobile.locator('.hero').bounding_box()['height']:.1f}px",flush=True)
@@ -821,6 +840,7 @@ try:
                 expect(mobile.locator(".daily-week-details")).to_have_attribute("open","")
                 expect(mobile.locator(".study-day.today")).to_be_visible()
                 expect(mobile.locator(".week-highlights .week-highlight")).to_have_count(3)
+                verify_ambient_cards(mobile,".week-highlights .week-highlight",3)
                 expect(mobile.locator(".week-summary-title")).to_have_text("Last 7 days")
                 expect(mobile.locator(".week-summary-days")).to_contain_text("/ 7 days studied")
                 expect(mobile.locator(".week-summary-count")).to_contain_text("MCQs studied")
@@ -995,6 +1015,7 @@ try:
                 expect(mobile.locator(".metric-chapter")).to_have_count(0)
                 expect(mobile.locator("#metrics-list")).to_have_count(0)
                 expect(mobile.locator("#metrics-totals .metric-tile")).to_have_count(6)
+                verify_ambient_cards(mobile,"#metrics-totals .metric-tile",6)
                 no_overflow(mobile)
                 expect(mobile.locator("#metrics-filter-panel")).to_be_hidden()
                 icon=mobile.locator("#metrics-filter-toggle")
