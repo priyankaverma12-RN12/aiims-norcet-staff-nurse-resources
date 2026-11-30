@@ -87,6 +87,11 @@ function compactIndex(content,p,catalog){
   if(scope&&label!==scope)continue;
   seen.add(a.href);if(!groups.has(label))groups.set(label,[]);groups.get(label).push({text:linkTitle(target,a.href,a.textContent.trim()),href:a.href,path:target});
  }
+ if((scope==='mcq'||!scope&&/^Chapters\/[^/]+\/README\.md$/.test(p))&&studyInventory){
+  const prefix='Chapters/'+p.split('/')[1]+'/Concepts/',links=groups.get('mcq')||[];
+  for(const [path,meta] of Object.entries(studyInventory.resources||{}))if(path.startsWith(prefix)&&meta.type==='Mixed theory and MCQ practice'&&!links.some(l=>l.path===path))links.push({path,text:meta.title,href:route(path)});
+  if(links.length)groups.set('mcq',links);
+ }
  if(!groups.size&&!scope)return;
  const panel=node('section',undefined,'compact-index');
  if(scope){panel.dataset.scope=scope;const guide=node('p','Showing '+indexKindLabel(scope).toLowerCase()+' resources only. Use the chapter tabs for other study sections. Original notes and cross-references are preserved below.','muted');panel.append(guide)}
