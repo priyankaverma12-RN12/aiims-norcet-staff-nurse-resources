@@ -220,19 +220,19 @@ D. Adduct and rotate the impacted shoulder to improve its passage
 
 **Difficulty:** Medium · **Priority:** Very important · **Original practice**
 
-A. Facilitate vaginal access when internal release manoeuvres are difficult
-B. Directly enlarge the bony pelvic inlet
+A. Directly enlarge the bony pelvic inlet
+B. Facilitate vaginal access when internal release manoeuvres are difficult
 C. Release the impacted shoulder by itself in every case
 D. Prevent all neonatal brachial plexus injuries
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A.**
+**Correct answer: B.**
 
-- **A — Correct:** Episiotomy soft tissue opening badha sakti hai aur internal manoeuvres ke liye access de sakti hai. Bony obstruction directly release nahi karti.
+- **A — Incorrect:** Episiotomy perineal soft tissue incision hai. Pelvic bones ka inlet diameter directly nahi badalta.
 
-- **B — Incorrect:** Episiotomy perineal soft tissue incision hai. Pelvic bones ka inlet diameter directly nahi badalta.
+- **B — Correct:** Episiotomy soft tissue opening badha sakti hai aur internal manoeuvres ke liye access de sakti hai. Bony obstruction directly release nahi karti.
 
 - **C — Incorrect:** Shoulder bony obstruction mein atki ho sakti hai. Episiotomy alone har case solve nahi kar sakti.
 
@@ -280,19 +280,19 @@ D. Repeat only the first manoeuvre until the neonatal team arrives
 
 **Difficulty:** Medium · **Priority:** Very important · **Original practice**
 
-A. Rotate only the already delivered head against the impacted shoulders
-B. Reorient the shoulders toward a more favorable pelvic diameter
+A. Reorient the shoulders toward a more favorable pelvic diameter
+B. Rotate only the already delivered head against the impacted shoulders
 C. Increase the force of maternal pushing
 D. Create cervical dilation through traction on the neck
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B.**
+**Correct answer: A.**
 
-- **A — Incorrect:** Sirf head ko forcefully twist karna shoulder rotation ka safe substitute nahi hai. Excessive neck stress injury ka risk badha sakta hai.
+- **A — Correct:** Trained clinician shoulders ki alignment change karke wider oblique pelvic diameter ki taraf facilitate kar sakti hai. Isse impaction release ho sakti hai.
 
-- **B — Correct:** Trained clinician shoulders ki alignment change karke wider oblique pelvic diameter ki taraf facilitate kar sakti hai. Isse impaction release ho sakti hai.
+- **B — Incorrect:** Sirf head ko forcefully twist karna shoulder rotation ka safe substitute nahi hai. Excessive neck stress injury ka risk badha sakta hai.
 
 - **C — Incorrect:** Pushing further impaction badha sakti hai. Internal rotation ka aim anatomy reorient karna hai.
 
@@ -462,21 +462,21 @@ D. Assess active and passive movement and reflexes, examine for skeletal injury 
 
 **Difficulty:** Difficult · **Priority:** Very important · **Original practice**
 
-A. Review sampling reliability and possible cord compression, retain both gas results and interpret them alongside the neonatal findings
+A. Use the venous result alone because it represents the fetal tissue response more directly than the arterial result
 B. Accept paired normal gas results as sufficient to exclude intrapartum hypoxia and attribute the findings to another cause
-C. Use the venous result alone because it represents the fetal tissue response more directly than the arterial result
+C. Review sampling reliability and possible cord compression, retain both gas results and interpret them alongside the neonatal findings
 D. Record the abnormal neonatal examination as proof that both cord specimens were collected incorrectly
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A.**
+**Correct answer: C.**
 
-- **A — Correct:** Shoulder dystocia ke baad clinical condition aur cord gases mein mismatch ho sakta hai. Sampling problem ya cord compression possible explanations hain, lekin confirmed cause nahi. Dono results preserve karke neonatal assessment ke saath interpret karna chahiye.
+- **A — Incorrect:** Venous sample placental taraf se aane wale blood ki information deta hai. Arterial sample fetal status ke liye important hai, isliye ek sample ko akela decisive nahi maana chahiye.
 
 - **B — Incorrect:** Reassuring gases useful information hain, lekin is situation mein intrapartum hypoxia exclude karne ke liye sufficient nahi hain. Dusre possible causes evaluate karna bhi important hai.
 
-- **C — Incorrect:** Venous sample placental taraf se aane wale blood ki information deta hai. Arterial sample fetal status ke liye important hai, isliye ek sample ko akela decisive nahi maana chahiye.
+- **C — Correct:** Shoulder dystocia ke baad clinical condition aur cord gases mein mismatch ho sakta hai. Sampling problem ya cord compression possible explanations hain, lekin confirmed cause nahi. Dono results preserve karke neonatal assessment ke saath interpret karna chahiye.
 
 - **D — Incorrect:** Abnormal examination sampling error ka proof nahi hai. Sampling quality aur clinical history review karna chahiye bina records ko invalid declare kiye.
 
@@ -492,21 +492,21 @@ D. Record the abnormal neonatal examination as proof that both cord specimens we
 
 **Difficulty:** Difficult · **Priority:** Very important · **Original practice**
 
-A. The direction of the newborn's face after the whole body has been delivered
+A. The direction the fetal face or back was oriented relative to the mother at the time of impaction
 B. The maternal position used during the final successful release manoeuvre
-C. The direction the fetal face or back was oriented relative to the mother at the time of impaction
+C. The direction of the newborn's face after the whole body has been delivered
 D. The fetal occiput position documented during the earlier first-stage examination
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C.**
+**Correct answer: A.**
 
-- **A — Incorrect:** Body deliver hone ke baad baby ki orientation change ho sakti hai. Isse impaction ke time ka anterior shoulder reliably identify nahi hota.
+- **A — Correct:** Impaction ke waqt fetal face ya back ki mother ke relative orientation note karne se anterior aur posterior shoulder identify karne mein help milti hai. RCOG is specific observation ko documentation mein important maanta hai.
 
 - **B — Incorrect:** Final maternal position procedure ka context batati hai, lekin fetal left ya right shoulder ki actual position isse alone establish nahi hoti.
 
-- **C — Correct:** Impaction ke waqt fetal face ya back ki mother ke relative orientation note karne se anterior aur posterior shoulder identify karne mein help milti hai. RCOG is specific observation ko documentation mein important maanta hai.
+- **C — Incorrect:** Body deliver hone ke baad baby ki orientation change ho sakti hai. Isse impaction ke time ka anterior shoulder reliably identify nahi hota.
 
 - **D — Incorrect:** Earlier occiput position useful background hai, lekin descent aur rotation ke baad orientation change ho sakti hai. Birth ke time ka observation zyada relevant hai.
 
