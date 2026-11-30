@@ -1,6 +1,6 @@
 # Psychology Mock01 — provisional selection manifest
 
-Non-live. 120 authored positions. 115 provisionally selected (44 Easy, 44 Medium, 27 Difficult), 460 option rationales. Five held positions (1 Easy, 1 Medium, 3 Difficult). Staging files retain original source blocks and source blob ledger. No additional scored positions. This is not final global semantic, academic, clinical, exam-depth, video, punctuation or build clearance.
+Non-live. 120 authored positions. 117 provisionally selected (44 Easy, 44 Medium, 29 Difficult), 468 option rationales. Three held positions (1 Easy, 1 Medium, 1 Difficult). Staging files retain original source blocks and source blob ledger. No additional scored positions. This is not final global semantic, academic, clinical, exam-depth, video, punctuation or build clearance.
 
 ## Selected staging parts
 
@@ -8,12 +8,13 @@ Non-live. 120 authored positions. 115 provisionally selected (44 Easy, 44 Medium
 - Staging-Psychology-Mock01-Q041-Q080.md — e98d30578e65e1c49458cb21bde7fc51401d9015 (Q054 excluded by this manifest)
 - Staging-Psychology-Mock01-Q081-Q120.md — 1b695465ee780127a0d6f524a975e238508eca7f
 
+- Mock01-Q054-Replacement-Candidate.md — 1ba2a13507b642e44cc10169755fde6ed7cc7668 (select instead of ceiling-effect original retained in Part 02)
+- Mock01-Q090-Structural-Correction-Proposal.md — 1ee0d41d4f2bf9bfafe0f22f3cf688cead329b13 (original-owner handoff 7266648340 and bounded review 7266757164)
+
 ## Held positions
 
 | ID | Difficulty | Reason and next action |
 |---|---|---|
-| Q054 | Difficult | Research05 Q13 ceiling effect substantially repeats task. Same-ID owner replacement or documented distinction needed. Published blob 33d46689376cecf6f2491b0780f598118d43551b |
-| Q090 | Difficult | Source heading undefined. Exact restored stem proposal e22ccb76559ee82477a18f8b48771a95fd27df13 / 1ee0d41d4f2bf9bfafe0f22f3cf688cead329b13. Await original owner handoff before selection. |
 | Q095 | Easy | Child Health 01B Q10 joint attention duplicate, published blob aeeda1992a8ef833958ff9e7172905c33d0e93d3. Same-ID owner replacement. |
 | Q116 | Medium | Repeats Q013 dishabituation. Same-ID replacement needed. |
 | Q119 | Difficult | Repeats part of Q014 articulatory suppression learning task. Same-ID replacement or documented distinction needed. |
@@ -75,6 +76,7 @@ Non-live. 120 authored positions. 115 provisionally selected (44 Easy, 44 Medium
 | Q051 | Easy | Staging-Psychology-Mock01-Q041-Q080.md |
 | Q052 | Easy | Staging-Psychology-Mock01-Q041-Q080.md |
 | Q053 | Medium | Staging-Psychology-Mock01-Q041-Q080.md |
+| Q054 | Difficult | Mock01-Q054-Replacement-Candidate.md |
 | Q055 | Easy | Staging-Psychology-Mock01-Q041-Q080.md |
 | Q056 | Medium | Staging-Psychology-Mock01-Q041-Q080.md |
 | Q057 | Medium | Staging-Psychology-Mock01-Q041-Q080.md |
@@ -110,6 +112,7 @@ Non-live. 120 authored positions. 115 provisionally selected (44 Easy, 44 Medium
 | Q087 | Easy | Staging-Psychology-Mock01-Q081-Q120.md |
 | Q088 | Medium | Staging-Psychology-Mock01-Q081-Q120.md |
 | Q089 | Medium | Staging-Psychology-Mock01-Q081-Q120.md |
+| Q090 | Difficult | Mock01-Q090-Structural-Correction-Proposal.md |
 | Q091 | Easy | Staging-Psychology-Mock01-Q081-Q120.md |
 | Q092 | Easy | Staging-Psychology-Mock01-Q081-Q120.md |
 | Q093 | Medium | Staging-Psychology-Mock01-Q081-Q120.md |
@@ -140,4 +143,4 @@ Non-live. 120 authored positions. 115 provisionally selected (44 Easy, 44 Medium
 
 ## Release requirements
 
-Resolve five holds and previous cross-category flags, verify original-only syllabus relevance and clinical accuracy, inspect sources and question-specific video mapping or document actual gaps, apply required language and punctuation rules without damaging original identities. Complete selected 120 with 45/45/30 and 480 rationales, actual applicable build and required CI, eligible direct-main or guarded publication, production counts. Strict first mock priority across all 28 uncovered chapters. No existing learner history, workflow or automation changes.
+Resolve three holds and previous cross-category flags, verify original-only syllabus relevance and clinical accuracy, inspect sources and question-specific video mapping or document actual gaps, apply required language and punctuation rules without damaging original identities. Complete selected 120 with 45/45/30 and 480 rationales, actual applicable build and required CI, eligible direct-main or guarded publication, production counts. Strict first mock priority across all 28 uncovered chapters. No existing learner history, workflow or automation changes.
