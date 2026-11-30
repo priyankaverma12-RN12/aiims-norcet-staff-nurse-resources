@@ -175,3 +175,8 @@ Total indexed reported adaptations: 5. These are not authenticated verbatim offi
 ## Placental abruption — 30 November 2026
 
 [09C evidence and gaps](09C-Placental-Abruption-Evidence.md). NVS Staff Nurse 2018 reported lead directly retrieved but held due to overlap and lack of authenticated official key. Existing NORCET 7 adaptation remains allocated to 08B. No newly counted historical question or mock. Exact video mapping gaps remain documented.
+
+
+## Vasa praevia — 30 November 2026
+
+[09D evidence and allocation](09D-Vasa-Praevia-Evidence.md). RRB 21 July 2019 Shift I reported definition verified at third-party source, already allocated to 05D. No new historical or mock credit. Mandatory five provider searches and two held indexed video leads documented; exact-item coverage unresolved.
