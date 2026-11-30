@@ -2777,20 +2777,20 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 
 **Candidate ID:** PSY-M01-98 | **Difficulty:** Difficult | **Priority:** Supporting Concept | **Provenance:** Original mock candidate
 
-- **A.** The difference proves that every item on the test is unfair
-- **B.** The group with the lower probability necessarily has lower intended ability
-- **C.** The finding proves that all test scores are invalid without further analysis
+- **A.** The result is best interpreted as a difference in overall group ability estimated from the assessment scores
+- **B.** The item has low discrimination because its response pattern differs between the two matched groups
+- **C.** The result demonstrates differential test functioning because the group difference affects the assessment as a whole
 - **D.** The item shows possible differential item functioning and warrants a review of its content and measurement properties
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
 **Correct answer: D. The item shows possible differential item functioning and warrants a review of its content and measurement properties**
 
-**A. Incorrect:** Ek item ka statistical result poore assessment ke har item ko automatically unfair prove nahi karta. Har relevant item aur overall test evidence ka review chahiye.
+**A. Incorrect:** Overall group ability ka difference alag concept hai. Analyst ne intended ability par groups ko match kiya hai. Uske baad bhi ek item ke correct response ki probability alag hai, isliye sirf overall ability difference se result explain nahi hota.
 
-**B. Incorrect:** Groups ko intended ability par match kiya gaya hai. Isliye observed item difference ko sirf lower ability bolna stated analysis se justify nahi hota.
+**B. Incorrect:** Item discrimination ka matlab hai ki item intended ability ke different levels wale examinees ko kitna distinguish karta hai. Yahan same ability par group-wise response difference diya gaya hai. Is finding se item ki overall discrimination estimate nahi ki ja sakti.
 
-**C. Incorrect:** Ek flagged item se complete test invalid declare nahi kar sakte. Statistical method, content aur overall score impact ko qualified assessor evaluate kare.
+**C. Incorrect:** Differential test functioning poore assessment ke expected scores par group-related item effects ka combined impact dekhta hai. Yahan ek item ka result diya hai. Total score par meaningful impact establish karne ke liye additional analysis chahiye.
 
 **D. Correct:** Differential item functioning mein comparable intended ability par group-wise item response probabilities differ kar sakti hain. Yeh fairness investigation ka signal hai, automatically intentional bias ka proof nahi. Qualified review aur appropriate validation ke bina scoring change nahi karna chahiye.
 
@@ -3122,22 +3122,22 @@ https://pubmed.ncbi.nlm.nih.gov/37079822/
 
 **Candidate ID:** PSY-M01-110 | **Difficulty:** Difficult | **Priority:** Important | **Provenance:** Original mock candidate
 
-- **A.** The incentive proves that the first volunteer has no genuine enthusiasm
-- **B.** Equal performance proves that both volunteers have identical motives
+- **A.** The incentive provides evidence of covariation because the rewarded volunteer completed the task as effectively as the unrewarded volunteer
+- **B.** The incentive is an additional facilitating cause, so the inferred contribution of enthusiasm should increase for the rewarded volunteer
 - **C.** The additional plausible external cause reduces the strength of the inference that enthusiasm alone explains the first volunteer's behavior
-- **D.** The incentive proves that the first volunteer's enthusiasm is greater than the other volunteer's enthusiasm
+- **D.** The incentive warrants an augmentation inference because the first volunteer performed the task with an additional motivational influence
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
 **Correct answer: C. The additional plausible external cause reduces the strength of the inference that enthusiasm alone explains the first volunteer's behavior**
 
-**A. Incorrect:** External incentive ki presence genuine interest ko impossible nahi banati. Multiple causes simultaneously behavior influence kar sakte hain. Isliye motive ko conclusively deny karna unsupported hai.
+**A. Incorrect:** Covariation principle mein cause aur behavior ke saath badalne ka pattern assess kiya jaata hai. Yahan incentive ki presence alag hai lekin dono volunteers ka observed behavior similar hai. Ek comparison se incentive aur performance ka covariation establish nahi hota.
 
-**B. Incorrect:** Same observed performance se identical internal motives establish nahi hote. Different persons alag reasons se same action complete kar sakte hain.
+**B. Incorrect:** Facilitating cause add hone par ek hi personal cause ko behavior ka explanation maanane ka confidence kam ho sakta hai. Additional incentive enthusiasm ko increase hua prove nahi karta. Dono causes saath kaam kar sakte hain.
 
 **C. Correct:** Kelley ka discounting principle kehta hai ki jab ek effect ke liye additional plausible cause present ho, toh kisi particular cause ko solely responsible samajhne ka confidence kam karna reasonable hai. Incentive ek alternative explanation hai. Intrinsic enthusiasm still possible hai. Nurse ko patient ya colleague ke motives assume karne ke bajay respectfully ask karna chahiye.
 
-**D. Incorrect:** Augmentation principle inhibitory obstacles ke bawajood action occur hone par relevant motive ko stronger infer karne se related hai. Yahan incentive action facilitate karta hai, obstacle nahi. Greater enthusiasm ka conclusion evidence se establish nahi hota.
+**D. Incorrect:** Augmentation principle tab relevant hota hai jab behavior kisi inhibiting obstacle ya cost ke bawajood occur ho. Yahan incentive facilitating influence hai, obstacle nahi. Isliye discounting principle zyada suitable hai.
 
 **Exam clue:** Additional plausible causes weaken a single-cause inference, not prove absence of that cause.
 
