@@ -325,10 +325,15 @@ const marks=loadCompletion(),routine=loadRoutine(),scoped=scope(),s=completionSu
      const counts=completionSummary(allType,marks,routine),groupHead=node('summary'),copy=node('div',undefined,'completion-category-copy');
      const name=studyFolderLabel(type);
      const ga=aggregateProgress(allType,marks,routine),videoCount=uniqueVideoCount(chapterVideos,type),written=type==='theory'?allType.length:c.records.filter(r=>studyFolderKind(r.category)===type).reduce((n,r)=>n+Number(r.slots||0),0);
-     const title=node('div',undefined,'section-count-title');title.append(node('strong',name),studyTag(({theory:'Theory',mcq:'MCQ',pyq:'PYQ',mock:'Mock',other:'Other'})[type],type==='other'?'neutral':type));copy.append(title,node('small',sectionResourceText(type,written,videoCount),'progress-inventory-label'));
-     if(counts.total)copy.append(node('small',ga.label+' · '+counts.done+' / '+counts.total+' done'+(!videoOnly&&rows.length!==allType.length?' · '+rows.length+' shown':'')));
-     if(videoCount){const videoStatus=node('small',undefined,'section-video-status');const refresh=()=>{const done=loadVideoDone(),ids=new Set(chapterVideos.filter(v=>v.kind===type&&validVideoId(v.id)).map(v=>v.id));videoStatus.textContent=[...ids].filter(id=>done.has(id)).length+' / '+ids.size+' videos done'};refresh();videoStatus.dataset.videoSection=type;videoStatus.dataset.videoChapter=c.id;copy.append(videoStatus);}
-
+     const title=node('div',undefined,'section-count-title');title.append(node('strong',type==='pyq'?'PYQ practice':name),studyTag(({theory:'Theory',mcq:'MCQ',pyq:'PYQ',mock:'Mock',other:'Other'})[type],type==='other'?'neutral':type));
+     const inventory=node('small',undefined,'progress-inventory-label section-count-inventory');inventory.title=sectionResourceText(type,written,videoCount);
+     if(written||!videoCount)inventory.append(node('span',type==='theory'?theoryCountText(written):countPhrase(written,'available question'),'section-written-count'));
+     if(videoCount){const videoLabel=node('span',undefined,'section-video-count');videoLabel.title=videoCountText(videoCount,type);videoLabel.setAttribute('aria-label',videoLabel.title);videoLabel.append(youtubeIcon(),node('span',countPhrase(videoCount,'video')));inventory.append(videoLabel)}
+     copy.append(title,inventory);
+     const status=node('div',undefined,'section-count-status');
+     if(counts.total)status.append(node('small',ga.label+' · '+counts.done+' / '+counts.total+' done'+(!videoOnly&&rows.length!==allType.length?' · '+rows.length+' shown':'')));
+     if(videoCount){const videoStatus=node('small',undefined,'section-video-status');const refresh=()=>{const done=loadVideoDone(),ids=new Set(chapterVideos.filter(v=>v.kind===type&&validVideoId(v.id)).map(v=>v.id));videoStatus.textContent=[...ids].filter(id=>done.has(id)).length+' / '+ids.size+' videos done'};refresh();videoStatus.dataset.videoSection=type;videoStatus.dataset.videoChapter=c.id;status.append(videoStatus);}
+     if(status.childElementCount)copy.append(status);
      groupHead.append(copy,node('span',counts.total?ga.percent+'%':'—','completion-category-percent'));group.append(groupHead);
      const body=node('div',undefined,'completion-resources');group.append(body);
      function populateRows(){if(body.children.length)return;if(hasVideo)body.append(youtubeVideoFolder(c,type,chapterVideos,[...allType,...all.filter(r=>r.kind==='theory')].filter(r=>!search||(r.title+' '+r.path+' '+c.name).toLowerCase().includes(search)),search));if(videoOnly)return;if(rows.length&&hasVideo)body.append(node('div',type==='mcq'?'Practice questions':type==='pyq'?'Previous-year question banks':'Study topics','video-resource-divider'));if(!rows.length){if(!hasVideo)body.append(node('p','No published resources in this section yet.','muted completion-empty'));return}for(const r of rows){
