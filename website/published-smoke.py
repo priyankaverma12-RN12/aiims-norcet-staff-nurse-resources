@@ -97,6 +97,10 @@ def verify_month_outcomes(page):
     print("Monthly history: deduplicated counts, weighted accuracy, skips, unknown grades and responsive fit passed",flush=True)
 
 def verify_video_folders(page):
+    expect(page.locator(".progress-video-summary .video-library-tile")).to_have_count(3)
+    assert page.locator(".progress-video-summary .video-library-tile").evaluate_all("els=>els.map(e=>e.dataset.kind).join() === 'theory,mcq,pyq'")
+    assert page.locator(".video-library-total strong").evaluate("e=>Number(e.textContent.replace(/,/g,''))>0")
+    assert page.locator(".video-library-tile strong").evaluate_all("els=>els.every(e=>Number.isFinite(Number(e.textContent.replace(/,/g,''))))")
     # Video-only view does not modify any completion marks or question inventory.
     toggle=page.locator("#progress-filter-toggle")
     originally_open=toggle.get_attribute("aria-expanded")=="true"
