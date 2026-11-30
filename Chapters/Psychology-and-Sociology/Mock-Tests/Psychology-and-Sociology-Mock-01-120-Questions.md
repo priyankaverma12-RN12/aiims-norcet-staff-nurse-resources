@@ -2512,30 +2512,30 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 
 </details>
 
-### Q089. During a structured nursing skills assessment, an evaluator observes that a trainee communicates very warmly. Without observing the trainee's aseptic technique, the evaluator also assigns an excellent aseptic-technique rating solely because of that favorable impression. Which rating bias is most directly illustrated?
+### Q089. A nurse educator suspects that a halo effect is contaminating ratings of a simulated trainee's aseptic technique. Which comparison best isolates the effect of the trainee's introductory communication style on technical-skill ratings?
 
 **Candidate ID:** PSY-M01-089 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate
 
-- **A.** Recency effect
-- **B.** Social loafing
-- **C.** Halo effect
-- **D.** Retroactive interference
+- **A.** Compare ratings of different technical performances after showing assessors the same introductory clip
+- **B.** Compare assessors' ratings of communication warmth after showing them different introductory clips
+- **C.** Randomly assign assessors to warm or neutral introductions by the same trainee, then compare ratings of identical technical footage using the same rubric
+- **D.** Compare overall ratings after telling assessors which introduction is expected to produce higher scores
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Halo effect**
+**Correct answer: C. Randomly assign assessors to warm or neutral introductions by the same trainee, then compare ratings of identical technical footage using the same rubric**
 
-**A. Incorrect:** Recency effect mein recently presented information ko disproportionate importance mil sakti hai. Yahan question earlier aur later observations compare nahi karta. Ek favorable characteristic ke basis par doosri unobserved skill ko rate kiya gaya hai.
+**A. Incorrect:** Different technical performances mein actual skill level change ho sakta hai. Isliye rating difference communication impression se aaya ya performance se, yeh isolate nahi hoga.
 
-**B. Incorrect:** Social loafing mein group task ke dauran individual effort kam ho sakta hai jab individual contribution clearly identify nahi hota. Yahan group effort nahi, evaluator ke judgement ka issue hai.
+**B. Incorrect:** Warmth rating se pata chal sakta hai ki introduction ka impression different tha. Lekin technical skill ki rating par us impression ka effect directly assess nahi hota.
 
-**C. Correct:** Halo effect mein person ki ek favorable quality ka impression doosri unrelated qualities ke judgement ko influence kar sakta hai. Warm communication se aseptic technique automatically excellent prove nahi hoti. Evaluator ko har competency ke observable criteria independently assess karne chahiye, especially infection prevention jaise safety-critical skills ko.
+**C. Correct:** Random allocation se assessors ke pre-existing differences ko balance karne mein help milti hai. Same trainee aur identical technical footage actual skill evidence constant rakhte hain. Same rubric use karne par groups ke technical scores ka systematic difference introductory impression ke possible causal effect ko support karega. Infection prevention competency ke liye independent observable evidence important hai.
 
-**D. Incorrect:** Retroactive interference mein nayi information pehle seekhi hui information ke recall mein difficulty create kar sakti hai. Yahan memory recall ka problem nahi hai. Unobserved competency ko favorable impression ke basis par rate kiya gaya hai.
+**D. Incorrect:** Expected result bata dene se assessor expectancy ek extra influence ban sakti hai. Overall rating bhi technical competency ko separately measure nahi karti.
 
-**Exam clue:** Halo effect mein ek favorable impression doosri qualities ki independent assessment ko distort kar sakta hai.
+**Exam clue:** Halo contamination test karne ke liye actual skill evidence same rakho aur introductory impression systematically vary karo.
 
-**Academic reference:** https://dictionary.apa.org/halo-effect
+**Academic reference:** https://dictionary.apa.org/halo-effect and https://doi.org/10.1037/0022-3514.35.4.250
 
 **Video evidence:** Specific question-solving video and timestamp pending.
 
@@ -3321,30 +3321,30 @@ https://pubmed.ncbi.nlm.nih.gov/37079822/
 
 </details>
 
-### Q117. A clinical educator repeatedly assigns the middle rating on a five-point performance scale to clearly different observed performances, including strong and weak ones, because the educator avoids using either extreme. Which rating error best fits?
+### Q117. A clinical educator notices that an assessor frequently awards 3 out of 5 on a skills rubric. Central-tendency bias is suspected, but the trainees may genuinely have middle-level performance. Which review best distinguishes these explanations before deciding whether retraining is needed?
 
 **Candidate ID:** PSY-M01-117 | **Difficulty:** Medium | **Priority:** Important (editorial curriculum relevance) | **Provenance:** Original mock candidate
 
-- **A.** Halo effect
-- **B.** Recall bias
-- **C.** Central-tendency bias
-- **D.** Random allocation
+- **A.** Compare only the average scores given by the assessor and other assessors
+- **B.** Count the number of middle ratings without considering the performances being assessed
+- **C.** Compare the assessor's ratings with independently established criterion-based benchmark ratings of the same low, middle and high recorded performances
+- **D.** Require the assessor to award equal numbers of low and high ratings during the next assessment
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Central-tendency bias**
+**Correct answer: C. Compare the assessor's ratings with independently established criterion-based benchmark ratings of the same low, middle and high recorded performances**
 
-**A. Incorrect:** Halo effect mein ek favorable ya unfavorable overall impression separate traits ki ratings ko influence karta hai. Yahan specific issue extreme ratings avoid karna hai.
+**A. Incorrect:** Do assessors ka average same ho sakta hai jab individual ratings ka pattern different ho. Average alone se low aur high performance ko midpoint par rate karne ka pattern establish nahi hota.
 
-**B. Incorrect:** Recall bias mein past events ki memory systematic tarike se different ya inaccurate ho sakti hai. Yahan direct observed performance ko rate karte waqt problem aa rahi hai.
+**B. Incorrect:** Middle scores ki frequency ek warning signal hai. Agar trainees sach mein middle-level performance karte hain, toh middle rating appropriate ho sakti hai. Performance evidence ke bina bias conclude nahi kar sakte.
 
-**C. Correct:** Central-tendency bias mein rater middle category ko unnecessarily prefer karta hai, chahe actual performance vary karti ho. Clear behavioral criteria aur rater training ratings ko fair banane mein help kar sakte hain.
+**C. Correct:** Same recorded performances ke criterion-based benchmark se paired comparison karo. Agar independently assessed low aur high performance ko assessor baar-baar middle score deta hai, toh central-tendency bias ka evidence milta hai. Benchmark ko clear observable criteria aur independent review se establish karna chahiye. Isse retraining ki need better decide hoti hai.
 
-**D. Incorrect:** Random allocation participants ko study groups mein chance se assign karna hota hai. Iska middle rating choose karne se relation nahi hai.
+**D. Incorrect:** Forced distribution actual competency se unrelated scores produce kar sakti hai. Fair assessment ka goal predefined quota nahi, observable criteria ke according accurate rating hai.
 
-**Exam clue:** Middle rating ko unnecessarily prefer karna central-tendency bias ka clue hai.
+**Exam clue:** Frequent midpoint scores alone bias prove nahi karte. Same performance ko independent criterion benchmark se compare karo.
 
-**Academic reference:** https://dictionary.apa.org/central-tendency-bias
+**Academic reference:** https://dictionary.apa.org/central-tendency-bias and https://uk.sagepub.com/sites/default/files/upm-assets/102054_book_item_102054.pdf
 
 **Video evidence:** Specific question-level video and timestamp pending.
 
@@ -3408,30 +3408,30 @@ https://pubmed.ncbi.nlm.nih.gov/37079822/
 
 </details>
 
-### Q120. Two trained observers independently score the same recorded communication performances using one standardized rubric. Their ratings frequently disagree, although each observer gives similar ratings when reviewing the recordings again. Which conclusion is best supported?
+### Q120. Two trained assessors score the same four simulated communication performances using a 100-point rubric. Assessor 1 gives 40, 50, 60 and 70; assessor 2 gives 50, 60, 70 and 80. Pearson correlation is +1 and a score of 60 or above is a pass. Which interpretation and next step are most defensible?
 
 **Candidate ID:** PSY-M01-120 | **Difficulty:** Difficult | **Priority:** Important (editorial curriculum relevance) | **Provenance:** Original mock candidate
 
-- **A.** Predictive validity is necessarily excellent
-- **B.** Between-observer reliability is inadequate despite possible within-observer consistency
-- **C.** The scores establish the learners' underlying intelligence
-- **D.** High within-observer consistency guarantees agreement between observers
+- **A.** The identical ranking makes scores interchangeable for pass decisions, so no calibration is needed
+- **B.** The constant 10-point offset produces one different pass decision, so assess paired absolute agreement and calibrate the rubric
+- **C.** The absence of random scatter rules out systematic rating error, so the two sets can be pooled directly
+- **D.** A larger sample alone will remove the observed offset, so continue using both assessors without calibration
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Between-observer reliability is inadequate despite possible within-observer consistency**
+**Correct answer: B. The constant 10-point offset produces one different pass decision, so assess paired absolute agreement and calibrate the rubric**
 
-**A. Incorrect:** Predictive validity ka matlab future relevant outcome ko predict karne ki ability hai. Is design mein koi future outcome assess nahi hua.
+**A. Incorrect:** Correlation relative ranking batata hai, absolute scores ka agreement nahi. Second recording ka score 50 vs 60 hai, isliye pass decision different hai.
 
-**B. Correct:** Interrater reliability independent observers ki ratings ke agreement ya consistency ko evaluate karti hai. Har observer ka apne scores repeat karna enough nahi hai jab observers aapas mein disagree karte hain. Rubric clarity aur calibration check karna useful hoga.
+**B. Correct:** Har paired score mein assessor 2 ka score 10 points higher hai. Correlation +1 hone par bhi absolute agreement inadequate ho sakta hai. First assessor ke do passes aur second ke teen passes hain; second recording mein decision discordant hai. Paired differences aur agreement analysis se systematic offset evaluate karo, rubric calibration aur further verification karo.
 
-**C. Incorrect:** Communication performance rubric se underlying intelligence automatically determine nahi hoti. Test ka intended construct aur validation alag check karna padta hai.
+**C. Incorrect:** Random scatter kam hone se systematic error exclude nahi hota. Constant offset khud systematic difference ka evidence hai. Pooling se disagreement conceal ho sakta hai.
 
-**D. Incorrect:** Within-observer consistency aur between-observer consistency separate properties hain. Ek observer stable lekin doosre observer se systematically different ratings de sakta hai.
+**D. Incorrect:** Larger sample estimate ko more precise bana sakta hai, lekin systematic offset automatically remove nahi karta. Calibration aur subsequent agreement assessment ki zaroorat hai.
 
-**Exam clue:** Same observer aur different observers ke agreement ko alag evaluate karo.
+**Exam clue:** Perfect correlation = same ranking, not same score. Pass threshold par paired absolute differences check karo.
 
-**Academic reference:** https://dictionary.apa.org/interrater-reliability
+**Academic reference:** https://dictionary.apa.org/interrater-reliability and https://pmc.ncbi.nlm.nih.gov/articles/PMC4470095/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC5654219/
 
 **Video evidence:** Specific question-level video and timestamp pending.
 
