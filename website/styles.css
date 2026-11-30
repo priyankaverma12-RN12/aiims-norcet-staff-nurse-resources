@@ -1585,3 +1585,13 @@ html[data-theme=dark]{--ink-blue:#c0d9ff;--ink-violet:#e2d1ff;--ink-teal:#a6e5dc
  #progress-page .inventory-body{grid-template-columns:minmax(0,1fr)}
  #progress-page .inventory-donut{max-width:92px}
 }
+
+/* Specific dark-mode tags must override legacy category tints. */
+html[data-theme=dark] :is(.study-tag[data-kind=theory],.study-tag[data-kind=video-theory]){--tag-bg:var(--card-blue);--tag-ink:var(--ink-blue);--tag-border:var(--edge-blue)}
+html[data-theme=dark] :is(.study-tag[data-kind=mcq],.study-tag[data-kind=video-mcq]){--tag-bg:var(--card-violet);--tag-ink:var(--ink-violet);--tag-border:var(--edge-violet)}
+html[data-theme=dark] .study-tag[data-kind=mock]{--tag-bg:var(--card-teal);--tag-ink:var(--ink-teal);--tag-border:var(--edge-teal)}
+html[data-theme=dark] :is(.study-tag[data-kind=pyq],.study-tag[data-kind=video-pyq],.study-tag[data-kind=revision]){--tag-bg:var(--card-amber);--tag-ink:var(--ink-amber);--tag-border:var(--edge-amber)}
+#progress-page .completion-category .completion-resource:not(.is-completed){background:color-mix(in srgb,var(--surface-tint) 45%,var(--paper));border-top:3px solid var(--surface-edge)}
+/* Keep actual topic rows lighter than their colored section panel. */
+.study-ui .index-resource-group .tracked-resource-card[data-resource-kind]{background:color-mix(in srgb,var(--surface-tint) 40%,var(--paper))}
+.study-ui .index-resource-group .index-link-list>a[data-resource-kind]{background:color-mix(in srgb,var(--surface-tint) 40%,var(--paper))}
