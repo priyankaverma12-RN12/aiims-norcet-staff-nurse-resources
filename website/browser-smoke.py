@@ -134,6 +134,28 @@ def verify_video_folders(page):
         expect(done).to_be_visible()
         expect(done).to_have_attribute("aria-pressed","false")
         vid=done.get_attribute("data-video-done")
+        if kind=="theory":
+            assert page.evaluate("""async()=>{const d=await getMetrics(),all=Object.values(d.videoCatalog).flat(),practice=new Set(all.filter(v=>v.kind!=='theory').map(v=>v.id));return all.every(v=>v.kind!=='theory'||!practice.has(v.id))}""")
+            watch=row.locator(".video-watch-link")
+            title=watch.locator("span").last.text_content()
+            # Exercise the real click handler, but avoid opening an external tab in CI.
+            watch.evaluate("e=>{e.addEventListener('click',x=>x.preventDefault(),{once:true});e.click()}")
+            home=page.context.new_page()
+            home.goto(page.url.split("?")[0])
+            expect(home.locator("#video-resume-panel")).to_be_visible()
+            expect(home.locator("#video-resume-panel > summary .youtube-play-icon")).to_be_visible()
+            expect(home.locator("#home-video-resume .video-watch-link")).to_contain_text(title)
+            expect(home.locator("#home-video-resume .video-watch-link")).to_have_attribute("href","https://www.youtube.com/watch?v="+vid)
+            assert home.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
+            home.reload()
+            expect(home.locator("#home-video-resume .video-watch-link")).to_contain_text(title)
+            home.locator("#home-video-resume .video-done-toggle").click()
+            expect(home.locator("#home-video-resume .video-watch-link")).to_have_count(0)
+            page.evaluate("id=>setVideoDone(id,false)",vid)
+            expect(done).to_have_attribute("aria-pressed","false")
+            home.close()
+            page.evaluate("localStorage.removeItem('nursing-video-recent-v1')")
+
         height=row.bounding_box()["height"]
         assert done.bounding_box()["height"]>=43
         assert row.evaluate("e=>Math.abs(e.querySelector('.video-watch-link').getBoundingClientRect().top-e.querySelector('.video-done-toggle').getBoundingClientRect().top)<e.querySelector('.video-watch-link').getBoundingClientRect().height")
