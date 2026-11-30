@@ -12,22 +12,22 @@
 
 A. Type II
 
-B. Type I
+B. Type III
 
-C. Type III
+C. Type I
 
 D. Cord prolapse
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: C**
 
 - **A — Incorrect:** Type II mein usually placenta ke do lobes ko connect karne wale exposed vessels cervix ke paas hote hain. Yahan cord ka membranous insertion main finding hai.
 
-- **B — Correct:** Type I mein cord membranes mein insert hoti hai aur fetal vessels placenta tak jaate hue cervical opening ke upar ya paas travel karte hain. Sirf velamentous insertion hona apne aap vasa praevia nahi hai.
+- **B — Incorrect:** Type III mein abnormal fetal vessel placental edge se membranes mein nikal kar dobara placenta mein enter kar sakta hai. Yahan described pathway cord insertion se start hota hai.
 
-- **C — Incorrect:** Type III mein abnormal fetal vessel placental edge se membranes mein nikal kar dobara placenta mein enter kar sakta hai. Yahan described pathway cord insertion se start hota hai.
+- **C — Correct:** Type I mein cord membranes mein insert hoti hai aur fetal vessels placenta tak jaate hue cervical opening ke upar ya paas travel karte hain. Sirf velamentous insertion hona apne aap vasa praevia nahi hai.
 
 - **D — Incorrect:** Cord prolapse mein cord presenting part ke saath ya aage cervix se descend karti hai. Yahan exposed membranous vessel ka anatomical course poochha gaya hai.
 
@@ -45,24 +45,24 @@ D. Cord prolapse
 
 A. Type I
 
-B. Type II
+B. Type III
 
 C. Placenta accreta
 
-D. Type III
+D. Type II
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: D**
+**Correct answer: B**
 
 - **A — Incorrect:** Type I usually velamentous insertion se associated hai. Is case mein cord directly normal site par insert hoti hai.
 
-- **B — Incorrect:** Type II mein separate placental lobes ke beech exposed connecting vessels hote hain. Yahan vessel same disc ke edge par return karti hai.
+- **B — Correct:** Type III mein aberrant vessel placenta se nikal kar membranes mein travel karte hue placenta mein wapas aa sakti hai. Normal cord insertion ke bawajood yeh condition possible hai.
 
 - **C — Incorrect:** Accreta spectrum placenta ke abnormal attachment ya invasion ko describe karta hai. Membranous fetal vessel ka looping course iska defining feature nahi hai.
 
-- **D — Correct:** Type III mein aberrant vessel placenta se nikal kar membranes mein travel karte hue placenta mein wapas aa sakti hai. Normal cord insertion ke bawajood yeh condition possible hai.
+- **D — Incorrect:** Type II mein separate placental lobes ke beech exposed connecting vessels hote hain. Yahan vessel same disc ke edge par return karti hai.
 
 **Exam clue:** Normal cord insertion type III ko exclude nahi karti.
 
@@ -113,22 +113,22 @@ A. Measure maternal pelvic outlet only
 
 B. Assess fetal lung maturity by amniocentesis
 
-C. Inspect placental cord insertion and sweep the cervical region with color Doppler
+C. Record cervical mucus characteristics
 
-D. Record cervical mucus characteristics
+D. Inspect placental cord insertion and sweep the cervical region with color Doppler
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: D**
 
 - **A — Incorrect:** Pelvic outlet measurement fetal membranous vessels locate nahi karti. Screening mein placental anatomy aur cervix ke relation par focus hota hai.
 
 - **B — Incorrect:** Amniocentesis fetal vessel course identify karne ke liye screening test nahi hai. Invasive lung maturity testing bhi is purpose ke liye appropriate nahi hai.
 
-- **C — Correct:** Consensus ke hisaab se cord insertion inspect karna aur cervix ke upar color Doppler sweep karna suspicious fetal vessels identify karne mein help karta hai.
+- **C — Incorrect:** Cervical mucus ka appearance fetal vessels ki location establish nahi karta. Isliye yeh targeted screening ka substitute nahi hai.
 
-- **D — Incorrect:** Cervical mucus ka appearance fetal vessels ki location establish nahi karta. Isliye yeh targeted screening ka substitute nahi hai.
+- **D — Correct:** Consensus ke hisaab se cord insertion inspect karna aur cervix ke upar color Doppler sweep karna suspicious fetal vessels identify karne mein help karta hai.
 
 **Exam clue:** Anatomy scan mein cord insertion aur cervical Doppler sweep.
 
@@ -138,34 +138,34 @@ D. Record cervical mucus characteristics
 
 </details>
 
-### Q05. A woman had a low-lying placenta at her mid-trimester anatomy scan. Under the 2024 international consensus, when should targeted transvaginal Doppler be performed to assess for vasa praevia?
+### Q05. A second-trimester low-lying placenta later appears clear of the internal os. Why does this improvement not automatically exclude vasa praevia?
 
 **Difficulty:** Easy · **Priority:** Very important · **Original practice**
 
-A. Immediately after birth
+A. A resolved low-lying placenta always causes uterine rupture
 
-B. At the first six-week postnatal visit
+B. The fetal vessels necessarily disappear whenever placental tissue moves away
 
-C. At approximately 32 weeks
+C. The placenta must remain over the os until birth in every pregnancy
 
-D. Only after labor begins
+D. The placental edge and the course of exposed fetal vessels are different anatomical findings
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: D**
 
-- **A — Incorrect:** Birth ke baad examination retrospective information de sakti hai. Antenatal detection ka benefit tab milta hai jab birth se pehle planning ho sake.
+- **A — Incorrect:** Placenta ki lower location ka resolve hona uterine rupture ka proof nahi hai. Vasa praevia ka concern exposed fetal vessels ke course se related hai.
 
-- **B — Incorrect:** Postnatal visit current pregnancy mein fetal vessel rupture ko prevent nahi kar sakti. Follow-up antenatal period mein chahiye.
+- **B — Incorrect:** Placental tissue ka os se clear hona fetal vessels ke course ko automatically normal prove nahi karta. Specialist targeted assessment se vessel location evaluate karti hai.
 
-- **C — Correct:** Consensus approximately 32 weeks par transvaginal Doppler assessment recommend karta hai jab second trimester mein low-lying placenta ya praevia mili ho. Placental edge move hone ke baad bhi fetal vessels ka risk assess karna hota hai.
+- **C — Incorrect:** Pregnancy progress hone par placenta ki edge aur cervix ka relation badal sakta hai. Har placenta os ke upar hi nahi rehti.
 
-- **D — Incorrect:** Labour shuru hone ka wait karna unsafe ho sakta hai kyunki membranes rupture hone se exposed vessels damage ho sakte hain.
+- **D — Correct:** Placental edge cervix se door ho sakti hai, lekin exposed fetal vessel cervix ke paas reh sakti hai. Isliye second-trimester low-lying placenta ki history par targeted transvaginal Doppler follow-up useful hai. 2024 consensus approximately 32 weeks ka assessment suggest karta hai.
 
-**Exam clue:** Low-lying placenta history ke baad ~32-week targeted follow-up.
+**Exam clue:** Placental edge resolution does not prove exposed vessel resolution.
 
-**Clinical references:** [International expert consensus, 2024](https://pubmed.ncbi.nlm.nih.gov/38494071/).
+**Clinical references:** [International expert consensus, 2024](https://pubmed.ncbi.nlm.nih.gov/38494071/) · [Oyelese, Obstet Gynecol 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10424826/).
 
 **YouTube MCQ practice:** [Topic research and exact-item gap](../Previous-Year-Questions/09D-Vasa-Praevia-Evidence.md).
 
@@ -210,26 +210,26 @@ D. Presence of a posterior placenta
 
 **Difficulty:** Medium · **Priority:** Very important · **Original practice**
 
-A. Fixed type II vasa praevia
+A. Funic presentation
 
 B. Placental accreta spectrum
 
 C. Cervical polyp
 
-D. Funic presentation
+D. Fixed type II vasa praevia
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: D**
+**Correct answer: A**
 
-- **A — Incorrect:** Type II mein membranous vessels placental lobes ke beech fixed course follow kar sakte hain. Mobile whole cord loop us specific pathway ka typical description nahi hai.
+- **A — Correct:** Funic presentation mein intact cord ka free loop cervix ke paas aa sakta hai aur maternal position ya repeat scan ke saath move kar sakta hai. Specialist ko suspected vasa praevia definitively exclude karni chahiye.
 
 - **B — Incorrect:** Accreta spectrum placental attachment ki abnormality hai. Position change ke saath cervical region se hatne wala loop uski defining finding nahi hai.
 
 - **C — Incorrect:** Cervical polyp local cervical tissue growth hai. Yeh freely moving umbilical cord loop ko explain nahi karta.
 
-- **D — Correct:** Funic presentation mein intact cord ka free loop cervix ke paas aa sakta hai aur maternal position ya repeat scan ke saath move kar sakta hai. Specialist ko suspected vasa praevia definitively exclude karni chahiye.
+- **D — Incorrect:** Type II mein membranous vessels placental lobes ke beech fixed course follow kar sakte hain. Mobile whole cord loop us specific pathway ka typical description nahi hai.
 
 **Exam clue:** Mobile cord loop fixed membranous vessel ka mimic ho sakta hai.
 
@@ -243,24 +243,24 @@ D. Funic presentation
 
 **Difficulty:** Medium · **Priority:** Very important · **Original practice**
 
-A. It does not establish that vaginal birth is safe
+A. The distance proves maternal rather than fetal origin
 
 B. Any vessel beyond 2 cm is automatically harmless
 
-C. The distance proves maternal rather than fetal origin
+C. It does not establish that vaginal birth is safe
 
 D. The finding can be ignored if fetal growth is normal
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: C**
 
-- **A — Correct:** Expert consensus mein universal safe distance par agreement nahi tha. Isliye 3 cm ki measurement se vaginal birth automatically safe declare nahi karte aur specialist counselling chahiye.
+- **A — Incorrect:** Distance vessel ke os se relation ko batati hai. Fetal ya maternal origin ke liye Doppler waveform aur anatomical course assess karte hain.
 
 - **B — Incorrect:** Do centimetre ka cutoff sab guidelines mein universally accepted safety boundary nahi hai. Isse zyada distance par bhi rupture risk consider karna hota hai.
 
-- **C — Incorrect:** Distance vessel ke os se relation ko batati hai. Fetal ya maternal origin ke liye Doppler waveform aur anatomical course assess karte hain.
+- **C — Correct:** Expert consensus mein universal safe distance par agreement nahi tha. Isliye 3 cm ki measurement se vaginal birth automatically safe declare nahi karte aur specialist counselling chahiye.
 
 - **D — Incorrect:** Normal fetal growth currently reassuring ho sakti hai, par labour mein exposed vessel rupture hone ke risk ko exclude nahi karti.
 
@@ -276,24 +276,24 @@ D. The finding can be ignored if fetal growth is normal
 
 **Difficulty:** Medium · **Priority:** Very important · **Original practice**
 
-A. Ensure the cervix dilates fully before birth
+A. Avoid labor or membrane rupture while balancing neonatal prematurity risk
 
 B. Prevent all future placental disorders
 
-C. Avoid labor or membrane rupture while balancing neonatal prematurity risk
+C. Ensure the cervix dilates fully before birth
 
 D. Increase maternal blood volume before every delivery
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: A**
 
-- **A — Incorrect:** Full cervical dilation tak wait karne se exposed fetal vessels pressure ya rupture ke risk mein aa sakte hain. Yeh planned management ka goal nahi hai.
+- **A — Correct:** Persistent vasa praevia mein planned caesarean ka aim membranes rupture aur labour se pehle birth karwana hai. Saath hi unnecessary early delivery ke neonatal risks ko balance karte hain.
 
 - **B — Incorrect:** Current birth planning future pregnancy ke sab placental disorders prevent nahi karti. Focus present fetal vessel risk par hota hai.
 
-- **C — Correct:** Persistent vasa praevia mein planned caesarean ka aim membranes rupture aur labour se pehle birth karwana hai. Saath hi unnecessary early delivery ke neonatal risks ko balance karte hain.
+- **C — Incorrect:** Full cervical dilation tak wait karne se exposed fetal vessels pressure ya rupture ke risk mein aa sakte hain. Yeh planned management ka goal nahi hai.
 
 - **D — Incorrect:** Maternal volume optimization indicated situation mein important ho sakti hai, lekin yeh exposed fetal vessels ko rupture se bachane ka main goal nahi hai.
 
@@ -313,22 +313,22 @@ D. Increase maternal blood volume before every delivery
 
 A. 28–30 weeks
 
-B. 35–37 weeks
+B. 40–41 weeks
 
-C. 40–41 weeks
+C. 35–37 weeks
 
 D. Only after spontaneous membrane rupture
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: C**
 
 - **A — Incorrect:** 28 se 30 weeks par routine birth bahut early prematurity ka risk la sakti hai. Named consensus mein asymptomatic patient ke liye yeh range nahi hai.
 
-- **B — Correct:** 2024 international expert consensus ne asymptomatic singleton patients mein 35 se 37 weeks ke beech scheduled caesarean support kiya. Individual risk ke hisaab se treating team exact timing decide karti hai.
+- **B — Incorrect:** 40 se 41 weeks tak wait karne se spontaneous labour ya membranes rupture ka exposure badh sakta hai. Yeh named recommendation nahi hai.
 
-- **C — Incorrect:** 40 se 41 weeks tak wait karne se spontaneous labour ya membranes rupture ka exposure badh sakta hai. Yeh named recommendation nahi hai.
+- **C — Correct:** 2024 international expert consensus ne asymptomatic singleton patients mein 35 se 37 weeks ke beech scheduled caesarean support kiya. Individual risk ke hisaab se treating team exact timing decide karti hai.
 
 - **D — Incorrect:** Membranes rupture hone ka wait planned preventive management ke purpose ko defeat karta hai. Rupture par emergency risk ho sakta hai.
 
@@ -377,9 +377,9 @@ D. Request specialist reassessment because vessel compression or incomplete visu
 
 **Difficulty:** Difficult · **Priority:** Very important · **Original practice**
 
-A. Individualize steroid timing around anticipated preterm birth rather than automatically administering a course solely because of admission
+A. Repeat corticosteroid courses every week until delivery
 
-B. Repeat corticosteroid courses every week until delivery
+B. Individualize steroid timing around anticipated preterm birth rather than automatically administering a course solely because of admission
 
 C. Withhold all antenatal steroids even if preterm birth becomes imminent
 
@@ -388,11 +388,11 @@ D. Use fetal lung maturity testing to decide whether emergency delivery can be d
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: B**
 
-- **A — Correct:** Review antenatal steroids ko expected preterm birth ke near time karne par zor deta hai, kyunki benefit timing se related hai. SMFM Consult 37 ka older named window alag hai, isliye local protocol aur clinician assessment follow karte hain.
+- **A — Incorrect:** Har week routine repeat course dena standard recommendation nahi hai. Repeat dosing ki specific eligibility aur risks clinician assess karti hai.
 
-- **B — Incorrect:** Har week routine repeat course dena standard recommendation nahi hai. Repeat dosing ki specific eligibility aur risks clinician assess karti hai.
+- **B — Correct:** Review antenatal steroids ko expected preterm birth ke near time karne par zor deta hai, kyunki benefit timing se related hai. SMFM Consult 37 ka older named window alag hai, isliye local protocol aur clinician assessment follow karte hain.
 
 - **C — Incorrect:** Agar preterm delivery likely ho aur eligibility meet hoti hai, toh antenatal steroids useful ho sakte hain. Blanket withholding appropriate nahi hai.
 
@@ -410,24 +410,24 @@ D. Use fetal lung maturity testing to decide whether emergency delivery can be d
 
 **Difficulty:** Difficult · **Priority:** Very important · **Original practice**
 
-A. Routine expectant PPROM management without considering the vessel diagnosis
+A. Prompt obstetric assessment and caesarean delivery as recommended for viable PPROM with vasa praevia
 
 B. Induction with a plan for vaginal delivery
 
-C. Prompt obstetric assessment and caesarean delivery as recommended for viable PPROM with vasa praevia
+C. Routine expectant PPROM management without considering the vessel diagnosis
 
 D. Discharge if maternal blood pressure remains normal
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: A**
 
-- **A — Incorrect:** Ordinary PPROM management ko unchanged apply karna exposed fetal vessels ke rupture risk ko ignore karega. Confirmed vasa praevia important special circumstance hai.
+- **A — Correct:** Confirmed persistent vasa praevia mein viable gestation par PPROM ho toh SMFM caesarean delivery recommend karti hai. Nurse obstetric team ko promptly alert karke indicated preparation aur surveillance coordinate karti hai.
 
 - **B — Incorrect:** Vaginal delivery plan mein cervix aur membranes ke paas fetal vessels injury ka risk ho sakta hai. Named guideline viable PPROM mein caesarean recommend karti hai.
 
-- **C — Correct:** Confirmed persistent vasa praevia mein viable gestation par PPROM ho toh SMFM caesarean delivery recommend karti hai. Nurse obstetric team ko promptly alert karke indicated preparation aur surveillance coordinate karti hai.
+- **C — Incorrect:** Ordinary PPROM management ko unchanged apply karna exposed fetal vessels ke rupture risk ko ignore karega. Confirmed vasa praevia important special circumstance hai.
 
 - **D — Incorrect:** Maternal BP normal ho sakta hai even when fetal vessel complication ka risk serious ho. Isliye normal maternal BP alone discharge criteria nahi hai.
 
@@ -447,24 +447,24 @@ D. Discharge if maternal blood pressure remains normal
 
 A. Wait until a maternal haemoglobin result falls
 
-B. Activate urgent obstetric and neonatal response without waiting for the blood-origin test
+B. Assume the blood is maternal if its color is dark
 
 C. Repeat the Apt test until its result is unequivocal before escalation
 
-D. Assume the blood is maternal if its color is dark
+D. Activate urgent obstetric and neonatal response without waiting for the blood-origin test
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: D**
 
 - **A — Incorrect:** Initial maternal haemoglobin fetal blood loss ka reliable measure nahi hai. Is result ka wait emergency fetal care delay kar sakta hai.
 
-- **B — Correct:** Apt test fetal versus maternal haemoglobin distinguish karne mein historical role rakhta hai, lekin sensitivity aur timely availability limited ho sakti hai. Strong clinical suspicion ke saath fetal compromise ho toh emergency response aur indicated delivery delay nahi karte.
+- **B — Incorrect:** Blood ka color alone origin reliably establish nahi karta. Dark ya bright blood dekhkar fetal haemorrhage exclude karna unsafe hai.
 
 - **C — Incorrect:** Repeat testing se critical time lose ho sakta hai. Clinical evidence serious fetal compromise suggest kar raha hai, isliye immediate team activation chahiye.
 
-- **D — Incorrect:** Blood ka color alone origin reliably establish nahi karta. Dark ya bright blood dekhkar fetal haemorrhage exclude karna unsafe hai.
+- **D — Correct:** Apt test fetal versus maternal haemoglobin distinguish karne mein historical role rakhta hai, lekin sensitivity aur timely availability limited ho sakti hai. Strong clinical suspicion ke saath fetal compromise ho toh emergency response aur indicated delivery delay nahi karte.
 
 **Exam clue:** Apt result ka wait emergency response delay nahi karna chahiye.
 
@@ -482,22 +482,22 @@ A. Routine newborn immunization records only
 
 B. Maternal oral iron tablets at the bedside
 
-C. A bilirubin screening device as the sole emergency resource
+C. Immediate neonatal resuscitation and emergency compatible blood transfusion capability
 
-D. Immediate neonatal resuscitation and emergency compatible blood transfusion capability
+D. A bilirubin screening device as the sole emergency resource
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: D**
+**Correct answer: C**
 
 - **A — Incorrect:** Immunization records routine newborn care mein useful hain. Acute fetal blood loss ko treat karne ke liye in records se resuscitation support nahi milega.
 
 - **B — Incorrect:** Maternal oral iron acute neonatal haemorrhage treat nahi karta. Baby ko severe anaemia aur circulatory compromise ho sakta hai.
 
-- **C — Incorrect:** Bilirubin screening newborn jaundice assess karti hai. Acute haemorrhage ke waqt circulatory support aur blood replacement readiness chahiye ho sakti hai.
+- **C — Correct:** Exposed fetal vessel damage se newborn anaemic aur hypovolaemic ho sakta hai. Neonatal team ko alert karke appropriate emergency blood aur transfusion capability ready rakhna important hai.
 
-- **D — Correct:** Exposed fetal vessel damage se newborn anaemic aur hypovolaemic ho sakta hai. Neonatal team ko alert karke appropriate emergency blood aur transfusion capability ready rakhna important hai.
+- **D — Incorrect:** Bilirubin screening newborn jaundice assess karti hai. Acute haemorrhage ke waqt circulatory support aur blood replacement readiness chahiye ho sakti hai.
 
 **Exam clue:** Delivery centre must be able to transfuse the newborn immediately.
 
@@ -511,9 +511,9 @@ D. Immediate neonatal resuscitation and emergency compatible blood transfusion c
 
 **Difficulty:** Difficult · **Priority:** Very important · **Original practice**
 
-A. Prevent inadvertent fetal vessel transection during entry into the membranes
+A. Determine maternal ABO group from the ultrasound image
 
-B. Determine maternal ABO group from the ultrasound image
+B. Prevent inadvertent fetal vessel transection during entry into the membranes
 
 C. Prove the newborn will not need any postnatal monitoring
 
@@ -522,11 +522,11 @@ D. Confirm that a classical uterine incision is mandatory for every case
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: B**
 
-- **A — Correct:** Exposed fetal vessels uterine entry aur membrane opening ke region mein aa sakte hain. Surgical team location aur operative plan review karti hai taaki fetal vessels ko unintended injury ka risk kam ho.
+- **A — Incorrect:** Ultrasound fetal vessel course show kar sakti hai, lekin maternal ABO group laboratory blood typing se establish hota hai.
 
-- **B — Incorrect:** Ultrasound fetal vessel course show kar sakti hai, lekin maternal ABO group laboratory blood typing se establish hota hai.
+- **B — Correct:** Exposed fetal vessels uterine entry aur membrane opening ke region mein aa sakte hain. Surgical team location aur operative plan review karti hai taaki fetal vessels ko unintended injury ka risk kam ho.
 
 - **C — Incorrect:** Vessels ka course samajhna helpful hai, par neonatal anaemia ya other complications ka risk automatically zero nahi hota. Appropriate monitoring still important hai.
 
@@ -544,24 +544,24 @@ D. Confirm that a classical uterine incision is mandatory for every case
 
 **Difficulty:** Easy · **Priority:** Very important · **Original practice**
 
-A. Maternal shoe size
+A. Membranous vessel course, insertion and any ruptured vessel documented with indicated pathology examination
 
 B. Newborn vaccination schedule
 
-C. Membranous vessel course, insertion and any ruptured vessel documented with indicated pathology examination
+C. Maternal shoe size
 
 D. Maternal appetite before admission
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: A**
 
-- **A — Incorrect:** Shoe size fetal vessel anatomy document nahi karti. Is retrospective diagnosis ke liye delivered placenta aur membranes inspect karte hain.
+- **A — Correct:** Placenta aur membranes mein exposed vessels ka course, cord insertion, accessory lobes aur rupture ke signs record karna diagnosis ko support kar sakta hai. Clinician indicated pathology aur consent/local policy ke hisaab se photographs arrange kar sakti hai.
 
 - **B — Incorrect:** Newborn vaccinations preventive care hain. Yeh antenatal exposed fetal vessel ka anatomical course establish nahi karti.
 
-- **C — Correct:** Placenta aur membranes mein exposed vessels ka course, cord insertion, accessory lobes aur rupture ke signs record karna diagnosis ko support kar sakta hai. Clinician indicated pathology aur consent/local policy ke hisaab se photographs arrange kar sakti hai.
+- **C — Incorrect:** Shoe size fetal vessel anatomy document nahi karti. Is retrospective diagnosis ke liye delivered placenta aur membranes inspect karte hain.
 
 - **D — Incorrect:** Maternal appetite clinical history ka general part ho sakta hai, par vasa praevia ki placental anatomy ko confirm nahi karta.
 
