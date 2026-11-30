@@ -1,6 +1,6 @@
 # Psychology Mock01 — provisional selection manifest
 
-Non-live. 120 authored positions. 117 provisionally selected (44 Easy, 44 Medium, 29 Difficult), 468 option rationales. Three held positions (1 Easy, 1 Medium, 1 Difficult). Staging files retain original source blocks and source blob ledger. No additional scored positions. This is not final global semantic, academic, clinical, exam-depth, video, punctuation or build clearance.
+Non-live. 120 authored positions. 119 provisionally selected (44 Easy, 45 Medium, 30 Difficult), 476 option rationales. One held position (1 Easy). Staging files retain original source blocks and source blob ledger. No additional scored positions. This is not final global semantic, academic, clinical, exam-depth, video, punctuation or build clearance.
 
 ## Selected staging parts
 
@@ -11,13 +11,14 @@ Non-live. 120 authored positions. 117 provisionally selected (44 Easy, 44 Medium
 - Mock01-Q054-Replacement-Candidate.md — 1ba2a13507b642e44cc10169755fde6ed7cc7668 (select instead of ceiling-effect original retained in Part 02)
 - Mock01-Q090-Structural-Correction-Proposal.md — 1ee0d41d4f2bf9bfafe0f22f3cf688cead329b13 (original-owner handoff 7266648340 and bounded review 7266757164)
 
+- Mock01-Q095-Q116-Q119-Replacement-Proposals.md — cd4e4d581df572b3993fd230414fb5463f336419 (select Q116 only, owner acceptance 7268991656)
+- Mock01-Q119-Accepted-Rationale-Correction.md — 4403a38da8cf4972ee7aaaec5f83bfecbd132358 (select Q119 only, owner acceptance 7268991656 and approved rationale nuance)
+
 ## Held positions
 
 | ID | Difficulty | Reason and next action |
 |---|---|---|
 | Q095 | Easy | Child Health 01B Q10 joint attention duplicate, published blob aeeda1992a8ef833958ff9e7172905c33d0e93d3. Same-ID owner replacement. |
-| Q116 | Medium | Repeats Q013 dishabituation. Same-ID replacement needed. |
-| Q119 | Difficult | Repeats part of Q014 articulatory suppression learning task. Same-ID replacement or documented distinction needed. |
 
 ## Selected positions (authoritative provisional list)
 
@@ -137,10 +138,12 @@ Non-live. 120 authored positions. 117 provisionally selected (44 Easy, 44 Medium
 | Q113 | Easy | Staging-Psychology-Mock01-Q081-Q120.md |
 | Q114 | Medium | Staging-Psychology-Mock01-Q081-Q120.md |
 | Q115 | Medium | Staging-Psychology-Mock01-Q081-Q120.md |
+| Q116 | Medium | Mock01-Q095-Q116-Q119-Replacement-Proposals.md |
 | Q117 | Medium | Staging-Psychology-Mock01-Q081-Q120.md |
 | Q118 | Difficult | Staging-Psychology-Mock01-Q081-Q120.md |
+| Q119 | Difficult | Mock01-Q119-Accepted-Rationale-Correction.md |
 | Q120 | Difficult | Staging-Psychology-Mock01-Q081-Q120.md |
 
 ## Release requirements
 
-Resolve three holds and previous cross-category flags, verify original-only syllabus relevance and clinical accuracy, inspect sources and question-specific video mapping or document actual gaps, apply required language and punctuation rules without damaging original identities. Complete selected 120 with 45/45/30 and 480 rationales, actual applicable build and required CI, eligible direct-main or guarded publication, production counts. Strict first mock priority across all 28 uncovered chapters. No existing learner history, workflow or automation changes.
+Resolve Q095 owner hold and previous cross-category flags, verify original-only syllabus relevance and clinical accuracy, inspect sources and question-specific video mapping or document actual gaps, apply required language and punctuation rules without damaging original identities. Complete selected 120 with 45/45/30 and 480 rationales, actual applicable build and required CI, eligible direct-main or guarded publication, production counts. Strict first mock priority across all 28 uncovered chapters. No existing learner history, workflow or automation changes.
