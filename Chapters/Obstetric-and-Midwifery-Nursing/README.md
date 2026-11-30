@@ -1,6 +1,6 @@
 # Obstetric and Midwifery Nursing
 
-**Study-ready, not studied.** Ab is chapter mein 844 indexed original questions hain. Inmein 4 preserved starters, 20 ANC, 20 Pregnancy Diagnosis, 20 physiology overview, 30 cardiovascular/hematological, 19 cardiorespiratory/hematological, 17 renal, 18 gastrointestinal, 19 endocrine, 19 breast, 19 musculoskeletal, 19 skin adaptation, 20 embryonic development, 20 fetal growth, 20 placental, 20 fetal membrane, 20 amniotic fluid, 20 umbilical cord aur 20 fetal movement assessment, 20 fetal heart rate, 20 NST, 20 CST, 20 CTG, 20 BPP, 20 ultrasound aur 20 Doppler aur 20 normal labour physiology aur 20 signs and onset of labour aur 20 stages of labour aur 20 powers of labour aur 20 passenger fetal factors aur 20 passage maternal pelvis aur 20 mechanism and cardinal movements aur 20 maternal-fetal intrapartum assessment aur 20 partograph aur 20 WHO Labour Care Guide aur 20 nursing management aur 20 hypertensive disorders classification aur 20 pre-eclampsia aur 20 eclampsia aur 20 HELLP syndrome aur 20 hypertensive treatment aur nursing management aur 20 placenta praevia aur low-lying placenta MCQs hain. Chapter abhi complete nahi hai.
+**Study-ready, not studied.** Ab is chapter mein 864 indexed original questions hain. Inmein 4 preserved starters, 20 ANC, 20 Pregnancy Diagnosis, 20 physiology overview, 30 cardiovascular/hematological, 19 cardiorespiratory/hematological, 17 renal, 18 gastrointestinal, 19 endocrine, 19 breast, 19 musculoskeletal, 19 skin adaptation, 20 embryonic development, 20 fetal growth, 20 placental, 20 fetal membrane, 20 amniotic fluid, 20 umbilical cord aur 20 fetal movement assessment, 20 fetal heart rate, 20 NST, 20 CST, 20 CTG, 20 BPP, 20 ultrasound aur 20 Doppler aur 20 normal labour physiology aur 20 signs and onset of labour aur 20 stages of labour aur 20 powers of labour aur 20 passenger fetal factors aur 20 passage maternal pelvis aur 20 mechanism and cardinal movements aur 20 maternal-fetal intrapartum assessment aur 20 partograph aur 20 WHO Labour Care Guide aur 20 nursing management aur 20 hypertensive disorders classification aur 20 pre-eclampsia aur 20 eclampsia aur 20 HELLP syndrome aur 20 hypertensive treatment aur nursing management aur 20 placenta praevia aur low-lying placenta aur 20 APH assessment aur classification MCQs hain. Chapter abhi complete nahi hai.
 
 | Section | Open |
 |---|---|
@@ -43,6 +43,7 @@
 | Pre-eclampsia | [Concepts and flowcharts](Concepts/08B-Pre-eclampsia.md) · [20 original MCQs](MCQs/08B-Pre-eclampsia-20-MCQs.md) · [Reported adaptation and evidence](Previous-Year-Questions/08B-Pre-eclampsia-Evidence.md) |
 | Hypertensive treatment and nursing management | [Concepts and diagrams](Concepts/08E-Hypertensive-Treatment-and-Nursing-Management.md) · [20 original MCQs](MCQs/08E-Hypertensive-Treatment-and-Nursing-Management-20-MCQs.md) · [Evidence](Previous-Year-Questions/08E-Hypertensive-Treatment-Evidence.md) |
 | Placenta praevia and low-lying placenta | [Concepts](Concepts/09A-Placenta-Praevia-and-Low-Lying-Placenta.md) · [20 original MCQs](MCQs/09A-Placenta-Praevia-and-Low-Lying-Placenta-20-MCQs.md) · [Evidence and gaps](Previous-Year-Questions/09A-Placenta-Praevia-Evidence.md) |
+| APH assessment and classification | [Concepts](Concepts/09B-APH-Assessment-and-Classification.md) · [20 original MCQs](MCQs/09B-APH-Assessment-and-Classification-20-MCQs.md) · [Evidence and gaps](Previous-Year-Questions/09B-APH-Assessment-and-Classification-Evidence.md) |
 | Chapter-only mocks | [Mock plan](Mock-Tests/Obstetric-and-Midwifery-Nursing-Mock-Test-Plan.md) |
 | Previous Year Questions | [Research register](Previous-Year-Questions/Obstetric-and-Midwifery-Nursing-Past-Paper-Research-Register.md) |
 
@@ -205,3 +206,8 @@ Ab placental mechanism, risk assessment, prevention, maternal complications, bir
 ## Placenta praevia and low-lying placenta — 30 November 2026
 
 [20 original MCQs](MCQs/09A-Placenta-Praevia-and-Low-Lying-Placenta-20-MCQs.md) are included in [successful production 46348152777](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46348152777). The chapter's indexed topic bank now contains 844 slots (824 earlier plus 20), with no new reported PYQ or mock credit. The source evidence register records remaining clinical, semantic and video review limitations.
+
+
+## APH assessment and classification — 30 November 2026 candidate
+
+20 original MCQs aur 80 individual explanations ke saath chapter ka prospective indexed count 864 hai. Yeh count successful release ke baad live maana jayega. Existing 09A aur historical adaptations preserved. Placental abruption individual topic agla hai. Clinical, semantic aur exact video evidence limitations register mein hain.
