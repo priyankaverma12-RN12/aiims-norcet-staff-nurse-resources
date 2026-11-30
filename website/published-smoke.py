@@ -97,6 +97,10 @@ def verify_month_outcomes(page):
     print("Monthly history: deduplicated counts, weighted accuracy, skips, unknown grades and responsive fit passed",flush=True)
 
 def verify_video_folders(page):
+    expect(page.locator(".progress-video-summary .video-library-tile")).to_have_count(3)
+    assert page.locator(".progress-video-summary .video-library-tile").evaluate_all("els=>els.map(e=>e.dataset.kind).join() === 'theory,mcq,pyq'")
+    assert page.locator(".video-library-total strong").evaluate("e=>Number(e.textContent.replace(/,/g,''))>0")
+    assert page.locator(".video-library-tile strong").evaluate_all("els=>els.every(e=>Number.isFinite(Number(e.textContent.replace(/,/g,''))))")
     # Video-only view does not modify any completion marks or question inventory.
     toggle=page.locator("#progress-filter-toggle")
     originally_open=toggle.get_attribute("aria-expanded")=="true"
@@ -215,9 +219,22 @@ with sync_playwright() as p:
         expect(personal.locator("#saved-page")).to_be_visible(timeout=30000)
         expect(personal.locator("#home")).to_be_hidden()
         expect(personal.locator("#marks .empty-state")).to_be_visible()
+        personal.evaluate("""()=>localStorage.setItem('nursing-marks-v1',JSON.stringify([{path:'Chapters/Cardiovascular-System/MCQs/Cardiovascular-Additional-Clinical-MCQs-56.md',stem:'A patient has a stroke volume of 42 mL and a heart rate of 110/min. What is the estimated cardiac output?'}]))""")
+        personal.goto(base + "#bookmarks")
+        expect(personal.locator("#saved-page")).to_be_visible(timeout=30000)
+        expect(personal.locator("#home")).to_be_hidden()
+        assert personal.evaluate("new URL(location.href).searchParams.get('saved')==='1' && !location.hash")
+        expect(personal.locator("#marks .saved-stem")).to_contain_text("estimated cardiac output?")
+        expect(personal.locator("#marks .saved-chapter")).to_have_text("Cardiovascular System")
+        expect(personal.locator("#marks .saved-practice-link")).to_be_visible()
+        assert personal.locator("#marks .saved-practice-link").get_attribute("href").endswith("&session=saved")
+        assert personal.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
+        personal.evaluate("localStorage.removeItem('nursing-marks-v1')")
         personal.evaluate("localStorage.setItem('nursing-last','Chapters/Respiratory-System/README.md')")
         personal.goto(base + "?resume=1")
         expect(personal.locator("#resume-page")).to_be_visible(timeout=30000)
+        expect(personal.locator("#home")).to_be_hidden()
+        assert personal.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
         expect(personal.locator("#recent .recent-card").first).to_be_visible(timeout=30000)
         assert "Respiratory-System" in personal.locator("#recent .recent-card").first.get_attribute("href")
         personal.evaluate("localStorage.removeItem('nursing-last')")

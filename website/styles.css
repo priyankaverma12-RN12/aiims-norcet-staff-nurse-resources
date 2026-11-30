@@ -1274,3 +1274,42 @@ html[data-theme=dark]{--period-accuracy-bg:#243e53;--period-accuracy-ink:#a6d9ff
 #metrics .history-year-solved{font-size:1.3rem;color:var(--accent);font-variant-numeric:tabular-nums}
 #metrics .history-year-summary .history-outcome-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:600px){#metrics .history-year-summary .history-outcome-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* V12.21 — Personal workspaces and video inventory share the site's existing theme tokens. */
+.personal-page .personal-heading{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:clamp(.9rem,2.5vw,1.5rem);background:var(--paper);border:1px solid var(--line);border-radius:var(--panel-radius);margin-bottom:var(--layout-gap)}
+.personal-heading p:not(.kicker){margin:.25rem 0 0;color:var(--muted);font-size:.9rem}
+.personal-heading .kicker{margin:0 0 .3rem}
+.personal-heading>a,.personal-preview-link{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.personal-page .personal-preview-link{display:none}
+.personal-page .study-panel{margin:0;background:transparent;border:0;box-shadow:none}
+.personal-page .study-panel-body{padding:0}
+#marks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:.75rem;align-items:stretch}
+#marks .mark-row{display:flex;flex-direction:column;align-items:stretch;gap:.6rem;padding:1rem;margin:0;min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:var(--panel-radius);box-shadow:none}
+#marks .saved-question-copy{display:flex;flex:1;flex-direction:column;align-items:flex-start;gap:.5rem;min-width:0;overflow-wrap:anywhere}
+.saved-card-meta{display:grid;gap:.2rem;width:100%;min-width:0}
+.saved-chapter{font-weight:750;font-size:.75rem;color:var(--accent);letter-spacing:.015em}
+.saved-resource{color:var(--muted);font-size:.78rem;line-height:1.4}
+#marks .saved-stem{font-size:.95rem;line-height:1.5;font-weight:700;color:var(--ink);text-decoration:none}
+#marks .saved-stem:hover{text-decoration:underline;color:var(--link)}
+#marks .saved-practice-link{margin-top:auto;min-height:44px;color:var(--link);font-weight:750}
+#marks .mark-row>button{align-self:flex-start;min-height:44px;font-size:.78rem;padding:.35rem .7rem;background:transparent}
+#marks .empty-state{grid-column:1/-1}
+#saved-page .saved-tools{padding:.6rem .8rem;border:1px solid var(--line);background:var(--paper);border-radius:var(--panel-radius);margin-bottom:.75rem}
+#resume-page .recent-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:.75rem;grid-auto-rows:auto}
+#resume-page .recent-entry{border-radius:var(--panel-radius)}
+#resume-page .recent-card{padding:1rem;gap:.45rem;min-height:130px}
+#resume-page .recent-entry:first-child{border-color:var(--accent)}
+#progress-page .progress-video-summary{grid-column:1/-1;display:grid;gap:.75rem;padding:clamp(.75rem,2vw,1.15rem);border:1px solid var(--line);border-radius:var(--panel-radius);background:var(--paper);min-width:0}
+.video-library-head{display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap}
+.video-library-title{display:flex;align-items:center;gap:.5rem;min-width:0}
+.video-library-title svg{width:1.6rem;height:1.6rem;flex:none}
+.video-library-title h3{margin:0;font-size:1rem;line-height:1.4}
+.video-library-total{display:flex;align-items:baseline;gap:.35rem;flex-wrap:wrap}
+#progress-page .video-library-total strong{font-size:clamp(1.4rem,3vw,1.8rem);line-height:1.15;color:var(--accent);font-variant-numeric:tabular-nums}
+#progress-page .video-library-total span{font-size:.8rem;color:var(--muted)}
+.video-library-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.55rem}
+.video-library-tile{display:grid;align-content:start;gap:.15rem;padding:.75rem;min-width:0;border:1px solid var(--line);border-radius:var(--panel-radius);background:var(--accent-bg)}
+#progress-page .video-library-tile strong{font-size:1.2rem;line-height:1.3;font-variant-numeric:tabular-nums;color:var(--ink)}
+#progress-page .video-library-tile span{font-size:.78rem;line-height:1.35;color:var(--muted);overflow-wrap:anywhere}
+.video-library-note{color:var(--muted);font-size:.75rem;line-height:1.45}
+@media(max-width:600px){#marks,#resume-page .recent-grid{grid-template-columns:minmax(0,1fr)}.video-library-grid{grid-template-columns:minmax(0,1fr);gap:.4rem}.video-library-tile{grid-template-columns:auto minmax(0,1fr);align-items:center;gap:.65rem;padding:.65rem}.personal-page .personal-heading{gap:.4rem}}
