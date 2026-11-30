@@ -19,7 +19,7 @@ D. Placental abruption
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: B.**
 
 - **A — Incorrect:** Praevia mein placental tissue internal os ko cover karta hai. Yahan opening clear hai, isliye woh label sahi nahi hai.
 
@@ -52,7 +52,7 @@ D. Coverage of the internal os
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: D**
+**Correct answer: D.**
 
 - **A — Incorrect:** Anterior wall par normal placenta bhi ho sakta hai. Wall ka naam akela opening ka relation nahi batata.
 
@@ -85,7 +85,7 @@ D. Closure of the cervical canal by mucus
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: A.**
 
 - **A — Correct:** Uterus grow karta hai aur lower segment stretch hota hai. Isse placental edge aur os ka measured relation badal sakta hai, placenta ko poora detach hone ki zaroorat nahi hoti.
 
@@ -118,7 +118,7 @@ D. At 40 weeks only
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: C.**
 
 - **A — Incorrect:** 22 weeks par selected clinical indication ke liye scan ho sakta hai, lekin routine third-trimester follow-up ka standard jawab nahi hai.
 
@@ -151,7 +151,7 @@ D. Maternal pelvic circumference measurement
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: C.**
 
 - **A — Incorrect:** Radiograph soft tissue placenta aur os ka relation assess karne ka routine test nahi hai. Ultrasound radiation ke bina relevant image deta hai.
 
@@ -184,7 +184,7 @@ D. Fetal cerebral circulation
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: B.**
 
 - **A — Incorrect:** Fetal vessel rupture vasa praevia mein important hai. Usko maternal placental bleeding se distinguish karna chahiye.
 
@@ -217,7 +217,7 @@ D. The amniotic sac necessarily loses all fluid
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: A.**
 
 - **A — Correct:** Lower segment mein placental tissue hone se presenting part ka lower position lena difficult ho sakta hai. Isliye lie aur presentation birth planning mein important hain.
 
@@ -250,7 +250,7 @@ D. Travel time and reliable transport to an appropriate maternity unit
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: D**
+**Correct answer: D.**
 
 - **A — Incorrect:** Baby ka naam personal choice hai. Isse urgent obstetric services ki availability nahi badalti.
 
@@ -283,7 +283,7 @@ D. Contact maternity assessment services promptly for evaluation
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: D**
+**Correct answer: D.**
 
 - **A — Incorrect:** Blood na dikhna risk ko exclude nahi karta. Delay se timely assessment miss ho sakta hai.
 
@@ -316,7 +316,7 @@ D. Give routine blood transfusion solely because praevia is present
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: B.**
 
 - **A — Incorrect:** Low placental location iron ki contraindication nahi hai. Iron deficiency ka treatment uske clinical indications par depend karta hai.
 
@@ -349,7 +349,7 @@ D. A guaranteed ruptured ectopic pregnancy
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: A.**
 
 - **A — Correct:** Previous uterine scar ke paas implanted placenta mein abnormal adherence ka risk badhta hai. Specialist imaging aur multidisciplinary planning ka referral important hai.
 
@@ -382,7 +382,7 @@ D. The operation permanently prevents all postpartum haemorrhage
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: C.**
 
 - **A — Incorrect:** Anterior placenta common normal location bhi ho sakti hai. Operation ka reason os cover hona hai, wall ka naam nahi.
 
@@ -415,7 +415,7 @@ D. Her choice of infant clothing only
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: A.**
 
 - **A — Correct:** Blood transfusion ki possibility pehle discuss karne se patient informed decision le sakti hai. Agar kisi product ko accept nahi karti toh team suitable alternatives aur emergency plan clarify kar sakti hai.
 
@@ -448,7 +448,7 @@ D. Direct closure of maternal bleeding vessels
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: B.**
 
 - **A — Incorrect:** Steroids implanted placenta ko uterus ki wall par relocate nahi karte. Placental location ultrasound se follow hoti hai.
 
@@ -481,7 +481,7 @@ D. Bleeding from the less contractile lower uterine segment or another surgical 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: D**
+**Correct answer: D.**
 
 - **A — Incorrect:** Fundal tone ek useful observation hai, par lower segment aur trauma se bleeding ko exclude nahi karta. Blood loss ki assessment continue hoti hai.
 
@@ -514,7 +514,7 @@ D. Require delivery at home because the os is clear
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: C.**
 
 - **A — Incorrect:** Purane strict cutoff ko har case par apply karna updated guidance se match nahi karta. Covering praevia aur low-lying placenta ko separate samajhna zaroori hai.
 
@@ -547,7 +547,7 @@ D. Arrange routine outpatient follow-up after the next scan
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: A.**
 
 - **A — Correct:** Maa ka circulation unstable ho raha hai aur bleeding continue hai. Team urgent birth aur resuscitation parallel plan karti hai, kyunki fetal maturity benefit ke liye life-saving care delay nahi karni chahiye.
 
@@ -580,7 +580,7 @@ D. Use tocolysis to treat haemorrhagic shock
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: C.**
 
 - **A — Incorrect:** Tocolysis uterus ki contractions kam kar sakti hai, placenta ki implantation ko relocate nahi karti. Long course ka yeh reason valid nahi hai.
 
@@ -613,7 +613,7 @@ D. Assume any available unit will be compatible
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: B.**
 
 - **A — Incorrect:** Elective caesarean bhi praevia mein significant blood loss kar sakta hai. Planned operation risk ko zero nahi karta.
 
@@ -646,7 +646,7 @@ D. Request experienced transvaginal localization and review the measured relatio
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: D**
+**Correct answer: D.**
 
 - **A — Incorrect:** 32 weeks ki image useful history hai, par 36 weeks ki current relationship automatically same nahi hoti. Updated assessment important hai.
 

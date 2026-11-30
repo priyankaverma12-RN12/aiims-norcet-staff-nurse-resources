@@ -165,3 +165,18 @@ Total indexed reported adaptations: 5. These are not authenticated verbatim offi
 ## Hypertensive treatment and nursing management — 28 November 2026
 
 [08E evidence register](08E-Hypertensive-Treatment-Evidence.md). Twenty original slots, no newly authenticated historical adaptation. UKTIS, LactMed, NHS SPS and NICE source mappings documented; independent clinical review and question-specific video coverage pending. Obstetrics historical adaptations remain 29.
+
+
+## APH assessment and classification — 30 November 2026
+
+[09B evidence and gaps](09B-APH-Assessment-and-Classification-Evidence.md). No new authenticated historical question or mock credit. Existing 08B abruption adaptation not recounted. Clinical source and coaching searches documented, exact video mappings pending.
+
+
+## Placental abruption — 30 November 2026
+
+[09C evidence and gaps](09C-Placental-Abruption-Evidence.md). NVS Staff Nurse 2018 reported lead directly retrieved but held due to overlap and lack of authenticated official key. Existing NORCET 7 adaptation remains allocated to 08B. No newly counted historical question or mock. Exact video mapping gaps remain documented.
+
+
+## Vasa praevia — 30 November 2026
+
+[09D evidence and allocation](09D-Vasa-Praevia-Evidence.md). RRB 21 July 2019 Shift I reported definition verified at third-party source, already allocated to 05D. No new historical or mock credit. Mandatory five provider searches and two held indexed video leads documented; exact-item coverage unresolved.

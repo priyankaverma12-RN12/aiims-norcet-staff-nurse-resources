@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-labelledby="title desc">
+<title id="title">Placental attachment and abruption schematic</title><desc id="desc">Normal placenta is attached to uterine wall. In abruption a collection of maternal blood separates part of the placenta and may remain concealed.</desc>
+<rect width="760" height="330" rx="16" fill="#f8fafc"/><g font-family="Arial,sans-serif" fill="#172554">
+<text x="190" y="32" text-anchor="middle" font-size="19" font-weight="bold">Normal attachment</text><text x="570" y="32" text-anchor="middle" font-size="19" font-weight="bold">Partial placental abruption</text>
+<rect x="30" y="55" width="320" height="190" rx="55" fill="#fbd5d5" stroke="#b45362" stroke-width="4"/><rect x="410" y="55" width="320" height="190" rx="55" fill="#fbd5d5" stroke="#b45362" stroke-width="4"/>
+<path d="M55 97 Q190 38 325 97 L311 127 Q190 88 69 127 Z" fill="#b76d7e" stroke="#78364a" stroke-width="2"/>
+<path d="M435 97 Q505 65 550 86 Q630 125 705 97 L690 135 Q625 159 550 120 Q495 101 450 130 Z" fill="#b76d7e" stroke="#78364a" stroke-width="2"/>
+<path d="M550 86 Q623 62 701 94 Q629 124 550 86Z" fill="#b91c1c"/>
+<ellipse cx="190" cy="183" rx="54" ry="32" fill="#fde9b9" stroke="#a16207" stroke-width="2"/><ellipse cx="570" cy="183" rx="54" ry="32" fill="#fde9b9" stroke="#a16207" stroke-width="2"/>
+<path d="M190 150 C211 132 170 129 190 106 M570 150 C591 137 552 130 568 123" stroke="#64748b" stroke-width="6" fill="none"/>
+<text x="190" y="187" font-size="14" text-anchor="middle">Fetus</text><text x="570" y="187" font-size="14" text-anchor="middle">Fetus</text>
+<path d="M645 80 L682 45" stroke="#991b1b" stroke-width="2"/><text x="700" y="49" text-anchor="end" font-size="12" fill="#991b1b">Maternal blood</text>
+<text x="190" y="270" text-anchor="middle" font-size="14">Placenta remains attached</text><text x="570" y="270" text-anchor="middle" font-size="14">Blood collects behind placenta</text>
+<text x="380" y="306" text-anchor="middle" font-size="13" fill="#475569">Simplified teaching schematic — not an ultrasound image or scale drawing</text></g></svg>
