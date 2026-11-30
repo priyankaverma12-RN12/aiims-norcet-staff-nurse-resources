@@ -73,7 +73,7 @@ function isIndexDocument(p){return /\/(?:README|[^/]*[- ]Index|[^/]*-Topic-Cover
 // A chapter overview can aggregate categories; a section index must not.
 const indexSectionKinds=Object.freeze({'Concepts':'theory','MCQs':'mcq','Mock-Tests':'mock','Previous-Year-Questions':'pyq','External-Practice-MCQs':'external','Revision':'revision'});
 function indexScopeKind(p){return indexSectionKinds[p.split('/')[2]]||null}
-function indexLinkKind(target,meta){const folder=target.split('/')[2];return meta.type==='Imported practice'?'external':meta.type==='Mock test'||meta.type==='Draft question set'?'mock':indexSectionKinds[folder]||'other'}
+function indexLinkKind(target,meta){const folder=target.split('/')[2];return meta.type==='Mixed theory and MCQ practice'?'mcq':meta.type==='Imported practice'?'external':meta.type==='Mock test'||meta.type==='Draft question set'?'mock':indexSectionKinds[folder]||'other'}
 function indexKindLabel(kind){return ({external:'External practice',revision:'Revision'}[kind]||studyFolderLabel(kind))}
 function compactIndex(content,p,catalog){
  if(!isIndexDocument(p)||!catalog)return;
@@ -86,6 +86,11 @@ function compactIndex(content,p,catalog){
   const label=indexLinkKind(target,getResourceMeta(target));
   if(scope&&label!==scope)continue;
   seen.add(a.href);if(!groups.has(label))groups.set(label,[]);groups.get(label).push({text:linkTitle(target,a.href,a.textContent.trim()),href:a.href,path:target});
+ }
+ if((scope==='mcq'||!scope&&/^Chapters\/[^/]+\/README\.md$/.test(p))&&studyInventory){
+  const prefix='Chapters/'+p.split('/')[1]+'/Concepts/',links=groups.get('mcq')||[];
+  for(const [path,meta] of Object.entries(studyInventory.resources||{}))if(path.startsWith(prefix)&&meta.type==='Mixed theory and MCQ practice'&&!links.some(l=>l.path===path))links.push({path,text:meta.title,href:route(path)});
+  if(links.length)groups.set('mcq',links);
  }
  if(!groups.size&&!scope)return;
  const panel=node('section',undefined,'compact-index');

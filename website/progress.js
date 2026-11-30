@@ -123,10 +123,18 @@ function mockSummary(data,records){
 }
 function countPhrase(n,one,many=one+'s'){return n.toLocaleString('en-IN')+' '+(n===1?one:many)}
 function mockCountText(s){return countPhrase(s.tests,'mock test')+' · '+countPhrase(s.questions,'question')}
+function resourceInScope(path,scope,data){
+ const parts=scope.split('/').filter(Boolean);
+ if(parts.length===3&&scope.endsWith('/')&&['Concepts','MCQs'].includes(parts[2])){
+  const mixed=data?.resources?.[path]?.type==='Mixed theory and MCQ practice';
+  if(mixed)return parts[2]==='MCQs'&&path.startsWith('Chapters/'+parts[1]+'/');
+ }
+ return path.startsWith(scope);
+}
 function scopedInventoryRecords(p,data=studyInventory){
  const parts=p.split('/').filter(Boolean),c=data?.chapters.find(x=>x.id===parts[1]);if(!c)return [];
  if(parts.length===3&&parts[2]==='README.md')return c.records;
- return p.endsWith('/')?c.records.filter(f=>f.path.startsWith(p)):c.records.filter(f=>f.path===p);
+ return p.endsWith('/')?c.records.filter(f=>resourceInScope(f.path,p,data)):c.records.filter(f=>f.path===p);
 }
 
 function theoryRecords(data,scope=''){
@@ -168,7 +176,7 @@ function inventoryLabelParts(p,data=studyInventory){
  return labels;
 }
 function studyTag(label,kind='neutral'){const tag=node('span',label,'study-tag');tag.dataset.kind=kind;return tag}
-function typeTagInfo(p){const type=getResourceMeta(p).type;return ({'Theory':['Theory','theory'],'Topic MCQs':['MCQ practice','mcq'],'Mock test':['Mock test','mock'],'Previous year questions':['Previous exam questions','pyq'],'Reported exam practice':['Reported exam questions','pyq'],'Revision':['Revision','revision'],'Draft question set':['Draft · not a finished test','draft'],'Imported practice':['Imported practice','neutral'],'Research and evidence notes':['Exam notes and sources','neutral'],'Study guide':['Study guide','neutral'],'Resource collection':['Study collection','neutral']}[type]||[type,'neutral'])}
+function typeTagInfo(p){const type=getResourceMeta(p).type;return ({'Theory':['Theory','theory'],'Topic MCQs':['MCQ practice','mcq'],'Mixed theory and MCQ practice':['MCQ practice · includes theory notes','mcq'],'Mock test':['Mock test','mock'],'Previous year questions':['Previous exam questions','pyq'],'Reported exam practice':['Reported exam questions','pyq'],'Revision':['Revision','revision'],'Draft question set':['Draft · not a finished test','draft'],'Imported practice':['Imported practice','neutral'],'Research and evidence notes':['Exam notes and sources','neutral'],'Study guide':['Study guide','neutral'],'Resource collection':['Study collection','neutral']}[type]||[type,'neutral'])}
 // Editorial study priority is independent of difficulty, completion and PYQ authenticity.
 // Chapter selections reflect clinical/curriculum judgment, not measured exam frequency.
 const chapterStudyPriority={"Nursing-Foundations":"most","Emergency-and-Critical-Care-Nursing":"most","Pharmacology":"most","Infection-Control-and-Microbiology":"high","Cardiovascular-System":"high","Respiratory-System":"high","Obstetric-and-Midwifery-Nursing":"high","Child-Health-Nursing":"high","Community-Health-Nursing":"high","Fluids-Electrolytes-and-Acid-Base":"high","Communicable-and-Tropical-Diseases":"high","Endocrine-System":"high","Gastrointestinal-System":"high","Hematology-and-Blood-Disorders":"high","Hepatobiliary-and-Pancreatic-System":"high","Mental-Health-Nursing":"high","Neonatal-Nursing":"high","Neurological-System":"high","Perioperative-Nursing":"high","Renal-and-Urinary-System":"high","Nursing-Research-and-Statistics":"important","Nursing-Management-and-Education":"important","Professional-Ethics-Law-and-Informatics":"important","Eye-and-ENT-Nursing":"important","General-Knowledge-and-Aptitude":"important","Geriatric-Nursing":"important","Gynecological-and-Reproductive-Nursing":"important","Immunology-Allergy-and-Rheumatology":"important","Integumentary-System-and-Burns":"important","Musculoskeletal-System":"important","Nervous-System":"important","Nutrition-and-Dietetics":"important","Oncology-and-Palliative-Care":"important","Anatomy-and-Physiology":"foundation","Biochemistry-and-Pathology":"foundation","Psychology-and-Sociology":"foundation"};
@@ -182,7 +190,7 @@ function progressTagInfo(x){return x.done?['Completed','done']:x.checked>0?['In 
 function resourceProgressPercent(x){return x.done?100:x.slots&&x.checked>0?Math.max(0.1,Math.min(99.9,completionPercent(x.checked,x.slots))):0}
 function aggregateProgress(records,marks,routine){const states=records.map(r=>completionState(r,marks,routine)),sum=states.reduce((n,x)=>n+resourceProgressPercent(x),0);const percent=states.length?(states.every(x=>x.done)?100:sum>0?Math.max(0.1,Math.min(99.9,completionPercent(sum,states.length*100))):0):0;return {percent,label:percent===100?'Completed':percent>0?'In progress':'Not started',kind:percent===100?'done':percent>0?'active':'neutral'}}
 function scopeProgressText(records,marks=loadCompletion(),routine=loadRoutine()){const x=aggregateProgress(records,marks,routine);return x.label+' · '+x.percent+'%'}
-function scopedProgressRecords(path){return (progressCatalog||[]).filter(r=>path.endsWith('/')?r.path.startsWith(path):path.endsWith('/README.md')&&path.split('/').length===3?r.chapter===path.split('/')[1]:r.path===path)}
+function scopedProgressRecords(path){return (progressCatalog||[]).filter(r=>path.endsWith('/')?resourceInScope(r.path,path,studyInventory):path.endsWith('/README.md')&&path.split('/').length===3?r.chapter===path.split('/')[1]:r.path===path)}
 function bindScopeStatus(element,records,prefix=''){liveProgressRefresh(()=>{const x=aggregateProgress(records,loadCompletion(),loadRoutine());element.textContent=prefix+x.label+' · '+x.percent+'%';element.dataset.studyStatus=x.kind},element);return element}
 
 function inventoryText(p){return inventoryLabelParts(p).map(x=>x.text).join(' · ')}
@@ -308,7 +316,7 @@ const marks=loadCompletion(),routine=loadRoutine(),scoped=scope(),s=completionSu
   const search=query.value.trim().toLowerCase(),selected=kind.value,show=filter.value;
   list.replaceChildren();let visible=0;
   for(const c of data.chapters.filter(c=>!chapter.value||c.id===chapter.value)){
-   const all=records.filter(r=>r.chapter===c.id),matches=all.filter(r=>{const x=completionState(r,marks,routine);return (!selected||r.kind===selected)&&(!search||(r.title+' '+r.path+' '+c.name).toLowerCase().includes(search))&&(!show||(show==='pending'?!x.done:progressTagInfo(x)[1]===(show==='not-started'?'neutral':show)))});
+   const all=records.filter(r=>r.chapter===c.id),matches=all.filter(r=>{const x=completionState(r,marks,routine);return (!selected||r.kind===selected||selected==='mcq'&&r.kind==='embedded'&&data.resources?.[r.path]?.type==='Mixed theory and MCQ practice')&&(!search||(r.title+' '+r.path+' '+c.name).toLowerCase().includes(search))&&(!show||(show==='pending'?!x.done:progressTagInfo(x)[1]===(show==='not-started'?'neutral':show)))});
    const chapterVideos=data.videoCatalog?.[c.id]||[],videoOnly=selected==='videos',videoMatch=!show&&chapterVideos.some(v=>(!selected||videoOnly||v.kind===studyFolderKind(selected))&&(!search||(v.title+' '+v.topic+' '+v.source+' '+c.name).toLowerCase().includes(search)));if(!matches.length&&!videoMatch&&(!videoOnly||search||show))continue;visible+=matches.length+(videoOnly?new Set(chapterVideos.filter(v=>!search||(v.title+' '+v.topic+' '+v.source+' '+c.name).toLowerCase().includes(search)).map(v=>v.id)).size:0);
    const card=node('details',undefined,'completion-chapter');card.dataset.chapter=c.id;
    const head=node('summary'),cs=completionSummary(all,marks,routine),label=node('div');const ca=aggregateProgress(all,marks,routine);label.append(node('strong',c.name),node('small',countPhrase(['mcq','mock','pyq','imported','embedded'].reduce((n,k)=>n+Number(c.totals[k]||0),0),'available question')+' · '+countPhrase(Number(c.totals.mcq||0),'topic MCQ'),'progress-inventory-label'),node('small',ca.label+' · '+cs.done+' / '+cs.total+' resources done'));const chapterPriority=chapterPriorityTag(c.id);if(chapterPriority)label.append(chapterPriority);head.append(label,node('strong',ca.percent+'%','chapter-completion-percent'));card.append(head,completionMeter(ca.percent,c.name+' completion'));
@@ -358,4 +366,4 @@ const marks=loadCompletion(),routine=loadRoutine(),scoped=scope(),s=completionSu
  $('reset-progress').onclick=()=>resetCompletionScope(scope(),chapter.value?'this chapter':'all tracked chapters');
  document.addEventListener('study-progress-change',()=>draw());draw(true);
 }
-if(typeof module!=='undefined')module.exports={uniqueVideoCount,scopedVideoCounts,videoCountText,sectionResourceText,parseVideoRecent,parseVideoDone,validVideoId,videoProvider,chapterStudyPriority,priorityNames,completionRecords,completionState,completionSummary,clearScope,countSlots,mockSummary,mockCountText,inventoryLabelParts,progressTagInfo,resourceProgressPercent,aggregateProgress,theoryRecords,theoryCountText};
+if(typeof module!=='undefined')module.exports={resourceInScope,scopedInventoryRecords,uniqueVideoCount,scopedVideoCounts,videoCountText,sectionResourceText,parseVideoRecent,parseVideoDone,validVideoId,videoProvider,chapterStudyPriority,priorityNames,completionRecords,completionState,completionSummary,clearScope,countSlots,mockSummary,mockCountText,inventoryLabelParts,progressTagInfo,resourceProgressPercent,aggregateProgress,theoryRecords,theoryCountText};
