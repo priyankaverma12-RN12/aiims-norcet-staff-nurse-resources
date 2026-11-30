@@ -551,6 +551,10 @@ try:
         expect(page.locator("#content h1")).to_contain_text("Cardiovascular System")
         assert page.evaluate("""async()=>{const d=await getMetrics();return Object.values(d.resources).every(m=>m.type!=='Theory'||!m.slots)}""")
         no_overflow(page)
+        page.goto(base+"?"+urlencode({"doc":"Chapters/Renal-and-Urinary-System/Concepts/Acute-Kidney-Injury.md"}))
+        ready(page)
+        expect(page.locator("#practice")).to_have_count(0)
+        expect(page.locator("#content h1")).to_be_visible()
         print("Mixed guides isolated from Theory; original reader path and interactive practice retained.",flush=True)
         # A section-specific index only presents its own resource category.
         for scoped_path,kind in [
