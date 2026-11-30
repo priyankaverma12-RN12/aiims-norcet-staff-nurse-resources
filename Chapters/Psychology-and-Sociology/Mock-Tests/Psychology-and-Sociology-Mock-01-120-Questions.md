@@ -3004,7 +3004,7 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 
 ### Q106. In a nonclinical conditioning experiment, cue A predicts a harmless visual outcome, but compound AX predicts its omission. A separately trained cue B also predicts the outcome. Adding X to B reduces learned expectancy more than adding an equally familiar neutral cue. When X is subsequently paired with the outcome, acquisition is slower than for the matched neutral cue. Which interpretation is best supported by both results?
 
-**Question ID:** PSY-M01-106 | **Difficulty:** Difficult | **Topic:** Conditioned inhibition | **Priority:** Important
+**Question ID:** PSY-M01-106 | **Difficulty:** Difficult | **Topic:** Conditioned inhibition | **Priority:** Supporting Concept
 
 - **A.** X must be neutral because it did not predict outcome delivery during initial training
 - **B.** X demonstrates spontaneous recovery of an extinguished excitatory response
