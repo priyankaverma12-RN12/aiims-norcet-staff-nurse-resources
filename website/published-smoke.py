@@ -68,6 +68,15 @@ def verify_month_outcomes(page):
         page.evaluate("""()=>{const d=emptyRoutine();d.days={'2020-12-01':{fixture:['a','a','b','legacy']},'2020-12-02':{fixture:['c','d']}};d.outcomes={'2020-12-01':{fixture:{a:'correct',b:'incorrect',skip:'skipped'}},'2020-12-02':{fixture:{c:'correct',d:'correct'}},'2020-11-01':{fixture:{skip:'skipped'}}};localStorage.setItem(routineKey,JSON.stringify(d));document.dispatchEvent(new CustomEvent('study-progress-change'))}""")
         if not was_open:
             disclosure.locator(":scope > summary").click()
+        year.select_option("rolling")
+        assert page.locator(".history-month").evaluate_all("els=>els.map(e=>e.dataset.month).join()===rollingMonthKeys().join()")
+        expect(page.locator(".history-year-summary")).to_be_visible()
+        # Exercise the rolling range with two months and an excluded older month.
+        page.evaluate("""()=>{const d=JSON.parse(localStorage.getItem(routineKey));const keys=rollingMonthKeys();const t=localDay(),p=keys[1]+'-01',old=offsetDay(keys[11]+'-01',-1);d.days[t]={rolling:['a','a','b']};d.outcomes[t]={rolling:{a:'correct',b:'incorrect',skip:'skipped'}};d.days[p]={rolling:['c']};d.outcomes[p]={rolling:{c:'correct'}};d.days[old]={rolling:['excluded']};d.outcomes[old]={rolling:{excluded:'incorrect'}};localStorage.setItem(routineKey,JSON.stringify(d));document.dispatchEvent(new CustomEvent('study-progress-change'))}""")
+        annual=page.locator(".history-year-summary")
+        for kind,value in [('total','4'),('solved','3'),('correct','2'),('incorrect','1'),('unanswered','1'),('accuracy','66.7%')]:
+            expect(annual.locator(f'.history-outcome[data-kind="{kind}"] .history-outcome-value')).to_have_text(value)
+        assert page.locator(".history-month").evaluate_all("els=>els.every((e,i)=>!i||e.getBoundingClientRect().top>els[i-1].getBoundingClientRect().top)")
         year.select_option("2020")
         month=page.locator('[data-month="2020-12"]')
         for kind,value in [('total','6'),('solved','5'),('correct','3'),('incorrect','1'),('unanswered','1'),('accuracy','75.0%')]:
@@ -229,6 +238,7 @@ with sync_playwright() as p:
         expect(page.locator(".daily-progress-label strong")).to_have_text("0 / 50 MCQs")
         expect(page.locator(".study-day")).to_have_count(7)
         expect(page.locator(".study-day-date")).to_have_count(7)
+        assert page.locator(".study-day").evaluate_all("els=>els.map(e=>e.dataset.day).join()===Array.from({length:7},(_,i)=>offsetDay(localDay(),-i)).join()")
         expect(page.locator("#welcome-date")).to_have_text(__import__("re").compile(r"\d{4}"))
         expect(page.locator(".topbar .github-link")).to_have_count(0)
         expect(page.locator(".daily-target strong")).to_have_text("50 MCQs")
