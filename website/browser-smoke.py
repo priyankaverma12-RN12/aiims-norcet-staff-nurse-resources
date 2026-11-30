@@ -102,12 +102,12 @@ def verify_month_outcomes(page):
 def verify_ambient_cards(page,selector,count,distinct=True):
     cards=page.locator(selector)
     expect(cards).to_have_count(count)
-    # Verify actual computed colors, top-edge contrast, and no clipped horizontal layout.
+    # Verify semantic background tints, quiet top edges, and no clipped horizontal layout.
     for theme in ("light","dark"):
         previous=page.evaluate("document.documentElement.dataset.theme")
         try:
             page.evaluate("theme=>document.documentElement.dataset.theme=theme",theme)
-            assert cards.evaluate_all("""(els,distinct)=>{const styles=els.map(e=>getComputedStyle(e));return styles.every(s=>parseFloat(s.borderTopWidth)>=3&&s.borderTopStyle==='solid'&&s.backgroundImage.includes('gradient')&&s.backgroundColor!==s.borderTopColor)&&(!distinct||new Set(styles.map(s=>s.borderTopColor)).size===els.length)}""",distinct),selector+" "+theme
+            assert cards.evaluate_all("""(els,distinct)=>{const styles=els.map(e=>getComputedStyle(e));return styles.every(s=>parseFloat(s.borderTopWidth)<=1&&s.backgroundImage.includes('gradient'))&&(!distinct||new Set(styles.map(s=>s.getPropertyValue('--surface-tint').trim())).size===els.length)}""",distinct),selector+" "+theme
             assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
         finally:
             page.evaluate("theme=>document.documentElement.dataset.theme=theme",previous)
@@ -170,16 +170,21 @@ def verify_video_folders(page):
         expect(group.locator(":scope > summary .section-video-count")).to_have_attribute("aria-label",f"{video_count} {count_label}{'s' if video_count!=1 else ''}")
         expect(group.locator(":scope > summary .section-video-count")).to_contain_text(f"{video_count} video")
         expect(group.locator(":scope > summary .section-video-count .youtube-play-icon")).to_be_visible()
-        assert group.locator(":scope > summary").evaluate("""e=>{const title=e.querySelector('.section-count-title').getBoundingClientRect(),counts=e.querySelector('.section-count-inventory').getBoundingClientRect();return counts.left>=title.right-2&&Math.abs(title.top-counts.top)<Math.max(title.height,counts.height)&&e.getBoundingClientRect().height<=100}"""),"Section labels and counts must fit in a compact side-by-side row"
+        assert group.locator(":scope > summary").evaluate("""e=>{const title=e.querySelector('.section-count-title').getBoundingClientRect(),counts=e.querySelector('.section-count-inventory').getBoundingClientRect();return window.innerWidth<=600?counts.top>=title.bottom-2&&e.scrollWidth<=e.clientWidth+2:counts.left>=title.right-2&&Math.abs(title.top-counts.top)<Math.max(title.height,counts.height)&&e.getBoundingClientRect().height<=100}"""),"Section labels and counts must fit in a compact side-by-side row"
 
         expect(group.locator(":scope > summary .section-video-status")).to_have_text(f"0 / {video_count} videos done")
 
         if group.get_attribute("open") is None:
             group.locator(":scope > summary").click()
+        assert group.evaluate("e=>parseFloat(getComputedStyle(e).borderInlineStartWidth)===3")
         folder=group.locator(f'.progress-video-folder[data-video-kind="{kind}"]')
         expect(folder).to_be_visible()
+        assert folder.evaluate("e=>parseFloat(getComputedStyle(e).borderInlineStartWidth)===2")
         expect(folder.locator(":scope > summary .youtube-play-icon")).to_be_visible()
         expect(folder.locator(":scope > summary .video-chevron")).to_be_visible()
+        if page.viewport_size["width"]<=600:
+            assert folder.locator(":scope > summary strong").evaluate("e=>e.getBoundingClientRect().width>=70&&getComputedStyle(e).wordBreak==='normal'")
+            assert group.locator(":scope > summary .section-video-count").evaluate("e=>getComputedStyle(e.lastElementChild).whiteSpace==='nowrap'")
         expect(folder.locator(f':scope > summary .study-tag[data-kind="video-{kind}"]')).to_be_visible()
         folder.locator(":scope > summary").click()
         topic=folder.locator(".progress-video-topic").first
@@ -328,6 +333,7 @@ try:
         expect(personal.locator("#marks .saved-stem")).to_contain_text("estimated cardiac output?")
         expect(personal.locator("#marks .saved-chapter")).to_have_text("Cardiovascular System")
         expect(personal.locator("#marks .saved-practice-link")).to_be_visible()
+        expect(personal.locator("#marks .mark-row button")).to_be_visible()
         assert personal.locator("#marks .saved-practice-link").get_attribute("href").endswith("&session=saved")
         assert personal.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
         personal.evaluate("localStorage.removeItem('nursing-marks-v1')")
@@ -411,6 +417,7 @@ try:
         expect(page.locator(".week-highlights .week-highlight")).to_have_count(3)
         verify_ambient_cards(page,".week-highlights .week-highlight",3)
         expect(page.locator(".week-summary-title")).to_have_text("Last 7 days")
+        expect(page.locator(".week-breakdown-title")).to_have_text("Day-by-day activity")
         expect(page.locator(".week-summary-days")).to_contain_text("/ 7 days studied")
         expect(page.locator(".week-summary-count")).to_contain_text("MCQs studied")
         period_height=page.locator(".performance-periods").bounding_box()["height"]
@@ -800,6 +807,7 @@ try:
         page.locator("#recent-panel > summary").click()
         expect(page.locator("#recent .recent-card").first).to_be_visible()
         expect(page.locator("#recent .recent-continue").first).to_have_text("Resume study →")
+        expect(page.locator("#home .recent-labels, #home .recent-entry .study-tag, #home .recent-entry .tracked-resource-status")).to_have_count(0)
         heights=page.locator("#recent .recent-entry").evaluate_all("els=>els.map(e=>e.getBoundingClientRect().height)")
         assert max(heights)-min(heights)<=2
         no_overflow(page)
@@ -963,6 +971,7 @@ try:
                 expect(mobile.locator("#library-results")).to_be_visible()
                 expect(mobile.locator("#library-filters")).to_be_visible()
                 assert mobile.locator("#library-search-toggle").bounding_box()["height"]>=44
+                assert mobile.locator("#library-search-toggle").evaluate("e=>Math.abs(e.getBoundingClientRect().top-document.querySelector('#library-panel-toggle').getBoundingClientRect().top)<1")
                 print(f"V12 compact mobile library and independent panels passed at {width}x{height}.",flush=True)
             assert mobile.locator("#library .library-toolbar").evaluate("e=>Math.abs(e.querySelector('h1').getBoundingClientRect().left-e.getBoundingClientRect().left)<2")
             assert mobile.locator("#library .library-toolbar .panel-icon").evaluate_all("els=>els.every(e=>e.getBoundingClientRect().width>=44&&e.getBoundingClientRect().height>=44)")
