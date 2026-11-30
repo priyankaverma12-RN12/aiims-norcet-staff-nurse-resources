@@ -325,6 +325,7 @@ with sync_playwright() as p:
         for kind in kinds:
             expect(page.locator("#question-count-"+kind)).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",totals[kind]))
         expect(page.locator("#question-breakdown")).to_be_visible()
+        expect(page.locator("#question-breakdown")).not_to_contain_text("practice slots")
         assert page.locator(".stats").bounding_box()["height"]<=(255 if width<600 else 110)
         expect(page.locator("#library .library-toolbar h1")).to_have_text("Chapters")
         expect(page.locator("#chapters .chapter").first).to_be_visible(timeout=30000)
@@ -528,6 +529,8 @@ with sync_playwright() as p:
         print(f"Published completion tracker {width}x{height}: mark done, coverage, reload, filtering and reset passed.",flush=True)
         go({"metrics":"1","chapter":chapter["id"]})
         expect(page.locator("#metrics-totals .metric-tile")).to_have_count(6,timeout=30000)
+        expect(page.locator(".mock-draft-total")).to_have_count(0)
+        expect(page.locator("#metrics-method")).to_have_count(0)
         expect(page.locator("#metrics-chapter")).to_have_value(chapter["id"])
         expect(page.locator("#metrics-list")).to_have_count(0)
         expect(page.locator(".metric-chapter")).to_have_count(0)
@@ -547,6 +550,8 @@ with sync_playwright() as p:
         assert page.locator("#study-history-year option").count()>=5
         go({"progress":"1","chapter":chapter["id"]})
         expect(page.locator(".progress-inventory strong")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(chapter["totals"][k] for k in kinds)))
+        expect(page.locator(".inventory-note, .video-library-note")).to_have_count(0)
+        expect(page.locator("#progress-summary")).not_to_contain_text("completion excludes drafts")
         expand_folders(page,"progress","theory")
         theory_cards=page.locator(".completion-category[data-kind=theory] .completion-resource")
         expect(theory_cards).to_have_count(len(theory))
