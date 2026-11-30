@@ -1,10 +1,10 @@
 # Navigation publication claim
 
-State: FREE
-Owner: none
-Scope: none; PR120 merged, verify production and exact README inventory only.
-Claimed UTC: none
-Expiry UTC: none
+State: CLAIMED
+Owner: obg-09c-root-count-20261130T0829Z
+Scope: root README verified question inventory snapshot only after exact production 46381975231 success; no chapter, website, policy or other PR edits.
+Claimed UTC: 2026-11-30T08:29:00Z
+Expiry UTC: 2026-11-30T08:59:00Z
 
 PR7 documentation reconciliation 07ccf9d8d7919cfcb5fda88954a4de983f2c02fd verified as 24 updated chapter README paths, exact old historical archive and updated checkpoint, all other pinned main paths unchanged. Original root/UI/workflow proposals deferred with old head preserved as parent. No new questions. New CI required.
 
