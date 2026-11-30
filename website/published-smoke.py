@@ -126,6 +126,53 @@ def verify_video_folders(page):
         expect(topic.locator(".progress-video-item a[href^='https://www.youtube.com/watch?v=']").first).to_be_visible()
         assert folder.locator(".progress-video-item").count()>0
         expect(topic.locator(".video-watch-link .youtube-play-icon").first).to_be_visible()
+        row=topic.locator(".progress-video-item").first
+        done=row.locator(".video-done-toggle")
+        expect(done).to_be_visible()
+        expect(done).to_have_attribute("aria-pressed","false")
+        vid=done.get_attribute("data-video-done")
+        if kind=="theory":
+            assert page.evaluate("""async()=>{const d=await getMetrics(),all=Object.values(d.videoCatalog).flat(),practice=new Set(all.filter(v=>v.kind!=='theory').map(v=>v.id));return all.every(v=>v.kind!=='theory'||!practice.has(v.id))}""")
+            watch=row.locator(".video-watch-link")
+            title=watch.locator("span").last.text_content()
+            # Exercise the real click handler, but avoid opening an external tab in CI.
+            watch.evaluate("e=>{e.addEventListener('click',x=>x.preventDefault(),{once:true});e.click()}")
+            home=page.context.new_page()
+            home.goto(page.url.split("?")[0])
+            expect(home.locator("#video-resume-panel")).to_be_visible()
+            expect(home.locator("#video-resume-panel > summary .youtube-play-icon")).to_be_visible()
+            expect(home.locator("#home-video-resume .video-watch-link")).to_contain_text(title)
+            expect(home.locator("#home-video-resume .video-watch-link")).to_have_attribute("href","https://www.youtube.com/watch?v="+vid)
+            assert home.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
+            home.reload()
+            expect(home.locator("#home-video-resume .video-watch-link")).to_contain_text(title)
+            home.locator("#home-video-resume .video-done-toggle").click()
+            expect(home.locator("#home-video-resume .video-watch-link")).to_have_count(0)
+            page.evaluate("id=>setVideoDone(id,false)",vid)
+            expect(done).to_have_attribute("aria-pressed","false")
+            home.close()
+            page.evaluate("localStorage.removeItem('nursing-video-recent-v1')")
+
+        height=row.bounding_box()["height"]
+        assert done.bounding_box()["height"]>=43
+        assert row.evaluate("e=>Math.abs(e.querySelector('.video-watch-link').getBoundingClientRect().top-e.querySelector('.video-done-toggle').getBoundingClientRect().top)<e.querySelector('.video-watch-link').getBoundingClientRect().height")
+        saved_before=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>k!=='nursing-video-done-v1'))")
+        done.click()
+        expect(done).to_have_attribute("aria-pressed","true")
+        assert page.evaluate("id=>JSON.parse(localStorage.getItem('nursing-video-done-v1')).includes(id)",vid)
+        assert abs(row.bounding_box()["height"]-height)<2
+        # A new page in the same browser restores the saved video state.
+        if kind=="theory":
+            other=page.context.new_page()
+            other.goto(page.url)
+            expect(other.locator("#progress-summary .progress-video-summary")).to_be_visible(timeout=30000)
+            assert other.evaluate("id=>loadVideoDone().has(id)",vid)
+            other.close()
+        done.click()
+        expect(done).to_have_attribute("aria-pressed","false")
+        assert not page.evaluate("id=>JSON.parse(localStorage.getItem('nursing-video-done-v1')).includes(id)",vid)
+        assert page.evaluate("()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>k!=='nursing-video-done-v1'))")==saved_before
+
         expect(topic.locator(f'.video-item-labels .study-tag[data-kind="video-{kind}"]').first).to_be_visible()
         expect(folder.locator('a[href*="youtube.com/results"]')).to_have_count(0)
         expect(folder.locator(".progress-video-discovery,.video-evidence-note")).to_have_count(0)
@@ -325,6 +372,7 @@ with sync_playwright() as p:
         for kind in kinds:
             expect(page.locator("#question-count-"+kind)).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",totals[kind]))
         expect(page.locator("#question-breakdown")).to_be_visible()
+        expect(page.locator("#question-breakdown")).not_to_contain_text("practice slots")
         assert page.locator(".stats").bounding_box()["height"]<=(255 if width<600 else 110)
         expect(page.locator("#library .library-toolbar h1")).to_have_text("Chapters")
         expect(page.locator("#chapters .chapter").first).to_be_visible(timeout=30000)
@@ -528,6 +576,8 @@ with sync_playwright() as p:
         print(f"Published completion tracker {width}x{height}: mark done, coverage, reload, filtering and reset passed.",flush=True)
         go({"metrics":"1","chapter":chapter["id"]})
         expect(page.locator("#metrics-totals .metric-tile")).to_have_count(6,timeout=30000)
+        expect(page.locator(".mock-draft-total")).to_have_count(0)
+        expect(page.locator("#metrics-method")).to_have_count(0)
         expect(page.locator("#metrics-chapter")).to_have_value(chapter["id"])
         expect(page.locator("#metrics-list")).to_have_count(0)
         expect(page.locator(".metric-chapter")).to_have_count(0)
@@ -547,6 +597,8 @@ with sync_playwright() as p:
         assert page.locator("#study-history-year option").count()>=5
         go({"progress":"1","chapter":chapter["id"]})
         expect(page.locator(".progress-inventory strong")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(chapter["totals"][k] for k in kinds)))
+        expect(page.locator(".inventory-note, .video-library-note")).to_have_count(0)
+        expect(page.locator("#progress-summary")).not_to_contain_text("completion excludes drafts")
         expand_folders(page,"progress","theory")
         theory_cards=page.locator(".completion-category[data-kind=theory] .completion-resource")
         expect(theory_cards).to_have_count(len(theory))
