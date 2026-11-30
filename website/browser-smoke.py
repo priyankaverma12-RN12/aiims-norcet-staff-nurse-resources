@@ -176,9 +176,10 @@ def verify_video_folders(page):
 
         if group.get_attribute("open") is None:
             group.locator(":scope > summary").click()
-        assert group.evaluate("e=>parseFloat(getComputedStyle(e).borderInlineStartWidth)>=4")
+        assert group.evaluate("e=>parseFloat(getComputedStyle(e).borderInlineStartWidth)===3")
         folder=group.locator(f'.progress-video-folder[data-video-kind="{kind}"]')
         expect(folder).to_be_visible()
+        assert folder.evaluate("e=>parseFloat(getComputedStyle(e).borderInlineStartWidth)===2")
         expect(folder.locator(":scope > summary .youtube-play-icon")).to_be_visible()
         expect(folder.locator(":scope > summary .video-chevron")).to_be_visible()
         if page.viewport_size["width"]<=600:
@@ -970,6 +971,7 @@ try:
                 expect(mobile.locator("#library-results")).to_be_visible()
                 expect(mobile.locator("#library-filters")).to_be_visible()
                 assert mobile.locator("#library-search-toggle").bounding_box()["height"]>=44
+                assert mobile.locator("#library-search-toggle").evaluate("e=>Math.abs(e.getBoundingClientRect().top-document.querySelector('#library-panel-toggle').getBoundingClientRect().top)<1")
                 print(f"V12 compact mobile library and independent panels passed at {width}x{height}.",flush=True)
             assert mobile.locator("#library .library-toolbar").evaluate("e=>Math.abs(e.querySelector('h1').getBoundingClientRect().left-e.getBoundingClientRect().left)<2")
             assert mobile.locator("#library .library-toolbar .panel-icon").evaluate_all("els=>els.every(e=>e.getBoundingClientRect().width>=44&&e.getBoundingClientRect().height>=44)")
