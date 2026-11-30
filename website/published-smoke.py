@@ -112,6 +112,12 @@ def verify_video_folders(page):
         card.locator(":scope > summary").click()
     for kind in ("theory","mcq","pyq"):
         group=card.locator(f'.completion-category[data-kind="{kind}"]')
+        video_count=page.evaluate("async kind=>{const d=await getMetrics();return new Set(d.videoCatalog['Nursing-Foundations'].filter(v=>v.kind===kind).map(v=>v.id)).size}",kind)
+        count_label={"theory":"YouTube theory lecture","mcq":"YouTube MCQ practice video","pyq":"YouTube PYQ discussion video"}[kind]
+        expect(group.locator(":scope > summary .section-count-title .study-tag")).to_have_text({"theory":"Theory","mcq":"MCQ","pyq":"PYQ"}[kind])
+        expect(group.locator(":scope > summary .progress-inventory-label")).to_contain_text(f"{video_count} {count_label}{'s' if video_count!=1 else ''}")
+        expect(group.locator(":scope > summary .section-video-status")).to_have_text(f"0 / {video_count} videos done")
+
         if group.get_attribute("open") is None:
             group.locator(":scope > summary").click()
         folder=group.locator(f'.progress-video-folder[data-video-kind="{kind}"]')
@@ -415,9 +421,15 @@ with sync_playwright() as p:
         print(f"V11.5 exact complete chapter inventory and reduced-motion welcome passed at {width}x{height}.",flush=True)
         theory_all=[p for p,m in expected["resources"].items() if m["type"]=="Theory" and not m["draft"]]
         expect(page.locator("#theory-total")).to_have_text(str(len(theory_all)))
-        for c in page.locator(".chapter-card .chapter").evaluate_all("""els=>els.map(e=>({id:new URL(e.href).searchParams.get('doc').split('/')[1],text:e.querySelector('.study-tag[data-role=theory-count]')?.textContent}))"""):
+        for c in page.locator(".chapter-card .chapter").evaluate_all("""els=>els.map(e=>({id:new URL(e.href).searchParams.get('doc').split('/')[1],text:e.querySelector('.study-tag[data-role=theory-count]')?.textContent,video:e.querySelector('.study-tag[data-kind=video-theory]')?.textContent}))"""):
             n=sum(p.startswith("Chapters/"+c["id"]+"/") for p in theory_all)
-            assert c["text"]==f"{n} theory topic{'s' if n!=1 else ''} · 0 done",c
+            v=len({v["id"] for v in expected["videoCatalog"].get(c["id"],[]) if v["kind"]=="theory"})
+            if not n and v:
+                assert not c.get("text"),c
+            else:
+                assert c["text"]==f"{n} theory topic{'s' if n!=1 else ''} · 0 done",c
+            if v:
+                assert c["video"]==f"{v} YouTube theory lecture{'s' if v!=1 else ''}",c
         expect(respiratory.locator(".chapter-links a[data-study-section=Concepts] .study-tag[data-kind=theory]")).to_be_visible()
         resp=next(c for c in expected["chapters"] if c["id"]=="Respiratory-System")
         resp_mocks=[f for f in resp["records"] if f["category"]=="mock" and expected["resources"][f["path"]]["type"]=="Mock test" and not expected["resources"][f["path"]]["draft"]]
