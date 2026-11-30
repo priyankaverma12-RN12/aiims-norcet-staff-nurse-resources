@@ -1,10 +1,10 @@
 # OBG manual scope claim
 
 State: CLAIMED
-Owner: obg-aph-assessment-20261130T0732Z
-Scope: isolated Obstetrics 09C placental abruption candidate only, branch-local drafting; excludes 09A/09B published material, Gynecology, mocks and other owners; no main content publication without required checks.
-Claimed UTC: 2026-11-30T07:32:00Z
-Expiry UTC: 2026-11-30T08:02:00Z
+Owner: obg-09c-validation-20261130T0817Z
+Scope: isolated existing 09C Placental Abruption branch and chapter-local integration only; preserve 09A/09B, Gynecology, other owners and shared trackers.
+Claimed UTC: 2026-11-30T08:17:00Z
+Expiry UTC: 2026-11-30T08:47:00Z
 
 Previous verified checkpoint: Pregnancy Diagnosis 20 original MCQs in four parts published at commit 1bebd39ba675c47de34f01ff52eee29a002e16f5, blob 7e9e330cc6fd0d49ed175eaaaf2189786f78e66f. Remote exact content readback: 20 numbered questions, 20 hidden answer blocks, 4 parts. Chapter README indexed and verified at commit e0bc7f2460fb6cee00d3a939101fabec9cd5f3eb, blob 2fa5fb802c31ab4280a9648c71ececdba17864f2. OBG obstetric total now 44 original slots including 4 preserved starters, 20 ANC and 20 Pregnancy Diagnosis. Existing two reported ANC adaptations preserved. No new PYQs or mocks in this run. All five job claims were FREE at initial inspection, separate OBG scope claimed and verified before writing. Both skill contents fetched but full independent clinical verification, semantic duplicate audit across all parallel chapters, direct medical references and question-level YouTube evidence remain pending. Do not label this a fully certified bank. Next: physiological changes of pregnancy, then remaining OBG topics, evidence-backed PYQs and ten distinct mocks. Recheck claims and file SHAs before every write. Other jobs untouched.
 
@@ -258,3 +258,8 @@ Inventory: Obstetrics 784 indexed originals and 28 adaptations. Gynecology uncha
 
 - PR151 merged at 2b68453fab436bc8abd7d1edb51fc1606887e21d; candidate 8baaaef9d3d90157d5b2be2298f3af4c47deb82f. All six blobs exact on main; MCQ blob 7930dbd6cbddb4b568449abd4fe2d1dac6564820; 09A preserved at 71c6b1d10106d8289ac023e4646b9f18b19a9468. 20 originals, 80 rationales, 20 clues, 7E/7M/6D. Existing 844 stems screened, no exact normalized matches after targeted corrections. No independent clinician certification; cross-chapter semantic completeness not established. Seven coaching provider searches; two topic-level leads; all 20 exact video mappings unresolved. No new historical or mock credit.
 - Regression 46374957090 successful; production 46375514583 / job 141701989571 successful including live homepage and study UI. Actual Pages artifact 15355843702 sourceCommit 2b68453fab436bc8abd7d1edb51fc1606887e21d: Obstetrics 864 MCQ slots / 44 banks, 30 reported PYQ slots / 26 banks; overall 20613 MCQ, 2730 mock, 442 reported PYQ, 90 imported, 80 embedded slots. Existing count distinctions preserved. Other jobs, workflows and automation schedules not edited. Next 09C placental abruption, isolate draft until validated.
+
+
+## 09C isolated drafting checkpoint — 30 November 2026
+
+- Branch `obg-09c-placental-abruption-20261130`; candidate `Chapters/Obstetric-and-Midwifery-Nursing/MCQs/09C-Placental-Abruption-20-MCQs.md` at commit 9ca876d143f4b2a4ba7cb2c11814915866031812, blob 469f7f5de6e5f3651fbb352d79a5b23ba0f48448. Exact readback verified: 20 original questions, 80 individual rationales, 20 clues, 7E/7M/6D, keys BDACCADBACBDDBCABDAC (five of each). Initial repeating answer pattern corrected. Targeted screening of actual 864 live stems for abruption, coagulation, trauma and related terms identified existing 03A fibrinogen-trend objective; Q16 replaced with viscoelastic-testing role. Full exact and semantic deduplication, item-level source validation, independent clinical review, coaching video research/mappings, concepts and evidence documentation, chapter-local indexing, PR regression and production verification remain pending. Sources include StatPearls updated Dec 2025 direct text, Brandt and Ananth AJOG 2023 and BJA Education 2024 indexed text; exact playback and authenticated additional PYQs not established. No 09C live credit: 864 remains verified baseline. No new PR opened for 09C. Release only own claim; preserve every other claim, job, PR and automation.

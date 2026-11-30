@@ -50,7 +50,8 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 - Antepartum haemorrhage
   - [Placenta praevia and low-lying placenta](09A-Placenta-Praevia-and-Low-Lying-Placenta.md) · [20 originals](../MCQs/09A-Placenta-Praevia-and-Low-Lying-Placenta-20-MCQs.md).
   - [APH assessment and classification](09B-APH-Assessment-and-Classification.md) · [20 originals](../MCQs/09B-APH-Assessment-and-Classification-20-MCQs.md) · [Evidence](../Previous-Year-Questions/09B-APH-Assessment-and-Classification-Evidence.md). Candidate, release and independent review pending.
-  - Placental abruption individual topic remains next.
+  - [Placental abruption](09C-Placental-Abruption.md) · [20 originals](../MCQs/09C-Placental-Abruption-20-MCQs.md) · [Evidence](../Previous-Year-Questions/09C-Placental-Abruption-Evidence.md). Independent review pending.
+  - Vasa praevia individual expansion remains next, after reconciling existing cord-bank allocation.
 - obstetric emergencies
 - PPH
 - postpartum care

@@ -1,6 +1,8 @@
 # 09C — Placental abruption: 20 original MCQs
 
-**Unpublished validation candidate — not studied.** Branch-only draft; no live inventory credit. Exact video mappings, full semantic comparison and independent clinical review pending. Clinical management questions are educational, not standalone clinical protocols.
+**Study-ready, not studied.** Original practice. Independent clinician certification, full cross-chapter semantic certification and specific video mappings remain pending. Clinical management questions are educational, not standalone clinical protocols.
+
+[Concepts and diagrams](../Concepts/09C-Placental-Abruption.md) · [Evidence and research gaps](../Previous-Year-Questions/09C-Placental-Abruption-Evidence.md)
 
 ## Practice questions
 
@@ -23,19 +25,19 @@ D. Endocervical mucus glands
 
 **Correct answer: B**
 
-- **A — Incorrect:** Amniotic epithelium fetal membrane ki lining hai, usual maternal placental bleeding site nahi.
+- **A — Incorrect:** Amniotic epithelium amnion ki inner lining hai. Yeh mother ki placental attachment par maujood blood vessels ka usual bleeding source nahi hai.
 
-- **B — Correct:** Placental attachment ke paas decidual maternal vessels rupture hone se blood collect ho sakta hai aur placenta separate hone lagta hai.
+- **B — Correct:** Decidua basalis uterus ki woh maternal lining hai jahan placenta attach hota hai. Jab is area ki maternal vessels damage hoti hain, toh blood jama ho sakta hai aur attachment alag hone lagti hai.
 
-- **C — Incorrect:** Fetal skin maternal decidual circulation ka hissa nahi hai.
+- **C — Incorrect:** Baby ki skin maternal decidual circulation ka hissa nahi hai. Isliye uski skin se bleeding hona placental separation ka usual starting mechanism nahi hai.
 
-- **D — Incorrect:** Cervical glands mucus banati hain; unka contact bleeding abruption ka initiating mechanism nahi.
+- **D — Incorrect:** Cervix ki glands mucus banati hain. Cervical surface se contact bleeding ho sakti hai, lekin yeh abruption mein maternal placental bed ki bleeding se alag hai.
 
 **Exam clue:** Decidua basalis = maternal placental bed.
 
-**Clinical references:** [StatPearls: Placental Abruption, updated December 2025](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=classic) · [Brandt and Ananth, AJOG 2023, near-term and term abruption](https://pubmed.ncbi.nlm.nih.gov/37164498/).
+**Clinical references:** [StatPearls: Placental Abruption](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=printable) · [MSD Manual Professional, reviewed March 2024](https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placental-abruption-abruptio-placentae).
 
-**YouTube MCQ practice:** Exact question-level mapping pending; existing 09B topic-level leads are not new video credit.
+**YouTube MCQ practice:** [Topic evidence and specific-item gaps](../Previous-Year-Questions/09C-Placental-Abruption-Evidence.md).
 
 </details>
 
@@ -56,19 +58,19 @@ D. Separation of attached placenta from the uterine wall
 
 **Correct answer: D**
 
-- **A — Incorrect:** Mucus cervix ka secretion hai; placental attachment ka area nahi ghataata.
+- **A — Incorrect:** Cervical mucus cervix se nikalta hai. Yeh placenta ki functioning attachment ko directly kam nahi karta.
 
-- **B — Incorrect:** Surfactant fetal lungs ka product hai, placental attachment ka mechanism nahi.
+- **B — Incorrect:** Surfactant lungs ke alveoli ko khula rakhne mein madad karta hai. Iska production placental attachment ko directly separate nahi karta.
 
-- **C — Incorrect:** Physiological plasma expansion se attachment directly separate nahi hota.
+- **C — Incorrect:** Pregnancy mein plasma volume normally badhta hai. Is physiological change se apne aap placenta uterine wall se detach nahi hota.
 
-- **D — Correct:** Placenta uterine wall se separate hone par functioning maternal-fetal exchange surface kam ho sakta hai, jisse fetal oxygenation impair hoti hai.
+- **D — Correct:** Jab placenta uterine wall se alag hota hai, toh mother aur baby ke beech oxygen aur nutrients exchange karne wala functioning area kam ho sakta hai. Isse fetal oxygenation compromise ho sakti hai.
 
 **Exam clue:** Separation reduces exchange surface.
 
-**Clinical references:** [StatPearls: Placental Abruption, updated December 2025](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=classic) · [Brandt and Ananth, AJOG 2023, near-term and term abruption](https://pubmed.ncbi.nlm.nih.gov/37164498/).
+**Clinical references:** [StatPearls: Placental Abruption](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=printable) · [MSD Manual Professional, reviewed March 2024](https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placental-abruption-abruptio-placentae).
 
-**YouTube MCQ practice:** Exact question-level mapping pending; existing 09B topic-level leads are not new video credit.
+**YouTube MCQ practice:** [Topic evidence and specific-item gaps](../Previous-Year-Questions/09C-Placental-Abruption-Evidence.md).
 
 </details>
 
@@ -89,19 +91,19 @@ D. Previous normal anatomy ultrasound
 
 **Correct answer: A**
 
-- **A — Correct:** Previous abruption future pregnancy mein recurrence risk badhaata hai; early obstetric review useful hai.
+- **A — Correct:** Agar pichhli pregnancy mein abruption hua ho, toh agli pregnancy mein recurrence ka risk badhta hai. Is history ko booking par record karke early obstetric review arrange karna useful hai.
 
-- **B — Incorrect:** Heartburn pregnancy mein common symptom hai, specific recurrence history nahi.
+- **B — Incorrect:** Heartburn pregnancy mein common digestive symptom hai. Yeh previous placental abruption jaisa specific recurrence marker nahi hai.
 
-- **C — Incorrect:** Uncomplicated delivery apne aap mein previous abruption jaisa specific recurrence marker nahi.
+- **C — Incorrect:** Previous uncomplicated term birth apne aap mein abruption ki recurrence history nahi batati. Doosre maternal risk factors phir bhi assess karne chahiye.
 
-- **D — Incorrect:** Normal anatomy scan prior abruption ki history ko establish nahi karta.
+- **D — Incorrect:** Normal anatomy scan baby aur placenta ke us waqt ke findings batata hai. Yeh prior abruption ki documented history ka substitute nahi hai.
 
 **Exam clue:** Previous abruption matters in later pregnancies.
 
-**Clinical references:** [StatPearls: Placental Abruption, updated December 2025](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=classic) · [Brandt and Ananth, AJOG 2023, near-term and term abruption](https://pubmed.ncbi.nlm.nih.gov/37164498/).
+**Clinical references:** [StatPearls: Placental Abruption](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=printable) · [Recurrence cohort, 2024](https://pubmed.ncbi.nlm.nih.gov/38366767/).
 
-**YouTube MCQ practice:** Exact question-level mapping pending; existing 09B topic-level leads are not new video credit.
+**YouTube MCQ practice:** [Topic evidence and specific-item gaps](../Previous-Year-Questions/09C-Placental-Abruption-Evidence.md).
 
 </details>
 
@@ -122,19 +124,19 @@ D. Adequate dietary iron
 
 **Correct answer: C**
 
-- **A — Incorrect:** Recommended folic acid risk exposure nahi; prescribed supplementation continue karni chahiye.
+- **A — Incorrect:** Folic acid supplementation indicated pregnancy care ka hissa hai. Yeh abruption ka established harmful exposure nahi hai.
 
-- **B — Incorrect:** Antenatal checks risk assessment aur care ko support karte hain.
+- **B — Incorrect:** Antenatal checkups se hypertension aur doosre risk factors assess karne mein madad milti hai. In checkups ko abruption ka harmful exposure nahi maana jaata.
 
-- **C — Correct:** Smoking abruption risk se associated hai. Nonjudgmental cessation support offer karna appropriate hai.
+- **C — Correct:** Tobacco smoking placental abruption ke increased risk se associated hai. Nurse bina blame kiye smoking cessation support aur appropriate referral offer kar sakti hai.
 
-- **D — Incorrect:** Adequate iron maternal nutrition ko support karta hai; yeh established abruption exposure nahi.
+- **D — Incorrect:** Dietary iron adequate hona maternal haemoglobin aur nutrition ko support karta hai. Yeh smoking jaisa established abruption risk exposure nahi hai.
 
 **Exam clue:** Smoking is a modifiable risk factor, not proof of cause in an individual.
 
-**Clinical references:** [StatPearls: Placental Abruption, updated December 2025](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=classic) · [Brandt and Ananth, AJOG 2023, near-term and term abruption](https://pubmed.ncbi.nlm.nih.gov/37164498/).
+**Clinical references:** [StatPearls: Placental Abruption](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=printable) · [MSD Manual Professional, reviewed March 2024](https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placental-abruption-abruptio-placentae).
 
-**YouTube MCQ practice:** Exact question-level mapping pending; existing 09B topic-level leads are not new video credit.
+**YouTube MCQ practice:** [Topic evidence and specific-item gaps](../Previous-Year-Questions/09C-Placental-Abruption-Evidence.md).
 
 </details>
 
@@ -155,19 +157,19 @@ D. By determining fetal presentation at 36 weeks
 
 **Correct answer: C**
 
-- **A — Incorrect:** Glucose screening diabetes evaluate karta hai, retrospective abruption classification nahi.
+- **A — Incorrect:** Glucose screening gestational diabetes ki evaluation mein madad karti hai. Yeh delivered placenta par retrospective clot ki finding ko establish nahi karti.
 
-- **B — Incorrect:** Booking cervical assessment class 0 define nahi karta.
+- **B — Incorrect:** Cervical assessment booking ke specific indications par ki ja sakti hai. Isse class 0 abruption define nahi hota.
 
-- **C — Correct:** Class 0 mein maternal symptoms absent ho sakte hain aur placenta examine karne par retrospective evidence milta hai.
+- **C — Correct:** StatPearls ki traditional class 0 description mein clinical symptoms nahi hote aur delivered placenta ki maternal surface par clot mil sakta hai. Is finding ko birth ke baad retrospective evidence ke roop mein assess karte hain.
 
-- **D — Incorrect:** Presentation se abruption class establish nahi hota.
+- **D — Incorrect:** Fetal presentation baby ki position batati hai. Yeh asymptomatic abruption ka retrospective classification test nahi hai.
 
 **Exam clue:** Named classification: class 0 is retrospective.
 
-**Clinical references:** [StatPearls: Placental Abruption, updated December 2025](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=classic).
+**Clinical references:** [StatPearls: Placental Abruption](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=printable).
 
-**YouTube MCQ practice:** Exact question-level mapping pending; existing 09B topic-level leads are not new video credit.
+**YouTube MCQ practice:** [Topic evidence and specific-item gaps](../Previous-Year-Questions/09C-Placental-Abruption-Evidence.md).
 
 </details>
 
@@ -190,19 +192,19 @@ D. Uterine inversion
 
 **Correct answer: A**
 
-- **A — Correct:** Couvelaire uterus ya uteroplacental apoplexy mein blood myometrium mein infiltrate kar sakta hai.
+- **A — Correct:** Couvelaire uterus, jise uteroplacental apoplexy bhi kehte hain, mein placental bed se nikla blood myometrium yani uterine muscle mein infiltrate kar sakta hai. Yeh severe abruption ki complication ho sakti hai.
 
-- **B — Incorrect:** Molar pregnancy abnormal trophoblastic proliferation hai, myometrial blood infiltration nahi.
+- **B — Incorrect:** Hydatidiform mole mein placental trophoblastic tissue abnormal tarike se grow karta hai. Yeh uterine muscle mein blood infiltration ka naam nahi hai.
 
-- **C — Incorrect:** Ectropion cervical epithelium ka finding hai, uterine muscle mein blood nahi.
+- **C — Incorrect:** Cervical ectropion mein cervix ki glandular lining bahar ki surface par dikh sakti hai. Yeh myometrium mein blood jama hone se alag finding hai.
 
-- **D — Incorrect:** Inversion mein uterus ka fundus andar ki taraf turn hota hai; yeh alag obstetric emergency hai.
+- **D — Incorrect:** Uterine inversion mein uterus ka fundus andar ki taraf turn ho jaata hai. Yeh ek alag obstetric emergency hai.
 
 **Exam clue:** Couvelaire = blood in myometrium.
 
-**Clinical references:** [StatPearls: Placental Abruption, updated December 2025](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=classic).
+**Clinical references:** [StatPearls: Placental Abruption](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=printable) · [Couvelaire uterus case series, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC9850026/).
 
-**YouTube MCQ practice:** Exact question-level mapping pending; existing 09B topic-level leads are not new video credit.
+**YouTube MCQ practice:** [Topic evidence and specific-item gaps](../Previous-Year-Questions/09C-Placental-Abruption-Evidence.md).
 
 </details>
 
@@ -223,19 +225,19 @@ D. Chronic abruption may present with recurrent light-to-moderate bleeding episo
 
 **Correct answer: D**
 
-- **A — Incorrect:** Abruption birth se pehle placental separation hai.
+- **A — Incorrect:** Placental abruption fetus ke birth se pehle placental separation ko kehte hain. Chronic form bhi antenatal period mein present ho sakti hai.
 
-- **B — Incorrect:** Chronic form mein intermittent bleeding possible hai.
+- **B — Incorrect:** Chronic abruption mein bleeding intermittent ho sakti hai. Isliye yeh kehna galat hai ki antenatal bleeding kabhi nahi hoti.
 
-- **C — Incorrect:** Bloody show labour-related cervical change se ho sakta hai; chronic placental separation uske equivalent nahi.
+- **C — Incorrect:** Bloody show cervix mein labour-related changes ke saath blood-streaked mucus ho sakta hai. Recurrent bleeding ko bina assessment ke normal show nahi maana chahiye.
 
-- **D — Correct:** Repeated light ya moderate bleeding chronic abruption ka presentation ho sakta hai; diagnosis clinician assessment se hota hai.
+- **D — Correct:** Chronic abruption mein light ya moderate bleeding ke repeated episodes ho sakte hain. Is pattern se suspicion badhta hai, lekin clinical evaluation ke bina diagnosis confirm nahi hota.
 
 **Exam clue:** Recurrent bleeding may suggest chronic abruption; do not diagnose by pattern alone.
 
-**Clinical references:** [Brandt and Ananth, AJOG 2023, near-term and term abruption](https://pubmed.ncbi.nlm.nih.gov/37164498/).
+**Clinical references:** [MSD Manual Professional, reviewed March 2024](https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placental-abruption-abruptio-placentae) · [Brandt and Ananth, AJOG 2023](https://pubmed.ncbi.nlm.nih.gov/37164498/).
 
-**YouTube MCQ practice:** Exact question-level mapping pending; existing 09B topic-level leads are not new video credit.
+**YouTube MCQ practice:** [Topic evidence and specific-item gaps](../Previous-Year-Questions/09C-Placental-Abruption-Evidence.md).
 
 </details>
 
@@ -256,19 +258,19 @@ D. Fetal renal maturation
 
 **Correct answer: B**
 
-- **A — Incorrect:** Insulin glucose regulation mein kaam karta hai; sudden volume reduction ka direct mechanical explanation nahi.
+- **A — Incorrect:** Insulin blood glucose regulate karne mein help karta hai. Yeh membranes rupture hone ke baad placental attachment par sudden mechanical stress ka direct explanation nahi hai.
 
-- **B — Correct:** Rapid decompression se uterine shape aur placental attachment par shear ho sakta hai; clinical assessment zaroori hai.
+- **B — Correct:** Polyhydramnios mein amniotic fluid zyada hota hai. Agar membranes rupture hone par uterine volume tezi se kam ho, toh uterus aur placenta ke attachment par shear yani kheenchav ho sakta hai. Isse abruption ka risk badh sakta hai.
 
-- **C — Incorrect:** Vaginal acidity placental attachment par sudden traction explain nahi karti.
+- **C — Incorrect:** Vaginal acidity genital tract ke environment se related hai. Yeh sudden uterine decompression aur placental attachment ke shear ko explain nahi karti.
 
-- **D — Incorrect:** Fetal renal maturation fluid physiology se related hai, immediate shear mechanism nahi.
+- **D — Incorrect:** Fetal kidneys amniotic fluid physiology mein important hain. Lekin is scenario mein sudden uterine volume change ka mechanical effect poochha gaya hai.
 
 **Exam clue:** Rapid decompression is a mechanical risk mechanism.
 
-**Clinical references:** [StatPearls: Placental Abruption, updated December 2025](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=classic) · [BJA Education 2024: Placental abruption](https://pmc.ncbi.nlm.nih.gov/articles/PMC11368588/).
+**Clinical references:** [StatPearls: Placental Abruption](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=printable) · [MSD Manual Professional, reviewed March 2024](https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placental-abruption-abruptio-placentae).
 
-**YouTube MCQ practice:** Exact question-level mapping pending; existing 09B topic-level leads are not new video credit.
+**YouTube MCQ practice:** [Topic evidence and specific-item gaps](../Previous-Year-Questions/09C-Placental-Abruption-Evidence.md).
 
 </details>
 
@@ -289,19 +291,19 @@ D. Treat contractions as normal labour without evaluating trauma
 
 **Correct answer: A**
 
-- **A — Correct:** Trauma ke baad uterine tenderness aur contractions placental injury ka concern raise karte hain; urgent maternal-fetal evaluation indicated hai.
+- **A — Correct:** Trauma ke baad uterine tenderness aur frequent contractions placental injury ka concern raise karte hain. Nurse ko urgent obstetric assessment aur gestation ke hisaab se fetal surveillance arrange karni chahiye.
 
-- **B — Incorrect:** Bleeding absent hone se abruption exclude nahi hota, especially trauma ke baad.
+- **B — Incorrect:** Abruption ka blood placenta ke peeche chhup sakta hai. Isliye vaginal bleeding na dikhne se trauma ke baad serious injury exclude nahi hoti.
 
-- **C — Incorrect:** Membrane rupture ka wait assessment delay karega.
+- **C — Incorrect:** Membranes rupture hone ka wait karne se assessment delay ho sakti hai. Trauma aur uterine symptoms present hain, isliye urgent evaluation chahiye.
 
-- **D — Incorrect:** Contractions ko normal assume karna trauma-related complications miss kar sakta hai.
+- **D — Incorrect:** Trauma ke baad contractions ko normal labour maan lena unsafe hai. Placental separation ya doosri complications ko evaluate karna zaroori hai.
 
 **Exam clue:** Trauma plus uterine symptoms warrants escalation.
 
-**Clinical references:** [StatPearls: Placental Abruption, updated December 2025](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=classic) · [BJA Education 2024: Placental abruption](https://pmc.ncbi.nlm.nih.gov/articles/PMC11368588/).
+**Clinical references:** [StatPearls: Placental Abruption](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=printable) · [MSD Manual Professional, reviewed March 2024](https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placental-abruption-abruptio-placentae).
 
-**YouTube MCQ practice:** Exact question-level mapping pending; existing 09B topic-level leads are not new video credit.
+**YouTube MCQ practice:** [Topic evidence and specific-item gaps](../Previous-Year-Questions/09C-Placental-Abruption-Evidence.md).
 
 </details>
 
@@ -322,19 +324,19 @@ D. Painless postpartum lochia only
 
 **Correct answer: C**
 
-- **A — Incorrect:** Incidental clot without clinical symptoms class 0 description se match karta hai.
+- **A — Incorrect:** Delivery ke baad incidental clot milna aur pehle symptoms na hona traditional class 0 se match karta hai. Yeh class 2 ka expected symptomatic pattern nahi hai.
 
-- **B — Incorrect:** Nausea nonspecific pregnancy symptom hai, abruption class nahi.
+- **B — Incorrect:** Nausea pregnancy mein kai reasons se ho sakti hai. Is isolated symptom se abruption ki clinical severity classify nahi hoti.
 
-- **C — Correct:** Moderate class 2 description mein uterine tenderness/contractions aur fetal distress jaise findings aa sakte hain. Modern management current condition par depend karta hai.
+- **C — Correct:** StatPearls ki traditional class 2 description mein significant uterine tenderness, contractions aur fetal compromise jaise features hote hain. Real-time treatment mother aur baby ki actual condition se decide hota hai, sirf class number se nahi.
 
-- **D — Incorrect:** Lochia birth ke baad hota hai, antenatal severity classification nahi.
+- **D — Incorrect:** Lochia delivery ke baad hone wala vaginal discharge hai. Yeh antepartum abruption ki class 2 finding nahi hai.
 
 **Exam clue:** Traditional class labels do not replace real-time assessment.
 
-**Clinical references:** [StatPearls: Placental Abruption, updated December 2025](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=classic).
+**Clinical references:** [StatPearls: Placental Abruption](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=printable).
 
-**YouTube MCQ practice:** Exact question-level mapping pending; existing 09B topic-level leads are not new video credit.
+**YouTube MCQ practice:** [Topic evidence and specific-item gaps](../Previous-Year-Questions/09C-Placental-Abruption-Evidence.md).
 
 </details>
 
@@ -357,19 +359,19 @@ D. It directly measures maternal fibrinogen
 
 **Correct answer: B**
 
-- **A — Incorrect:** Contractions ka assessment clinical examination aur monitoring se hota hai; yeh test contraction strength nahi measure karta.
+- **A — Incorrect:** Uterine contractions ko clinical assessment aur appropriate monitoring se evaluate karte hain. Kleihauer–Betke test contraction strength measure nahi karta.
 
-- **B — Correct:** Test maternal blood mein fetal red cells estimate karta hai; fetomaternal haemorrhage assessment mein role hai, abruption diagnose karne mein nahi.
+- **B — Correct:** Kleihauer–Betke test mother ke blood sample mein fetal red cells estimate karta hai. Isse fetomaternal haemorrhage ka assessment aur indicated RhD prophylaxis planning ho sakti hai. Yeh placental separation ka diagnostic test nahi hai.
 
-- **C — Incorrect:** Negative result placental separation ko reliably exclude nahi karta.
+- **C — Incorrect:** Negative Kleihauer–Betke result ka matlab yeh nahi hai ki placenta definitely attached hai. Suspected abruption ki clinical assessment continue karni chahiye.
 
-- **D — Incorrect:** Fibrinogen separate coagulation laboratory assay se measure hota hai.
+- **D — Incorrect:** Fibrinogen blood clot banane mein help karne wala protein hai. Iski measurement separate coagulation laboratory assay se hoti hai.
 
 **Exam clue:** Fetomaternal bleed quantification is not abruption diagnosis.
 
-**Clinical references:** [StatPearls: Placental Abruption, updated December 2025](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=classic) · [BJA Education 2024: Placental abruption](https://pmc.ncbi.nlm.nih.gov/articles/PMC11368588/).
+**Clinical references:** [StatPearls: Placental Abruption](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=printable) · [MSD Manual Professional, reviewed March 2024](https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placental-abruption-abruptio-placentae).
 
-**YouTube MCQ practice:** Exact question-level mapping pending; existing 09B topic-level leads are not new video credit.
+**YouTube MCQ practice:** [Topic evidence and specific-item gaps](../Previous-Year-Questions/09C-Placental-Abruption-Evidence.md).
 
 </details>
 
@@ -390,19 +392,19 @@ D. Risk factors indicate associations; abruption may occur without a clear preci
 
 **Correct answer: D**
 
-- **A — Incorrect:** Har case preventable nahi hota; blame karna inaccurate aur harmful hai.
+- **A — Incorrect:** Abruption har case mein preventable nahi hota. Patient ko blame karna clinical evidence se supported nahi hai aur emotional distress badha sakta hai.
 
-- **B — Incorrect:** Recurrence possible hai, isliye follow-up counselling important hai.
+- **B — Incorrect:** Previous abruption ke baad recurrence possible hai. Isliye subsequent pregnancy mein history communicate karna aur appropriate follow-up important hai.
 
-- **C — Incorrect:** Single trigger identify hona discharge ki universal requirement nahi.
+- **C — Incorrect:** Har case ka single trigger milna zaroori nahi hota. Discharge planning maternal recovery aur clinical assessment par depend karti hai.
 
-- **D — Correct:** Risk factors probability badha sakte hain, lekin individual event ki exact cause hamesha establish nahi hoti. Supportive counselling appropriate hai.
+- **D — Correct:** Risk factor hone ka matlab probability badhna hai, individual event ka exact cause prove hona nahi. Nurse respectful counselling dekar patient ko follow-up aur emotional support samjha sakti hai.
 
 **Exam clue:** Distinguish risk association from individual causation.
 
-**Clinical references:** [StatPearls: Placental Abruption, updated December 2025](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=classic) · [Brandt and Ananth, AJOG 2023, near-term and term abruption](https://pubmed.ncbi.nlm.nih.gov/37164498/).
+**Clinical references:** [StatPearls: Placental Abruption](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=printable) · [MSD Manual Professional, reviewed March 2024](https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placental-abruption-abruptio-placentae).
 
-**YouTube MCQ practice:** Exact question-level mapping pending; existing 09B topic-level leads are not new video credit.
+**YouTube MCQ practice:** [Topic evidence and specific-item gaps](../Previous-Year-Questions/09C-Placental-Abruption-Evidence.md).
 
 </details>
 
@@ -423,19 +425,19 @@ D. Serial fetal growth assessment with indicated antenatal surveillance
 
 **Correct answer: D**
 
-- **A — Incorrect:** Lung maturity testing har visit par routine surveillance nahi hai.
+- **A — Incorrect:** Fetal lung maturity testing har routine surveillance visit ka part nahi hoti. Chronic abruption mein growth aur fetal wellbeing ka individualized assessment zyada relevant hai.
 
-- **B — Incorrect:** Fetal sex monitoring placental function assess nahi karta.
+- **B — Incorrect:** Fetal sex se placental exchange ki function assess nahi hoti. Serial surveillance ka goal baby ke growth aur wellbeing mein change identify karna hai.
 
-- **C — Incorrect:** Maternal height fetal growth trajectory ka substitute nahi.
+- **C — Incorrect:** Maternal height ek baseline anthropometric measurement ho sakti hai. Yeh baby ke growth trend ko measure karne ka substitute nahi hai.
 
-- **D — Correct:** Chronic placental dysfunction fetal growth restriction se associated ho sakti hai. Serial growth aur individualized surveillance plan relevant hai.
+- **D — Correct:** Chronic placental dysfunction ki wajah se baby ka growth expected rate se kam ho sakta hai. Serial growth ultrasound aur indicated antenatal surveillance se obstetric team change identify kar sakti hai.
 
 **Exam clue:** Chronic abruption can require growth surveillance.
 
-**Clinical references:** [Brandt and Ananth, AJOG 2023, near-term and term abruption](https://pubmed.ncbi.nlm.nih.gov/37164498/).
+**Clinical references:** [StatPearls: Placental Abruption](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=printable) · [Brandt and Ananth, AJOG 2023](https://pubmed.ncbi.nlm.nih.gov/37164498/).
 
-**YouTube MCQ practice:** Exact question-level mapping pending; existing 09B topic-level leads are not new video credit.
+**YouTube MCQ practice:** [Topic evidence and specific-item gaps](../Previous-Year-Questions/09C-Placental-Abruption-Evidence.md).
 
 </details>
 
@@ -456,19 +458,19 @@ D. Because maternal glucose always falls
 
 **Correct answer: B**
 
-- **A — Incorrect:** Infection possible differential hai, lekin abruption mein universal mechanism nahi.
+- **A — Incorrect:** Infection uterine contractions ka ek possible cause ho sakti hai. Lekin abruption mein blood-related irritation ko samjhane ke liye har patient mein infection hona zaroori nahi hai.
 
-- **B — Correct:** Decidual bleeding aur thrombin generation myometrial activity ko stimulate kar sakte hain; hypertonus aur tachysystole clinically important hain.
+- **B — Correct:** Placental bed par bleeding se thrombin yani clotting mein kaam karne wala enzyme generate ho sakta hai. Yeh myometrium ki activity ko stimulate kar sakta hai, jisse uterus ka tone aur contractions badh sakte hain.
 
-- **C — Incorrect:** Fetal breathing ka permanent cessation uterine hypertonus ka mechanism nahi.
+- **C — Incorrect:** Baby ke breathing movements mein change fetal wellbeing ka sign ho sakta hai. Yeh abruption mein maternal uterine hypertonus ka direct mechanism nahi hai.
 
-- **D — Incorrect:** Hypoglycaemia abruption contractions ka universal cause nahi.
+- **D — Incorrect:** Low maternal glucose kuch clinical situations mein ho sakta hai. Lekin abruption ke frequent uterine contractions ko universal hypoglycaemia se explain nahi karte.
 
 **Exam clue:** Bleeding-related thrombin can stimulate uterine activity.
 
-**Clinical references:** [Brandt and Ananth, AJOG 2023, near-term and term abruption](https://pubmed.ncbi.nlm.nih.gov/37164498/).
+**Clinical references:** [Brandt and Ananth, AJOG 2023](https://pubmed.ncbi.nlm.nih.gov/37164498/) · [BJA Education 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11368588/).
 
-**YouTube MCQ practice:** Exact question-level mapping pending; existing 09B topic-level leads are not new video credit.
+**YouTube MCQ practice:** [Topic evidence and specific-item gaps](../Previous-Year-Questions/09C-Placental-Abruption-Evidence.md).
 
 </details>
 
@@ -489,19 +491,19 @@ D. Increased cervical mucus production
 
 **Correct answer: C**
 
-- **A — Incorrect:** Haemoglobin production consumption coagulopathy ka mechanism nahi.
+- **A — Incorrect:** Haemoglobin red cells mein oxygen transport karta hai. Sirf haemoglobin synthesis badhne se clotting factors consume hone ka mechanism explain nahi hota.
 
-- **B — Incorrect:** Surfactant alveolar function se related hai, major abruption ki consumptive process nahi.
+- **B — Incorrect:** Surfactant fetal lungs ki function mein madad karta hai. Yeh placental abruption mein maternal systemic coagulation activation ka main mechanism nahi hai.
 
-- **C — Correct:** Placental-decidual tissue factor aur coagulation activation se clotting factors aur platelets consume ho sakte hain; DIC ka risk hai.
+- **C — Correct:** Placental aur decidual tissue factor coagulation ko activate kar sakta hai. Agar activation widespread ho, toh clotting factors aur platelets consume ho sakte hain, jisse disseminated intravascular coagulation yani DIC ka risk badhta hai.
 
-- **D — Incorrect:** Cervical mucus systemic coagulation activation explain nahi karta.
+- **D — Incorrect:** Cervical mucus cervical glands se aata hai. Yeh systemic clotting factor consumption ka mechanism nahi hai.
 
 **Exam clue:** Abruption can trigger systemic coagulation activation.
 
-**Clinical references:** [Brandt and Ananth, AJOG 2023, near-term and term abruption](https://pubmed.ncbi.nlm.nih.gov/37164498/) · [BJA Education 2024: Placental abruption](https://pmc.ncbi.nlm.nih.gov/articles/PMC11368588/).
+**Clinical references:** [Brandt and Ananth, AJOG 2023](https://pubmed.ncbi.nlm.nih.gov/37164498/) · [BJA Education 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11368588/).
 
-**YouTube MCQ practice:** Exact question-level mapping pending; existing 09B topic-level leads are not new video credit.
+**YouTube MCQ practice:** [Topic evidence and specific-item gaps](../Previous-Year-Questions/09C-Placental-Abruption-Evidence.md).
 
 </details>
 
@@ -524,19 +526,19 @@ D. Establish the fetal blood group
 
 **Correct answer: A**
 
-- **A — Correct:** Viscoelastic testing clot banne aur clot strength jaise dynamic parameters assess karti hai. Major haemorrhage mein specialist team local protocol ke saath haemostatic treatment guide kar sakti hai.
+- **A — Correct:** ROTEM aur TEG viscoelastic tests hain jo blood clot ke banne aur uski strength ke baare mein rapid information dete hain. Specialist team in findings ko ongoing bleeding aur local transfusion protocol ke saath use karke haemostatic treatment guide kar sakti hai.
 
-- **B — Incorrect:** ROTEM aur TEG placenta ki anatomical separation ka percentage measure nahi karte.
+- **B — Incorrect:** ROTEM aur TEG coagulation dynamics assess karte hain. Yeh placenta ki anatomical separation ka percentage measure nahi karte.
 
-- **C — Incorrect:** Maternal vital signs, ongoing bleeding aur resuscitation response ko assess karna ab bhi essential hai.
+- **C — Incorrect:** Rapid clot testing useful hai, lekin mother ke vital signs, ongoing blood loss aur resuscitation response ko assess karna ab bhi essential hai.
 
-- **D — Incorrect:** Fetal blood group establish karna viscoelastic coagulation testing ka purpose nahi hai.
+- **D — Incorrect:** Blood grouping red cells ke antigens identify karta hai. Viscoelastic coagulation testing ka purpose fetal blood group establish karna nahi hai.
 
 **Exam clue:** ROTEM/TEG assesses clot dynamics, not placental anatomy.
 
-**Clinical references:** [BJA Education 2024: Placental abruption](https://pmc.ncbi.nlm.nih.gov/articles/PMC11368588/).
+**Clinical references:** [Brandt and Ananth, AJOG 2023](https://pubmed.ncbi.nlm.nih.gov/37164498/) · [BJA Education 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11368588/).
 
-**YouTube MCQ practice:** Exact question-level mapping pending; existing 09B topic-level leads are not new video credit.
+**YouTube MCQ practice:** [Topic evidence and specific-item gaps](../Previous-Year-Questions/09C-Placental-Abruption-Evidence.md).
 
 </details>
 
@@ -557,19 +559,19 @@ D. Wait for ultrasound to demonstrate a haematoma before escalating
 
 **Correct answer: B**
 
-- **A — Incorrect:** Outpatient review acute fetal compromise ke liye unsafe delay hoga.
+- **A — Incorrect:** Routine outpatient review se acute severe fetal compromise mein urgent care delay ho jaayegi. Yeh stable follow-up situation nahi hai.
 
-- **B — Correct:** Persistent severe compromise aur nonimminent vaginal birth mein expedited delivery required ho sakti hai; resuscitation aur emergency operative preparation parallel hoti hain.
+- **B — Correct:** Agar live fetus mein persistent severe compromise ho aur vaginal birth imminent na ho, toh obstetric team urgent delivery ka decision le sakti hai. Maternal resuscitation aur emergency caesarean ki preparation parallel chalti hain jab caesarean appropriate ho.
 
-- **C — Incorrect:** Steroid course complete karne ke liye indicated urgent delivery delay nahi karni chahiye.
+- **C — Incorrect:** Antenatal steroids preterm newborn ke lung outcomes improve karne mein help kar sakte hain. Lekin medically indicated urgent delivery ko sirf steroid course complete karne ke liye delay nahi karna chahiye.
 
-- **D — Incorrect:** Abruption clinical diagnosis ho sakta hai; ultrasound confirmation ka wait critical care delay kar sakta hai.
+- **D — Incorrect:** Abruption ka clinical suspicion normal ultrasound ke bawajood serious ho sakta hai. Haematoma ki imaging confirmation ka wait emergency care delay nahi karna chahiye.
 
 **Exam clue:** Compromised live fetus plus nonimminent vaginal birth requires expedited obstetric decision.
 
-**Clinical references:** [StatPearls: Placental Abruption, updated December 2025](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=classic) · [Brandt and Ananth, AJOG 2023, near-term and term abruption](https://pubmed.ncbi.nlm.nih.gov/37164498/) · [BJA Education 2024: Placental abruption](https://pmc.ncbi.nlm.nih.gov/articles/PMC11368588/).
+**Clinical references:** [StatPearls: Placental Abruption](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=printable) · [MSD Manual Professional, reviewed March 2024](https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placental-abruption-abruptio-placentae) · [BJA Education 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11368588/).
 
-**YouTube MCQ practice:** Exact question-level mapping pending; existing 09B topic-level leads are not new video credit.
+**YouTube MCQ practice:** [Topic evidence and specific-item gaps](../Previous-Year-Questions/09C-Placental-Abruption-Evidence.md).
 
 </details>
 
@@ -590,19 +592,19 @@ D. Vaginal birth is often preferred, with close maternal monitoring and individu
 
 **Correct answer: D**
 
-- **A — Incorrect:** Fetal death alone mandatory caesarean indication nahi; surgery bleeding risk badha sakti hai.
+- **A — Incorrect:** Fetal death confirm hona apne aap caesarean ki mandatory indication nahi hai. Maternal bleeding, surgical risk aur vaginal delivery ki feasibility ko saath mein assess karna hota hai.
 
-- **B — Incorrect:** Coagulopathy ka risk fetal death ke baad bhi present hai; maternal evaluation essential hai.
+- **B — Incorrect:** Abruption ke saath fetal death mein maternal coagulation abnormality ho sakti hai. Isliye indicated tests aur maternal monitoring zaroori rehte hain.
 
-- **C — Incorrect:** Abruption with fetal death serious maternal risk carry karta hai; indefinite delay appropriate nahi.
+- **C — Incorrect:** Fetal death ke baad bhi maternal haemorrhage ka serious risk ho sakta hai. Indefinite waiting ke bajaye obstetric team ko prompt individualized delivery plan banana chahiye.
 
-- **D — Correct:** Maternal safety ke liye feasible vaginal birth often preferred hoti hai; bleeding, coagulation aur clinical status continuously guide plan.
+- **D — Correct:** Agar mother stable hai aur vaginal delivery feasible hai, toh vaginal birth often preferred hoti hai kyunki unnecessary surgery ka bleeding risk avoid ho sakta hai. Ongoing haemorrhage aur coagulation findings ke hisaab se team plan badal sakti hai.
 
 **Exam clue:** With fetal death, maternal safety drives delivery route.
 
-**Clinical references:** [StatPearls: Placental Abruption, updated December 2025](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=classic) · [Brandt and Ananth, AJOG 2023, near-term and term abruption](https://pubmed.ncbi.nlm.nih.gov/37164498/).
+**Clinical references:** [StatPearls: Placental Abruption](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=printable) · [Brandt and Ananth, AJOG 2023](https://pubmed.ncbi.nlm.nih.gov/37164498/).
 
-**YouTube MCQ practice:** Exact question-level mapping pending; existing 09B topic-level leads are not new video credit.
+**YouTube MCQ practice:** [Topic evidence and specific-item gaps](../Previous-Year-Questions/09C-Placental-Abruption-Evidence.md).
 
 </details>
 
@@ -623,19 +625,19 @@ D. All maternal observations can immediately cease
 
 **Correct answer: A**
 
-- **A — Correct:** A contracting uterus with controlled bleeding may be preserved; operative team maternal status and haemostasis assess karti hai.
+- **A — Correct:** Couvelaire uterus mein muscle ki appearance abnormal ho sakti hai, lekin uterus contract kar sakta hai. Agar bleeding control mein hai toh uterine preservation possible hai. Operative team haemostasis aur maternal status se decision leti hai.
 
-- **B — Incorrect:** Uterine inversion anatomical displacement hai; discoloration usko prove nahi karti.
+- **B — Incorrect:** Inversion mein uterus ka fundus anatomical position se ulat jaata hai. Sirf purple discoloration se inversion establish nahi hota.
 
-- **C — Incorrect:** Couvelaire appearance alone uterus remove karne ka automatic indication nahi.
+- **C — Incorrect:** Couvelaire appearance ka milna apne aap hysterectomy ki indication nahi hai. Uncontrolled life-threatening bleeding mein hysterectomy kabhi necessary ho sakti hai, lekin decision appearance alone se nahi hota.
 
-- **D — Incorrect:** Severe abruption ke baad ongoing haemorrhage and coagulation monitoring still required hai.
+- **D — Incorrect:** Severe abruption ke baad bleeding ya coagulation abnormality persist kar sakti hai. Isliye surgery ke turant baad maternal observation band nahi karni chahiye.
 
 **Exam clue:** Couvelaire appearance alone is not a hysterectomy indication.
 
-**Clinical references:** [StatPearls: Placental Abruption, updated December 2025](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=classic) · [Brandt and Ananth, AJOG 2023, near-term and term abruption](https://pubmed.ncbi.nlm.nih.gov/37164498/).
+**Clinical references:** [Couvelaire uterus case series, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC9850026/) · [Brandt and Ananth, AJOG 2023](https://pubmed.ncbi.nlm.nih.gov/37164498/).
 
-**YouTube MCQ practice:** Exact question-level mapping pending; existing 09B topic-level leads are not new video credit.
+**YouTube MCQ practice:** [Topic evidence and specific-item gaps](../Previous-Year-Questions/09C-Placental-Abruption-Evidence.md).
 
 </details>
 
@@ -656,18 +658,18 @@ D. Use uterine tone as the sole measure of maternal haemorrhage
 
 **Correct answer: C**
 
-- **A — Incorrect:** Placenta deliver hone ke baad bhi atony aur coagulopathy ke effects persist kar sakte hain.
+- **A — Incorrect:** Placenta deliver hone ke baad bhi uterine atony aur pehle se hui clotting abnormality ke effects reh sakte hain. Postpartum haemorrhage ke liye monitoring continue karni chahiye.
 
-- **B — Incorrect:** Newborn care important hai, lekin maternal haemorrhage surveillance discontinue nahi karni chahiye.
+- **B — Incorrect:** Newborn care important hai, lekin mother mein significant blood loss aur coagulation problems ka risk ab bhi hai. Maternal surveillance ko discontinue nahi karna chahiye.
 
-- **C — Correct:** Uterine contraction, blood loss, vital signs aur indicated coagulation trends together assess karna postpartum deterioration detect karne mein help karta hai.
+- **C — Correct:** Nurse uterine tone, quantified bleeding, vital signs aur indicated repeat coagulation tests ko saath mein assess karti hai. Agar bleeding badhti hai ya mother unstable hoti hai, toh haemorrhage response promptly escalate karna chahiye.
 
-- **D — Incorrect:** Firm uterus ke saath bhi coagulopathic bleeding possible hai; tone alone sufficient nahi.
+- **D — Incorrect:** Firm uterus ke saath bhi clotting problem ki wajah se bleeding ho sakti hai. Isliye sirf uterine tone ko haemorrhage assessment ka complete substitute nahi maana jaata.
 
 **Exam clue:** Postpartum haemorrhage can involve tone and coagulation together.
 
-**Clinical references:** [StatPearls: Placental Abruption, updated December 2025](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=classic) · [Brandt and Ananth, AJOG 2023, near-term and term abruption](https://pubmed.ncbi.nlm.nih.gov/37164498/) · [BJA Education 2024: Placental abruption](https://pmc.ncbi.nlm.nih.gov/articles/PMC11368588/).
+**Clinical references:** [StatPearls: Placental Abruption](https://www.ncbi.nlm.nih.gov/sites/books/NBK482335/?report=printable) · [MSD Manual Professional, reviewed March 2024](https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placental-abruption-abruptio-placentae).
 
-**YouTube MCQ practice:** Exact question-level mapping pending; existing 09B topic-level leads are not new video credit.
+**YouTube MCQ practice:** [Topic evidence and specific-item gaps](../Previous-Year-Questions/09C-Placental-Abruption-Evidence.md).
 
 </details>
