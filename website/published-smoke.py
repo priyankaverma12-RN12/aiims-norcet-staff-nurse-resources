@@ -99,12 +99,12 @@ def verify_month_outcomes(page):
 def verify_ambient_cards(page,selector,count,distinct=True):
     cards=page.locator(selector)
     expect(cards).to_have_count(count)
-    # Verify actual computed colors, top-edge contrast, and no clipped horizontal layout.
+    # Verify semantic background tints, quiet top edges, and no clipped horizontal layout.
     for theme in ("light","dark"):
         previous=page.evaluate("document.documentElement.dataset.theme")
         try:
             page.evaluate("theme=>document.documentElement.dataset.theme=theme",theme)
-            assert cards.evaluate_all("""(els,distinct)=>{const styles=els.map(e=>getComputedStyle(e));return styles.every(s=>parseFloat(s.borderTopWidth)>=3&&s.borderTopStyle==='solid'&&s.backgroundImage.includes('gradient')&&s.backgroundColor!==s.borderTopColor)&&(!distinct||new Set(styles.map(s=>s.borderTopColor)).size===els.length)}""",distinct),selector+" "+theme
+            assert cards.evaluate_all("""(els,distinct)=>{const styles=els.map(e=>getComputedStyle(e));return styles.every(s=>parseFloat(s.borderTopWidth)<=1&&s.backgroundImage.includes('gradient'))&&(!distinct||new Set(styles.map(s=>s.getPropertyValue('--surface-tint').trim())).size===els.length)}""",distinct),selector+" "+theme
             assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
         finally:
             page.evaluate("theme=>document.documentElement.dataset.theme=theme",previous)
@@ -410,6 +410,17 @@ with sync_playwright() as p:
         expect(page.locator(".week-highlights .week-highlight")).to_have_count(3)
         verify_ambient_cards(page,".week-highlights .week-highlight",3)
         expect(page.locator(".week-summary-title")).to_have_text("Last 7 days")
+        expect(page.locator(".week-breakdown-title")).to_have_text("Day-by-day activity")
+        expect(page.locator(".study-week .study-day")).to_have_count(7)
+        for theme in ("light","dark"):
+            previous=page.evaluate("document.documentElement.dataset.theme")
+            try:
+                page.evaluate("theme=>document.documentElement.dataset.theme=theme",theme)
+                assert page.locator(".study-week .study-day, .daily-target, .daily-progress, .daily-week-total").evaluate_all("els=>els.every(e=>parseFloat(getComputedStyle(e).borderTopWidth)<=1)")
+                assert page.locator(".study-week .study-day").evaluate_all("els=>els.every(e=>getComputedStyle(e).backgroundImage==='none'&&getComputedStyle(e).boxShadow==='none')")
+                assert page.locator(".week-highlight").first.evaluate("e=>getComputedStyle(e).backgroundImage.includes('gradient')")
+            finally:
+                page.evaluate("theme=>document.documentElement.dataset.theme=theme",previous)
         expect(page.locator(".week-summary-days")).to_contain_text("/ 7 days studied")
         expect(page.locator(".week-summary-count")).to_contain_text("MCQs studied")
         period_height=page.locator(".performance-periods").bounding_box()["height"]
@@ -438,6 +449,7 @@ with sync_playwright() as p:
         assert page.locator(".stats").bounding_box()["height"]<=(255 if width<600 else 110)
         expect(page.locator("#library .library-toolbar h1")).to_have_text("Chapters")
         expect(page.locator("#chapters .chapter").first).to_be_visible(timeout=30000)
+        assert page.locator("#chapters .chapter-card, #chapters .chapter-links a").evaluate_all("els=>els.length>0&&els.every(e=>parseFloat(getComputedStyle(e).borderTopWidth)<=1)")
         expect(page.locator("#home")).to_be_hidden()
         expect(page.locator("#library-link")).to_have_attribute("aria-current","page")
         assert "?library=1" in page.url
