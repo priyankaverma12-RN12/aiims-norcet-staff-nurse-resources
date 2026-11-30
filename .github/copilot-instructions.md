@@ -1,5 +1,8 @@
 # Repository-wide GitHub Copilot instructions
 
+**Binding learner rule (30 November 2026):** Before every nursing topic, MCQ, mock or PYQ batch, search all five named channels (Nursing Wallah by PW, Utkarsh Nursing Classes, NPrep Nursing Classes, Adda247 Nursing and Vijay Education) plus relevant additional institutes. Follow `.github/MANDATORY-COACHING-CHANNEL-RESEARCH.md` for mandatory provider-by-topic search logs, individual question mapping, verified direct video links and explicit gaps. Applies to all jobs and retrospective coverage. This does not change current work allocation or release gates.
+
+
 This is an **AIIMS NORCET + HP Staff Nurse nursing study repository**. Before creating/editing any nursing content, always consult:
 
 **[.github/skills/norcet-staff-nurse-github-publisher/SKILL.md](skills/norcet-staff-nurse-github-publisher/SKILL.md)**

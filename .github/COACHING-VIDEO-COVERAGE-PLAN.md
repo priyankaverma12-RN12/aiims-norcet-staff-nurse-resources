@@ -1,4 +1,7 @@
 # MCQ-first nursing coaching video coverage register
+
+**Binding learner rule (30 November 2026):** Before every nursing topic, MCQ, mock or PYQ batch, search all five named channels (Nursing Wallah by PW, Utkarsh Nursing Classes, NPrep Nursing Classes, Adda247 Nursing and Vijay Education) plus relevant additional institutes. Follow `.github/MANDATORY-COACHING-CHANNEL-RESEARCH.md` for mandatory provider-by-topic search logs, individual question mapping, verified direct video links and explicit gaps. Applies to all jobs and retrospective coverage. This does not change current work allocation or release gates.
+
 Recorded 30 November 2026. Directory identity evidence does not certify individual videos, coaching quality, popularity, or historical exam questions. This is a growing register, not an exhaustive directory of India. Review public videos and playlists individually. Retain only relevant distinct teaching content and lawful direct links. Do not add promotional videos, paid-only content or invented timestamps.
 
 ## Provider directory

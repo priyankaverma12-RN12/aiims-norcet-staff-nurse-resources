@@ -1,4 +1,7 @@
 ---
+
+**Binding learner rule (30 November 2026):** Before every nursing topic, MCQ, mock or PYQ batch, search all five named channels (Nursing Wallah by PW, Utkarsh Nursing Classes, NPrep Nursing Classes, Adda247 Nursing and Vijay Education) plus relevant additional institutes. Follow `.github/MANDATORY-COACHING-CHANNEL-RESEARCH.md` for mandatory provider-by-topic search logs, individual question mapping, verified direct video links and explicit gaps. Applies to all jobs and retrospective coverage. This does not change current work allocation or release gates.
+
 name: norcet-staff-nurse-github-publisher
 description: >-
   Publish only actually studied AIIMS NORCET and Himachal Pradesh Staff Nurse
