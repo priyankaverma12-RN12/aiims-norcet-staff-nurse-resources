@@ -684,6 +684,27 @@ with sync_playwright() as p:
         expect(page.locator("#original-index")).to_have_attribute("open","")
         assert page.locator("#original-index a[href]").count()>0
         fit()
+        # Mixed source documents must appear in MCQ practice, not the Theory folder.
+        mixed_prefix="Chapters/Cardiovascular-System/Concepts/"
+        mixed_names=("Cardiovascular-System-Master-Guide.md","Extra-High-Yield-Concepts-and-MCQs.md")
+        go({"doc":mixed_prefix})
+        ready()
+        for name in mixed_names:
+            expect(page.locator(".file-card[href*='"+name+"']")).to_have_count(0)
+        expect(page.locator(".file-card").first).to_be_visible()
+        go({"doc":"Chapters/Cardiovascular-System/MCQs/"})
+        ready()
+        for name in mixed_names:
+            expect(page.locator(".file-card[href*='"+name+"']")).to_be_visible()
+        go({"doc":mixed_prefix+mixed_names[0]})
+        ready()
+        expect(page.locator("#reader-kind")).to_have_text("MIXED THEORY AND MCQ PRACTICE")
+        expect(page.locator("#sections [aria-current=page]")).to_have_attribute("data-study-section","MCQs")
+        expect(page.locator("#practice")).to_be_attached()
+        expect(page.locator("#content h1")).to_contain_text("Cardiovascular System")
+        assert page.evaluate("""async()=>{const d=await getMetrics();return Object.values(d.resources).every(m=>m.type!=='Theory'||!m.slots)}""")
+        fit()
+        print("Mixed guides isolated from Theory; original reader path and interactive practice retained.",flush=True)
         # Published section isolation at both desktop and mobile viewports.
         for scoped_path,kind in [
             ("Chapters/Nursing-Foundations/Concepts/Nursing-Foundations-Topic-Coverage-Map.md","theory"),
