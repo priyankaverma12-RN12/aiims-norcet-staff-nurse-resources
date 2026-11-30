@@ -21,7 +21,10 @@
   - [Stress adaptation, attitudes and persuasion — 24 MCQs](MCQs/11-Stress-Adaptation-Attitudes-and-Persuasion-24-MCQs.md)
   - [Psychological assessment and social influence — 32 MCQs](MCQs/12-Psychological-Assessment-and-Social-Influence-32-MCQs.md)
 - **Cycle 02 Notes & References** — [Academic references, examination evidence and videos](Concepts/Psychology-and-Sociology-Cycle-02-Notes-and-References.md)
-- **Chapter-only mocks** — [Mock plan](Mock-Tests/Psychology-and-Sociology-Mock-Test-Plan.md)
+- **Chapter-only mocks** — [Mock 01 — 120 questions](Mock-Tests/Psychology-and-Sociology-Mock-01-120-Questions.md) · [Mock plan](Mock-Tests/Psychology-and-Sociology-Mock-Test-Plan.md)
 - **Previous Year Questions** — [Research register](Previous-Year-Questions/Psychology-and-Sociology-Past-Paper-Research-Register.md)
 
 [Full syllabus index](../NORCET-Full-Chapter-Index.md) · [Repository home](../../README.md)
+
+
+Mock 01 is prepared for release with 120 original practice questions. The dated verified production snapshot above remains unchanged until deployment verification.
