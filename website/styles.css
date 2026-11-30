@@ -1368,3 +1368,116 @@ button:active,.cta:active,.recent-card:active,.daily-action:active{transform:non
  #progress-page .section-count-status small{font-size:.65rem}
  #progress-page .completion-category-percent{font-size:.75rem}
 }
+
+/* V12.26 — Quiet ambient surfaces. Semantic colors repeat across pages; no motion or layout changes to questions. */
+:root{
+ --card-blue:#eaf3fc;--edge-blue:#3982be;
+ --card-green:#e9f6ee;--edge-green:#369466;
+ --card-violet:#f1edfc;--edge-violet:#8861c9;
+ --card-amber:#fff4df;--edge-amber:#c58a2c;
+ --card-teal:#e5f5f2;--edge-teal:#31938c;
+ --card-rose:#fbeef2;--edge-rose:#bf6888;
+ --card-slate:#edf1f6;--edge-slate:#778ca6;
+}
+html[data-theme=dark]{
+ --card-blue:#243c50;--edge-blue:#77b6eb;
+ --card-green:#233f35;--edge-green:#76c99a;
+ --card-violet:#382f4d;--edge-violet:#bba1eb;
+ --card-amber:#453927;--edge-amber:#e6b765;
+ --card-teal:#21413f;--edge-teal:#7bd3c7;
+ --card-rose:#452f3b;--edge-rose:#e4a0b9;
+ --card-slate:#2d3c49;--edge-slate:#9cafc7;
+}
+/* Default surface and local category mapping. Keep existing text and focus colors. */
+#metrics .history-period,#metrics .history-year-summary,#metrics .history-month,
+#metrics .metric-tile,#home .performance-period,#home .week-highlight,#home .study-week .study-day,
+#home .daily-action,#home .daily-progress,#home .daily-target,
+#progress-summary .completion-stat,#progress-summary .progress-inventory,#progress-page .progress-video-summary,
+#progress-page .inventory-tile,#progress-page .video-library-tile,
+#library .chapter-card,#library .stat,.completion-chapter,.completion-resource,
+#home .recent-entry,#resume-page .recent-entry,#marks .mark-row,.study-ui .index-resource-group,
+#home #video-resume-panel{
+ --surface-tint:var(--card-teal);--surface-edge:var(--edge-teal);
+ background:var(--surface-tint);
+ background:linear-gradient(145deg,var(--surface-tint),color-mix(in srgb,var(--surface-tint) 28%,var(--paper)));
+ border-top:3px solid var(--surface-edge);
+ border-radius:var(--panel-radius);
+ box-shadow:none;
+}
+#metrics .history-period[data-period=today],#home .performance-period[data-period=daily],#home .week-highlight[data-kind=solved],
+#progress-summary .completion-stat:not(.progress-inventory):not(.progress-video-summary),#home .daily-target{
+ --surface-tint:var(--card-green);--surface-edge:var(--edge-green)
+}
+#metrics .history-period[data-period=week],#home .performance-period[data-period=weekly],#home .week-highlight[data-kind=accuracy],
+#metrics .metric-tile[data-category=theory],#progress-page .video-library-tile[data-kind=theory]{
+ --surface-tint:var(--card-blue);--surface-edge:var(--edge-blue)
+}
+#metrics .history-period[data-period=month],#home .performance-period[data-period=monthly],#home .week-highlight[data-kind=goal],
+#metrics .history-year-summary,#metrics .metric-tile[data-category=mock],#progress-page .inventory-tile[data-kind=mock]{
+ --surface-tint:var(--card-violet);--surface-edge:var(--edge-violet)
+}
+#metrics .metric-tile[data-category=mcq],#progress-page .inventory-tile[data-kind=mcq],
+#progress-page .video-library-tile[data-kind=mcq]{
+ --surface-tint:var(--card-violet);--surface-edge:var(--edge-violet)
+}
+#metrics .metric-tile[data-category=mock],#progress-page .inventory-tile[data-kind=mock]{
+ --surface-tint:var(--card-blue);--surface-edge:var(--edge-blue)
+}
+#metrics .metric-tile[data-category=pyq],#progress-page .inventory-tile[data-kind=pyq],#progress-page .video-library-tile[data-kind=pyq]{
+ --surface-tint:var(--card-amber);--surface-edge:var(--edge-amber)
+}
+#metrics .metric-tile[data-category=imported],#progress-page .inventory-tile[data-kind=imported]{
+ --surface-tint:var(--card-rose);--surface-edge:var(--edge-rose)
+}
+#metrics .metric-tile[data-category=embedded],#progress-page .inventory-tile[data-kind=embedded],
+#home .study-week .study-day.no-activity{
+ --surface-tint:var(--card-slate);--surface-edge:var(--edge-slate)
+}
+#home .study-week .study-day.today,#metrics .history-month[data-current=true]{
+ --surface-tint:var(--card-green);--surface-edge:var(--edge-green)
+}
+#library .chapter-card:nth-child(3n+2),#library .stat:nth-child(3n+2),#home .recent-entry:nth-child(3n+2),#resume-page .recent-entry:nth-child(3n+2){
+ --surface-tint:var(--card-blue);--surface-edge:var(--edge-blue)
+}
+#library .chapter-card:nth-child(3n),#library .stat:nth-child(3n),#home .recent-entry:nth-child(3n),#resume-page .recent-entry:nth-child(3n){
+ --surface-tint:var(--card-violet);--surface-edge:var(--edge-violet)
+}
+#home #video-resume-panel,#progress-page .progress-video-summary{--surface-tint:var(--card-rose);--surface-edge:var(--edge-rose)}
+#progress-page .progress-inventory{--surface-tint:var(--card-teal);--surface-edge:var(--edge-teal)}
+/* Keep nested surfaces readable and compact. No fixed card heights or clipped text. */
+#metrics .metric-tile{padding:.42rem .55rem;gap:.1rem}
+#metrics .metric-tile>span{min-height:0;line-height:1.25}
+#metrics .history-period,#metrics .history-year-summary,#metrics .history-month{padding:.45rem .55rem}
+#metrics .history-outcome-grid{gap:.22rem}
+#home .week-highlights{gap:.3rem}
+#home .week-highlight{padding:.35rem .4rem;gap:.08rem}
+#home .study-week .study-day{padding:.35rem .45rem;gap:.3rem}
+#progress-summary .progress-inventory,#progress-page .progress-video-summary{padding:.6rem;gap:.45rem}
+#progress-page .inventory-tile,#progress-page .video-library-tile{padding:.4rem .5rem;gap:.12rem}
+#progress-page .inventory-tile:before{display:none}
+#progress-page .inventory-tile-count,#progress-page .video-library-tile strong{font-size:1.12rem}
+#progress-page .inventory-tiles,#progress-page .video-library-grid{gap:.35rem}
+#progress-page .inventory-distribution{height:5px}
+#progress-page .video-library-title h3{font-size:.95rem}
+#progress-page .video-library-head{gap:.35rem}
+#library .stats{gap:.3rem;padding:.3rem}
+#library .stats>.stat{border:1px solid var(--line);border-top:3px solid var(--surface-edge);padding:.35rem .45rem;min-width:0}
+#library .chapter-card .chapter{background:transparent}
+#home .recent-entry .recent-card,#resume-page .recent-entry .recent-card{background:transparent}
+#resume-page .recent-card{min-height:0;padding:.65rem;gap:.25rem}
+#home .daily-week-details{border-top:3px solid var(--edge-blue);border-radius:var(--panel-radius);padding-top:.15rem}
+@media(max-width:600px){
+ #metrics .history-period,#metrics .metric-tile,#metrics .history-month{padding:.35rem .4rem}
+ #metrics .history-periods,#metrics .metrics-totals{gap:.3rem}
+ #progress-page .video-library-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #progress-page .video-library-tile{grid-template-columns:minmax(0,1fr);align-items:start;padding:.35rem;gap:.1rem}
+ #progress-page .video-library-tile span{font-size:.68rem;line-height:1.25}
+ #progress-page .video-library-tile strong{font-size:1.05rem}
+ #progress-page .inventory-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #progress-page .inventory-tile-label{font-size:.7rem;overflow-wrap:anywhere}
+ #home .week-highlight{padding:.3rem}
+}
+@media(max-width:360px){
+ #progress-page .video-library-grid{grid-template-columns:minmax(0,1fr)}
+ #progress-page .video-library-tile{grid-template-columns:auto minmax(0,1fr);align-items:center;gap:.4rem}
+}
