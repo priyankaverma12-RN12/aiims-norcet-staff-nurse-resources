@@ -134,6 +134,19 @@ function theoryRecords(data,scope=''){
  return Object.entries(data?.resources||{}).filter(([path,m])=>m.type==='Theory'&&!m.draft&&path.startsWith('Chapters/')&&(!scope||(overview?path.startsWith('Chapters/'+chapter+'/'):scope.endsWith('/')?path.startsWith(scope):path===scope))).map(([path,m])=>({path,title:m.title,category:'theory',slots:0,chapter:path.split('/')[1]}));
 }
 function theoryCountText(n){return countPhrase(n,'theory topic')}
+function videoCountText(n,kind){return countPhrase(n,({theory:'YouTube theory lecture',mcq:'YouTube MCQ practice video',pyq:'YouTube PYQ discussion video'})[kind]||'YouTube video')}
+function uniqueVideoCount(videos,kind){return new Set((videos||[]).filter(v=>v.kind===kind&&validVideoId(v.id)).map(v=>v.id)).size}
+function scopedVideoCounts(data,scope){
+ const parts=scope.split('/').filter(Boolean),videos=data?.videoCatalog?.[parts[1]]||[],overview=parts.length===3&&parts[2]==='README.md',folders={Concepts:'theory',MCQs:'mcq','Previous-Year-Questions':'pyq'};
+ const kinds=['theory','mcq','pyq'],isFolder=parts.length===3&&scope.endsWith('/'),folderKind=folders[parts[2]];
+ return Object.fromEntries(kinds.map(k=>[k,uniqueVideoCount(overview?videos:isFolder?(k===folderKind?videos:[]):videos.filter(v=>v.source===scope),k)]));
+}
+function sectionResourceText(type,written,videos){
+ const labels=[];
+ if(written||!videos)labels.push(type==='theory'?theoryCountText(written):countPhrase(written,'available question'));
+ if(videos)labels.push(videoCountText(videos,type));
+ return labels.join(' · ');
+}
 function theoryProgressTag(data,scope){
  const records=theoryRecords(data,scope),paths=new Set(records.map(r=>r.path)),eligible=(progressCatalog||[]).filter(r=>r.kind==='theory'&&paths.has(r.path));
  const tag=studyTag(theoryCountText(records.length),'theory');tag.dataset.role='theory-count';
@@ -144,13 +157,14 @@ function theoryProgressTag(data,scope){
 function inventoryLabelParts(p,data=studyInventory){
  if(!data?.chapters.some(c=>c.id===p.split('/')[1]))return [];
  const records=scopedInventoryRecords(p,data),totals={mcq:0,pyq:0,imported:0,embedded:0};for(const f of records)if(Object.hasOwn(totals,f.category))totals[f.category]+=f.slots;
- const labels=[],theory=theoryRecords(data,p).length;if(theory||p.endsWith('/Concepts/')||p.endsWith('/README.md')&&p.split('/').length===3)labels.push({kind:'theory',text:theoryCountText(theory)});if(totals.mcq)labels.push({kind:'mcq',text:countPhrase(totals.mcq,'MCQ','MCQs')});
+ const labels=[],theory=theoryRecords(data,p).length,videoCounts=scopedVideoCounts(data,p);if(theory||!videoCounts.theory&&(p.endsWith('/Concepts/')||p.endsWith('/README.md')&&p.split('/').length===3))labels.push({kind:'theory',text:theoryCountText(theory)});if(totals.mcq)labels.push({kind:'mcq',text:countPhrase(totals.mcq,'MCQ','MCQs')});
  const mock=mockSummary(data,records);
  if(mock.tests||p.endsWith('/Mock-Tests/')||p.endsWith('/README.md')&&p.split('/').length===3)labels.push({kind:'mock',text:mockCountText(mock)});
  if(mock.otherQuestions)labels.push({kind:'neutral',text:countPhrase(mock.otherQuestions,'other mock question')});
  if(totals.pyq)labels.push({kind:'pyq',text:countPhrase(totals.pyq,'PYQ question')});
  if(totals.imported)labels.push({kind:'neutral',text:countPhrase(totals.imported,'imported question')});
  if(totals.embedded)labels.push({kind:'neutral',text:countPhrase(totals.embedded,'question in notes','questions in notes')});
+ for(const [kind,n] of Object.entries(videoCounts))if(n)labels.push({kind:'video-'+kind,text:videoCountText(n,kind)});
  return labels;
 }
 function studyTag(label,kind='neutral'){const tag=node('span',label,'study-tag');tag.dataset.kind=kind;return tag}
@@ -216,7 +230,7 @@ function validVideoId(id){return typeof id==='string'&&/^[A-Za-z0-9_-]{11}$/.tes
 function parseVideoDone(raw){try{const ids=JSON.parse(raw||'[]');return new Set(Array.isArray(ids)?ids.filter(validVideoId):[])}catch{return new Set()}}
 function loadVideoDone(){return parseVideoDone(storage(videoDoneKey))}
 function setVideoDone(id,done){if(!validVideoId(id))return false;const ids=loadVideoDone();if(done)ids.add(id);else ids.delete(id);const saved=storage(videoDoneKey,JSON.stringify([...ids]));refreshVideoDone();drawVideoResume();return parseVideoDone(saved).has(id)===done}
-function refreshVideoDone(){const ids=loadVideoDone();for(const button of document.querySelectorAll('button[data-video-done]')){const done=ids.has(button.dataset.videoDone);button.setAttribute('aria-pressed',String(done));button.textContent=done?'✓ Done':'○ Done';button.title=done?'Mark as not done':'Mark video as done';button.setAttribute('aria-label',(done?'Mark as not done: ':'Mark video as done: ')+button.dataset.videoTitle)}}
+function refreshVideoDone(){const ids=loadVideoDone();for(const el of document.querySelectorAll('[data-video-section][data-video-chapter]')){const videos=studyInventory?.videoCatalog?.[el.dataset.videoChapter]||[],unique=new Set(videos.filter(v=>v.kind===el.dataset.videoSection&&validVideoId(v.id)).map(v=>v.id));el.textContent=[...unique].filter(id=>ids.has(id)).length+' / '+unique.size+' videos done'}for(const button of document.querySelectorAll('button[data-video-done]')){const done=ids.has(button.dataset.videoDone);button.setAttribute('aria-pressed',String(done));button.textContent=done?'✓ Done':'○ Done';button.title=done?'Mark as not done':'Mark video as done';button.setAttribute('aria-label',(done?'Mark as not done: ':'Mark video as done: ')+button.dataset.videoTitle)}}
 if(typeof window!=='undefined')window.addEventListener('storage',e=>{if(e.key===videoDoneKey||e.key===null)refreshVideoDone()});
 function videoDoneButton(v){const button=node('button',undefined,'video-done-toggle');button.type='button';button.dataset.videoDone=v.id;button.dataset.videoTitle=v.title;const update=()=>{const done=loadVideoDone().has(v.id);button.setAttribute('aria-pressed',String(done));button.textContent=done?'✓ Done':'○ Done';button.title=done?'Mark as not done':'Mark video as done';button.setAttribute('aria-label',(done?'Mark as not done: ':'Mark video as done: ')+v.title)};update();button.onclick=()=>{setVideoDone(v.id,!loadVideoDone().has(v.id));update()};return button}
 // Remember the most recently opened unfinished video; external YouTube controls playback position.
@@ -310,7 +324,16 @@ const marks=loadCompletion(),routine=loadRoutine(),scoped=scope(),s=completionSu
      const group=node('details',undefined,'completion-category');group.dataset.kind=type;group.dataset.group=c.id+':'+type;
      const counts=completionSummary(allType,marks,routine),groupHead=node('summary'),copy=node('div',undefined,'completion-category-copy');
      const name=studyFolderLabel(type);
-     const ga=aggregateProgress(allType,marks,routine);copy.append(node('strong',name),node('small',type==='theory'?countPhrase(allType.length,'theory topic'):countPhrase(c.records.filter(r=>studyFolderKind(r.category)===type).reduce((n,r)=>n+Number(r.slots||0),0),'available question'),'progress-inventory-label'),node('small',ga.label+' · '+counts.done+' / '+counts.total+' done'+(rows.length!==allType.length?' · '+rows.length+' shown':'')));
+     const ga=aggregateProgress(allType,marks,routine),videoCount=uniqueVideoCount(chapterVideos,type),written=type==='theory'?allType.length:c.records.filter(r=>studyFolderKind(r.category)===type).reduce((n,r)=>n+Number(r.slots||0),0);
+     const title=node('div',undefined,'section-count-title');title.append(node('strong',type==='pyq'?'PYQ practice':name),studyTag(({theory:'Theory',mcq:'MCQ',pyq:'PYQ',mock:'Mock',other:'Other'})[type],type==='other'?'neutral':type));
+     const inventory=node('small',undefined,'progress-inventory-label section-count-inventory');inventory.title=sectionResourceText(type,written,videoCount);
+     if(written||!videoCount)inventory.append(node('span',type==='theory'?theoryCountText(written):countPhrase(written,'available question'),'section-written-count'));
+     if(videoCount){const videoLabel=node('span',undefined,'section-video-count');videoLabel.title=videoCountText(videoCount,type);videoLabel.setAttribute('aria-label',videoLabel.title);videoLabel.append(youtubeIcon(),node('span',countPhrase(videoCount,'video')));inventory.append(videoLabel)}
+     copy.append(title,inventory);
+     const status=node('div',undefined,'section-count-status');
+     if(counts.total)status.append(node('small',ga.label+' · '+counts.done+' / '+counts.total+' done'+(!videoOnly&&rows.length!==allType.length?' · '+rows.length+' shown':'')));
+     if(videoCount){const videoStatus=node('small',undefined,'section-video-status');const refresh=()=>{const done=loadVideoDone(),ids=new Set(chapterVideos.filter(v=>v.kind===type&&validVideoId(v.id)).map(v=>v.id));videoStatus.textContent=[...ids].filter(id=>done.has(id)).length+' / '+ids.size+' videos done'};refresh();videoStatus.dataset.videoSection=type;videoStatus.dataset.videoChapter=c.id;status.append(videoStatus);}
+     if(status.childElementCount)copy.append(status);
      groupHead.append(copy,node('span',counts.total?ga.percent+'%':'—','completion-category-percent'));group.append(groupHead);
      const body=node('div',undefined,'completion-resources');group.append(body);
      function populateRows(){if(body.children.length)return;if(hasVideo)body.append(youtubeVideoFolder(c,type,chapterVideos,[...allType,...all.filter(r=>r.kind==='theory')].filter(r=>!search||(r.title+' '+r.path+' '+c.name).toLowerCase().includes(search)),search));if(videoOnly)return;if(rows.length&&hasVideo)body.append(node('div',type==='mcq'?'Practice questions':type==='pyq'?'Previous-year question banks':'Study topics','video-resource-divider'));if(!rows.length){if(!hasVideo)body.append(node('p','No published resources in this section yet.','muted completion-empty'));return}for(const r of rows){
@@ -335,4 +358,4 @@ const marks=loadCompletion(),routine=loadRoutine(),scoped=scope(),s=completionSu
  $('reset-progress').onclick=()=>resetCompletionScope(scope(),chapter.value?'this chapter':'all tracked chapters');
  document.addEventListener('study-progress-change',()=>draw());draw(true);
 }
-if(typeof module!=='undefined')module.exports={parseVideoRecent,parseVideoDone,validVideoId,videoProvider,chapterStudyPriority,priorityNames,completionRecords,completionState,completionSummary,clearScope,countSlots,mockSummary,mockCountText,inventoryLabelParts,progressTagInfo,resourceProgressPercent,aggregateProgress,theoryRecords,theoryCountText};
+if(typeof module!=='undefined')module.exports={uniqueVideoCount,scopedVideoCounts,videoCountText,sectionResourceText,parseVideoRecent,parseVideoDone,validVideoId,videoProvider,chapterStudyPriority,priorityNames,completionRecords,completionState,completionSummary,clearScope,countSlots,mockSummary,mockCountText,inventoryLabelParts,progressTagInfo,resourceProgressPercent,aggregateProgress,theoryRecords,theoryCountText};
