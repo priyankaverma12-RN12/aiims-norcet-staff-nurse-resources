@@ -937,28 +937,28 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 
 </details>
 
-### Q034. In a hypothetical patient-education simulation, two descriptions of the same intervention use the same outcome data, population and follow-up period. One says that 80 of 100 people achieve the intended outcome and the other says that 20 of 100 do not. Participants choose differently according to the wording. Which interpretation and communication response are most appropriate?
+### Q034. In a hypothetical patient-education simulation, participants are randomly assigned to two descriptions of the same intervention, using the same population and follow-up period. One says that 80 of 100 people achieve the intended outcome; the other says that 20 of 100 do not. Both groups correctly identify the complementary outcome frequencies, but the proportions choosing the intervention differ. Each participant sees only one description. Which inference is best supported?
 
 **Candidate ID:** PSY-M01-034 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original practice
 
-- **A.** The descriptions give different probabilities, so the larger number must be more accurate.
-- **B.** The difference demonstrates that the second group has poorer memory, so only the positive statement should be used.
-- **C.** The difference proves that participants are unable to make decisions, so their preferences should be disregarded.
-- **D.** Equivalent outcomes are described with different frames, so both forms should be presented neutrally and understanding checked.
+- **A.** The group-level difference supports the conclusion that most individuals would reverse their choice if shown the other wording.
+- **B.** The preference difference reflects different underlying outcome probabilities because the displayed event counts are 80 and 20.
+- **C.** Correct numerical comprehension makes a framing effect unlikely, so the difference is best attributed to stable pre-existing preferences.
+- **D.** The group-level difference supports a framing influence despite comparable comprehension, without establishing a preference reversal within individual participants.
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Equivalent outcomes are described with different frames, so both forms should be presented neutrally and understanding checked.**
+**Correct answer: D. The group-level difference supports a framing influence despite comparable comprehension, without establishing a preference reversal within individual participants.**
 
-**A. Incorrect:** Same 100 people mein 80 intended outcome achieve karte hain aur 20 nahi karte. Dono descriptions ek hi outcome distribution ke complementary parts hain. Sirf bada number dekhkar us description ko more accurate bolna galat hoga.
+**A. Incorrect:** Do independent groups ke choice proportions different hone se individual participant ka response dono wordings par pata nahi chalta. Har participant ne sirf ek frame dekha hai. Is design se within-person preference reversal ka proportion establish nahi kar sakte.
 
-**B. Incorrect:** Different choice ka reason wording ka effect ho sakta hai, lekin stem se memory impairment prove nahi hoti. Sirf positive wording use karne se information presentation one-sided ho sakti hai.
+**B. Incorrect:** Same 100 people mein 80 intended outcome achieve karte hain aur 20 nahi karte. Population, follow-up aur intervention same hain. Dono descriptions ek hi probability distribution ke complementary parts hain, alag underlying risk estimates nahi.
 
-**C. Incorrect:** Framing se preference change hona apne aap decision-making incapacity establish nahi karta. Patient ki values, understanding aur voluntary choice ko respect karna zaroori hai. Capacity assessment agar clinically indicated ho toh alag appropriate process follow hota hai.
+**C. Incorrect:** Numerical comprehension correct hone par bhi gain ya loss wording choice ko influence kar sakti hai. Random allocation pre-existing preference differences ko balance karne mein help karti hai, lekin chance differences completely exclude nahi karti. Sirf comprehension check ke basis par framing explanation reject nahi karna chahiye.
 
-**D. Correct:** Framing effect mein same information ko different tarike se present karne par decision change ho sakta hai. Nurse neutral language mein benefit aur nonbenefit dono ko same denominator aur time period ke saath explain kar sakti hai. Actual clinical consent mein relevant harms, alternatives aur uncertainty bhi explain karni chahiye. Teach-back se nurse check kar sakti hai ki patient information samajh raha hai, bina choice impose kiye.
+**D. Correct:** Framing effect mein equivalent outcome information ki presentation choice ko influence kar sakti hai. Randomly assigned groups aur comparable numerical comprehension se observed group-level choice difference framing interpretation ko support karta hai. Lekin har participant ne ek hi wording dekhi, isliye individual preference reversal establish nahi hota. Actual clinical consent mein nurse benefit aur nonbenefit ko same denominator aur time period ke saath neutrally explain kare, relevant harms, alternatives aur uncertainty bataye aur teach-back se understanding check kare. Patient ki voluntary choice aur decision-making capacity ko framing response ke basis par disregard nahi karna chahiye.
 
-**Exam clue:** Same numerical information can influence choice differently when framed differently.
+**Exam clue:** Equivalent probability aur correct comprehension ke bawajood choice change framing se related ho sakta hai. Between-group difference ko within-person reversal mat samjho.
 
 **Clinical reference:** https://doi.org/10.1126/science.7455683
 
