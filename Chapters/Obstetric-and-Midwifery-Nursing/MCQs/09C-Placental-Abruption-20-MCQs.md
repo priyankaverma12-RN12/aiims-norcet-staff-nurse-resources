@@ -10,9 +10,9 @@
 
 **Difficulty:** Easy · **Priority:** Very important · **Original practice**
 
-A. Decidua basalis at the placental attachment
+A. Amniotic epithelium
 
-B. Amniotic epithelium
+B. Decidua basalis at the placental attachment
 
 C. Fetal skin
 
@@ -21,11 +21,11 @@ D. Endocervical mucus glands
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: B**
 
-- **A — Correct:** Placental attachment ke paas decidual maternal vessels rupture hone se blood collect ho sakta hai aur placenta separate hone lagta hai.
+- **A — Incorrect:** Amniotic epithelium fetal membrane ki lining hai, usual maternal placental bleeding site nahi.
 
-- **B — Incorrect:** Amniotic epithelium fetal membrane ki lining hai, usual maternal placental bleeding site nahi.
+- **B — Correct:** Placental attachment ke paas decidual maternal vessels rupture hone se blood collect ho sakta hai aur placenta separate hone lagta hai.
 
 - **C — Incorrect:** Fetal skin maternal decidual circulation ka hissa nahi hai.
 
@@ -45,24 +45,24 @@ D. Endocervical mucus glands
 
 A. Increased cervical mucus
 
-B. Separation of attached placenta from the uterine wall
+B. Maturation of fetal lung surfactant
 
 C. Increased maternal plasma volume
 
-D. Maturation of fetal lung surfactant
+D. Separation of attached placenta from the uterine wall
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: D**
 
 - **A — Incorrect:** Mucus cervix ka secretion hai; placental attachment ka area nahi ghataata.
 
-- **B — Correct:** Placenta uterine wall se separate hone par functioning maternal-fetal exchange surface kam ho sakta hai, jisse fetal oxygenation impair hoti hai.
+- **B — Incorrect:** Surfactant fetal lungs ka product hai, placental attachment ka mechanism nahi.
 
 - **C — Incorrect:** Physiological plasma expansion se attachment directly separate nahi hota.
 
-- **D — Incorrect:** Surfactant fetal lungs ka product hai, placental attachment ka mechanism nahi.
+- **D — Correct:** Placenta uterine wall se separate hone par functioning maternal-fetal exchange surface kam ho sakta hai, jisse fetal oxygenation impair hoti hai.
 
 **Exam clue:** Separation reduces exchange surface.
 
@@ -76,24 +76,24 @@ D. Maturation of fetal lung surfactant
 
 **Difficulty:** Easy · **Priority:** Very important · **Original practice**
 
-A. Previous uncomplicated term vaginal birth
+A. Previous confirmed placental abruption
 
 B. Previous isolated maternal heartburn
 
-C. Previous confirmed placental abruption
+C. Previous uncomplicated term vaginal birth
 
 D. Previous normal anatomy ultrasound
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: A**
 
-- **A — Incorrect:** Uncomplicated delivery apne aap mein previous abruption jaisa specific recurrence marker nahi.
+- **A — Correct:** Previous abruption future pregnancy mein recurrence risk badhaata hai; early obstetric review useful hai.
 
 - **B — Incorrect:** Heartburn pregnancy mein common symptom hai, specific recurrence history nahi.
 
-- **C — Correct:** Previous abruption future pregnancy mein recurrence risk badhaata hai; early obstetric review useful hai.
+- **C — Incorrect:** Uncomplicated delivery apne aap mein previous abruption jaisa specific recurrence marker nahi.
 
 - **D — Incorrect:** Normal anatomy scan prior abruption ki history ko establish nahi karta.
 
@@ -113,22 +113,22 @@ A. Routine folic acid supplementation
 
 B. Recommended antenatal checkups
 
-C. Adequate dietary iron
+C. Tobacco smoking
 
-D. Tobacco smoking
+D. Adequate dietary iron
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: D**
+**Correct answer: C**
 
 - **A — Incorrect:** Recommended folic acid risk exposure nahi; prescribed supplementation continue karni chahiye.
 
 - **B — Incorrect:** Antenatal checks risk assessment aur care ko support karte hain.
 
-- **C — Incorrect:** Adequate iron maternal nutrition ko support karta hai; yeh established abruption exposure nahi.
+- **C — Correct:** Smoking abruption risk se associated hai. Nonjudgmental cessation support offer karna appropriate hai.
 
-- **D — Correct:** Smoking abruption risk se associated hai. Nonjudgmental cessation support offer karna appropriate hai.
+- **D — Incorrect:** Adequate iron maternal nutrition ko support karta hai; yeh established abruption exposure nahi.
 
 **Exam clue:** Smoking is a modifiable risk factor, not proof of cause in an individual.
 
@@ -142,24 +142,24 @@ D. Tobacco smoking
 
 **Difficulty:** Easy · **Priority:** Very important · **Original practice**
 
-A. After delivery, by a retroplacental clot or corresponding placental finding
+A. By maternal glucose testing at 24 weeks
 
 B. By measuring cervical dilation at booking
 
-C. By maternal glucose testing at 24 weeks
+C. After delivery, by a retroplacental clot or corresponding placental finding
 
 D. By determining fetal presentation at 36 weeks
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: C**
 
-- **A — Correct:** Class 0 mein maternal symptoms absent ho sakte hain aur placenta examine karne par retrospective evidence milta hai.
+- **A — Incorrect:** Glucose screening diabetes evaluate karta hai, retrospective abruption classification nahi.
 
 - **B — Incorrect:** Booking cervical assessment class 0 define nahi karta.
 
-- **C — Incorrect:** Glucose screening diabetes evaluate karta hai, retrospective abruption classification nahi.
+- **C — Correct:** Class 0 mein maternal symptoms absent ho sakte hain aur placenta examine karne par retrospective evidence milta hai.
 
 - **D — Incorrect:** Presentation se abruption class establish nahi hota.
 
@@ -177,9 +177,9 @@ D. By determining fetal presentation at 36 weeks
 
 **Difficulty:** Easy · **Priority:** Very important · **Original practice**
 
-A. Hydatidiform mole
+A. Couvelaire uterus
 
-B. Couvelaire uterus
+B. Hydatidiform mole
 
 C. Cervical ectropion
 
@@ -188,11 +188,11 @@ D. Uterine inversion
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: A**
 
-- **A — Incorrect:** Molar pregnancy abnormal trophoblastic proliferation hai, myometrial blood infiltration nahi.
+- **A — Correct:** Couvelaire uterus ya uteroplacental apoplexy mein blood myometrium mein infiltrate kar sakta hai.
 
-- **B — Correct:** Couvelaire uterus ya uteroplacental apoplexy mein blood myometrium mein infiltrate kar sakta hai.
+- **B — Incorrect:** Molar pregnancy abnormal trophoblastic proliferation hai, myometrial blood infiltration nahi.
 
 - **C — Incorrect:** Ectropion cervical epithelium ka finding hai, uterine muscle mein blood nahi.
 
@@ -214,22 +214,22 @@ A. Chronic abruption always begins after birth
 
 B. Chronic abruption cannot produce antenatal bleeding
 
-C. Chronic abruption may present with recurrent light-to-moderate bleeding episodes
+C. Chronic abruption is identical to a normal bloody show
 
-D. Chronic abruption is identical to a normal bloody show
+D. Chronic abruption may present with recurrent light-to-moderate bleeding episodes
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: D**
 
 - **A — Incorrect:** Abruption birth se pehle placental separation hai.
 
 - **B — Incorrect:** Chronic form mein intermittent bleeding possible hai.
 
-- **C — Correct:** Repeated light ya moderate bleeding chronic abruption ka presentation ho sakta hai; diagnosis clinician assessment se hota hai.
+- **C — Incorrect:** Bloody show labour-related cervical change se ho sakta hai; chronic placental separation uske equivalent nahi.
 
-- **D — Incorrect:** Bloody show labour-related cervical change se ho sakta hai; chronic placental separation uske equivalent nahi.
+- **D — Correct:** Repeated light ya moderate bleeding chronic abruption ka presentation ho sakta hai; diagnosis clinician assessment se hota hai.
 
 **Exam clue:** Recurrent bleeding may suggest chronic abruption; do not diagnose by pattern alone.
 
@@ -245,24 +245,24 @@ D. Chronic abruption is identical to a normal bloody show
 
 A. Maternal insulin release
 
-B. Fetal renal maturation
+B. Sudden uterine decompression and shear at the placental attachment
 
 C. Increased vaginal acidity
 
-D. Sudden uterine decompression and shear at the placental attachment
+D. Fetal renal maturation
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: D**
+**Correct answer: B**
 
 - **A — Incorrect:** Insulin glucose regulation mein kaam karta hai; sudden volume reduction ka direct mechanical explanation nahi.
 
-- **B — Incorrect:** Fetal renal maturation fluid physiology se related hai, immediate shear mechanism nahi.
+- **B — Correct:** Rapid decompression se uterine shape aur placental attachment par shear ho sakta hai; clinical assessment zaroori hai.
 
 - **C — Incorrect:** Vaginal acidity placental attachment par sudden traction explain nahi karti.
 
-- **D — Correct:** Rapid decompression se uterine shape aur placental attachment par shear ho sakta hai; clinical assessment zaroori hai.
+- **D — Incorrect:** Fetal renal maturation fluid physiology se related hai, immediate shear mechanism nahi.
 
 **Exam clue:** Rapid decompression is a mechanical risk mechanism.
 
@@ -311,22 +311,22 @@ D. Treat contractions as normal labour without evaluating trauma
 
 A. Incidental clot only and no symptoms
 
-B. Maternal uterine tenderness or contractions with evidence of fetal distress
+B. Normal early-pregnancy nausea
 
-C. Normal early-pregnancy nausea
+C. Maternal uterine tenderness or contractions with evidence of fetal distress
 
 D. Painless postpartum lochia only
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: C**
 
 - **A — Incorrect:** Incidental clot without clinical symptoms class 0 description se match karta hai.
 
-- **B — Correct:** Moderate class 2 description mein uterine tenderness/contractions aur fetal distress jaise findings aa sakte hain. Modern management current condition par depend karta hai.
+- **B — Incorrect:** Nausea nonspecific pregnancy symptom hai, abruption class nahi.
 
-- **C — Incorrect:** Nausea nonspecific pregnancy symptom hai, abruption class nahi.
+- **C — Correct:** Moderate class 2 description mein uterine tenderness/contractions aur fetal distress jaise findings aa sakte hain. Modern management current condition par depend karta hai.
 
 - **D — Incorrect:** Lochia birth ke baad hota hai, antenatal severity classification nahi.
 
@@ -346,22 +346,22 @@ D. Painless postpartum lochia only
 
 A. It measures maternal uterine contraction strength
 
-B. It definitively rules out abruption when negative
+B. It estimates fetomaternal haemorrhage and is not a diagnostic test for placental separation
 
-C. It estimates fetomaternal haemorrhage and is not a diagnostic test for placental separation
+C. It definitively rules out abruption when negative
 
 D. It directly measures maternal fibrinogen
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: B**
 
 - **A — Incorrect:** Contractions ka assessment clinical examination aur monitoring se hota hai; yeh test contraction strength nahi measure karta.
 
-- **B — Incorrect:** Negative result placental separation ko reliably exclude nahi karta.
+- **B — Correct:** Test maternal blood mein fetal red cells estimate karta hai; fetomaternal haemorrhage assessment mein role hai, abruption diagnose karne mein nahi.
 
-- **C — Correct:** Test maternal blood mein fetal red cells estimate karta hai; fetomaternal haemorrhage assessment mein role hai, abruption diagnose karne mein nahi.
+- **C — Incorrect:** Negative result placental separation ko reliably exclude nahi karta.
 
 - **D — Incorrect:** Fibrinogen separate coagulation laboratory assay se measure hota hai.
 
@@ -410,26 +410,26 @@ D. Risk factors indicate associations; abruption may occur without a clear preci
 
 **Difficulty:** Medium · **Priority:** Very important · **Original practice**
 
-A. Serial fetal growth assessment with indicated antenatal surveillance
+A. Routine fetal lung maturity testing at every visit
 
 B. Repeated determination of fetal sex
 
 C. Maternal height measurement at every visit
 
-D. Routine fetal lung maturity testing at every visit
+D. Serial fetal growth assessment with indicated antenatal surveillance
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: D**
 
-- **A — Correct:** Chronic placental dysfunction fetal growth restriction se associated ho sakti hai. Serial growth aur individualized surveillance plan relevant hai.
+- **A — Incorrect:** Lung maturity testing har visit par routine surveillance nahi hai.
 
 - **B — Incorrect:** Fetal sex monitoring placental function assess nahi karta.
 
 - **C — Incorrect:** Maternal height fetal growth trajectory ka substitute nahi.
 
-- **D — Incorrect:** Lung maturity testing har visit par routine surveillance nahi hai.
+- **D — Correct:** Chronic placental dysfunction fetal growth restriction se associated ho sakti hai. Serial growth aur individualized surveillance plan relevant hai.
 
 **Exam clue:** Chronic abruption can require growth surveillance.
 
@@ -511,26 +511,26 @@ D. Increased cervical mucus production
 
 **Difficulty:** Difficult · **Priority:** Very important · **Original practice**
 
-A. The trend proves haemorrhage has stopped
+A. The fall is concerning for evolving haemostatic impairment and needs urgent team review
 
 B. Pregnancy normally requires progressively falling fibrinogen during haemorrhage
 
 C. No further assessment is needed because the result is above zero
 
-D. The fall is concerning for evolving haemostatic impairment and needs urgent team review
+D. The trend proves haemorrhage has stopped
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: D**
+**Correct answer: A**
 
-- **A — Incorrect:** Fibrinogen fall haemorrhage control prove nahi karta.
+- **A — Correct:** Marked downward trend major abruption mein consumption ka concern raise karta hai; obstetric and transfusion team ko urgently inform karein.
 
 - **B — Incorrect:** Pregnancy mein fibrinogen generally elevated hota hai; acute downward trend reassuring nahi.
 
 - **C — Incorrect:** Zero se upar hona clinically sufficient reassurance nahi. Serial findings aur active bleeding assess karni chahiye.
 
-- **D — Correct:** Marked downward trend major abruption mein consumption ka concern raise karta hai; obstetric and transfusion team ko urgently inform karein.
+- **D — Incorrect:** Fibrinogen fall haemorrhage control prove nahi karta.
 
 **Exam clue:** Interpret fibrinogen trend in pregnancy, not a single nonpregnant threshold.
 
@@ -544,9 +544,9 @@ D. The fall is concerning for evolving haemostatic impairment and needs urgent t
 
 **Difficulty:** Difficult · **Priority:** Very important · **Original practice**
 
-A. Urgent obstetric delivery planning, commonly emergency caesarean in this situation
+A. Routine outpatient review next week
 
-B. Routine outpatient review next week
+B. Urgent obstetric delivery planning, commonly emergency caesarean in this situation
 
 C. Delay delivery solely for completion of a steroid course
 
@@ -555,11 +555,11 @@ D. Wait for ultrasound to demonstrate a haematoma before escalating
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: A**
+**Correct answer: B**
 
-- **A — Correct:** Persistent severe compromise aur nonimminent vaginal birth mein expedited delivery required ho sakti hai; resuscitation aur emergency operative preparation parallel hoti hain.
+- **A — Incorrect:** Outpatient review acute fetal compromise ke liye unsafe delay hoga.
 
-- **B — Incorrect:** Outpatient review acute fetal compromise ke liye unsafe delay hoga.
+- **B — Correct:** Persistent severe compromise aur nonimminent vaginal birth mein expedited delivery required ho sakti hai; resuscitation aur emergency operative preparation parallel hoti hain.
 
 - **C — Incorrect:** Steroid course complete karne ke liye indicated urgent delivery delay nahi karni chahiye.
 
@@ -579,24 +579,24 @@ D. Wait for ultrasound to demonstrate a haematoma before escalating
 
 A. Caesarean is mandatory solely because fetal death is confirmed
 
-B. Vaginal birth is often preferred, with close maternal monitoring and individualized obstetric planning
+B. Maternal coagulation testing is unnecessary after fetal death
 
 C. No delivery planning is needed until spontaneous labour regardless of bleeding
 
-D. Maternal coagulation testing is unnecessary after fetal death
+D. Vaginal birth is often preferred, with close maternal monitoring and individualized obstetric planning
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: B**
+**Correct answer: D**
 
 - **A — Incorrect:** Fetal death alone mandatory caesarean indication nahi; surgery bleeding risk badha sakti hai.
 
-- **B — Correct:** Maternal safety ke liye feasible vaginal birth often preferred hoti hai; bleeding, coagulation aur clinical status continuously guide plan.
+- **B — Incorrect:** Coagulopathy ka risk fetal death ke baad bhi present hai; maternal evaluation essential hai.
 
 - **C — Incorrect:** Abruption with fetal death serious maternal risk carry karta hai; indefinite delay appropriate nahi.
 
-- **D — Incorrect:** Coagulopathy ka risk fetal death ke baad bhi present hai; maternal evaluation essential hai.
+- **D — Correct:** Maternal safety ke liye feasible vaginal birth often preferred hoti hai; bleeding, coagulation aur clinical status continuously guide plan.
 
 **Exam clue:** With fetal death, maternal safety drives delivery route.
 
@@ -610,24 +610,24 @@ D. Maternal coagulation testing is unnecessary after fetal death
 
 **Difficulty:** Difficult · **Priority:** Very important · **Original practice**
 
-A. Hysterectomy is mandatory based on the colour alone
+A. The finding alone does not mandate hysterectomy; uterine function and haemorrhage control guide management
 
 B. Myometrial discoloration proves uterine inversion
 
-C. The finding alone does not mandate hysterectomy; uterine function and haemorrhage control guide management
+C. Hysterectomy is mandatory based on the colour alone
 
 D. All maternal observations can immediately cease
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: C**
+**Correct answer: A**
 
-- **A — Incorrect:** Couvelaire appearance alone uterus remove karne ka automatic indication nahi.
+- **A — Correct:** A contracting uterus with controlled bleeding may be preserved; operative team maternal status and haemostasis assess karti hai.
 
 - **B — Incorrect:** Uterine inversion anatomical displacement hai; discoloration usko prove nahi karti.
 
-- **C — Correct:** A contracting uterus with controlled bleeding may be preserved; operative team maternal status and haemostasis assess karti hai.
+- **C — Incorrect:** Couvelaire appearance alone uterus remove karne ka automatic indication nahi.
 
 - **D — Incorrect:** Severe abruption ke baad ongoing haemorrhage and coagulation monitoring still required hai.
 
@@ -647,22 +647,22 @@ A. Assume placental delivery immediately eliminates every bleeding risk
 
 B. Monitor only the newborn and discontinue maternal observation
 
-C. Use uterine tone as the sole measure of maternal haemorrhage
+C. Continue uterine tone, quantified bleeding and haemodynamic assessment, with indicated repeat coagulation tests and haemorrhage-team readiness
 
-D. Continue uterine tone, quantified bleeding and haemodynamic assessment, with indicated repeat coagulation tests and haemorrhage-team readiness
+D. Use uterine tone as the sole measure of maternal haemorrhage
 
 <details>
 <summary>Show answer and explanation</summary>
 
-**Correct answer: D**
+**Correct answer: C**
 
 - **A — Incorrect:** Placenta deliver hone ke baad bhi atony aur coagulopathy ke effects persist kar sakte hain.
 
 - **B — Incorrect:** Newborn care important hai, lekin maternal haemorrhage surveillance discontinue nahi karni chahiye.
 
-- **C — Incorrect:** Firm uterus ke saath bhi coagulopathic bleeding possible hai; tone alone sufficient nahi.
+- **C — Correct:** Uterine contraction, blood loss, vital signs aur indicated coagulation trends together assess karna postpartum deterioration detect karne mein help karta hai.
 
-- **D — Correct:** Uterine contraction, blood loss, vital signs aur indicated coagulation trends together assess karna postpartum deterioration detect karne mein help karta hai.
+- **D — Incorrect:** Firm uterus ke saath bhi coagulopathic bleeding possible hai; tone alone sufficient nahi.
 
 **Exam clue:** Postpartum haemorrhage can involve tone and coagulation together.
 
