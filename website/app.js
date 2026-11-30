@@ -28,7 +28,7 @@ function getMarks(){return getList('nursing-marks-v1').filter(m=>m&&typeof m.pat
 function getRecent(){return getList('nursing-recent-v1').filter(m=>m&&typeof m.path==='string'&&safe(m.path)).slice(0,6)}
 function remember(p){storage('nursing-last',p);storage('nursing-recent-v1',JSON.stringify([{path:p},...getRecent().filter(m=>m.path!==p)].slice(0,6)))}
 function themeUI(t){document.documentElement.dataset.theme=t;$('theme').textContent=t==='dark'?'☀ Light':'◐ Dark';$('theme').setAttribute('aria-label',t==='dark'?'Switch to light theme':'Switch to dark theme')}
-themeUI(storage('nursing-theme')==='dark'||(!storage('nursing-theme')&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light');
+themeUI(storage('nursing-theme')==='dark'?'dark':'light');
 $('theme').onclick=()=>{const t=document.documentElement.dataset.theme==='dark'?'light':'dark';themeUI(t);storage('nursing-theme',t)};
 function updateNavigation(){
  const active=params.get('progress')==='1'?'progress-link':params.get('metrics')==='1'?'metrics-link':path||libraryPage?'library-link':savedPage?'saved-link':resumePage?'resume':location.hash==='#bookmarks'?'saved-link':'home-link';
