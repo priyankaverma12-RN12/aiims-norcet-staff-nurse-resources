@@ -7,6 +7,12 @@ on:
       - 'Chapters/**'
       - 'Assets/**'
       - '.github/workflows/nursing-study-website-pr.yml'
+      - 'AGENTS.md'
+      - 'SKILL.md'
+      - '.github/skills/norcet-staff-nurse-github-publisher/SKILL.md'
+      - '.github/copilot-instructions.md'
+      - '.github/VIDEO-UI-AND-EXAM-PRIORITY-RULES.md'
+      - '.github/COACHING-VIDEO-COVERAGE-PLAN.md'
 permissions:
   contents: read
 concurrency:
