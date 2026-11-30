@@ -322,35 +322,35 @@ D. Ask the day nurse to defend their character in front of the patient
 
 </details>
 
-### Q015. A patient with a documented functional neurological disorder develops a sudden new unilateral weakness and facial droop unlike previous episodes. Which action is most appropriate?
+### Q015. During supervised rehabilitation for established functional motor disorder, a patient walks more smoothly while attending to a simple external task than while concentrating on each leg movement. Which nursing action best supports the physiotherapist's agreed plan?
 
 **Difficulty:** Difficult | **Priority:** High | **Exam focus:** NORCET Mains / PGIMER / HPRCA
 
-A. Assume another functional episode and wait for the next therapy session
-B. Ask the patient to prove that the weakness is genuine
-C. Activate the urgent stroke assessment pathway according to local protocol
-D. Delay assessment until the psychiatric clinician confirms the diagnosis
+A. Insist that the patient monitor every individual muscle contraction during walking
+B. Interpret the improved movement as proof that the patient has been deceiving the team
+C. Reinforce the supervised functional movement strategy with appropriate safety precautions
+D. Stop all movement practice until every symptom has resolved spontaneously
 
 <details>
 <summary>✅ Sahi answer aur explanation dekho</summary>
 
 **Correct answer: C.**
 
-**Basic concept:** FND aur doosri neurological illness ek hi patient mein coexist kar sakti hain. Sudden new focal weakness aur facial droop stroke ke warning signs ho sakte hain. Previous psychiatric diagnosis se emergency assessment delay nahi karna chahiye.
+**Basic concept:** Functional motor disorder mein movement control disturb ho sakta hai, lekin symptoms jaanbujhkar nahi banaye jaate. Kuch patients mein movement par bahut zyada conscious attention dene se difficulty badh sakti hai. Physiotherapist safe activity ke through attention ko movement se hatakar automatic movement ko retrain karne mein madad kar sakta hai.
 
-**Option A:** Ye galat hai. Previous FND diagnosis har future symptom explain nahi karta. Wait karne se possible time-sensitive stroke care delay ho sakti hai.
+**Option A:** Ye galat hai. Har muscle contraction par attention dene se is patient ki observed difficulty badh sakti hai. Nurse ko agreed specialist rehabilitation plan follow karna chahiye.
 
-**Option B:** Ye galat hai. Patient se symptoms prove karwana inappropriate hai. Nurse objective neurological findings aur emergency assessment par focus karti hai.
+**Option B:** Ye galat hai. Alag attention condition mein movement improve hona intentional deception ka proof nahi hai. Nurse ko patient ke genuine symptoms ko respect karna chahiye.
 
-**Option C:** Ye sahi hai. New stroke-like findings urgent assessment require karte hain. Local stroke pathway activate karke onset time aur clinical observations team ko communicate karna chahiye.
+**Option C:** Ye sahi hai. Physiotherapist ke individualized plan ko supervised nursing activity mein reinforce karne se patient safe functional movement ki practice kar sakta hai. Nurse fall risk aur required assistance assess karti hai aur response team ko report karti hai.
 
-**Option D:** Ye galat hai. Psychiatric confirmation ka wait karna acute neurological emergency ko delay kar sakta hai. Medical evaluation priority hai.
+**Option D:** Ye galat hai. Har symptom khatam hone ka wait karna functional rehabilitation ka goal nahi hai. Safe graded practice ko patient ki condition aur specialist plan ke according continue kiya ja sakta hai.
 
-**Clinical importance:** Diagnostic overshadowing ka matlab existing diagnosis ki wajah se nayi illness ko miss karna hai. Is risk ko avoid karna patient safety ke liye zaroori hai.
+**Clinical importance:** Nurse aur physiotherapist ek hi safe rehabilitation plan follow karte hain toh patient ko contradictory instructions kam milti hain. Improvement ko function aur safety ke terms mein document karna useful hai.
 
-**Exam clue / memory trick:** New focal deficit = urgent medical assessment, even with known FND.
+**Exam clue / memory trick:** Functional motor rehabilitation mein safe automatic movement ko encourage karo. Better movement ko deception mat samjho.
 
-**Academic reference:** [Nursing textbook reference](https://openstax.org/books/psychiatric-mental-health/pages/21-2-functional-neurological-disorder).
+**Academic reference:** [Physiotherapy for functional motor disorders: a consensus recommendation](https://jnnp.bmj.com/content/86/10/1113).
 
 </details>
 
@@ -393,7 +393,8 @@ D. Coach the patient to use a previously taught distress-tolerance skill before 
 | Q005–006, Q010 | [OpenStax 18.2](https://openstax.org/books/psychiatric-mental-health/pages/18-2-cluster-disorders-a-b-c) | Direct page retrieved |
 | Q009, Q013 | [OpenStax 18.3](https://openstax.org/books/psychiatric-mental-health/pages/18-3-nursing-care-and-treatment-approaches) | Direct page retrieved |
 | Q011 | [OpenStax 21.1](https://openstax.org/books/psychiatric-mental-health/pages/21-1-psychological-and-behavioral-factors-in-somatic-symptom-disorders) | Search-indexed academic page |
-| Q008, Q015 | [OpenStax 21.2](https://openstax.org/books/psychiatric-mental-health/pages/21-2-functional-neurological-disorder) | Direct page retrieved. Q015 stroke pathway companion source pending |
+| Q008 | [OpenStax 21.2](https://openstax.org/books/psychiatric-mental-health/pages/21-2-functional-neurological-disorder) | Direct page retrieved |
+| Q015 | [JNNP functional motor disorder physiotherapy consensus](https://jnnp.bmj.com/content/86/10/1113) | Indexed academic consensus, goal-directed automatic movement |
 | Q012 | [OpenStax 21.3](https://openstax.org/books/psychiatric-mental-health/pages/21-3-factitious-disorder) | Search-indexed academic page |
 | Q007 | [OpenStax 21.4](https://openstax.org/books/psychiatric-mental-health/pages/21-4-illness-anxiety-disorder) | Search-indexed academic page |
 | Q014, Q016 | [NCBI Bookshelf personality disorders](https://www.ncbi.nlm.nih.gov/books/NBK617009/) | Search-indexed academic text. Direct page blocked by browser check |
@@ -401,4 +402,4 @@ D. Coach the patient to use a previously taught distress-tolerance skill before 
 | Same personality topics | [JINC E-NURSING Personality disorder MCQ solution Part-1](https://www.youtube.com/watch?v=MkgUmDELQc0) | Publisher/title MCQ metadata indexed. Exact question coverage and timestamps pending |
 | HP/HPRCA paper research | [Official HPRCA archive](https://hprca.hp.gov.in/DownloadCategory.aspx), [Raman Academy 2022 post code 933 transcript](https://ramanacademy.in/previous-papers/staff-nurse-post-code-933-2022/) | No exact question/key match established. Third-party key not official. No PYQ credit |
 
-Bounded duplication checks: remaining three published Mental Health assessment banks (90 headings), prior Q001–004, Cycle02 psychosis, anxiety/OCD and trauma banks (48 headings), eight default-branch keyword searches with no results. Search is not proof of absence. Q005 cluster grouping versus individual disorder distinctions and Q008 involuntary symptoms versus Q015 emergency triage are distinct objectives. Q014 team consistency versus Q004 nurse countertransference are distinct tasks but require final proximity review. Global semantic clearance, complete video and clinical companion verification, full mock assembly, CI and publication pending.
+Bounded duplication checks: remaining three published Mental Health assessment banks (90 headings), prior Q001–004, Cycle02 psychosis, anxiety/OCD and trauma banks (48 headings), eight default-branch keyword searches with no results. Search is not proof of absence. Q005 cluster grouping versus individual disorder distinctions and Q008 involuntary symptoms versus Q015 supervised functional movement rehabilitation are distinct objectives. Q014 team consistency versus Q004 nurse countertransference are distinct tasks but require final proximity review. Original Q015 stroke-priority task overlapped published MSE Q23 and was replaced at the same ID, difficulty and key. Global semantic clearance, complete video and clinical companion verification, full mock assembly, CI and publication pending.
