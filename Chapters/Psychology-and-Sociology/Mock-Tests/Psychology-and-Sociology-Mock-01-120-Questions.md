@@ -30,6 +30,10 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 
 **Exam clue / memory trick:** Prospective = future plan.
 
+**Academic reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC4314352/ (indexed academic text checked).
+
+**Video evidence:** Specific question-level coverage and timestamp verification pending.
+
 </details>
 
 ### Q002. In a nonclinical demonstration, a student is more likely to assume someone else will help a person who dropped a stack of papers when many observers are present. Which mechanism best explains that assumption?
@@ -53,6 +57,10 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 **Basic concept and clinical importance:** Emergency teamwork mein clear role assignment aur closed-loop communication se uncertainty kam hoti hai. Actual emergencies mein immediately local response protocol follow karein. Group mein rehkar help ka wait na karein.
 
 **Exam clue / memory trick:** Many observers, someone else will act = diffusion.
+
+**Academic reference:** https://openstax.org/books/psychology-2e/pages/12-6-aggression (indexed academic text checked).
+
+**Video evidence:** Specific question-level coverage and timestamp verification pending.
 
 </details>
 
@@ -78,6 +86,10 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 
 **Exam clue / memory trick:** Local context first.
 
+**Academic reference:** https://openstax.org/books/introduction-sociology-3e/pages/3-1-what-is-culture (indexed academic text checked).
+
+**Video evidence:** Specific question-level coverage and timestamp verification pending.
+
 </details>
 
 ### Q004. During an ordinary college exhibition, volunteers use formal greetings before visitors, but rehearse and discuss mistakes privately in a preparation room. Which interpretation specifically follows Goffman's theatrical metaphor?
@@ -101,6 +113,10 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 **Basic concept and clinical importance:** Professional demeanor aur private preparation ka difference samajhna useful hai, lekin honesty aur patient confidentiality dono settings mein compulsory hain.
 
 **Exam clue / memory trick:** Audience = front. Preparation = back.
+
+**Academic reference:** https://openstax.org/books/introduction-sociology-3e/pages/4-3-social-constructions-of-reality (indexed academic text checked).
+
+**Video evidence:** Specific question-level coverage and timestamp verification pending.
 
 </details>
 
@@ -126,6 +142,10 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 
 **Exam clue / memory trick:** Sub = within larger culture.
 
+**Academic reference:** https://openstax.org/books/introduction-sociology-3e/pages/3-3-high-low-pop-sub-counter-culture-and-cultural-change (indexed academic text checked).
+
+**Video evidence:** Specific question-level coverage and timestamp verification pending.
+
 </details>
 
 ### Q006. In sociology, what is a group consisting of exactly two interacting members called?
@@ -149,6 +169,10 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 **Basic concept and clinical importance:** Two-person interaction ko samajhna nurse-patient communication ke interpersonal context mein useful hai.
 
 **Exam clue / memory trick:** Di/dy = two. Tri = three.
+
+**Academic reference:** https://openstax.org/books/introduction-sociology-3e/pages/6-key-terms (indexed academic text checked).
+
+**Video evidence:** Specific question-level coverage and timestamp verification pending.
 
 </details>
 
@@ -174,6 +198,10 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 
 **Exam clue / memory trick:** Visible but unattended.
 
+**Academic reference:** https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception (indexed academic text checked).
+
+**Video evidence:** Specific question-level coverage and timestamp verification pending.
+
 </details>
 
 ### Q008. A college applies the same published eligibility criteria to two applicants, including one personally known to the admissions officer. Which Weberian organizational feature does this most directly illustrate?
@@ -197,6 +225,10 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 **Basic concept and clinical importance:** Nursing services mein consistent policy aur individualized clinical need dono ko respect karna chahiye.
 
 **Exam clue / memory trick:** Same rule, no personal favoritism.
+
+**Academic reference:** https://openstax.org/books/introduction-sociology-3e/pages/6-3-formal-organizations (indexed academic text checked).
+
+**Video evidence:** Specific question-level coverage and timestamp verification pending.
 
 </details>
 
@@ -222,6 +254,10 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 
 **Exam clue / memory trick:** New cultural setting, unfamiliar rules.
 
+**Academic reference:** https://openstax.org/books/introduction-sociology-3e/pages/3-1-what-is-culture (indexed academic text checked).
+
+**Video evidence:** Specific question-level coverage and timestamp verification pending.
+
 </details>
 
 ### Q010. An anonymous class survey shows that most learners privately oppose an optional rule, yet most mistakenly believe that their classmates support it. Which interpretation most directly explains this shared misperception of the group's private opinions?
@@ -245,6 +281,10 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 **Basic concept and clinical importance:** Confidential feedback channels aur psychological safety concerns ko express karne mein support karte hain. Actual survey evidence ke bina staff opinions assume na karein.
 
 **Exam clue / memory trick:** Private majority mistaken about public norm.
+
+**Academic reference:** https://www.frontiersin.org/journals/social-psychology/articles/10.3389/frsps.2023.1260896/full (indexed academic text checked).
+
+**Video evidence:** Specific question-level coverage and timestamp verification pending.
 
 </details>
 
