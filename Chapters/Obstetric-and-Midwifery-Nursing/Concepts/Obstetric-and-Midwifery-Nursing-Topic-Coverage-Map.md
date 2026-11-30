@@ -53,6 +53,7 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
   - [Placental abruption](09C-Placental-Abruption.md) · [20 originals](../MCQs/09C-Placental-Abruption-20-MCQs.md) · [Evidence](../Previous-Year-Questions/09C-Placental-Abruption-Evidence.md). Independent review pending.
   - Vasa praevia: [17 additional originals](../MCQs/09D-Vasa-Praevia-17-MCQs.md) · [3 existing direct originals in 05D Q07–Q09](../MCQs/05D-Umbilical-Cord-20-MCQs.md) · [Evidence and allocation](../Previous-Year-Questions/09D-Vasa-Praevia-Evidence.md). Existing cord concepts retained; independent review pending.
 - obstetric emergencies
+  - Shoulder dystocia: [19 additional originals](../MCQs/10A-Shoulder-Dystocia-19-MCQs.md) · [07G Q18 existing recognition](../MCQs/07G-Mechanism-and-Cardinal-Movements-20-MCQs.md) · [Evidence and allocation](../Previous-Year-Questions/10A-Shoulder-Dystocia-Evidence.md). Independent review pending.
 - PPH
 - postpartum care
 - breastfeeding and family planning
