@@ -30,9 +30,9 @@ This is a structural validation candidate only. Q095, Q116 and Q119 are conditio
 - **A.** Sahi: future mein planned kaam karna yaad rehna prospective memory hai. Jaise meeting ke baad kisi ko message bhejna yaad rahe.
 - **B.** Galat: semantic memory facts aur meanings ka knowledge hai, planned action ko future mein execute karna iska defining feature nahi hai.
 - **C.** Galat: episodic memory personal past events ka recall hai, jaise kal ki class ka experience.
-- **D.** Galat: sensory memory incoming sensory information ko bahut chhote samay tak rakhti hai; delayed intention alag process hai.
+- **D.** Galat: sensory memory incoming sensory information ko bahut chhote samay tak rakhti hai. Delayed intention alag process hai.
 
-**Basic concept and clinical importance:** Future intention ko reliably complete karne ke liye written task list aur approved reminders helpful hain; memory alone par safety-critical nursing tasks depend nahi karne chahiye.
+**Basic concept and clinical importance:** Future intention ko reliably complete karne ke liye written task list aur approved reminders helpful hain. Memory alone par safety-critical nursing tasks depend nahi karne chahiye.
 
 **Exam clue / memory trick:** Prospective = future plan.
 
@@ -54,9 +54,9 @@ This is a structural validation candidate only. Q095, Q116 and Q119 are conditio
 - **A.** Galat: social comparison mein insaan apni ability ya opinion ko dusron se compare karta hai. Yahan helping ki zimmedari dusron par chhodne ki assumption hai.
 - **B.** Sahi: kai log present hone par har individual ko lag sakta hai ki koi aur help karega. Isi ko responsibility ka diffusion kehte hain.
 - **C.** Galat: classical conditioning mein stimulus pairing se learned response banta hai. Scenario mein pairing nahi di gayi.
-- **D.** Galat: self-serving attribution mein success aur failure ko apne benefit ke hisab se explain karne ki tendency hoti hai; yahan task responsibility ka issue hai.
+- **D.** Galat: self-serving attribution mein success aur failure ko apne benefit ke hisab se explain karne ki tendency hoti hai. Yahan task responsibility ka issue hai.
 
-**Basic concept and clinical importance:** Emergency teamwork mein clear role assignment aur closed-loop communication se uncertainty kam hoti hai. Actual emergencies mein immediately local response protocol follow karein; group mein rehkar help ka wait na karein.
+**Basic concept and clinical importance:** Emergency teamwork mein clear role assignment aur closed-loop communication se uncertainty kam hoti hai. Actual emergencies mein immediately local response protocol follow karein. Group mein rehkar help ka wait na karein.
 
 **Exam clue / memory trick:** Many observers, someone else will act = diffusion.
 
@@ -75,12 +75,12 @@ This is a structural validation candidate only. Q095, Q116 and Q119 are conditio
 
 **Correct: C. Cultural relativism**
 
-- **A.** Galat: Ethnocentrism mein apne culture ke standards se doosre culture ko judge kiya jata hai; student pehle local meaning samajh raha hai.
-- **B.** Galat: Xenocentrism mein doosre culture ko apne se superior maana jata hai; yahan superiority ka judgment nahi hai.
+- **A.** Galat: Ethnocentrism mein apne culture ke standards se doosre culture ko judge kiya jata hai. Student pehle local meaning samajh raha hai.
+- **B.** Galat: Xenocentrism mein doosre culture ko apne se superior maana jata hai. Yahan superiority ka judgment nahi hai.
 - **C.** Sahi: Cultural relativism ka matlab custom ko uske own social context mein samajhna hai. Iska matlab harmful practice ko approve karna nahi hai.
 - **D.** Galat: Cultural lag technology ya material culture badalne ke baad norms ke comparatively slow adjustment ko kehte hain.
 
-**Basic concept and clinical importance:** Patient ki cultural preference samajhne se respectful communication improve hota hai; safety, consent aur applicable law phir bhi maintain karna hai.
+**Basic concept and clinical importance:** Patient ki cultural preference samajhne se respectful communication improve hota hai. Safety, consent aur applicable law phir bhi maintain karna hai.
 
 **Exam clue / memory trick:** Local context first.
 
@@ -99,14 +99,14 @@ This is a structural validation candidate only. Q095, Q116 and Q119 are conditio
 
 **Correct: D. The public interaction and private preparation illustrate front-stage and back-stage regions respectively.**
 
-- **A.** Galat: Biological maturation physical ya developmental change ko kehte hain; scenario mein social presentation badal rahi hai.
+- **A.** Galat: Biological maturation physical ya developmental change ko kehte hain. Scenario mein social presentation badal rahi hai.
 - **B.** Galat: Downward mobility social position ke lower level par jane ko kehte hain. Private rehearsal se social rank change nahi dikhaya gaya.
-- **C.** Galat: Public role ek specific audience ke samne presentation hai; isse poori private identity establish nahi hoti.
+- **C.** Galat: Public role ek specific audience ke samne presentation hai. Isse poori private identity establish nahi hoti.
 - **D.** Sahi: Goffman social interaction ko stage se compare karte hain. Front stage audience ke samne performance hai, back stage us performance ki private preparation ka region hai.
 
 **Basic concept and clinical importance:** Professional demeanor aur private preparation ka difference samajhna useful hai, lekin honesty aur patient confidentiality dono settings mein compulsory hain.
 
-**Exam clue / memory trick:** Audience = front; preparation = back.
+**Exam clue / memory trick:** Audience = front. Preparation = back.
 
 </details>
 
@@ -123,12 +123,12 @@ This is a structural validation candidate only. Q095, Q116 and Q119 are conditio
 
 **Correct: A. Subculture**
 
-- **A.** Sahi: Subculture wider society ke andar distinctive shared interests ya customs wala group hai; dominant culture ko oppose karna necessary nahi hai.
-- **B.** Galat: Counterculture dominant norms ya values ka active rejection karti hai; stem mein rejection required nahi hai.
+- **A.** Sahi: Subculture wider society ke andar distinctive shared interests ya customs wala group hai. Dominant culture ko oppose karna necessary nahi hai.
+- **B.** Galat: Counterculture dominant norms ya values ka active rejection karti hai. Stem mein rejection required nahi hai.
 - **C.** Galat: Stratification resources aur social positions ki hierarchical ranking hai, cultural subgroup ka naam nahi.
 - **D.** Galat: Mobility social position mein movement hai, distinctive customs wale group ki classification nahi.
 
-**Basic concept and clinical importance:** Patients ke group membership ke basis par fixed assumptions na banayein; individual preference poochhein.
+**Basic concept and clinical importance:** Patients ke group membership ke basis par fixed assumptions na banayein. Individual preference poochhein.
 
 **Exam clue / memory trick:** Sub = within larger culture.
 
@@ -148,13 +148,13 @@ This is a structural validation candidate only. Q095, Q116 and Q119 are conditio
 **Correct: B. Dyad**
 
 - **A.** Galat: Triad teen interacting members ka group hai, do ka nahi.
-- **B.** Sahi: Dyad do logon ka group hota hai; ek member leave kare to original two-person group khatam ho jata hai.
+- **B.** Sahi: Dyad do logon ka group hota hai. Ek member leave kare to original two-person group khatam ho jata hai.
 - **C.** Galat: Aggregate ek jagah maujood logon ka collection ho sakta hai, defined two-member interaction zaroori nahi.
-- **D.** Galat: Category shared characteristic ke basis par classify karti hai; members ka interact karna zaroori nahi.
+- **D.** Galat: Category shared characteristic ke basis par classify karti hai. Members ka interact karna zaroori nahi.
 
 **Basic concept and clinical importance:** Two-person interaction ko samajhna nurse-patient communication ke interpersonal context mein useful hai.
 
-**Exam clue / memory trick:** Di/dy = two; tri = three.
+**Exam clue / memory trick:** Di/dy = two. Tri = three.
 
 </details>
 
@@ -174,7 +174,7 @@ This is a structural validation candidate only. Q095, Q116 and Q119 are conditio
 - **A.** Galat: Sensory adaptation steady stimulation ki sensitivity kam hone se related hai. Yahan unexpected visible icon ko attention nahi mila.
 - **B.** Galat: Retroactive interference mein newer learning purani information ke recall ko disrupt karti hai. Is task mein recall interference demonstrate nahi hua.
 - **C.** Sahi: Inattentional blindness mein attention ek task par focused hone se otherwise visible unexpected stimulus notice nahi hota.
-- **D.** Galat: Visual acuity test ki information nahi di gayi; missed icon alone se visual impairment diagnose nahi kar sakte.
+- **D.** Galat: Visual acuity test ki information nahi di gayi. Missed icon alone se visual impairment diagnose nahi kar sakte.
 
 **Basic concept and clinical importance:** Interruptions aur narrow attention se simulated errors ho sakte hain. Standard verification steps aur interruption management use karna important hai.
 
@@ -219,9 +219,9 @@ This is a structural validation candidate only. Q095, Q116 and Q119 are conditio
 
 **Correct: A. Culture shock**
 
-- **A.** Sahi: Culture shock unfamiliar cultural norms ke beech confusion ya discomfort ko describe karta hai; experience har person mein different ho sakta hai.
+- **A.** Sahi: Culture shock unfamiliar cultural norms ke beech confusion ya discomfort ko describe karta hai. Experience har person mein different ho sakta hai.
 - **B.** Galat: Cultural diffusion ideas ya practices ka groups ke beech spread hona hai, individual disorientation nahi.
-- **C.** Galat: Social sanction kisi behavior par social reward ya penalty hai; unfamiliar norms ka adjustment experience alag hai.
+- **C.** Galat: Social sanction kisi behavior par social reward ya penalty hai. Unfamiliar norms ka adjustment experience alag hai.
 - **D.** Galat: Achieved status effort ya achievement se acquired position hai, adjustment difficulty ka term nahi.
 
 **Basic concept and clinical importance:** New environment mein orientation, interpreter support aur respectful explanation patient aur staff dono ko help kar sakte hain.
@@ -245,10 +245,10 @@ This is a structural validation candidate only. Q095, Q116 and Q119 are conditio
 
 - **A.** Galat: Informational influence mein dusron ki information ko evidence maana jata hai, lekin yahan key fact group ki actual private opinion ka systematic wrong estimate hai.
 - **B.** Sahi: Pluralistic ignorance mein many members apne private views ko uncommon samajhte hain jabki actually others bhi similar views rakhte hain. Anonymous survey misperception reveal kar sakta hai.
-- **C.** Galat: False consensus generally apni view ko dusron mein zyada common assume karna hai. Yahan learners majority opposition ko underestimate kar rahe hain; correct estimate bhi nahi hai.
+- **C.** Galat: False consensus generally apni view ko dusron mein zyada common assume karna hai. Yahan learners majority opposition ko underestimate kar rahe hain. Correct estimate bhi nahi hai.
 - **D.** Galat: Social loafing group effort kam hone ka phenomenon hai. Stem opinion distribution ki incorrect perception assess karta hai, effort nahi.
 
-**Basic concept and clinical importance:** Confidential feedback channels aur psychological safety concerns ko express karne mein support karte hain; actual survey evidence ke bina staff opinions assume na karein.
+**Basic concept and clinical importance:** Confidential feedback channels aur psychological safety concerns ko express karne mein support karte hain. Actual survey evidence ke bina staff opinions assume na karein.
 
 **Exam clue / memory trick:** Private majority mistaken about public norm.
 
@@ -328,7 +328,7 @@ This is a structural validation candidate only. Q095, Q116 and Q119 are conditio
 - **C.** Galat: spontaneous recovery mein rest interval ke baad response wapas aa sakta hai. Yahan explicitly different stimulus dene ke baad original tone par renewed response assess hua hai.
 - **D.** Sahi: habituation repeated stimulus par response kam hone ko kehte hain, jab yeh change sensory adaptation ya fatigue se explain na ho. Different stimulus ke baad original stimulus ka habituated response badhna dishabituation hai.
 
-**Basic concept and clinical importance:** Yeh nonclinical learning demonstration hai. Is concept ko patient alarm ignore karne ka justification nahi banana chahiye; clinical alarms ko policy ke according assess karein.
+**Basic concept and clinical importance:** Yeh nonclinical learning demonstration hai. Is concept ko patient alarm ignore karne ka justification nahi banana chahiye. Clinical alarms ko policy ke according assess karein.
 
 **Exam clue / memory trick:** New stimulus restores response to old stimulus = dishabituation.
 
@@ -444,7 +444,7 @@ This is a structural validation candidate only. Q095, Q116 and Q119 are conditio
 
 **Exam clue / memory trick:** Different circles ko jodne wali tie nayi information la sakti hai.
 
-**Reference:** https://www.journals.uchicago.edu/doi/10.1086/225469 ; https://www.annualreviews.org/content/journals/10.1146/annurev-soc-030921-034152
+**Reference:** https://www.journals.uchicago.edu/doi/10.1086/225469 and https://www.annualreviews.org/content/journals/10.1146/annurev-soc-030921-034152
 
 **Video:** Question-specific verification pending.
 
@@ -472,7 +472,7 @@ This is a structural validation candidate only. Q095, Q116 and Q119 are conditio
 
 **Exam clue / memory trick:** Encoding task aur retrieval task ka match matters.
 
-**Reference:** https://eric.ed.gov/?id=EJ171929 ; https://doi.org/10.1016/S0022-5371(77)80016-9
+**Reference:** https://eric.ed.gov/?id=EJ171929 and https://doi.org/10.1016/S0022-5371(77)80016-9
 
 **Video:** Question-specific verification pending.
 
