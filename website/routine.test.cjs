@@ -95,8 +95,8 @@ console.log('V12.7 exact daily outcomes, legacy unknowns, skip-only tests, repea
 
 const {rollingStudyStats}=require('./routine.js');
 const rolling=rollingStudyStats(perf,{[other]:{slots:50,at:new Date(2026,10,28,12).toISOString()}},day);
-assert.equal(rolling.days.length,7);assert.equal(rolling.days[0].day,'2026-11-22');assert.equal(rolling.days[6].day,day);
-assert.equal(rolling.days[6].solved,4);assert.equal(rolling.days[6].studied,54);assert.equal(rolling.days[6].unknown,1);assert.equal(rolling.days[6].unanswered,13);
+assert.equal(rolling.days.length,7);assert.equal(rolling.days[0].day,day);assert.equal(rolling.days[6].day,'2026-11-22');assert.deepEqual(rolling.days.map(v=>v.day),Array.from({length:7},(_,i)=>offsetDay(day,-i)));
+assert.equal(rolling.days[0].solved,4);assert.equal(rolling.days[0].studied,54);assert.equal(rolling.days[0].unknown,1);assert.equal(rolling.days[0].unanswered,13);
 assert.equal(rolling.total.solved,6);assert.equal(rolling.total.studied,56);assert.equal(rolling.total.accuracy,80);assert.equal(rolling.total.activeDays,2);assert.equal(rolling.total.goalDays,1);
 assert.equal(rollingStudyStats(emptyRoutine(),{},day).total.accuracy,null);
 console.log('V12.7 rolling seven-day history, weighted accuracy, manual credits and active/goal days passed.');
@@ -124,3 +124,13 @@ assert.equal(monthlyResult.answered,5);assert.equal(monthlyResult.correct,3);ass
 assert.equal(calendarStudyStats(monthOutcomes,{},'2025-12-31').months['2026-01'],undefined);
 assert.equal(JSON.stringify(monthOutcomes),historyBefore);
 console.log('Monthly weighted accuracy, historical unknowns, skip-only days, deduplication and future exclusion passed.');
+
+const {rollingMonthKeys,rollingYearStudyStats}=require('./routine.js');
+assert.deepEqual(rollingMonthKeys('2026-11-30'),['2026-11','2026-10','2026-09','2026-08','2026-07','2026-06','2026-05','2026-04','2026-03','2026-02','2026-01','2025-12']);
+assert.equal(rollingMonthKeys('2027-01-31')[11],'2026-02');
+const annual=rollingYearStudyStats(calendarStudyStats(monthOutcomes,{},'2026-11-30'));
+assert.equal(annual.total.answered,6);assert.equal(annual.total.correct,4);assert.equal(annual.total.incorrect,1);assert.equal(annual.total.unknown,1);assert.equal(annual.total.unanswered,2);assert.equal(annual.total.accuracy,80);
+assert.equal(rollingYearStudyStats(calendarStudyStats(monthOutcomes,{},'2026-12-31')).total.answered,1);
+assert.equal(rollingYearStudyStats(calendarStudyStats(emptyRoutine(),{},'2026-11-30')).total.accuracy,null);
+assert.equal(JSON.stringify(monthOutcomes),historyBefore);
+console.log('Newest-first seven days, rolling twelve month boundaries, weighted annual outcomes and retained history passed.');

@@ -11,11 +11,11 @@ function metricCard(label,value){const c=node('div',undefined,'metric-tile');c.a
 function mountStudyHistory(){
  const host=$('metrics-personal');if(!host)return;
  const title=node('div',undefined,'history-heading'),copy=node('div');copy.append(node('h2','Questions solved'));
- const yearLabel=node('label','History year'),year=node('select');year.id='study-history-year';yearLabel.htmlFor=year.id;yearLabel.append(year);title.append(copy);
- const periods=node('div',undefined,'history-periods'),history=node('div',undefined,'history-months');history.id='study-month-history';history.setAttribute('aria-label','Monthly study history');const legend=node('p','Solved = distinct answered questions per bank per day; total seen = solved + recorded unanswered in submitted tests. Correct and incorrect percentages use graded answers only. Unanswered percentage uses total seen. Accuracy = correct / graded answers. Marked done is separate self-reported study, never a score. Older answers without recorded results are shown as unknown.','muted history-note');
- const limits=node('p','Only saved browser history is shown. Older daily records removed by previous versions cannot be recovered. Future months are shown as a dash.','muted history-note');
- const monthDetails=node('details',undefined,'history-disclosure');monthDetails.append(node('summary','Monthly history'),yearLabel,history);const info=node('details',undefined,'history-disclosure');info.append(node('summary','About activity counts'),legend,limits);host.replaceChildren(title,periods,monthDetails,info);
- let selected=localDay().slice(0,4);
+ const yearLabel=node('label','History range'),year=node('select');year.id='study-history-year';yearLabel.htmlFor=year.id;yearLabel.append(year);title.append(copy);
+ const periods=node('div',undefined,'history-periods'),annual=node('section',undefined,'history-year-summary'),history=node('div',undefined,'history-months');history.id='study-month-history';history.setAttribute('aria-label','Monthly study history');const legend=node('p','Solved = distinct answered questions per bank per day; total seen = solved + recorded unanswered in submitted tests. Correct and incorrect percentages use graded answers only. Unanswered percentage uses total seen. Accuracy = correct / graded answers. Marked done is separate self-reported study, never a score. Older answers without recorded results are shown as unknown.','muted history-note');
+ const limits=node('p','Only saved browser history is shown. Older daily records removed by previous versions cannot be recovered. The default history covers this month and the previous 11 months. Select a calendar year to view older records. Future months in a selected year are shown as a dash.','muted history-note');
+ const monthDetails=node('details',undefined,'history-disclosure');monthDetails.append(node('summary','Monthly history'),yearLabel,history);const info=node('details',undefined,'history-disclosure');info.append(node('summary','About activity counts'),legend,limits);annual.setAttribute('aria-label','Last 12 months study totals');host.replaceChildren(title,periods,annual,monthDetails,info);
+ let selected='rolling';
  const fmt=n=>Number(n||0).toLocaleString('en-IN');
  function outcomeGrid(v,future=false,showSolved=false){
   const grid=node('div',undefined,'history-outcome-grid'),solved=v?.answered||0,skips=v?.unanswered||0,graded=v?.graded||0,unknown=v?.unknown||0,total=solved+skips;
@@ -26,19 +26,23 @@ function mountStudyHistory(){
  function render(){
   const data=calendarStudyStats(loadRoutine(),currentStudyMarks()),now=data.today.slice(0,4);
   const years=[...new Set([String(Number(now)+1),now,String(Number(now)-1),String(Number(now)-2),String(Number(now)-3),...Object.keys(data.months).map(m=>m.slice(0,4))])].sort().reverse();
-  if(!years.includes(selected))selected=now;
-  if([...year.options].map(o=>o.value).join()!==years.join()){year.replaceChildren();for(const y of years){const o=node('option',y);o.value=y;year.append(o)}}
+  const choices=['rolling',...years];if(!choices.includes(selected))selected='rolling';
+  if([...year.options].map(o=>o.value).join()!==choices.join()){year.replaceChildren();for(const y of choices){const o=node('option',y==='rolling'?'Last 12 months':y);o.value=y;year.append(o)}}
   year.value=selected;
   periods.replaceChildren();
   for(const [key,label,value,range] of [['today','Today',data.daily,data.today],['week','This week',data.weekly,data.monday+' to '+data.today],['month','This month',data.monthly,data.today.slice(0,7)]]){
    const card=node('div',undefined,'history-period');card.dataset.period=key;
    card.append(node('span',label),node('strong',fmt(value.answered),'history-solved'),node('small','MCQs solved','history-unit'));if(value.extra)card.append(node('small','+'+fmt(value.extra)+' marked done','history-marked'));card.append(outcomeGrid(value));if(value.unknown)card.append(node('small',fmt(value.unknown)+' ungraded answers','history-unknown'));card.title=range;periods.append(card);
   }
+  const lastYear=rollingYearStudyStats(data),value=lastYear.total,monthName=key=>new Date(key+'-01T12:00:00').toLocaleDateString('en-IN',{month:'short',year:'numeric'});
+  annual.replaceChildren(node('h3','Last 12 months'),node('p',monthName(lastYear.keys[11])+' – '+monthName(lastYear.keys[0])+' (to date)','history-year-range'),node('strong',fmt(value.answered)+' MCQs solved','history-year-solved'),node('small',fmt(value.activeDays)+' active days · '+fmt(value.total)+' studied'+(value.extra?' · '+fmt(value.extra)+' marked done':''),'history-month-detail'),outcomeGrid(value,false,true));
+  if(value.unknown)annual.append(node('small',fmt(value.unknown)+' solved with no recorded result','history-unknown'));
   history.replaceChildren();
-  const max=Math.max(1,...Object.entries(data.months).filter(([m])=>m.startsWith(selected+'-')).map(([,v])=>v.answered));
-  for(let i=1;i<=12;i++){
-   const key=selected+'-'+String(i).padStart(2,'0'),stats=data.months[key],future=key>data.today.slice(0,7),row=node('div',undefined,'history-month');row.dataset.month=key;
-   const name=new Date(Number(selected),i-1,1).toLocaleDateString('en-IN',{month:'short'});
+  const keys=selected==='rolling'?lastYear.keys:Array.from({length:12},(_,i)=>selected+'-'+String(12-i).padStart(2,'0'));
+  const max=Math.max(1,...keys.map(key=>data.months[key]?.answered||0));
+  for(const key of keys){
+   const stats=data.months[key],future=key>data.today.slice(0,7),row=node('div',undefined,'history-month');row.dataset.month=key;
+   const name=monthName(key);
    const label=node('span',name,'history-month-name'),bar=node('div',undefined,'history-month-bar'),fill=node('span');bar.setAttribute('aria-hidden','true');fill.style.width=((stats?.answered||0)*100/max)+'%';bar.append(fill);
    const value=node('strong',future?'—':fmt(stats?.answered||0),'history-month-solved');
    const detail=node('small',future?'Upcoming':stats?fmt(stats.activeDays)+(stats.activeDays===1?' active day · ':' active days · ')+fmt(stats.total)+' studied'+(stats.extra?' · '+fmt(stats.extra)+' marked done':''):'No saved activity','history-month-detail');

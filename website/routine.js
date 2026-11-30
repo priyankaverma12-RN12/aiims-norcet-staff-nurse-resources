@@ -47,6 +47,17 @@ function calendarStudyStats(d,marks,today=localDay()){
  }
  return {daily,weekly,monthly,months,monday,today};
 }
+// Rolling 12 calendar months, including this partial month, in local-date order.
+function rollingMonthKeys(today=localDay()){
+ const [year,month]=today.split('-').map(Number);
+ return Array.from({length:12},(_,i)=>localDay(new Date(year,month-1-i,1,12)).slice(0,7));
+}
+function rollingYearStudyStats(data){
+ const keys=rollingMonthKeys(data.today),total={answered:0,extra:0,total:0,activeDays:0,correct:0,incorrect:0,unanswered:0,unknown:0,graded:0,accuracy:null};
+ for(const key of keys){const v=data.months[key];if(!v)continue;for(const k of ['answered','extra','total','activeDays','correct','incorrect','unanswered','unknown'])total[k]+=v[k]||0}
+ total.graded=total.correct+total.incorrect;total.accuracy=total.graded?100*total.correct/total.graded:null;
+ return {keys,total};
+}
 // The legacy revision schedule encodes the last checked date: correct +3 days, wrong +1.
 // Recover only when the exact question also appears in the matching dated solved history.
 // Never project today's correctness backwards or invent skipped attempts.
@@ -92,7 +103,7 @@ function performanceStudyStats(d,today=localDay()){
  return {daily,weekly,monthly};
 }
 function rollingStudyStats(d,marks,today=localDay()){
- const days=Array.from({length:7},(_,i)=>{const day=offsetDay(today,i-6),study=dailyStudyStats(d,marks,day),performance=performanceStudyStats(d,day).daily;return {...performance,day,studied:study.total,extra:study.extra,topics:study.topics}});
+ const days=Array.from({length:7},(_,i)=>{const day=offsetDay(today,-i),study=dailyStudyStats(d,marks,day),performance=performanceStudyStats(d,day).daily;return {...performance,day,studied:study.total,extra:study.extra,topics:study.topics}});
  const total={studied:0,solved:0,correct:0,incorrect:0,unanswered:0,unknown:0,graded:0,activeDays:0,goalDays:0};
  for(const v of days){for(const key of ['studied','solved','correct','incorrect','unanswered','unknown','graded'])total[key]+=v[key];total.activeDays+=Number(v.studied>0||v.topics>0);total.goalDays+=Number(v.studied>=DAILY_MCQ_GOAL)}
  total.accuracy=total.graded?100*total.correct/total.graded:null;
@@ -195,4 +206,4 @@ function drawRoutine(data){
  const mistakes=reviewRecords.map(f=>({f,n:(f.questionKeys||[]).filter(k=>d.banks[f.path]?.questions?.[k]?.right===false).length})).filter(x=>x.n>0).sort((a,b)=>b.n-a.n);if(mistakes.length){const card=node('a',undefined,'daily-action mistakes-action');card.href=route(mistakes[0].f.path)+'&session=mistakes';card.append(node('strong','Learn from your mistakes'),node('span',knownTitle(mistakes[0].f.path)),node('small',mistakes[0].n+' questions to try again →'));actions.append(card)}
  const progressLink=node('a','View my chapter and topic progress →','daily-progress-link');progressLink.href='./?progress=1';panel.append(actions,weekly,progressLink);
 }
-if(typeof module!=='undefined')module.exports={localDay,offsetDay,emptyRoutine,routineCount,updateRoutine,bankProgress,quickItems,practiceKey,missedItems,dailyStudyStats,dailyGoalFeedback,DAILY_MCQ_GOAL,loadRoutine,saveRoutine,currentRevisionCount,calendarStudyStats,performanceStudyStats,rollingStudyStats,recoverLegacyOutcomes,outcomePercent};
+if(typeof module!=='undefined')module.exports={localDay,offsetDay,emptyRoutine,routineCount,updateRoutine,bankProgress,quickItems,practiceKey,missedItems,dailyStudyStats,dailyGoalFeedback,DAILY_MCQ_GOAL,loadRoutine,saveRoutine,currentRevisionCount,calendarStudyStats,performanceStudyStats,rollingStudyStats,rollingMonthKeys,rollingYearStudyStats,recoverLegacyOutcomes,outcomePercent};
