@@ -115,7 +115,11 @@ def verify_video_folders(page):
         video_count=page.evaluate("async kind=>{const d=await getMetrics();return new Set(d.videoCatalog['Nursing-Foundations'].filter(v=>v.kind===kind).map(v=>v.id)).size}",kind)
         count_label={"theory":"YouTube theory lecture","mcq":"YouTube MCQ practice video","pyq":"YouTube PYQ discussion video"}[kind]
         expect(group.locator(":scope > summary .section-count-title .study-tag")).to_have_text({"theory":"Theory","mcq":"MCQ","pyq":"PYQ"}[kind])
-        expect(group.locator(":scope > summary .progress-inventory-label")).to_contain_text(f"{video_count} {count_label}{'s' if video_count!=1 else ''}")
+        expect(group.locator(":scope > summary .section-video-count")).to_have_attribute("aria-label",f"{video_count} {count_label}{'s' if video_count!=1 else ''}")
+        expect(group.locator(":scope > summary .section-video-count")).to_contain_text(f"{video_count} video")
+        expect(group.locator(":scope > summary .section-video-count .youtube-play-icon")).to_be_visible()
+        assert group.locator(":scope > summary").evaluate("""e=>{const title=e.querySelector('.section-count-title').getBoundingClientRect(),counts=e.querySelector('.section-count-inventory').getBoundingClientRect();return counts.left>=title.right-2&&Math.abs(title.top-counts.top)<Math.max(title.height,counts.height)&&e.getBoundingClientRect().height<=100}"""),"Section labels and counts must fit in a compact side-by-side row"
+
         expect(group.locator(":scope > summary .section-video-status")).to_have_text(f"0 / {video_count} videos done")
 
         if group.get_attribute("open") is None:
