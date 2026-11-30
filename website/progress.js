@@ -60,7 +60,7 @@ function clearScope(marks,routine,paths){
  for(const p of paths){delete marks[p];delete routine.banks[p]}return {marks,routine};
 }
 function resetCompletionScope(records,label){
- if(!confirm('Reset '+label+'? This clears your completed marks, answered questions and revision reminders here. Questions answered today still count toward your daily history. Manual completion credit will be removed. Your bookmarks and saved test results stay safe.'))return false;
+ if(!confirm('Reset '+label+'?\n\nClears completion, checked questions and revision reminders. Keeps daily history, bookmarks and saved test results.'))return false;
  const old=loadCompletion(),d=loadCompletion(),routine=loadRoutine();clearScope(d,routine,records.map(r=>r.path));
  if(!writeCompletion(d)){alert('Your browser could not reset progress.');return false}
  if(!saveRoutine(routine)){writeCompletion(old);alert('Your browser could not reset question progress.');return false}
@@ -369,7 +369,7 @@ const marks=loadCompletion(),routine=loadRoutine(),scoped=scope(),s=completionSu
  }
  chapter.onchange=()=>{const u=new URL(location.href);if(chapter.value)u.searchParams.set('chapter',chapter.value);else u.searchParams.delete('chapter');history.replaceState(history.state,'',u.href);draw(true)};
  kind.onchange=()=>draw(true);query.oninput=()=>draw(true);filter.onchange=()=>draw(true);$('clear-progress').onclick=()=>{chapter.value='';kind.value='';filter.value='';query.value='';chapter.onchange();query.focus()};
- $('reset-progress').onclick=()=>resetCompletionScope(scope(),chapter.value?'this chapter':'all tracked chapters');
+ const resetAll=$('reset-progress'),resetScope=$('reset-progress-scope');function syncResetScope(){resetAll.textContent=chapter.value?'Reset chapter progress':'Reset all progress';resetScope.textContent=chapter.value?'Selected: '+chapter.options[chapter.selectedIndex].textContent:'All chapters selected.'}syncResetScope();chapter.addEventListener('change',syncResetScope);resetAll.onclick=()=>resetCompletionScope(scope(),chapter.value?'this chapter':'all tracked chapters');
  document.addEventListener('study-progress-change',()=>draw());draw(true);
 }
 if(typeof module!=='undefined')module.exports={resourceInScope,scopedInventoryRecords,uniqueVideoCount,scopedVideoCounts,videoCountText,sectionResourceText,parseVideoRecent,parseVideoDone,validVideoId,videoProvider,chapterStudyPriority,priorityNames,completionRecords,completionState,completionSummary,clearScope,countSlots,mockSummary,mockCountText,inventoryLabelParts,progressTagInfo,resourceProgressPercent,aggregateProgress,theoryRecords,theoryCountText};

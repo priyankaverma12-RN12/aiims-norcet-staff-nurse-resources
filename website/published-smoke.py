@@ -173,9 +173,10 @@ def verify_video_folders(page):
 
         if group.get_attribute("open") is None:
             group.locator(":scope > summary").click()
-        assert group.evaluate("e=>parseFloat(getComputedStyle(e).borderInlineStartWidth)>=4")
+        assert group.evaluate("e=>parseFloat(getComputedStyle(e).borderInlineStartWidth)===3")
         folder=group.locator(f'.progress-video-folder[data-video-kind="{kind}"]')
         expect(folder).to_be_visible()
+        assert folder.evaluate("e=>parseFloat(getComputedStyle(e).borderInlineStartWidth)===2")
         expect(folder.locator(":scope > summary .youtube-play-icon")).to_be_visible()
         expect(folder.locator(":scope > summary .video-chevron")).to_be_visible()
         if page.viewport_size["width"]<=600:
@@ -549,14 +550,20 @@ with sync_playwright() as p:
         expect(page.locator(".daily-progress-label strong")).to_have_text("44 / 50 MCQs",timeout=30000)
         expect(page.locator(".daily-count-breakdown")).to_contain_text("1 answered here")
         expect(page.locator(".daily-count-breakdown")).to_contain_text("43 more marked done")
-        # Mark/unmark from a recent card on the home screen must refresh the goal without navigation.
+        # Home recent cards are navigation-only; full completion controls remain on Resume.
         if page.locator("#recent-panel").get_attribute("open") is None:
             page.locator("#recent-panel > summary").click()
+        expect(page.locator("#recent .recent-card").first).to_be_visible()
+        expect(page.locator("#home .recent-entry input, #home .recent-labels")).to_have_count(0)
+        go({"resume":"1"})
         recent=page.locator("#recent .tracked-resource-card").filter(has=page.locator("a[href*='Day-01-Complete-Respiratory-Anatomy-Physiology.md']")).first
         expect(recent.locator("input[type=checkbox]")).to_be_checked()
         recent.locator("input[type=checkbox]").uncheck()
+        page.goto(base+"?build="+commit)
         expect(page.locator(".daily-progress-label strong")).to_have_text("1 / 50 MCQs")
+        go({"resume":"1"})
         recent.locator("input[type=checkbox]").check()
+        page.goto(base+"?build="+commit)
         expect(page.locator(".daily-progress-label strong")).to_have_text("44 / 50 MCQs")
         # Verify unmark/reset without corrupting the subsequent existing regression.
         go({"doc":sample.rsplit("/",1)[0]+"/"})
