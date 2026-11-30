@@ -77,3 +77,7 @@ assert.deepEqual([...parseVideoDone('["W3PHS7Akq4k","W3PHS7Akq4k","bad",null]')]
 assert.equal(parseVideoDone('{broken').size,0);
 assert.equal(parseVideoDone('{}').size,0);
 console.log('Video completion IDs are deduplicated and malformed saved values are safe.');
+
+const {parseVideoRecent}=require('./progress.js');
+assert.deepEqual(parseVideoRecent('[{"id":"W3PHS7Akq4k","title":"Neurological practice","kind":"mcq","chapter":"Neurological-System"},{"id":"bad","kind":"theory"}]'),[{id:'W3PHS7Akq4k',title:'Neurological practice',kind:'mcq',chapter:'Neurological-System'}]);
+assert.deepEqual(parseVideoRecent('invalid'),[]);
