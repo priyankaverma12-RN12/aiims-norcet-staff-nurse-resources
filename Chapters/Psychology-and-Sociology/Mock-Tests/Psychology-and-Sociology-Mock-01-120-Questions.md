@@ -2516,10 +2516,10 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 
 **Candidate ID:** PSY-M01-089 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate
 
-- **A.** Compare ratings of different technical performances after showing assessors the same introductory clip
-- **B.** Compare assessors' ratings of communication warmth after showing them different introductory clips
+- **A.** Show both groups the same introductory clip, but let each group rate a different technical performance from the trainee using the rubric
+- **B.** Randomly assign assessors to the warm or neutral introductory clips, then compare communication-warmth ratings using the same rating criteria
 - **C.** Randomly assign assessors to warm or neutral introductions by the same trainee, then compare ratings of identical technical footage using the same rubric
-- **D.** Compare overall ratings after telling assessors which introduction is expected to produce higher scores
+- **D.** Show assessors both introductions and tell them which is expected to raise scores, then compare their overall ratings of the trainee
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
@@ -3325,10 +3325,10 @@ https://pubmed.ncbi.nlm.nih.gov/37079822/
 
 **Candidate ID:** PSY-M01-117 | **Difficulty:** Medium | **Priority:** Important (editorial curriculum relevance) | **Provenance:** Original mock candidate
 
-- **A.** Compare only the average scores given by the assessor and other assessors
-- **B.** Count the number of middle ratings without considering the performances being assessed
+- **A.** Compare the assessor's mean rubric score with the other assessors' mean scores across the recordings, without pairing individual ratings
+- **B.** Count how often the assessor uses the middle category across the recordings, without checking the actual level of performance
 - **C.** Compare the assessor's ratings with independently established criterion-based benchmark ratings of the same low, middle and high recorded performances
-- **D.** Require the assessor to award equal numbers of low and high ratings during the next assessment
+- **D.** Require the assessor to assign an equal number of low and high ratings at the next assessment, regardless of performance distribution
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
