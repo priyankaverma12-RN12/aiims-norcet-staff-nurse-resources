@@ -165,3 +165,8 @@ Total indexed reported adaptations: 5. These are not authenticated verbatim offi
 ## Hypertensive treatment and nursing management — 28 November 2026
 
 [08E evidence register](08E-Hypertensive-Treatment-Evidence.md). Twenty original slots, no newly authenticated historical adaptation. UKTIS, LactMed, NHS SPS and NICE source mappings documented; independent clinical review and question-specific video coverage pending. Obstetrics historical adaptations remain 29.
+
+
+## APH assessment and classification — 30 November 2026
+
+[09B evidence and gaps](09B-APH-Assessment-and-Classification-Evidence.md). No new authenticated historical question or mock credit. Existing 08B abruption adaptation not recounted. Clinical source and coaching searches documented, exact video mappings pending.
