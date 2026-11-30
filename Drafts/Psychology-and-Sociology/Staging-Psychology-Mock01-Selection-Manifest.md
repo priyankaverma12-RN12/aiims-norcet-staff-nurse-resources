@@ -1,6 +1,6 @@
 # Psychology Mock01 — provisional selection manifest
 
-Non-live. 120 authored positions. 119 provisionally selected (44 Easy, 45 Medium, 30 Difficult), 476 option rationales. One held position (1 Easy). Staging files retain original source blocks and source blob ledger. No additional scored positions. This is not final global semantic, academic, clinical, exam-depth, video, punctuation or build clearance.
+Non-live. 120 authored positions. 120 selected for the release candidate (45 Easy, 45 Medium, 30 Difficult), 480 option rationales. No remaining item-selection holds. Final global validation and current-base CI remain required. Staging files retain original source blocks and source blob ledger. No additional scored positions. This is not final global semantic, academic, clinical, exam-depth, video, punctuation or build clearance.
 
 ## Selected staging parts
 
@@ -11,14 +11,12 @@ Non-live. 120 authored positions. 119 provisionally selected (44 Easy, 45 Medium
 - Mock01-Q054-Replacement-Candidate.md — 1ba2a13507b642e44cc10169755fde6ed7cc7668 (select instead of ceiling-effect original retained in Part 02)
 - Mock01-Q090-Structural-Correction-Proposal.md — 1ee0d41d4f2bf9bfafe0f22f3cf688cead329b13 (original-owner handoff 7266648340 and bounded review 7266757164)
 
-- Mock01-Q095-Q116-Q119-Replacement-Proposals.md — cd4e4d581df572b3993fd230414fb5463f336419 (select Q116 only, owner acceptance 7268991656)
+- Mock01-Q095-Q116-Q119-Replacement-Proposals.md — cd4e4d581df572b3993fd230414fb5463f336419 (select Q095 and Q116 only. Q116 owner acceptance 7268991656. Q095 independent selection under the learner's explicit final-selection instruction, reservation 7277189409, supported by evidence 7276587227. Original author assent is not claimed.)
 - Mock01-Q119-Accepted-Rationale-Correction.md — 4403a38da8cf4972ee7aaaec5f83bfecbd132358 (select Q119 only, owner acceptance 7268991656 and approved rationale nuance)
 
-## Held positions
+## Selection disposition
 
-| ID | Difficulty | Reason and next action |
-|---|---|---|
-| Q095 | Easy | Child Health 01B Q10 joint attention duplicate, published blob aeeda1992a8ef833958ff9e7172905c33d0e93d3. Same-ID owner replacement. |
+Q095 original joint-attention block remains excluded because it duplicates Child Health 01B Q10. Select the existing tip-of-the-tongue alternative, Easy/A, exactly once. Prior review 7276587227 plus eight additional Nursing Management and Education banks (152 headings) and internal 120-question comparison found no same objective in the additional bounded scope. Brown PMID2034750 and DOI10.1016/S0022-5371(66)80040-3 support the key. This independent selection is not original-owner approval or exhaustive semantic clearance. No new question or altered ID.
 
 ## Selected positions (authoritative provisional list)
 
@@ -118,6 +116,7 @@ Non-live. 120 authored positions. 119 provisionally selected (44 Easy, 45 Medium
 | Q092 | Easy | Staging-Psychology-Mock01-Q081-Q120.md |
 | Q093 | Medium | Staging-Psychology-Mock01-Q081-Q120.md |
 | Q094 | Difficult | Staging-Psychology-Mock01-Q081-Q120.md |
+| Q095 | Easy | Mock01-Q095-Q116-Q119-Replacement-Proposals.md |
 | Q096 | Medium | Staging-Psychology-Mock01-Q081-Q120.md |
 | Q097 | Medium | Staging-Psychology-Mock01-Q081-Q120.md |
 | Q098 | Difficult | Staging-Psychology-Mock01-Q081-Q120.md |
@@ -146,4 +145,4 @@ Non-live. 120 authored positions. 119 provisionally selected (44 Easy, 45 Medium
 
 ## Release requirements
 
-Resolve Q095 owner hold and previous cross-category flags, verify original-only syllabus relevance and clinical accuracy, inspect sources and question-specific video mapping or document actual gaps, apply required language and punctuation rules without damaging original identities. Complete selected 120 with 45/45/30 and 480 rationales, actual applicable build and required CI, eligible direct-main or guarded publication, production counts. Strict first mock priority across all 28 uncovered chapters. No existing learner history, workflow or automation changes.
+Resolve remaining cross-category flags and verify selected Q095 within the full release validation, verify original-only syllabus relevance and clinical accuracy, inspect sources and question-specific video mapping or document actual gaps, apply required language and punctuation rules without damaging original identities. Complete selected 120 with 45/45/30 and 480 rationales, actual applicable build and required CI, eligible direct-main or guarded publication, production counts. Strict first mock priority across all 28 uncovered chapters. No existing learner history, workflow or automation changes.
