@@ -221,7 +221,25 @@ def verify_video_folders(page):
         assert done.bounding_box()["height"]>=43
         assert row.evaluate("e=>Math.abs(e.querySelector('.video-watch-link').getBoundingClientRect().top-e.querySelector('.video-done-toggle').getBoundingClientRect().top)<e.querySelector('.video-watch-link').getBoundingClientRect().height")
         saved_before=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>k!=='nursing-video-done-v1'))")
+        video_status=page.locator(".progress-video-summary .video-overall-status")
+        completed_before=int(video_status.get_attribute("data-video-completed"))
+        folder_status=folder.locator(":scope > summary [data-video-progress]")
+        topic_status=topic.locator(":scope > summary [data-video-progress]")
+        folder_before=int(folder_status.get_attribute("data-video-completed"))
+        topic_before=int(topic_status.get_attribute("data-video-completed"))
+        metrics_page=page.context.new_page()
+        metrics_page.goto(page.url.split("?")[0]+"?metrics=1&chapter=Nursing-Foundations")
+        tile=metrics_page.locator("#metrics-totals [data-category=videos]")
+        expect(tile).to_be_visible(timeout=30000)
+        metric_status=tile.locator(".video-overall-status")
+        expect(metric_status).to_have_attribute("data-video-total",str(page.evaluate("async()=>new Set((await getMetrics()).videoCatalog['Nursing-Foundations'].map(v=>v.id)).size")))
+        metric_before=int(metric_status.get_attribute("data-video-completed"))
+        expect(tile.get_by_role("link",name="My videos")).to_have_attribute("href","./?progress=1&kind=videos&chapter=Nursing-Foundations")
         done.click()
+        expect(video_status).to_have_attribute("data-video-completed",str(completed_before+1))
+        expect(folder_status).to_have_attribute("data-video-completed",str(folder_before+1))
+        expect(topic_status).to_have_attribute("data-video-completed",str(topic_before+1))
+        expect(metric_status).to_have_attribute("data-video-completed",str(metric_before+1))
         expect(done).to_have_attribute("aria-pressed","true")
         assert page.evaluate("id=>JSON.parse(localStorage.getItem('nursing-video-done-v1')).includes(id)",vid)
         assert abs(row.bounding_box()["height"]-height)<2
@@ -233,6 +251,11 @@ def verify_video_folders(page):
             assert other.evaluate("id=>loadVideoDone().has(id)",vid)
             other.close()
         done.click()
+        expect(video_status).to_have_attribute("data-video-completed",str(completed_before))
+        expect(folder_status).to_have_attribute("data-video-completed",str(folder_before))
+        expect(topic_status).to_have_attribute("data-video-completed",str(topic_before))
+        expect(metric_status).to_have_attribute("data-video-completed",str(metric_before))
+        metrics_page.close()
         expect(done).to_have_attribute("aria-pressed","false")
         assert not page.evaluate("id=>JSON.parse(localStorage.getItem('nursing-video-done-v1')).includes(id)",vid)
         assert page.evaluate("()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>k!=='nursing-video-done-v1'))")==saved_before
@@ -667,8 +690,8 @@ with sync_playwright() as p:
         expect(page.locator(".completion-resource input:checked")).to_have_count(0)
         print(f"Published completion tracker {width}x{height}: mark done, coverage, reload, filtering and reset passed.",flush=True)
         go({"metrics":"1","chapter":chapter["id"]})
-        expect(page.locator("#metrics-totals .metric-tile")).to_have_count(6,timeout=30000)
-        verify_ambient_cards(page,"#metrics-totals .metric-tile",6)
+        expect(page.locator("#metrics-totals .metric-tile")).to_have_count(7,timeout=30000)
+        verify_ambient_cards(page,"#metrics-totals .metric-tile",7)
         expect(page.locator(".mock-draft-total")).to_have_count(0)
         expect(page.locator("#metrics-method")).to_have_count(0)
         expect(page.locator("#metrics-chapter")).to_have_value(chapter["id"])
@@ -684,7 +707,7 @@ with sync_playwright() as p:
 
         mocks=[f for f in chapter["records"] if f["category"]=="mock" and expected["resources"][f["path"]]["type"]=="Mock test" and not expected["resources"][f["path"]]["draft"]]
         theory=[p for p,m in expected["resources"].items() if p.startswith("Chapters/"+chapter["id"]+"/") and m["type"]=="Theory" and not m["draft"]]
-        expected_values=page.evaluate("(values)=>values.map(n=>n.toLocaleString('en-IN'))",[len(theory),chapter["totals"]["mcq"],len(mocks),chapter["totals"]["pyq"],chapter["totals"]["imported"],chapter["totals"]["embedded"]])
+        expected_values=page.evaluate("(values)=>values.map(n=>n.toLocaleString('en-IN'))",[len(theory),len({v["id"] for v in expected["videoCatalog"].get(chapter["id"],[])}),chapter["totals"]["mcq"],len(mocks),chapter["totals"]["pyq"],chapter["totals"]["imported"],chapter["totals"]["embedded"]])
         expect(page.locator(".mock-question-total")).to_have_text(f"{sum(f['slots'] for f in mocks):,} questions")
         assert page.locator(".metric-tile strong").all_text_contents()==expected_values
         assert page.locator("#study-history-year option").count()>=5
@@ -976,8 +999,8 @@ with sync_playwright() as p:
         # Page-wise polish: active navigation, filter reset, focus mode and reading preferences.
         go({"metrics":"1"})
         expect(page.locator("#metrics-link")).to_have_attribute("aria-current","page")
-        expect(page.locator("#metrics-totals .metric-tile")).to_have_count(6,timeout=30000)
-        verify_ambient_cards(page,"#metrics-totals .metric-tile",6)
+        expect(page.locator("#metrics-totals .metric-tile")).to_have_count(7,timeout=30000)
+        verify_ambient_cards(page,"#metrics-totals .metric-tile",7)
         expect(page.locator(".metric-chapter")).to_have_count(0)
         expect(page.locator("#metrics-list")).to_have_count(0)
         expect(page.locator("#metrics-filter-panel")).to_be_hidden()

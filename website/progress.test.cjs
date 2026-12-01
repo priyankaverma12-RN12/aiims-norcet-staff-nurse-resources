@@ -103,3 +103,10 @@ const mixedProgress=completionRecords(mixedData).find(r=>r.path===mixedPath);
 assert.equal(mixedProgress.kind,'embedded');assert.equal(mixedProgress.signature,'original');assert.equal(mixedProgress.path,mixedPath);
 assert(completionState(mixedProgress,{[mixedPath]:{slots:40,signature:'original'}},{banks:{}}).done);
 console.log('Mixed concept MCQs correctly scoped with original completion identity retained.');
+
+// Video progress is deduplicated by valid YouTube ID, independent of question history.
+const {videoCompletionMetrics}=require('./progress.js');
+const videoProgressFixture=[{id:'abcdefghijk',kind:'theory'},{id:'abcdefghijk',kind:'theory'},{id:'abcdefghijk',kind:'mcq'},{id:'12345678901',kind:'mcq'},{id:'invalid',kind:'pyq'}];
+assert.deepEqual(videoCompletionMetrics(videoProgressFixture,new Set(['abcdefghijk','ZZZZZZZZZZZ'])),{total:2,completed:1,pending:1,percent:50});
+assert.deepEqual(videoCompletionMetrics(videoProgressFixture,new Set(['abcdefghijk']),'theory'),{total:1,completed:1,pending:0,percent:100});
+assert.deepEqual(videoCompletionMetrics([],new Set(['abcdefghijk'])),{total:0,completed:0,pending:0,percent:0});
