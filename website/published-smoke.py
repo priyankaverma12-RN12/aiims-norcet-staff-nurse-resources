@@ -690,7 +690,7 @@ with sync_playwright() as p:
         expect(page.locator(".completion-resource input:checked")).to_have_count(0)
         print(f"Published completion tracker {width}x{height}: mark done, coverage, reload, filtering and reset passed.",flush=True)
         go({"metrics":"1","chapter":chapter["id"]})
-        expect(page.locator("#metrics-totals .metric-tile")).to_have_count(6,timeout=30000)
+        expect(page.locator("#metrics-totals .metric-tile")).to_have_count(7,timeout=30000)
         verify_ambient_cards(page,"#metrics-totals .metric-tile",7)
         expect(page.locator(".mock-draft-total")).to_have_count(0)
         expect(page.locator("#metrics-method")).to_have_count(0)
@@ -999,7 +999,7 @@ with sync_playwright() as p:
         # Page-wise polish: active navigation, filter reset, focus mode and reading preferences.
         go({"metrics":"1"})
         expect(page.locator("#metrics-link")).to_have_attribute("aria-current","page")
-        expect(page.locator("#metrics-totals .metric-tile")).to_have_count(6,timeout=30000)
+        expect(page.locator("#metrics-totals .metric-tile")).to_have_count(7,timeout=30000)
         verify_ambient_cards(page,"#metrics-totals .metric-tile",7)
         expect(page.locator(".metric-chapter")).to_have_count(0)
         expect(page.locator("#metrics-list")).to_have_count(0)
