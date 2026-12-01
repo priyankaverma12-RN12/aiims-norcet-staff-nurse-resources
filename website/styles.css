@@ -1731,3 +1731,6 @@ html[data-theme=dark] :is(.study-tag[data-kind=pyq],.study-tag[data-kind=video-p
  #progress-page .progress-video-topic>summary small[data-video-progress]{grid-column:2/-1;white-space:normal;overflow-wrap:anywhere;min-width:0}
  #progress-page .video-library-tile small[data-video-progress]{grid-column:1/-1;white-space:normal;overflow-wrap:anywhere;min-width:0}
 }
+
+/* Reserve the same space for both video completion labels, avoiding title reflow. */
+.progress-video-item .video-done-toggle,.home-video-resume-row .video-done-toggle{width:5.25rem;min-width:5.25rem;min-height:44px;box-sizing:border-box}
