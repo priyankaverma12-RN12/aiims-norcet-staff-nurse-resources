@@ -2079,14 +2079,14 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-072 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Pharyngeal tissue movement and reflected light can temporarily obscure the bolus during the swallow
+- **A.** Reflected light briefly obscures bolus passage during the swallow
 - **B.** The white image establishes a normal swallow with no aspiration risk
 - **C.** The endoscope must have entered the stomach
 - **D.** The white image proves that the patient has aspirated
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Pharyngeal tissue movement and reflected light can temporarily obscure the bolus during the swallow**
+**Correct answer: A. Reflected light briefly obscures bolus passage during the swallow**
 
 **A. Correct:** Swallow ke dauran pharyngeal aur laryngeal tissues move karte hain aur light reflection se momentarily view obscure ho sakta hai. Isko white-out kehte hain. Trained clinician pre-swallow aur post-swallow views se findings interpret karta hai aur zaroorat par complementary instrumental assessment consider karta hai.
 
@@ -2311,14 +2311,14 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-080 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Excessive chin or limb muscle activity during REM sleep consistent with loss of normal REM atonia
+- **A.** Excessive chin or limb muscle activity during REM sleep
 - **B.** A greater number of brief awakenings during non-REM sleep alone
 - **C.** Reduced total sleep time without abnormal muscle activity
 - **D.** Increased sleep onset latency alone
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Excessive chin or limb muscle activity during REM sleep consistent with loss of normal REM atonia**
+**Correct answer: A. Excessive chin or limb muscle activity during REM sleep**
 
 **A. Correct:** Normal REM sleep mein skeletal muscle tone largely suppressed hota hai. REM sleep without atonia mein chin ya limb EMG par abnormal muscle activity record ho sakti hai. Video polysomnography aur clinical history ko specialist saath interpret karta hai, aur other disorders ya medicines jaise explanations bhi evaluate karta hai. Nurse isolated finding ko final diagnosis na declare kare.
 
