@@ -213,22 +213,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-008 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Record the absence of teeth and monitor weight only
-- **B.** Assess the lesion and swallowing or eating difficulties, support safe intake and arrange timely clinical or dental evaluation
-- **C.** Offer a routine denture fitting before examining the mouth
-- **D.** Treat the ulcer as normal aging unless tooth pain appears
+- **A.** Assess oral comfort and food intake, then arrange nutritional review before considering dental assessment
+- **B.** Assess the ulcer and eating safety, support intake and arrange timely clinical or dental evaluation
+- **C.** Assess denture needs and chewing ability, then arrange prosthetic review as the primary investigation
+- **D.** Assess mouth dryness and oral hygiene, then review response to supportive care before referral
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Assess the lesion and swallowing or eating difficulties, support safe intake and arrange timely clinical or dental evaluation**
+**Correct answer: B. Assess the ulcer and eating safety, support intake and arrange timely clinical or dental evaluation**
 
-**A. Incorrect:** Weight monitoring nutrition assessment mein useful hai, lekin ulcer ka cause aur eating difficulty bhi assess karni hogi. Sirf weight dekhne se problem miss ho sakti hai.
+**A. Incorrect:** Nutrition review useful hai, lekin persistent ulcer ko investigate karne mein delay nahi hona chahiye. Reduced intake ka cause mouth lesion bhi ho sakta hai.
 
-**B. Correct:** Ulcer mouth ka damaged area hota hai aur persistent lesion ko ignore nahi karna chahiye. Nurse location, duration, intake aur swallowing safety assess karti hai, suitable nutrition support arrange karti hai aur timely professional evaluation karwati hai.
+**B. Correct:** Natural teeth na hone par bhi mouth disease ho sakti hai. Nurse ulcer ki duration, location, pain, intake aur swallowing safety assess karti hai. Safe nutrition support aur timely clinician ya dentist review arrange karti hai. Persistent unexplained lesion ko local urgent referral pathway ke hisab se evaluate karwana zaroori ho sakta hai.
 
-**C. Incorrect:** Denture fitting se pehle mouth ki existing lesion ko assess karna zaroori hai. New denture irritation badha sakta hai agar underlying problem unresolved ho.
+**C. Incorrect:** Denture aur chewing assessment important ho sakti hai, lekin prosthetic fitting ya review se pehle existing lesion ka cause evaluate hona chahiye.
 
-**D. Incorrect:** Ulcer ko normal ageing maan lena unsafe hai. Natural teeth na hone par bhi oral disease ho sakti hai aur tooth pain zaroori sign nahi hai.
+**D. Incorrect:** Dry mouth aur oral hygiene ka assessment helpful hai. Lekin supportive care ka response wait karna persistent unexplained ulcer ki timely investigation ka substitute nahi hai.
 
 **Exam clue:** No teeth does not mean no oral disease. Persistent lesion and reduced intake require evaluation.
 
@@ -1263,22 +1263,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-044 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Clarify the flap orientation from the wound record or treating clinician, then use a gentle flap-protecting removal technique and document the correct direction
-- **B.** Remove the dressing perpendicular to both arrows to standardize the procedure
-- **C.** Lift each end firmly to determine which direction offers the least resistance
-- **D.** Follow the newest arrow without reviewing the wound documentation
+- **A.** Verify flap orientation with the wound record or clinician, then remove gently and document the confirmed direction
+- **B.** Confirm the dressing product and use its usual removal technique without reconciling the conflicting directional markings
+- **C.** Review the dressing application date and follow the later marking while supporting the surrounding fragile skin
+- **D.** Arrange a second nurse to assist with removal and choose the direction indicated by the clearer marking
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Clarify the flap orientation from the wound record or treating clinician, then use a gentle flap-protecting removal technique and document the correct direction**
+**Correct answer: A. Verify flap orientation with the wound record or clinician, then remove gently and document the confirmed direction**
 
-**A. Correct:** Arrow ka purpose next nurse ko safe removal direction batana hai. Jab arrows conflict karte hain, toh pehle available wound record ya treating clinician se orientation clarify karo. Dressing ko slowly remove karo aur surrounding skin ko support do. Agar uncertainty rahe, toh wound-care specialist ki help lo. Correct direction document karne se next dressing change mein injury ka risk kam hota hai.
+**A. Correct:** Arrow next dressing change mein healing flap ko protect karne ke liye hota hai. Conflicting arrows ko record ya treating clinician ki help se clarify karo. Agar uncertainty rahe toh wound-care specialist se guidance lo. Surrounding skin ko support karke gently dressing remove karo aur verified direction document karo.
 
-**B. Incorrect:** Perpendicular direction har wound ke liye safe nahi hoti. Direction actual flap orientation ke hisab se choose hoti hai, na ki ek fixed rule se.
+**B. Incorrect:** Product ka removal method important hai, lekin flap ki actual orientation clarify kiye bina product instructions alone se safe direction establish nahi hoti.
 
-**C. Incorrect:** Dono ends ko forcefully kheenchne se skin ko damage ho sakta hai. Least resistance find karne ke liye tissue par trial-and-error traction lagana safe assessment nahi hai.
+**C. Incorrect:** Skin support achha step hai, lekin newer marking accurate hai yeh date se prove nahi hota. Incorrect direction mein flap disturb ho sakta hai.
 
-**D. Incorrect:** Newest arrow hona uski accuracy prove nahi karta. Galat direction mein dressing remove karne se healing flap wapas uth sakta hai.
+**D. Incorrect:** Extra assistance useful ho sakti hai, lekin clearer arrow automatically correct nahi hota. Direction ko wound information se verify karna zaroori hai.
 
 **Exam clue:** Dressing arrow ek safety instruction hai. Conflicting information ko clarify karke hi proceed karo.
 
@@ -3013,22 +3013,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-104 | **Difficulty:** Difficult | **Priority:** Moderate | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** The patient can learn compensatory depth cues without restoration of binocular stereopsis, and safety should be assessed separately for other activities
-- **B.** Normal acuity in the remaining eye excludes a functional depth-judgement problem
-- **C.** The practice shows that immediate unsupervised mobility is safe in every unfamiliar environment
-- **D.** The improved reaching confirms that binocular stereopsis has returned
+- **A.** Compensatory depth cues may improve reaching without restoring stereopsis, so assess transfer to other activities separately
+- **B.** Improved visual acuity may explain reaching gains, so use acuity testing as the main rehabilitation outcome
+- **C.** Familiar object-location learning may explain gains, so limit further training to the same stationary reaching task
+- **D.** Improved visual scanning may explain gains, so prioritize field testing over task-specific depth judgement and safety
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. The patient can learn compensatory depth cues without restoration of binocular stereopsis, and safety should be assessed separately for other activities**
+**Correct answer: A. Compensatory depth cues may improve reaching without restoring stereopsis, so assess transfer to other activities separately**
 
-**A. Correct:** Ek eye ki permanent vision loss ke baad patient object size, relative position, movement aur touch jaise available cues se distance judge karna seekh sakta hai. Supervised improvement compensation show karta hai, cure nahi. Rehabilitation team transfers, stairs aur daily tasks ki safety separately assess karti hai.
+**A. Correct:** Ek eye se dekhne par patient relative size, position aur movement jaise monocular cues ka use seekh sakta hai. Better reaching se binocular stereopsis restore hona prove nahi hota. Transfers, stairs aur unfamiliar tasks ki safety separately assess karni chahiye.
 
-**B. Incorrect:** Visual acuity fine detail dekhne ki ability batati hai. Ek eye ki acuity acceptable hone par bhi distance judge karne aur visual field se related functional difficulty ho sakti hai.
+**B. Incorrect:** Acuity fine detail dekhne ki ability hai aur scenario mein remaining eye ki acuity acceptable thi. Reaching improvement se acuity badhne ka proof nahi milta. Functional depth judgement bhi assess karna chahiye.
 
-**C. Incorrect:** Ek familiar stationary target tak reach karna aur unfamiliar steps ya busy environment mein safely move karna alag tasks hain. Nurse ek successful task se sabhi activities ki safety conclude nahi karti.
+**C. Incorrect:** Familiar task ki practice performance improve kar sakti hai, lekin rehabilitation ko sirf same task tak restrict karna appropriate nahi hai. Team supervised practice ko individual goals aur safe progression ke saath plan karti hai.
 
-**D. Incorrect:** Binocular stereopsis ke liye dono eyes se aane wale suitable visual signals chahiye. Cup tak accurately pahunchne mein improvement se lost binocular vision restore hona prove nahi hota.
+**D. Incorrect:** Visual scanning helpful ho sakti hai aur visual field ka assessment important ho sakta hai. Lekin yeh task-specific depth judgement aur functional safety assessment ka substitute nahi hai.
 
 **Exam clue:** Better task performance compensation ho sakta hai, binocular vision recovery ka proof nahi.
 
