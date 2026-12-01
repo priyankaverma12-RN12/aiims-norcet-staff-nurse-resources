@@ -224,7 +224,10 @@ def verify_video_folders(page):
         assert done.bounding_box()["height"]>=43
         assert row.evaluate("e=>Math.abs(e.querySelector('.video-watch-link').getBoundingClientRect().top-e.querySelector('.video-done-toggle').getBoundingClientRect().top)<e.querySelector('.video-watch-link').getBoundingClientRect().height")
         saved_before=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>k!=='nursing-video-done-v1'))")
+        video_status=page.locator('.progress-video-summary .video-overall-status')
+        completed_before=int(video_status.get_attribute('data-video-completed'))
         done.click()
+        expect(video_status).to_have_attribute('data-video-completed',str(completed_before+1))
         expect(done).to_have_attribute("aria-pressed","true")
         assert page.evaluate("id=>JSON.parse(localStorage.getItem('nursing-video-done-v1')).includes(id)",vid)
         assert abs(row.bounding_box()["height"]-height)<2
@@ -236,6 +239,7 @@ def verify_video_folders(page):
             assert other.evaluate("id=>loadVideoDone().has(id)",vid)
             other.close()
         done.click()
+        expect(video_status).to_have_attribute('data-video-completed',str(completed_before))
         expect(done).to_have_attribute("aria-pressed","false")
         assert not page.evaluate("id=>JSON.parse(localStorage.getItem('nursing-video-done-v1')).includes(id)",vid)
         assert page.evaluate("()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>k!=='nursing-video-done-v1'))")==saved_before
