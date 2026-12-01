@@ -2661,28 +2661,30 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-092 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Request a non-child-resistant cap and continue storing the bottle on the coffee table
-- **B.** Transfer the medicine to an unlabeled easy-open household container
-- **C.** Keep the current closure and ask the patient to take all doses only when the grandchild is absent
-- **D.** Ask the pharmacist to assess a suitable accessible packaging or opening aid and establish secure storage inaccessible to the child
+- **A.** Request an easy-open cap and keep the medicine on a familiar elevated household shelf
+- **B.** Use a labeled weekly organizer and rely on supervision whenever the grandchild visits the home
+- **C.** Retain the current closure and arrange assistance with doses only during the grandchild's visits
+- **D.** Coordinate pharmacist-approved accessible child-resistant packaging or opening aids and secure storage
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Ask the pharmacist to assess a suitable accessible packaging or opening aid and establish secure storage inaccessible to the child**
+**Correct answer: D. Coordinate pharmacist-approved accessible child-resistant packaging or opening aids and secure storage**
 
-**A. Incorrect:** Easy-open cap se hand pain ki problem kam ho sakti hai, lekin coffee table par medicine child ki reach mein rahegi. Is situation mein accidental ingestion ka risk address nahi hua.
+**A. Incorrect:** Easy-open cap se grip ki dikkat kam ho sakti hai, lekin ghar mein chhota child regularly aata hai. Sirf elevated shelf par rakhna adequate protection nahi hai.
 
-**B. Incorrect:** Unlabeled container se drug identity, strength aur storage instructions kho sakti hain. Kuch medicines ko original protective packaging ki bhi zaroorat hoti hai. Bina pharmacist ke advice ke transfer karna unsafe hai.
+**B. Incorrect:** Labeled organizer se dose identify karne mein help mil sakti hai, lekin har organizer child-resistant nahi hota. Supervision alone par depend karne ke bajay safe packaging aur secure storage chahiye.
 
-**C. Incorrect:** Grandchild ki visit ke according dose timing badalne se prescribed schedule disturb ho sakta hai. Difficult closure ki wajah se bottle khuli chhodne ka risk bhi solve nahi hota.
+**C. Incorrect:** Assistance useful ho sakti hai, lekin sirf visit ke dauran support dene se baaki samay bottle open chhodne ki problem solve nahi hoti.
 
-**D. Correct:** Pharmacist patient ki grip aur packaging needs assess karke suitable opening aid ya compatible packaging discuss kar sakta hai. Saath hi medicine ko child ki reach aur nazar se door secure storage mein rakhna chahiye. Nurse patient se safe opening, closing aur dosing ka practical demonstration karwa sakti hai.
+**D. Correct:** Pharmacist arthritis aur grip difficulty ke hisaab se suitable child-resistant closure ya safe opening aid assess kar sakta hai. Nurse patient se open aur close karne ka demonstration karwati hai. Medicine har use ke baad secure jagah par child ki reach aur nazar se door rakhni chahiye.
 
 **Exam clue:** Accessibility aur accidental poisoning prevention ko ek saath assess karo.
 
 **Clinical reference:** https://www.nia.nih.gov/health/medicines-and-medication-management/taking-medicines-safely-you-age
 
 **Additional reference:** https://www.fda.gov/drugs/understanding-over-counter-medicines/over-counter-medicines-whats-right-you
+
+**Additional safety references:** https://www.fda.gov/drugs/information-consumers-and-patients-drugs/you-age-you-and-your-medicines and https://www.cdc.gov/medication-safety/php/toolkit/summer-travel.html
 
 **Video evidence:** Specific question-level video pending.
 
