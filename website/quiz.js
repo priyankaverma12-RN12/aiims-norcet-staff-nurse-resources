@@ -82,21 +82,25 @@ function weakTopicRows(routine,min=5,threshold=60){
 }
 function mountStudyInsights(host){
  if(!host||host.dataset.insights)return;host.dataset.insights='true';
- const weak=node('details',undefined,'study-panel'),historyPanel=node('details',undefined,'study-panel');weak.id='weak-topics-panel';historyPanel.id='test-history-panel';weak.open=true;historyPanel.open=true;
- weak.append(node('summary','Weak topics / study banks'));historyPanel.append(node('summary','Past MCQ & mock test results'));
+ const weak=node('details',undefined,'study-panel'),historyPanel=node('details',undefined,'study-panel');weak.id='weak-topics-panel';historyPanel.id='test-history-panel';
+ const summary=(panel,label)=>{const head=node('summary'),count=node('span','0','insight-count');head.append(node('span',label),count);panel.append(head);return count};
+ const weakCount=summary(weak,'Weak topics / study banks'),historyCount=summary(historyPanel,'Past MCQ & mock test results');
  const weakBody=node('div',undefined,'study-panel-body'),historyBody=node('div',undefined,'study-panel-body');weak.append(weakBody);historyPanel.append(historyBody);host.append(weak,historyPanel);
  const title=p=>typeof knownTitle==='function'?knownTitle(p):p.split('/').pop().replace(/\.md$/i,'').replace(/-/g,' ');
  const link=(p,label,query='')=>{const a=node('a',label,'panel-text-link');a.href='?doc='+encodeURIComponent(p)+query;return a};
+ const metric=(value,tone)=>{const mark=node('span',value,'insight-metric');mark.dataset.tone=tone;return mark};
+ const scoreTone=p=>p>=80?'green':p>=60?'teal':p>=40?'amber':'rose';
+ const cardFor=(row,meta,marks,action)=>{const card=node('article',undefined,'insight-card'),copy=node('div',undefined,'insight-copy'),metrics=node('div',undefined,'insight-metrics');copy.append(node('strong',title(row.path)),node('p',meta,'insight-meta'));metrics.append(...marks);copy.append(metrics);card.append(copy,action);return card};
  let kind='all',page=0;
  function render(){
-  weakBody.replaceChildren(node('p','Below 60% accuracy after at least 5 distinct checked questions in a study bank. Latest checked answers count. Unanswered questions do not lower accuracy.','muted'));
-  const rows=weakTopicRows(loadRoutine());if(!rows.length)weakBody.append(node('p','No weak study banks identified yet. Keep practising to build enough evidence.','muted'));
-  for(const row of rows){const card=node('article',undefined,'review-card');card.append(node('strong',title(row.path)),node('p',row.path.split('/')[1].replace(/-/g,' ')+' · '+row.correct+' / '+row.attempted+' correct · '+row.accuracy.toFixed(1)+'% accuracy'),link(row.path,'Practise this topic →','&session=weak'));weakBody.append(card)}
-  historyBody.replaceChildren(node('p','Saved on this browser only. Retakes keep earlier scores. Older results are recovered when their bank is opened if its source still matches.','muted'));
-  const label=node('label','Filter results '),select=node('select');for(const k of ['all','Mock test','MCQ practice','PYQ practice']){const op=node('option',k==='all'?'All results':k);op.value=k;op.selected=k===kind;select.append(op)}select.onchange=()=>{kind=select.value;page=0;render()};label.append(select);historyBody.append(label);
-  const rows2=readHistoryRows().filter(row=>kind==='all'||row.kind===kind);const pages=Math.max(1,Math.ceil(rows2.length/10));page=Math.min(page,pages-1);
+  weakBody.replaceChildren(node('p','Below 60% accuracy after 5 or more distinct checked questions. Unanswered questions are excluded.','muted insight-note'));
+  const rows=weakTopicRows(loadRoutine());weakCount.textContent=rows.length+' banks';if(!rows.length)weakBody.append(node('p','No weak study banks identified yet. Keep practising to build enough evidence.','muted'));
+  for(const row of rows){weakBody.append(cardFor(row,row.path.split('/')[1].replace(/-/g,' '),[metric(row.accuracy.toFixed(1)+'% accuracy',scoreTone(row.accuracy)),metric(row.correct+' / '+row.attempted+' correct','green'),metric((row.attempted-row.correct)+' incorrect','rose')],link(row.path,'Practise this topic →','&session=weak')))}
+  historyBody.replaceChildren(node('p','Saved on this browser only. Retakes keep earlier scores. Older results are recovered when their bank is opened if its source still matches.','muted insight-note'));
+  const label=node('label','Filter results ','insight-filter'),select=node('select');for(const k of ['all','Mock test','MCQ practice','PYQ practice']){const op=node('option',k==='all'?'All results':k);op.value=k;op.selected=k===kind;select.append(op)}select.onchange=()=>{kind=select.value;page=0;render()};label.append(select);historyBody.append(label);
+  const allRows=readHistoryRows();historyCount.textContent=allRows.length+' results';const rows2=allRows.filter(row=>kind==='all'||row.kind===kind);const pages=Math.max(1,Math.ceil(rows2.length/10));page=Math.min(page,pages-1);
   if(!rows2.length)historyBody.append(node('p','No saved session scores yet. Complete a timed test or learning session.','muted'));
-  for(const row of rows2.slice(page*10,page*10+10)){const card=node('article',undefined,'review-card');card.append(node('strong',title(row.path)),node('p',row.kind+' · '+(row.mode==='timed'?'Timed':'Learning')+' · '+(row.completedAt===null?'Date not recorded':new Date(row.completedAt).toLocaleString())),node('p','Score '+row.score.toFixed(2)+' / '+row.total+' · '+row.percentage.toFixed(1)+'% · '+row.correct+' correct · '+row.wrong+' incorrect · '+row.skipped+' unanswered'),link(row.path,'Open study bank →'));historyBody.append(card)}
+  for(const row of rows2.slice(page*10,page*10+10)){historyBody.append(cardFor(row,row.kind+' · '+(row.mode==='timed'?'Timed':'Learning')+' · '+(row.completedAt===null?'Date not recorded':new Date(row.completedAt).toLocaleString()),[metric('Score '+row.score.toFixed(2)+' / '+row.total,scoreTone(row.percentage)),metric(row.percentage.toFixed(1)+'%',scoreTone(row.percentage)),metric(row.correct+' correct','green'),metric(row.wrong+' incorrect','rose'),metric(row.skipped+' unanswered','amber')],link(row.path,'Open study bank →')))}
   if(pages>1){const nav=node('div',undefined,'result-actions');for(const [label,delta] of [['Previous',-1],['Next',1]]){const b=node('button',label);b.type='button';b.disabled=page+delta<0||page+delta>=pages;b.onclick=()=>{page+=delta;render()};nav.append(b)}nav.append(node('span','Page '+(page+1)+' / '+pages));historyBody.append(nav)}
  }
  document.addEventListener('study-progress-change',render);document.addEventListener('study-history-change',render);window.addEventListener('focus',render);window.addEventListener('storage',render);render();
