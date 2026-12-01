@@ -1724,3 +1724,10 @@ html[data-theme=dark] :is(.study-tag[data-kind=pyq],.study-tag[data-kind=video-p
 /* Video completion metrics: distinct seventh category in both themes. */
 #metrics .metric-tile[data-category=videos]{--surface-tint:var(--card-green);--surface-edge:var(--edge-green)}
 #metrics .metric-tile[data-category=videos] .completion-meter{width:100%;max-width:100%}
+
+/* Keep completion counters below folder headings, rather than widening the chevron column. */
+@media(max-width:600px){
+ #progress-page .progress-video-folder>summary small[data-video-progress]{grid-column:2/-1;grid-row:3;justify-self:start;white-space:normal;overflow-wrap:anywhere;min-width:0}
+ #progress-page .progress-video-topic>summary small[data-video-progress]{grid-column:2/-1;white-space:normal;overflow-wrap:anywhere;min-width:0}
+ #progress-page .video-library-tile small[data-video-progress]{grid-column:1/-1;white-space:normal;overflow-wrap:anywhere;min-width:0}
+}
