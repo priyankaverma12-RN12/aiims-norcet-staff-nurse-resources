@@ -214,13 +214,13 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-008 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** Assess oral comfort and food intake, then arrange nutritional review before considering dental assessment
-- **B.** Assess the ulcer and eating safety, support intake and arrange timely clinical or dental evaluation
+- **B.** Assess ulcer and eating safety, support intake and arrange timely clinical or dental evaluation
 - **C.** Assess denture needs and chewing ability, then arrange prosthetic review as the primary investigation
 - **D.** Assess mouth dryness and oral hygiene, then review response to supportive care before referral
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Assess the ulcer and eating safety, support intake and arrange timely clinical or dental evaluation**
+**Correct answer: B. Assess ulcer and eating safety, support intake and arrange timely clinical or dental evaluation**
 
 **A. Incorrect:** Nutrition review useful hai, lekin persistent ulcer ko investigate karne mein delay nahi hona chahiye. Reduced intake ka cause mouth lesion bhi ho sakta hai.
 
