@@ -1135,5 +1135,36 @@ with sync_playwright() as p:
         expect(page.locator("#practice")).to_have_count(0)
         fit()
         print(f"Published external practice catalog and separate 30-question bank passed at {width}x{height}.",flush=True)
+        # Published-only study insights check, using isolated synthetic learner data.
+        go({"doc":sample})
+        ready()
+        insights_fixture=page.evaluate("""async p=>{
+          const items=parseBank(await read(p)).items,d=emptyRoutine(),day=localDay();
+          const answers=Object.fromEntries(items.slice(0,5).map(q=>[q.id,[...'ABCD'].find(a=>a!==q.key)]));
+          updateRoutine(d,p,items,answers,day);
+          localStorage.setItem(routineKey,JSON.stringify(d));
+          const attempt={signature:bankSignature(items),selected:{[items[0].id]:items[0].key},at:0,deadline:Date.now()+600000,penalty:0,finished:true};
+          localStorage.setItem('nursing-attempt-v1:'+p,JSON.stringify(attempt));
+          return difficultyCounts(items);
+        }""",sample)
+        page.reload()
+        ready()
+        level=page.get_by_role("combobox",name="Learning difficulty")
+        expect(level).to_be_visible()
+        expect(level.locator("option[value=easy]")).to_have_text(f"Easy ({insights_fixture['easy']})")
+        level.select_option("easy")
+        page.get_by_role("button",name="Learn with instant feedback").click()
+        expect(page.locator(".question-meta h3")).to_have_text(f"Question 1 / {insights_fixture['easy']}")
+        expect(page.locator(".question-stem .difficulty-label[data-level=easy]")).to_be_visible()
+        page.get_by_role("button",name="Exit learning").click()
+        page.goto(base+"?build="+commit)
+        expect(page.locator("#weak-topics-panel")).to_contain_text("0 / 5 correct",timeout=30000)
+        expect(page.locator("#test-history-panel")).to_contain_text("Date not recorded")
+        expect(page.locator("#test-history-panel")).to_contain_text("Score 1.00 / 44")
+        fit()
+        page.locator("#weak-topics-panel").get_by_role("link",name="Practise this topic").click()
+        expect(page.locator(".question-meta h3")).to_have_text("Question 1 / 5",timeout=30000)
+        fit()
+        print(f"Published weak-topic practice, difficulty filter and recovered score history passed at {width}x{height}.",flush=True)
         ctx.close()
     browser.close()

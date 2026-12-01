@@ -1328,7 +1328,7 @@ try:
             }""",sample)
             audit_page.reload(wait_until="domcontentloaded")
             ready(audit_page)
-            difficulty=audit_page.locator(".practice-intro select")
+            difficulty=audit_page.get_by_role("combobox",name="Learning difficulty")
             expect(difficulty.locator("option[value=all]")).to_have_text(f"All ({fixture2['counts']['all']})")
             expect(difficulty.locator("option[value=easy]")).to_have_text(f"Easy ({fixture2['counts']['easy']})")
             difficulty.select_option("easy")
