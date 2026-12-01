@@ -12,18 +12,18 @@
 
 ## 📊 Verified question inventory
 
-**23,752 available question slots · 20,650 topic MCQs · 36 chapters**
+**23,891 available question slots · 20,669 topic MCQs · 36 chapters**
 
 | Question category | Published slots |
 |---|---:|
-| Topic MCQs | 20,650 |
-| Mock questions | 2,490 |
+| Topic MCQs | 20,669 |
+| Mock questions | 2,610 |
 | Reported PYQs | 442 |
 | Imported MCQs | 90 |
 | Embedded MCQs | 80 |
-| **Total** | **23,752** |
+| **Total** | **23,891** |
 
-Verified snapshot: 30 November 2026 (IST), [successful production deployment](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46401286084). The 240 unfinished Eye & ENT draft slots are preserved separately and excluded from the active inventory. Slots may repeat across categories; this is not a unique-question count. Reported PYQs are not all authenticated official questions. For the latest dynamic inventory, open the [Nursing Study Hub](https://priyankaverma12-rn12.github.io/aiims-norcet-staff-nurse-resources/).
+Verified snapshot: 1 December 2026 (IST), [successful production deployment](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46659537403). The 240 unfinished Eye & ENT draft slots are preserved separately and excluded from the active inventory. Slots may repeat across categories; this is not a unique-question count. Reported PYQs are not all authenticated official questions. For the latest dynamic inventory, open the [Nursing Study Hub](https://priyankaverma12-rn12.github.io/aiims-norcet-staff-nurse-resources/).
 
 > Ye hamari step-by-step nursing preparation ka repo hai. **Study-ready material bhi publish kiya ja sakta hai jab learner explicitly poora syllabus taiyar karne ko bole.** Medical words English mein, explanation simple Hindi-English mein.
 
