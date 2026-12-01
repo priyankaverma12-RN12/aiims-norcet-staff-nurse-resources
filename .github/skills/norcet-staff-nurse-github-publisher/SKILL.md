@@ -16,6 +16,8 @@ description: >-
 
 # Nursing study → GitHub publisher (canonical rules)
 
+**Binding learner priority override (1 December 2026):** AIIMS NORCET, HP Staff Nurse (including HPRCA/HPSSC/HPPSC where relevant), and all India Staff Nurse/Nursing Officer recruitment examinations (central, state/UT and institutional) have equal highest strategic priority. Apply this to syllabus mapping, topic MCQs, chapter mocks, authenticated/reported PYQs and concept/revision/MCQ YouTube coverage. Prefer shared high-yield nursing concepts, verified examination-specific gaps, actual coverage deficiencies and publication-ready existing drafts; no state or examination receives exclusive priority. Migrate eligible existing drafts before unnecessary new generation. Preserve current owner-coordinated work allocation, permanent 40/40/20 as already defined, five named providers, five automations, stable question IDs, learner history, source/clinical/semantic holds and all existing CI and 14 production verification gates. No invented exam weights, provenance or count credit. This overrides older HP-only or NORCET-only strategic priority language, not the existing evidence, validation, scheduling or studied-status rules (including the authorized full-syllabus advance-preparation exception).
+
 **Owner's repo:** https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources  
 **Applies to:** AIIMS NORCET preparation + Himachal Pradesh HPRCA/older HPSSC Staff Nurse exam prep.  
 **Rule version:** 1.0 (25 November 2026).  
