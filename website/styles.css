@@ -1721,6 +1721,20 @@ html[data-theme=dark] :is(.study-tag[data-kind=pyq],.study-tag[data-kind=video-p
  #progress-page .completion-resources,#progress-page .progress-video-body,#progress-page .progress-video-links{padding:.2rem;gap:.25rem}
 }
 
+/* Video completion metrics: distinct seventh category in both themes. */
+#metrics .metric-tile[data-category=videos]{--surface-tint:var(--card-green);--surface-edge:var(--edge-green)}
+#metrics .metric-tile[data-category=videos] .completion-meter{width:100%;max-width:100%}
+
+/* Keep completion counters below folder headings, rather than widening the chevron column. */
+@media(max-width:600px){
+ #progress-page .progress-video-folder>summary small[data-video-progress]{grid-column:2/-1;grid-row:3;justify-self:start;white-space:normal;overflow-wrap:anywhere;min-width:0}
+ #progress-page .progress-video-topic>summary small[data-video-progress]{grid-column:2/-1;white-space:normal;overflow-wrap:anywhere;min-width:0}
+ #progress-page .video-library-tile small[data-video-progress]{grid-column:1/-1;white-space:normal;overflow-wrap:anywhere;min-width:0}
+}
+
+/* Reserve the same space for both video completion labels, avoiding title reflow. */
+.progress-video-item .video-done-toggle,.home-video-resume-row .video-done-toggle{width:5.25rem;min-width:5.25rem;min-height:44px;box-sizing:border-box}
+
 /* Compact home study insights; scoped to avoid altering question review cards. */
 :is(#weak-topics-panel,#test-history-panel)>summary{min-width:0}
 :is(#weak-topics-panel,#test-history-panel)>summary>span:first-child{min-width:0;flex:1}
