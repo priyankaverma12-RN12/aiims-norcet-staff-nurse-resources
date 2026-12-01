@@ -2396,30 +2396,30 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q083. During a home rehabilitation visit, an older adult with low vision can prepare vegetables safely when their edges stand out clearly. The patient alternates between white radish and dark aubergine. Which work-surface arrangement best uses residual vision for both foods?
+### Q083. During a home rehabilitation assessment, an older adult identifies large high-contrast labels but often misses pale labels. The nurse wants to determine whether contrast contributes to the difficulty before referring for vision rehabilitation. Which comparison best isolates the effect of contrast on this functional task?
 
 **Candidate ID:** GER-M01-083 | **Difficulty:** Medium | **Priority:** Moderate | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Use only a plain white chopping board for both vegetables
-- **B.** Use a heavily patterned board with multiple similar shades
-- **C.** Select the dark side of a stable two-tone board for radish and the light side for aubergine
-- **D.** Use only a plain dark chopping board for both vegetables
+- **A.** Compare large dark labels in bright light with smaller pale labels in dim light
+- **B.** Compare familiar dark labels with unfamiliar pale labels using different letter sizes
+- **C.** Compare matched labels differing only in contrast, keeping size and illumination constant
+- **D.** Compare dark labels at a close distance with pale labels viewed from farther away
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Select the dark side of a stable two-tone board for radish and the light side for aubergine**
+**Correct answer: C. Compare matched labels differing only in contrast, keeping size and illumination constant**
 
-**A. Incorrect:** White board par dark aubergine achhi tarah dikh sakta hai, lekin white radish ki boundary background mein mil sakti hai. Ek hi background dono foods ke liye best contrast nahi deta.
+**A. Incorrect:** Is comparison mein contrast ke saath size aur light bhi change ho rahi hai. Agar performance alag ho, toh contrast ka contribution alag se samajhna mushkil hoga.
 
-**B. Incorrect:** Busy pattern food ki edge ko background se alag pehchanne mein dikkat de sakta hai. Plain background par useful contrast maintain karna aam taur par aasaan hota hai.
+**B. Incorrect:** Familiarity aur letter size dono recognition ko affect kar sakte hain. Inko change karne se contrast ka individual effect clear nahi rahega.
 
-**C. Correct:** Radish ko dark background par aur dark aubergine ko light background par rakhne se boundary ka difference zyada clearly nazar aa sakta hai. Board stable hona chahiye aur nurse patient ki actual cutting ability ko assess kare. Contrast improve karne ka matlab yeh nahi hai ki knife use har patient ke liye automatically safe ho jayega.
+**C. Correct:** Contrast ka matlab object aur background ki brightness ka farq hai. Matched labels ko same size, distance aur illumination mein compare karne se contrast ka contribution assess karna aasaan hota hai. Comparable unfamiliar labels aur alternate presentation order practice effect ko kam kar sakte hain. Yeh safe functional observation hai, formal diagnosis nahi. Vision rehabilitation professional validated contrast testing aur other vision functions assess kar sakta hai.
 
-**D. Incorrect:** Dark board white radish ke liye useful ho sakta hai, lekin dark aubergine ka outline us par clearly nazar nahi aa sakta. Background ka selection food ki tone ke hisaab se change karna better hai.
+**D. Incorrect:** Viewing distance change karne se letters ki apparent size change hoti hai. Isliye observed difference ko sirf contrast se relate nahi kar sakte.
 
-**Exam clue:** Choose a plain contrasting background according to the object, not one fixed color for every task.
+**Exam clue:** Change one relevant condition at a time when comparing functional performance.
 
-**Clinical reference:** https://www.escrs.org/eurotimes/adaptations-for-low-vision
+**Clinical reference:** https://www.ncbi.nlm.nih.gov/books/NBK207559/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC6761988/ (contrast assessment). Related low-vision adaptation background: https://www.escrs.org/eurotimes/adaptations-for-low-vision
 
 **YouTube MCQ practice:** Verification pending.
 
@@ -2429,26 +2429,26 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-084 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Increase the lamp brightness while keeping the beam directed at the eyes
-- **B.** Reposition and shade the lamp to illuminate the page without directing glare into the eyes, then reassess reading
-- **C.** Place a shiny reflective sheet behind the leaflet to intensify reflected light
-- **D.** Turn off all local lighting regardless of the patient's reading response
+- **A.** Increase general room illumination while maintaining the present direction of the desk lamp
+- **B.** Redirect and shade the lamp toward the page, then reassess the patient's reading
+- **C.** Reduce the desk lamp brightness while leaving the beam directed toward the patient
+- **D.** Trial larger print under the existing lamp arrangement before changing its direction
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Reposition and shade the lamp to illuminate the page without directing glare into the eyes, then reassess reading**
+**Correct answer: B. Redirect and shade the lamp toward the page, then reassess the patient's reading**
 
-**A. Incorrect:** Light ki quantity badhana tab useful ho sakta hai jab page insufficiently lit ho. Yahan direct glare se letters wash out ho rahe hain, isliye beam waise hi rakhne se problem aur badh sakti hai.
+**A. Incorrect:** General light useful ho sakti hai, lekin direct beam abhi bhi eyes mein glare create kar sakti hai. Yahan immediate problem lamp ki direction bhi hai.
 
-**B. Correct:** Task lighting ka matlab kisi particular kaam ki jagah par useful light dena hai. Lamp ki direction aur shade adjust karne se page illuminated reh sakta hai aur direct glare kam ho sakta hai. Nurse dobara check kare ki patient leaflet ki information accurately padh pa raha hai ya accessible medication instructions aur chahiye.
+**B. Correct:** Lamp ko page ki taraf direct karo aur shade aise adjust karo ki light eyes mein seedhe na aaye. Page par useful illumination maintain rahe aur glare kam ho. Phir patient ki reading accuracy aur comfort reassess karo. Zarurat ho toh accessible medicine instructions arrange karo.
 
-**C. Incorrect:** Shiny surface se light reflect hokar aur glare create kar sakti hai. Patient ko readable page chahiye, reflected brightness badhana goal nahi hai.
+**C. Incorrect:** Brightness kam karna kuch glare reduce kar sakta hai, lekin page ki useful light bhi kam ho sakti hai. Beam ki direction correct karna reported problem ko zyada directly address karta hai.
 
-**D. Incorrect:** Puri local lighting band karne se glare kam ho sakta hai, lekin patient ki useful reading illumination bhi kam ho jayegi. Patient ke response ke hisaab se light adjust karni chahiye.
+**D. Incorrect:** Larger print useful additional aid ho sakti hai. Lekin direct glare se letters washed out ho rahe hain, isliye existing lighting problem ko address karna pehla targeted step hai.
 
 **Exam clue:** Useful illumination and glare control must be balanced individually.
 
-**Clinical reference:** https://www.aoa.org/news/clinical-eye-care/diseases-and-conditions/techniques-to-enhance-contrast
+**Clinical reference:** https://www.aoa.org/news/clinical-eye-care/diseases-and-conditions/techniques-to-enhance-contrast and https://www.macularsociety.org/support/daily-life/practical-guides/home/lighting/ and https://www.optometry.org.au/workplace/low-vision-part-2-illumination/
 
 **YouTube MCQ practice:** Verification pending.
 
