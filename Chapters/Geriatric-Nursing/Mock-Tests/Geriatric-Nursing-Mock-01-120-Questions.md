@@ -184,26 +184,26 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-007 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Document the finding as harmless because pain is absent
-- **B.** Consider possible denture-related inflammation and arrange oral assessment while reviewing denture hygiene
-- **C.** Diagnose oral candidiasis conclusively and prescribe treatment independently
-- **D.** Increase denture adhesive to conceal the red area
+- **A.** Review denture cleaning and monitor the redness before arranging further oral assessment
+- **B.** Arrange oral assessment for possible denture inflammation and review fit and hygiene
+- **C.** Request antifungal treatment for presumed candidiasis before assessing denture fit
+- **D.** Arrange denture adjustment as the initial intervention before examining the oral tissues
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Consider possible denture-related inflammation and arrange oral assessment while reviewing denture hygiene**
+**Correct answer: B. Arrange oral assessment for possible denture inflammation and review fit and hygiene**
 
-**A. Incorrect:** Pain na hone par bhi oral tissue mein inflammation ho sakti hai. Persistent redness ko normal maan lena assessment delay kar sakta hai.
+**A. Incorrect:** Cleaning ka review useful hai, lekin do assessments mein persistent redness milne par oral assessment ko delay nahi karna chahiye.
 
-**B. Correct:** Denture ke neeche persistent redness inflammation ka sign ho sakti hai. Nurse denture use aur hygiene assess karti hai aur dental ya clinical review arrange karti hai, kyunki exact cause examination se pata chalega.
+**B. Correct:** Denture ke neeche pain ke bina bhi inflammation ho sakti hai. Nurse mucosa, fit, denture use aur hygiene assess karti hai aur dental ya clinical review arrange karti hai. Exact cause ko examination se clarify karna chahiye.
 
-**C. Incorrect:** Fungal infection ek possible cause ho sakta hai, lekin sirf redness se diagnosis confirm nahi hota. Treatment authorized clinician ke assessment ke baad hona chahiye.
+**C. Incorrect:** Candida ek possible cause hai, lekin redness alone se fungal cause confirm nahi hota. Treatment clinician ke assessment ke hisaab se hona chahiye.
 
-**D. Incorrect:** Adhesive se redness chhupane par cause address nahi hota. Tissue aur denture fit ko check karna zyada important hai.
+**D. Incorrect:** Fit ka review useful hai, lekin adjustment se pehle mucosa ko examine karna zaroori hai, kyunki redness ke alag causes ho sakte hain.
 
 **Exam clue:** Persistent abnormal mucosa needs assessment even without pain.
 
-**Clinical reference:** https://www.ncbi.nlm.nih.gov/books/NBK578296/
+**Clinical reference:** https://www.ncbi.nlm.nih.gov/books/NBK578296/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC11122031/
 
 **Video evidence:** Specific question-level video pending.
 
@@ -447,26 +447,26 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-016 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Restless legs syndrome is confirmed by observed movements alone
-- **B.** The problem is excluded because the resident does not report pain
-- **C.** The movements establish a diagnosis of Parkinson disease
-- **D.** The nocturnal movements and daytime symptoms need further sleep evaluation without assuming restless legs syndrome
+- **A.** Classify the observed movements as restless legs syndrome despite absent waking urge
+- **B.** Attribute the exhaustion to insufficient time asleep and defer movement-specific assessment
+- **C.** Classify the movements as periodic limb movement disorder from caregiver observations alone
+- **D.** Arrange sleep evaluation without assigning a specific diagnosis from observed movements alone
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. The nocturnal movements and daytime symptoms need further sleep evaluation without assuming restless legs syndrome**
+**Correct answer: D. Arrange sleep evaluation without assigning a specific diagnosis from observed movements alone**
 
-**A. Incorrect:** Restless legs syndrome ki diagnosis mein awake rest ke samay urge aur uska pattern important hota hai. Sirf sleep movements se diagnosis confirm nahi hoti.
+**A. Incorrect:** Restless legs syndrome mein awake rest ke samay urge aur uska pattern important hota hai. Sirf sleep movements se diagnosis confirm nahi hoti.
 
-**B. Incorrect:** Pain absent hone se sleep-related movement disorder exclude nahi hota. Fatigue aur caregiver observations ko clinical history mein include karo.
+**B. Incorrect:** Actual sleep duration aur quality assess karna useful hai, lekin repeated movement aur daytime fatigue ki further evaluation bhi chahiye.
 
-**C. Incorrect:** Parkinson disease ki assessment mein multiple motor aur nonmotor findings dekhe jaate hain. Nocturnal leg movements alone diagnostic nahi hain.
+**C. Incorrect:** Caregiver observations helpful hain, lekin periodic limb movement disorder ke diagnosis ke liye appropriate sleep testing aur doosre causes ko assess karna zaroori hota hai.
 
-**D. Correct:** Periodic limb movements jaise sleep phenomena possible hain, lekin movement report alone se exact disorder establish nahi hota. Nurse sleep history, medicines aur daytime impact document karke evaluation arrange karti hai.
+**D. Correct:** Periodic limb movements possible hain, lekin sleep movements se specific disorder confirm nahi hota. Nurse sleep history, medicines aur daytime impact document karke suitable clinical evaluation arrange karti hai.
 
 **Exam clue:** Awake urge aur sleep movements ko ek hi diagnosis mat maan lo.
 
-**Clinical reference:** https://hign.org/consultgeri/resources/protocols/disorders-sleep-older-adult
+**Clinical reference:** https://hign.org/consultgeri/resources/protocols/disorders-sleep-older-adult and https://pmc.ncbi.nlm.nih.gov/articles/PMC11701286/
 
 **Video evidence:** Specific question-level video pending.
 
@@ -1145,22 +1145,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-040 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Dry the tablets and return them to their original bottle
-- **B.** Contact the pharmacist or treating team urgently for safe replacement and continuity instructions
-- **C.** Delay all essential treatment indefinitely without contacting anyone
-- **D.** Rinse each tablet with drinking water before the next dose
+- **A.** Arrange routine replacement and advise delaying the next dose until the appointment
+- **B.** Urgently coordinate safe replacement and interim treatment instructions with the clinical team
+- **C.** Advise continuing the exposed tablets until the original prescription can be renewed
+- **D.** Arrange disposal of the exposed medicine and review treatment needs at follow-up
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Contact the pharmacist or treating team urgently for safe replacement and continuity instructions**
+**Correct answer: B. Urgently coordinate safe replacement and interim treatment instructions with the clinical team**
 
-**A. Incorrect:** Dry karne se floodwater ke germs ya chemical contamination reliably remove nahi hote. Tablet ki quality bhi affect ho sakti hai.
+**A. Incorrect:** Replacement useful hai, lekin essential treatment mein missed dose ka risk assess kiye bina routine appointment tak delay safe nahi hai.
 
-**B. Correct:** Contaminated medicine ki safety establish nahi hai. Pharmacist ya treating team se urgent replacement aur interim plan arrange karna infection aur missed treatment dono risks ko address karta hai.
+**B. Correct:** Floodwater se directly contaminated tablets unsafe hain. Wet ya altered tablets use nahi karni chahiye. Nurse pharmacist ya treating team se urgent safe replacement aur interim treatment plan coordinate karti hai. FDA ki limited emergency exception sirf life-threatening condition ki aisi medicine ke liye hai jo exposed hone ke baad bhi unchanged dikhti hai aur replacement readily available nahi hai. Yeh wet ya altered tablets par apply nahi hoti.
 
-**C. Incorrect:** Indefinite delay se essential disease treatment interrupt ho sakta hai. Nurse ko timely safe alternative arrange karna chahiye.
+**C. Incorrect:** Directly contaminated tablets ko routine mein continue karna safe nahi hai. FDA ki limited exception wet ya altered tablets ke liye nahi hai. Essential treatment continue rakhne ke liye urgent clinical guidance aur safe supply chahiye.
 
-**D. Incorrect:** Tablet rinse karne se dose, coating aur stability change ho sakti hai. Yeh contamination ke liye validated solution nahi hai.
+**D. Incorrect:** Contaminated medicine ko discard karna usually appropriate hai, lekin essential treatment ki continuity ko follow-up tak delay nahi karna chahiye.
 
 **Exam clue:** Contaminated medicine ko salvage karne ki jagah safe replacement coordinate karo.
 
