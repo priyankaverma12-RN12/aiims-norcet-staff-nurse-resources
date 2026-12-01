@@ -1720,3 +1720,7 @@ html[data-theme=dark] :is(.study-tag[data-kind=pyq],.study-tag[data-kind=video-p
  #progress-page .completion-resource-title .progress-inventory-label{font-size:.66rem}
  #progress-page .completion-resources,#progress-page .progress-video-body,#progress-page .progress-video-links{padding:.2rem;gap:.25rem}
 }
+
+/* Video completion metrics: distinct seventh category in both themes. */
+#metrics .metric-tile[data-category=videos]{--surface-tint:var(--card-green);--surface-edge:var(--edge-green)}
+#metrics .metric-tile[data-category=videos] .completion-meter{width:100%;max-width:100%}
