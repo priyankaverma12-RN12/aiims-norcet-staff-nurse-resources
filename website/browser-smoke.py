@@ -1341,6 +1341,15 @@ try:
             audit_page.goto(base,wait_until="domcontentloaded")
             weak=audit_page.locator("#weak-topics-panel")
             score_history=audit_page.locator("#test-history-panel")
+            for panel in (audit_page.locator("#weak-topics-panel"), audit_page.locator("#test-history-panel")):
+                expect(panel).not_to_have_attribute("open","")
+                expect(panel.locator(".study-panel-body")).to_be_hidden()
+                expect(panel.locator(".insight-count")).to_be_visible()
+                panel.locator("summary").click()
+                expect(panel).to_have_attribute("open","")
+                expect(panel.locator(".insight-card").first).to_be_visible()
+                assert panel.locator(".insight-card").first.bounding_box()["height"] <= 240
+                assert panel.locator(".insight-metric").evaluate_all("els=>new Set(els.map(e=>getComputedStyle(e).backgroundColor)).size >= 2")
             expect(weak).to_contain_text("0 / 5 correct")
             expect(score_history).to_contain_text("Date not recorded")
             expect(score_history).to_contain_text("Score 1.00 / 44")
