@@ -40,6 +40,68 @@ function resultMetrics(items,selected,penalty){
  return {...s,answered,percentage:s.total?100*s.score/s.total:0,accuracy:answered?100*s.correct/answered:null};
 }
 
+
+const HISTORY_PREFIX='nursing-test-history-v1:';
+function questionDifficulty(q){
+ const labels=[...String(q.extra||'').matchAll(/^\s*(?:[-*]\s+)?(?:\*\*|__)?Difficulty(?:\*\*|__)?\s*:\s*(?:\*\*|__)?\s*(?:[🟢🟡🔴]\s*)?(Easy|Medium|Difficult|Hard)\b/gimu)].map(m=>m[1].toLowerCase().replace('hard','difficult'));
+ return labels.length&&new Set(labels).size===1?labels[0]:'unknown';
+}
+function difficultyCounts(items){const counts={all:items.length,easy:0,medium:0,difficult:0,unknown:0};for(const q of items)counts[questionDifficulty(q)]++;return counts}
+function filterDifficulty(items,level){return level==='all'?items:items.filter(q=>questionDifficulty(q)===level)}
+function historyPath(p){return typeof p==='string'&&/^Chapters\/[^/]+\/.+\.md$/i.test(p)&&!/[?#%\\\u0000-\u001f]/.test(p)&&!p.split('/').some(x=>x==='..'||x==='.')}
+function historyKind(p){return p.includes('/Mock-Tests/')?'Mock test':p.includes('/Previous-Year-Questions/')?'PYQ practice':'MCQ practice'}
+function historyRow(path,id,mode,items,selected,penalty,completedAt){
+ const s=resultMetrics(items,selected,penalty);
+ return {path,id,mode,kind:historyKind(path),completedAt,...s,penalty};
+}
+function saveHistoryRow(row,store=localStorage){
+ try{if(!historyPath(row.path)||!row.id)return false;const key=HISTORY_PREFIX+encodeURIComponent(row.path)+':'+row.id;if(store.getItem(key)===null)store.setItem(key,JSON.stringify(row));return true}catch{return false}
+}
+function readHistoryRows(store=localStorage){
+ const rows=[];try{for(let i=0;i<store.length;i++){const k=store.key(i);if(!k?.startsWith(HISTORY_PREFIX))continue;try{const row=JSON.parse(store.getItem(k));if(historyPath(row?.path)&&typeof row.id==='string'&&['timed','learning'].includes(row.mode)&&Number.isFinite(row.score)&&Number.isFinite(row.percentage)&&Number.isInteger(row.total)&&row.total>0&&[row.correct,row.wrong,row.skipped].every(n=>Number.isInteger(n)&&n>=0)&&row.correct+row.wrong+row.skipped===row.total&&(row.completedAt===null||Number.isFinite(row.completedAt)))rows.push(row)}catch{}}}catch{}
+ return rows.sort((a,b)=>(b.completedAt??0)-(a.completedAt??0)||a.path.localeCompare(b.path));
+}
+// Latest graded outcome per fingerprint; a skipped answer does not erase known correctness.
+function latestTopicOutcomes(routine){
+ const result=new Map();
+ for(const day of Object.keys(routine.outcomes||{}).sort())for(const [p,values] of Object.entries(routine.outcomes[day]||{})){
+  if(!historyPath(p)||!values||typeof values!=='object')continue;
+  if(!result.has(p))result.set(p,new Map());const bank=result.get(p);
+  for(const [id,outcome] of Object.entries(values))if(outcome==='correct'||outcome==='incorrect')bank.set(id,outcome);
+ }
+ for(const [p,b] of Object.entries(routine.banks||{})){
+  if(!historyPath(p))continue;if(!result.has(p))result.set(p,new Map());const bank=result.get(p);
+  for(const [id,q] of Object.entries(b?.questions||{}))if(!bank.has(id)&&typeof q?.right==='boolean')bank.set(id,q.right?'correct':'incorrect');
+ }
+ return result;
+}
+function weakTopicRows(routine,min=5,threshold=60){
+ const rows=[];for(const [path,bank] of latestTopicOutcomes(routine)){const attempted=bank.size,correct=[...bank.values()].filter(x=>x==='correct').length,accuracy=attempted?100*correct/attempted:0;
+ if(attempted>=min&&accuracy<threshold)rows.push({path,attempted,correct,accuracy});}
+ return rows.sort((a,b)=>a.accuracy-b.accuracy||b.attempted-a.attempted||a.path.localeCompare(b.path));
+}
+function mountStudyInsights(host){
+ if(!host||host.dataset.insights)return;host.dataset.insights='true';
+ const weak=node('details',undefined,'study-panel'),historyPanel=node('details',undefined,'study-panel');weak.open=true;historyPanel.open=true;
+ weak.append(node('summary','Weak topics / study banks'));historyPanel.append(node('summary','Past MCQ & mock test results'));
+ const weakBody=node('div',undefined,'study-panel-body'),historyBody=node('div',undefined,'study-panel-body');weak.append(weakBody);historyPanel.append(historyBody);host.append(weak,historyPanel);
+ const title=p=>typeof knownTitle==='function'?knownTitle(p):p.split('/').pop().replace(/\.md$/i,'').replace(/-/g,' ');
+ const link=(p,label,query='')=>{const a=node('a',label,'panel-text-link');a.href='?doc='+encodeURIComponent(p)+query;return a};
+ let kind='all',page=0;
+ function render(){
+  weakBody.replaceChildren(node('p','Below 60% accuracy after at least 5 distinct graded questions in a study bank. Latest checked answers count. Unanswered questions do not lower accuracy.','muted'));
+  const rows=weakTopicRows(loadRoutine());if(!rows.length)weakBody.append(node('p','No weak study banks identified yet. Keep practising to build enough evidence.','muted'));
+  for(const row of rows){const card=node('article',undefined,'review-card');card.append(node('strong',title(row.path)),node('p',row.path.split('/')[1].replace(/-/g,' ')+' · '+row.correct+' / '+row.attempted+' correct · '+row.accuracy.toFixed(1)+'% accuracy'),link(row.path,'Practise this topic →','&session=weak'));weakBody.append(card)}
+  historyBody.replaceChildren(node('p','Saved on this browser only. Retakes keep earlier scores. Older results are recovered when their bank is opened if its source still matches.','muted'));
+  const label=node('label','Filter results '),select=node('select');for(const k of ['all','Mock test','MCQ practice','PYQ practice']){const op=node('option',k==='all'?'All results':k);op.value=k;op.selected=k===kind;select.append(op)}select.onchange=()=>{kind=select.value;page=0;render()};label.append(select);historyBody.append(label);
+  const rows2=readHistoryRows().filter(row=>kind==='all'||row.kind===kind);const pages=Math.max(1,Math.ceil(rows2.length/10));page=Math.min(page,pages-1);
+  if(!rows2.length)historyBody.append(node('p','No saved session scores yet. Complete a timed test or learning session.','muted'));
+  for(const row of rows2.slice(page*10,page*10+10)){const card=node('article',undefined,'review-card');card.append(node('strong',title(row.path)),node('p',row.kind+' · '+(row.mode==='timed'?'Timed':'Learning')+' · '+(row.completedAt===null?'Date not recorded':new Date(row.completedAt).toLocaleString())),node('p','Score '+row.score.toFixed(2)+' / '+row.total+' · '+row.percentage.toFixed(1)+'% · '+row.correct+' correct · '+row.wrong+' incorrect · '+row.skipped+' unanswered'),link(row.path,'Open study bank →'));historyBody.append(card)}
+  if(pages>1){const nav=node('div',undefined,'result-actions');for(const [label,delta] of [['Previous',-1],['Next',1]]){const b=node('button',label);b.type='button';b.disabled=page+delta<0||page+delta>=pages;b.onclick=()=>{page+=delta;render()};nav.append(b)}nav.append(node('span','Page '+(page+1)+' / '+pages));historyBody.append(nav)}
+ }
+ document.addEventListener('study-progress-change',render);document.addEventListener('study-history-change',render);window.addEventListener('focus',render);window.addEventListener('storage',render);render();
+}
+
 function performanceFeedback(percent){
  if(percent===100)return {level:'perfect',greeting:'Hurrah! Perfect score!',advice:'You answered every question correctly. Keep this knowledge fresh with revision or move on to the next topic.',celebrate:true,symbol:'★'};
  if(percent>=80)return {level:'strong',greeting:'Excellent work!',advice:'You did very well on these questions. Review the ones you missed, then keep learning.',celebrate:true,symbol:'✓'};
@@ -82,10 +144,14 @@ function mountQuiz(md,path,content,render,route){
  let selected={},started=false,finished=false,timer=null,deadline=0,penalty=0,at=0,reviewFilter='all',reviewPage=0,submitReason='submitted',palette=null,progress=null,milestone=null,highestMilestone=0;
  const attemptKey='nursing-attempt-v1:'+path;
  const signature=bankSignature(bank.items);
+ let difficulty='all',completedAt=null;
+ const difficultyLabel=el('label','Learning difficulty '),difficultySelect=el('select');const counts=difficultyCounts(bank.items);
+ for(const [level,label] of [['all','All'],['easy','Easy'],['medium','Medium'],['difficult','Difficult'],['unknown','Unlabelled']]){const option=el('option',label+' ('+counts[level]+')');option.value=level;option.disabled=counts[level]===0;difficultySelect.append(option)}difficultyLabel.append(difficultySelect);intro.append(difficultyLabel,el('p','Difficulty applies to learning and quick practice. Timed tests always retain the original full bank.','muted'));difficultySelect.onchange=()=>{difficulty=difficultySelect.value;drawStartActions()};
  if(typeof attachBankProgress==='function')attachBankProgress(root,path);
- function persist(){try{localStorage.setItem(attemptKey,JSON.stringify({signature,selected,finished,deadline,penalty,at,submitReason}));return true}catch{return false}}
+ function persist(){try{localStorage.setItem(attemptKey,JSON.stringify({signature,selected,finished,deadline,penalty,at,submitReason,completedAt}));return true}catch{return false}}
  function getSaved(){try{return validateAttempt(JSON.parse(localStorage.getItem(attemptKey)||'null'),bank.items)}catch{return null}}
- function clearSaved(){try{localStorage.removeItem(attemptKey)}catch{}}
+ function archiveTimed(saved){if(!saved?.finished)return true;return saveHistoryRow(historyRow(path,'timed-'+signature+'-'+saved.deadline,'timed',bank.items,saved.selected,saved.penalty,Number.isFinite(saved.completedAt)?saved.completedAt:null))}
+ function clearSaved(){try{if(!archiveTimed(getSaved())){state.textContent='Could not archive your previous result. Free some browser storage before replacing it.';return false}localStorage.removeItem(attemptKey);return true}catch{state.textContent='Could not remove saved attempt.';return false}}
  function loadMarks(){try{const v=JSON.parse(localStorage.getItem('nursing-marks-v1')||'[]');return Array.isArray(v)?v.filter(m=>m&&typeof m.path==='string'&&typeof m.stem==='string'):[]}catch{return []}}
  function toggleMark(q,b){let marks=loadMarks();const exists=marks.some(m=>m.path===path&&m.stem===q.stem);marks=exists?marks.filter(m=>!(m.path===path&&m.stem===q.stem)):[...marks,{path,stem:q.stem}];try{localStorage.setItem('nursing-marks-v1',JSON.stringify(marks));b.textContent=exists?'☆ Bookmark':'★ Bookmarked';b.setAttribute('aria-pressed',String(!exists));document.dispatchEvent(new CustomEvent('study-bookmarks-change'))}catch{b.textContent='Bookmark unavailable'}}
  function markButton(q){const saved=loadMarks().some(m=>m.path===path&&m.stem===q.stem);const b=btn(saved?'★ Bookmarked':'☆ Bookmark',()=>toggleMark(q,b));b.setAttribute('aria-pressed',String(saved));b.dataset.bookmarkStem=q.stem;return b}
@@ -95,19 +161,20 @@ function mountQuiz(md,path,content,render,route){
  function showSetup(){delete root.dataset.learning;stopTimer();started=false;finished=false;selected={};at=0;body.replaceChildren();controls.replaceChildren();state.textContent='';state.classList.remove('result-announcement');state.setAttribute('aria-live','off');intro.hidden=false;config.hidden=false;actions.hidden=false;content.hidden=false;setView('setup');drawStartActions()}
  function showResults(reason='submitted',focus=true,celebrate=false){
   stopTimer();for(const dialog of root.querySelectorAll('dialog[open]'))dialog.close();started=true;finished=true;submitReason=reason;intro.hidden=true;config.hidden=true;actions.hidden=true;content.hidden=true;body.replaceChildren();controls.replaceChildren();setView('results');
-  const s=resultMetrics(bank.items,selected,penalty);const saved=persist();const daily=celebrate&&typeof recordRoutine==='function'?recordRoutine(path,bank.items,selected,true):null;
+  if(celebrate)completedAt=Date.now();const s=resultMetrics(bank.items,selected,penalty);const archived=archiveTimed({finished:true,selected,deadline,penalty,completedAt});const saved=persist();const daily=celebrate&&typeof recordRoutine==='function'?recordRoutine(path,bank.items,selected,true):null;
   state.textContent='Result: '+s.correct+' correct · '+s.wrong+' incorrect · '+s.skipped+' skipped · Score '+s.score.toFixed(2)+' / '+s.total;
   state.classList.add('result-announcement');state.setAttribute('aria-live','polite');
   const hero=el('div',undefined,'result-hero'),copy=el('div',undefined,'result-copy'),check=el('span','✓','result-check');check.setAttribute('aria-hidden','true');copy.append(check,el('p','ATTEMPT COMPLETE','result-kicker'));
   const feedback=performanceFeedback(s.percentage);hero.dataset.performance=feedback.level;check.textContent=feedback.symbol;
   const h=el('h2',feedback.greeting,'result-heading');if(celebrate&&feedback.celebrate)hero.classList.add('result-celebration');copy.append(h,el('p',(reason==='expired'?'Time is up. Your answers have been submitted. ':'')+feedback.advice));
   const metric=el('div',undefined,'result-score');metric.append(el('span','YOUR SCORE'),el('strong',s.score.toFixed(2)+' / '+s.total),el('span',s.percentage.toFixed(1)+'% of available marks'));hero.append(copy,metric);if(feedback.celebrate)addStudyCelebration(hero,celebrate);body.append(hero);if(daily?.saved&&daily.changed){const note=el('p',daily.after>=daily.goal?daily.after+' MCQs studied today — goal complete!':daily.after+' / '+daily.goal+' MCQs studied today.','daily-result-note');if(daily.after>=daily.goal)addStudyCelebration(note,daily.before<daily.goal);if(daily.before<daily.goal&&daily.after>=daily.goal)note.classList.add('celebrate-once');body.append(note)}else if(daily&&!daily.saved)body.append(el('p','Your browser could not save daily progress. Your results are still shown.','load-error'));
+  if(!archived)body.append(el('p','Could not save this result to test history. Your score is shown here.','load-error'));else document.dispatchEvent(new CustomEvent('study-history-change'));
   const stats=el('div',undefined,'result-stats');
   for(const [label,value,cls] of [['Correct',s.correct,'is-correct'],['Incorrect',s.wrong,'is-incorrect'],['Unanswered',s.skipped,'is-skipped'],['Accuracy',s.accuracy===null?'—':s.accuracy.toFixed(1)+'%','']]){const card=el('div',undefined,'result-stat '+cls);card.append(el('span',label),el('strong',String(value)));stats.append(card)}body.append(stats);
   const bar=el('div',undefined,'result-distribution');bar.setAttribute('role','img');bar.setAttribute('aria-label',s.correct+' correct, '+s.wrong+' incorrect, '+s.skipped+' unanswered');for(const [n,cls] of [[s.correct,'dist-correct'],[s.wrong,'dist-incorrect'],[s.skipped,'dist-skipped']]){const segment=el('span',undefined,cls);segment.style.flex=String(n);bar.append(segment)}body.append(bar);
   body.append(el('p','Marks: +1 per correct answer, '+(penalty?'−⅓ per incorrect answer':'no deduction for incorrect answers')+', 0 for unanswered. Percentage uses net marks divided by total questions; accuracy uses correct answers divided by attempted questions.','result-note'));
   if(!saved)body.append(el('p','Your result is available on this screen, but browser storage is unavailable. Refreshing may lose the attempt.','load-error'));
-  const commands=el('div',undefined,'result-actions');const reviewButton=btn('Review my answers ↓',()=>focusHeading(reviewHeading),'primary-action');const retake=btn('Try again',()=>{if(confirm('Start a new attempt? This replaces the saved result for this question bank.')){clearSaved();showSetup();focusHeading(matchMedia('(max-width:600px)').matches?minutes:intro.querySelector('h2'))}});const readButton=btn('Back to study material',()=>{showSetup();focusHeading(content.querySelector('.mobile-bank-context > summary')||content.querySelector('h1')||content)});commands.append(reviewButton);const missed=bank.items.filter(q=>answerStatus(q,selected)==='incorrect');if(missed.length)commands.append(btn('Practise mistakes ('+missed.length+')',()=>startLearning('mistakes',missed)));if(!historical)commands.append(retake);commands.append(readButton);body.append(commands);
+  const commands=el('div',undefined,'result-actions');const reviewButton=btn('Review my answers ↓',()=>focusHeading(reviewHeading),'primary-action');const retake=btn('Try again',()=>{if(confirm('Start a new attempt? Your earlier completed score stays in history.')){if(!clearSaved())return;showSetup();focusHeading(matchMedia('(max-width:600px)').matches?minutes:intro.querySelector('h2'))}});const readButton=btn('Back to study material',()=>{showSetup();focusHeading(content.querySelector('.mobile-bank-context > summary')||content.querySelector('h1')||content)});commands.append(reviewButton);const missed=bank.items.filter(q=>answerStatus(q,selected)==='incorrect');if(missed.length)commands.append(btn('Practise mistakes ('+missed.length+')',()=>startLearning('mistakes',missed)));if(!historical)commands.append(retake);commands.append(readButton);body.append(commands);
   const review=el('section',undefined,'answer-review');const reviewHeading=el('h2','Review your answers');review.append(reviewHeading,el('p','Compare your selection with the published answer. Every explanation below is taken directly from the original GitHub question bank.','muted'));
   const filters=el('div',undefined,'review-filters');filters.setAttribute('aria-label','Filter answer review');const list=el('div',undefined,'review-list');const nav=el('div',undefined,'review-pagination');review.append(filters,list,nav);body.append(review);
   const perPage=8;reviewFilter='all';reviewPage=0;
@@ -149,21 +216,21 @@ function mountQuiz(md,path,content,render,route){
  }
  function begin(saved){
   stopTimer();started=true;finished=false;intro.hidden=true;config.hidden=true;actions.hidden=true;content.hidden=true;setView('practice');
-  if(saved){({selected,finished,deadline,penalty,at}=saved);submitReason=saved.submitReason||'submitted';if(finished){showResults(submitReason);return}}
-  else{selected={};at=0;penalty=neg.checked?1/3:0;deadline=Date.now()+Number(minutes.value)*60000;submitReason='submitted'}
+  if(saved){({selected,finished,deadline,penalty,at}=saved);completedAt=Number.isFinite(saved.completedAt)?saved.completedAt:null;submitReason=saved.submitReason||'submitted';if(finished){showResults(submitReason);return}}
+  else{completedAt=null;selected={};at=0;penalty=neg.checked?1/3:0;deadline=Date.now()+Number(minutes.value)*60000;submitReason='submitted'}
   highestMilestone=Math.floor(4*Object.keys(selected).length/bank.items.length);drawPractice(true);tick();if(!finished)timer=setInterval(tick,250)
  }
 
  // Untimed learning is separate from the saved timed attempt. Correctness is revealed only on explicit check.
  function startLearning(mode='all',sessionItems=null){
   if(historical&&!['saved','review','mistakes'].includes(mode)){state.textContent='Use the current version for new practice. Historical questions remain available for saved review.';return}
-  const routine=loadRoutine(),known=routine.banks[path]?.questions||{};const lesson=sessionItems|| (mode==='all'?bank.items:mode==='remaining'?bank.items.filter(q=>!Object.hasOwn(known,practiceKey(q))):quickItems(routine,path,bank.items,mode));if(!lesson.length){state.textContent=mode==='remaining'?'You have already checked all practice questions.':mode==='mistakes'?'You have no incorrect answers to review here.':'No questions need revision today.';const u=new URL(location.href);u.searchParams.delete('session');history.replaceState(history.state,'',u.href);return}
+  const routine=loadRoutine(),known=routine.banks[path]?.questions||{};const eligible=filterDifficulty(bank.items,difficulty);const weakKeys=mode==='weak'?latestTopicOutcomes(routine).get(path):null;const weakItems=weakKeys?bank.items.filter(q=>weakKeys.get(practiceKey(q))==='incorrect'):[];const lesson=sessionItems|| (mode==='weak'?(weakItems.length?weakItems:bank.items):mode==='all'?eligible:mode==='remaining'?bank.items.filter(q=>!Object.hasOwn(known,practiceKey(q))):quickItems(routine,path,mode==='quick'?eligible:bank.items,mode));if(!lesson.length){state.textContent=mode==='remaining'?'You have already checked all practice questions.':mode==='mistakes'?'You have no incorrect answers to review here.':'No questions need revision today.';const u=new URL(location.href);u.searchParams.delete('session');history.replaceState(history.state,'',u.href);return}
   stopTimer();intro.hidden=true;config.hidden=true;actions.hidden=true;content.hidden=true;root.dataset.learning='true';setView('practice');state.setAttribute('aria-live','polite');
-  let index=0,choice='',checked=0,correct=0,locked=false;const sessionAnswers={};
+  let index=0,choice='',checked=0,correct=0,locked=false;const sessionAnswers={};const learningId='learning-'+(globalThis.crypto?.randomUUID?.()||Date.now()+'-'+Math.random().toString(36).slice(2));
   function leave(){delete root.dataset.learning;showSetup();focusHeading(matchMedia('(max-width:600px)').matches?minutes:intro.querySelector('h2'))}
   function drawLearn(){
    body.replaceChildren();controls.replaceChildren();choice='';locked=false;const q=lesson[index];
-   state.textContent=(mode==='all'?'Learning mode':mode==='remaining'?'Continue learning':mode==='review'?'Revision session':mode==='mistakes'?'Review mistakes':mode==='saved'?'Saved question practice':'Quick practice')+' · '+checked+' / '+lesson.length+' checked · No timer';
+   state.textContent=(mode==='all'?'Learning mode':mode==='remaining'?'Continue learning':mode==='review'?'Revision session':mode==='mistakes'?'Review mistakes':mode==='saved'?'Saved question practice':mode==='weak'?'Weak topic practice':'Quick practice')+' · '+checked+' / '+lesson.length+' checked · No timer';
    const meta=el('div',undefined,'question-meta'),h=el('h3','Question '+(index+1)+' / '+lesson.length);meta.append(h,markButton(q));body.append(meta);
    const meter=el('progress',undefined,'quiz-progress');meter.max=lesson.length;meter.value=checked;meter.setAttribute('aria-label','Questions checked');body.append(meter);
    const stem=el('div',undefined,'question-stem');render(stem,q.stem+'\n\n'+q.extra,path);body.append(stem);
@@ -181,8 +248,9 @@ function mountQuiz(md,path,content,render,route){
   }
   function finishLearning(){
    body.replaceChildren();controls.replaceChildren();const wrong=checked-correct,percentage=checked?100*correct/checked:0,feedback=performanceFeedback(percentage);
+   if(saveHistoryRow(historyRow(path,learningId,'learning',lesson,sessionAnswers,0,Date.now())))document.dispatchEvent(new CustomEvent('study-history-change'));else body.append(el('p','Could not save this learning score to history.','load-error'));
    state.textContent=checked+' checked · '+correct+' correct · '+wrong+' incorrect';const locationText=document.getElementById('reading-position');if(locationText)locationText.textContent='Learning results';
-   const sessionTitle=mode==='all'||mode==='remaining'?'Learning session complete!':mode==='review'?'Revision complete!':mode==='mistakes'?'Mistake review complete!':mode==='saved'?'Saved question complete!':'Quick practice complete!';
+   const sessionTitle=mode==='all'||mode==='remaining'?'Learning session complete!':mode==='review'?'Revision complete!':mode==='mistakes'?'Mistake review complete!':mode==='saved'?'Saved question complete!':mode==='weak'?'Weak topic practice complete!':'Quick practice complete!';
    const hero=el('div',undefined,'result-hero learning-result'),copy=el('div',undefined,'result-copy'),symbol=el('span',feedback.symbol,'result-check');symbol.setAttribute('aria-hidden','true');hero.dataset.performance=feedback.level;if(feedback.celebrate)hero.classList.add('result-celebration');
    const h=el('h2',sessionTitle,'result-heading');copy.append(symbol,el('p',typeof knownTitle==='function'?knownTitle(path):'Your topic','result-kicker'),h,el('strong',feedback.greeting,'learning-greeting'),el('p',feedback.advice));
    const metric=el('div',undefined,'result-score');metric.append(el('span','YOUR SCORE'),el('strong',correct+' / '+checked),el('span',percentage.toFixed(1)+'% correct'));hero.append(copy,metric);if(feedback.celebrate)addStudyCelebration(hero,true);body.append(hero);
@@ -202,11 +270,11 @@ function mountQuiz(md,path,content,render,route){
  document.addEventListener('study-bookmarks-change',()=>{const saved=loadMarks();for(const b of root.querySelectorAll('button[data-bookmark-stem]')){const marked=saved.some(m=>m.path===path&&m.stem===b.dataset.bookmarkStem);b.textContent=marked?'★ Bookmarked':'☆ Bookmark';b.setAttribute('aria-pressed',String(marked))}});
  document.addEventListener('study-progress-change',()=>{if(root.dataset.view==='setup')drawStartActions()});
  function drawStartActions(){
-  actions.replaceChildren();const saved=getSaved();
+  actions.replaceChildren();const saved=getSaved();if(saved?.finished)archiveTimed(saved);
   if(historical){config.hidden=true;if(saved)actions.append(btn(saved.finished?'Review saved result':'Resume saved attempt',()=>begin(saved)));const d=loadRoutine(),missed=missedItems(d,path,bank.items).length;if(missed)actions.append(btn('Review mistakes ('+missed+')',()=>startLearning('mistakes')));if(quickItems(d,path,bank.items,'review').length)actions.append(btn('Revise due questions',()=>startLearning('review')));return}
-  const start=btn('Start timed practice',()=>{const mins=Number(minutes.value);if(!Number.isFinite(mins)||mins<1||mins>300){state.textContent='Enter 1–300 minutes.';return}if(saved&&!confirm('Start a new attempt and replace the saved attempt or result?'))return;clearSaved();begin(null)},'primary-action');actions.append(start,btn('Learn with instant feedback',()=>startLearning(),'learning-start'),btn('Quick 5-question practice',()=>startLearning('quick'),'quick-start'));const known=loadRoutine().banks[path]?.questions||{},remaining=bank.items.filter(q=>!Object.hasOwn(known,practiceKey(q))).length;if(remaining>0&&remaining<bank.items.length)actions.append(btn('Continue remaining '+remaining+' questions',()=>startLearning('remaining'),'learning-start'));const missed=missedItems(loadRoutine(),path,bank.items).length;if(missed)actions.append(btn('Review mistakes ('+missed+')',()=>startLearning('mistakes'),'mistakes-start'));if(quickItems(loadRoutine(),path,bank.items,'review').length)actions.append(btn('Revise due questions',()=>startLearning('review')));
-  if(saved)actions.append(btn(saved.finished?'Review saved result':'Resume saved attempt',()=>begin(saved)),btn('Discard saved attempt',()=>{if(confirm('Remove the saved attempt or result from this device?')){clearSaved();drawStartActions()}}));
+  const start=btn('Start timed practice',()=>{const mins=Number(minutes.value);if(!Number.isFinite(mins)||mins<1||mins>300){state.textContent='Enter 1–300 minutes.';return}if(saved&&!confirm('Start a new attempt? Completed scores stay in history.'))return;if(!clearSaved())return;begin(null)},'primary-action');actions.append(start,btn('Learn with instant feedback',()=>startLearning(),'learning-start'),btn('Quick 5-question practice',()=>startLearning('quick'),'quick-start'));const known=loadRoutine().banks[path]?.questions||{},remaining=bank.items.filter(q=>!Object.hasOwn(known,practiceKey(q))).length;if(remaining>0&&remaining<bank.items.length)actions.append(btn('Continue remaining '+remaining+' questions',()=>startLearning('remaining'),'learning-start'));const missed=missedItems(loadRoutine(),path,bank.items).length;if(missed)actions.append(btn('Review mistakes ('+missed+')',()=>startLearning('mistakes'),'mistakes-start'));if(quickItems(loadRoutine(),path,bank.items,'review').length)actions.append(btn('Revise due questions',()=>startLearning('review')));
+  if(saved)actions.append(btn(saved.finished?'Review saved result':'Resume saved attempt',()=>begin(saved)),btn('Discard saved attempt',()=>{if(confirm('Remove the current saved attempt? Completed scores stay in history.')){if(clearSaved())drawStartActions()}}));
  }
- drawStartActions();const saved=getSaved(),session=new URLSearchParams(location.search).get('session');if(session==='saved'){const stem=new URLSearchParams(location.search).get('question'),matches=bank.items.filter(q=>q.stem===stem);if(matches.length===1)startLearning('saved',matches);else{setView('setup');state.textContent='This saved question has changed or could not be found. Choose a practice mode or read the original notes.'}}else if(['quick','review','remaining','mistakes'].includes(session)){startLearning(session)}else if(new URLSearchParams(location.search).get('view')==='results'){if(saved?.finished)begin(saved);else{setView('setup');state.textContent='No saved result is available for this question bank.'}}
+ drawStartActions();const saved=getSaved(),session=new URLSearchParams(location.search).get('session');if(session==='saved'){const stem=new URLSearchParams(location.search).get('question'),matches=bank.items.filter(q=>q.stem===stem);if(matches.length===1)startLearning('saved',matches);else{setView('setup');state.textContent='This saved question has changed or could not be found. Choose a practice mode or read the original notes.'}}else if(['quick','review','remaining','mistakes','weak'].includes(session)){startLearning(session)}else if(new URLSearchParams(location.search).get('view')==='results'){if(saved?.finished)begin(saved);else{setView('setup');state.textContent='No saved result is available for this question bank.'}}
 }
-if(typeof module!=='undefined')module.exports={parseBank,scoreBank,bankSignature,validateAttempt,resultMetrics,answerStatus,performanceFeedback};
+if(typeof module!=='undefined')module.exports={parseBank,scoreBank,bankSignature,validateAttempt,resultMetrics,answerStatus,performanceFeedback,questionDifficulty,difficultyCounts,filterDifficulty,historyRow,saveHistoryRow,readHistoryRows,weakTopicRows,latestTopicOutcomes};

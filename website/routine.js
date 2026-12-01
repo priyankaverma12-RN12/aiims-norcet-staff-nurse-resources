@@ -111,7 +111,7 @@ function rollingStudyStats(d,marks,today=localDay()){
 }
 function mountHomePerformance(){
  const host=document.getElementById('home-performance');if(!host||host.dataset.mounted)return;host.dataset.mounted='true';
- const periods=node('div',undefined,'performance-periods');host.replaceChildren(periods);
+ const periods=node('div',undefined,'performance-periods');host.replaceChildren(periods);const insights=node('div');host.append(insights);if(typeof mountStudyInsights==='function')mountStudyInsights(insights);
  const labels={daily:'Today',weekly:'This week',monthly:'This month'},buttons={};
  for(const [key,label] of Object.entries(labels)){const b=node('div',undefined,'performance-period');b.dataset.period=key;b.append(node('span',label,'period-title'),node('strong','0'),node('small','MCQs solved','period-solved-label'));const badges=node('span',undefined,'period-badges');for(const [kind,name] of [['accuracy','Accuracy'],['correct','Correct'],['wrong','Incorrect'],['skips','Unanswered']]){const badge=node('span',undefined,'period-badge period-'+kind);badge.append(node('span',name,'period-badge-label'),node('b','—','period-badge-value'),node('small','—','period-badge-sub'));badges.append(badge)}b.append(badges);buttons[key]=b;periods.append(b)}
  function render(){
