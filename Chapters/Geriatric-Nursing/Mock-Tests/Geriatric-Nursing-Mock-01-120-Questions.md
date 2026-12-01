@@ -681,22 +681,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-024 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** The score proves a fracture is present
-- **B.** The behaviours may reflect pain or other distress and require prompt respiratory and clinical assessment
-- **C.** A fixed opioid dose should be selected solely from the score
-- **D.** Pain is excluded because the resident is breathless
+- **A.** Reassess the behavioural score after calming measures before evaluating the new respiratory symptoms
+- **B.** Promptly assess breathing and clinical distress while evaluating possible concurrent pain
+- **C.** Interpret the behavioural score as pain severity and prioritize analgesia before respiratory assessment
+- **D.** Assess respiratory distress and defer all pain evaluation until the breathing problem resolves
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. The behaviours may reflect pain or other distress and require prompt respiratory and clinical assessment**
+**Correct answer: B. Promptly assess breathing and clinical distress while evaluating possible concurrent pain**
 
-**A. Incorrect:** Behavioural score distress show kar sakta hai, lekin fracture diagnose nahi karta. History aur physical assessment chahiye.
+**A. Incorrect:** Calming measures useful ho sakte hain, lekin new breathlessness ki assessment ko repeat pain score tak delay karna unsafe ho sakta hai.
 
-**B. Correct:** Breathlessness immediate clinical concern ho sakti hai. PAINAD behaviours pain ke saath other distress mein bhi ho sakte hain, isliye nurse airway aur breathing assess karti hai, urgent help leti hai aur pain causes bhi evaluate karwati hai.
+**B. Correct:** Behavioural pain scale mein breathing aur doosre distress behaviours bhi count ho sakte hain. Nurse airway, breathing aur clinical stability promptly assess karti hai aur zaroorat ke mutabik urgent help leti hai. Saath hi pain ki possible causes ko evaluate karti hai, kyunki pain aur breathlessness ek saath ho sakte hain.
 
-**C. Incorrect:** Sirf behaviour score se opioid dose choose karna unsafe hai. Breathing, medicines, clinical cause aur authorized treatment plan consider karna hota hai.
+**C. Incorrect:** High score se pain ki exact severity ya cause confirm nahi hota. Analgesia ka decision clinical assessment aur authorized plan ke mutabik hona chahiye. Respiratory assessment ko delay mat karo.
 
-**D. Incorrect:** Breathlessness aur pain ek saath ho sakte hain. Dono ke possible causes assess karne chahiye.
+**D. Incorrect:** Breathing priority hai, lekin pain ko completely ignore karna sahi nahi hai. Clinical stability ke saath pain assessment aur management ko coordinate karo.
 
 **Exam clue:** High behavioural pain score ko specific diagnosis mat samjho.
 
@@ -1582,22 +1582,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-055 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Advise an unlimited fluid intake on every alert day
-- **B.** Coordinate a clinician-approved individualized heat-day fluid and medication plan with monitoring and explicit instructions for returning to the usual regimen
-- **C.** Advise stopping the diuretic for the duration of every alert
-- **D.** Retain the current plan without arranging a review because the patient is currently asymptomatic
+- **A.** Arrange a fixed extra fluid allowance for alert days while leaving the medication schedule unchanged
+- **B.** Coordinate individualized clinician-approved heat-day fluid, medication, monitoring and usual-regimen resumption instructions
+- **C.** Plan to omit the diuretic on alert days while retaining the existing fluid restriction
+- **D.** Continue the usual regimen and arrange review only if symptoms of dehydration or congestion occur
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Coordinate a clinician-approved individualized heat-day fluid and medication plan with monitoring and explicit instructions for returning to the usual regimen**
+**Correct answer: B. Coordinate individualized clinician-approved heat-day fluid, medication, monitoring and usual-regimen resumption instructions**
 
-**A. Incorrect:** Unlimited fluid intake heart failure mein congestion aur breathlessness worsen kar sakti hai. Hot weather mein dehydration risk important hai, lekin patient ki existing restriction ko bina assessment remove karna safe nahi hai.
+**A. Incorrect:** Extra fluid ki fixed amount har patient ke liye suitable nahi hoti. Heart failure mein congestion ka risk aur heat mein dehydration ka risk dono assess karne chahiye.
 
-**B. Correct:** Individualized plan mein current fluid status, BP, weight trend, symptoms, renal function aur medicines ka review hota hai. Prescriber zaroorat ke hisaab se hot days ke liye fluid ya medication instructions aur normal schedule resume karne ka samay decide karta hai. Nurse patient aur caregiver ko warning signs aur contact plan samjhati hai.
+**B. Correct:** Prescriber patient ki fluid status, BP, weight, renal function aur medicines ko dekhkar individual plan banata hai. Nurse patient ko monitoring, warning signs, contact instructions aur usual regimen kab resume karna hai, yeh samjhati hai.
 
-**C. Incorrect:** Loop diuretic dehydration aur electrolyte imbalance ka risk badha sakta hai. Lekin har hot day par independently medicine stop karne se fluid overload aur heart failure worsen ho sakta hai.
+**C. Incorrect:** Diuretic ko har alert day par omit karna automatically safe nahi hai. Fluid overload ka risk bhi hota hai. Medication changes individualized aur authorized hone chahiye.
 
-**D. Incorrect:** Asymptomatic hona future heat exposure ka risk eliminate nahi karta. Alert se pehle plan banane se dehydration aur overload dono ke liye timely response possible hota hai.
+**D. Incorrect:** Symptoms ka wait karne ki jagah heat alert se pehle clinician-approved plan useful hai. Warning signs aur timely help ka plan bhi zaroori hai.
 
 **Exam clue:** Heat-day changes must balance dehydration and fluid overload, with a clinician-approved plan.
 
