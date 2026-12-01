@@ -89,7 +89,7 @@ function mountStudyInsights(host){
  const link=(p,label,query='')=>{const a=node('a',label,'panel-text-link');a.href='?doc='+encodeURIComponent(p)+query;return a};
  let kind='all',page=0;
  function render(){
-  weakBody.replaceChildren(node('p','Below 60% accuracy after at least 5 distinct graded questions in a study bank. Latest checked answers count. Unanswered questions do not lower accuracy.','muted'));
+  weakBody.replaceChildren(node('p','Below 60% accuracy after at least 5 distinct checked questions in a study bank. Latest checked answers count. Unanswered questions do not lower accuracy.','muted'));
   const rows=weakTopicRows(loadRoutine());if(!rows.length)weakBody.append(node('p','No weak study banks identified yet. Keep practising to build enough evidence.','muted'));
   for(const row of rows){const card=node('article',undefined,'review-card');card.append(node('strong',title(row.path)),node('p',row.path.split('/')[1].replace(/-/g,' ')+' · '+row.correct+' / '+row.attempted+' correct · '+row.accuracy.toFixed(1)+'% accuracy'),link(row.path,'Practise this topic →','&session=weak'));weakBody.append(card)}
   historyBody.replaceChildren(node('p','Saved on this browser only. Retakes keep earlier scores. Older results are recovered when their bank is opened if its source still matches.','muted'));
@@ -223,7 +223,7 @@ function mountQuiz(md,path,content,render,route){
 
  // Untimed learning is separate from the saved timed attempt. Correctness is revealed only on explicit check.
  function startLearning(mode='all',sessionItems=null){
-  if(historical&&!['saved','review','mistakes'].includes(mode)){state.textContent='Use the current version for new practice. Historical questions remain available for saved review.';return}
+  if(historical&&!['saved','review','mistakes','weak'].includes(mode)){state.textContent='Use the current version for new practice. Historical questions remain available for saved review.';return}
   const routine=loadRoutine(),known=routine.banks[path]?.questions||{};const eligible=filterDifficulty(bank.items,difficulty);const weakKeys=mode==='weak'?latestTopicOutcomes(routine).get(path):null;const weakItems=weakKeys?bank.items.filter(q=>weakKeys.get(practiceKey(q))==='incorrect'):[];const lesson=sessionItems|| (mode==='weak'?(weakItems.length?weakItems:bank.items):mode==='all'?eligible:mode==='remaining'?bank.items.filter(q=>!Object.hasOwn(known,practiceKey(q))):quickItems(routine,path,mode==='quick'?eligible:bank.items,mode));if(!lesson.length){state.textContent=mode==='remaining'?'You have already checked all practice questions.':mode==='mistakes'?'You have no incorrect answers to review here.':'No questions need revision today.';const u=new URL(location.href);u.searchParams.delete('session');history.replaceState(history.state,'',u.href);return}
   stopTimer();intro.hidden=true;config.hidden=true;actions.hidden=true;content.hidden=true;root.dataset.learning='true';setView('practice');state.setAttribute('aria-live','polite');
   let index=0,choice='',checked=0,correct=0,locked=false;const sessionAnswers={};const learningId='learning-'+(globalThis.crypto?.randomUUID?.()||Date.now()+'-'+Math.random().toString(36).slice(2));
