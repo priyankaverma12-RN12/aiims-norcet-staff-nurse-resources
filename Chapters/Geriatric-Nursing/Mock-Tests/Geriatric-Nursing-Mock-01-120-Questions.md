@@ -2166,26 +2166,26 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-075 | **Difficulty:** Difficult | **Priority:** Moderate | **Provenance:** Original mock candidate
 
-- **A.** Group X has twice the recorded deaths per crash, but crash incidence cannot be inferred from these data
-- **B.** Every older driver has twice the individual risk of crashing
-- **C.** Group X experiences twice as many crashes per kilometre driven
-- **D.** The difference proves that slower reaction time caused every additional death
+- **A.** Group X has twice the deaths per recorded crash, with crash incidence unknown
+- **B.** Group X has twice the deaths per licensed driver, with injury severity unknown
+- **C.** Group X has twice the crashes per kilometre driven, with death risk unknown
+- **D.** Group X has twice the probability of a fatal crash, with nonfatal crashes unknown
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Group X has twice the recorded deaths per crash, but crash incidence cannot be inferred from these data**
+**Correct answer: A. Group X has twice the deaths per recorded crash, with crash incidence unknown**
 
-**A. Correct:** Group X mein har 1000 recorded crashes par 20 deaths aur group Y mein har 1000 crashes par 10 deaths hain. In rates ka ratio 2 hai. Yeh crash hone ke baad recorded death burden ka comparison hai, crash incidence ka nahi. Older adults mein injury vulnerability relevant ho sakti hai, lekin is example se mechanism establish nahi hota.
+**A. Correct:** Group X mein har 1000 recorded crashes par 20 deaths aur group Y mein 10 deaths hain. Ratio 2 hai. Deaths per crash compare kar sakte hain, lekin total driving exposure ya drivers ki sankhya ke bina crash incidence nahi bata sakte. Yeh hypothetical data kisi specific mechanism ko prove nahi karta.
 
-**B. Incorrect:** Group ka aggregate result har individual ke liye same risk prove nahi karta. Individual risk mein health, exposure aur driving conditions jaise kai factors ho sakte hain.
+**B. Incorrect:** Licensed driver per death rate ke liye har group mein licensed drivers ki sankhya chahiye. Yahan denominator recorded crashes hai, drivers ki sankhya nahi. Isliye per-driver mortality ka ratio establish nahi hota.
 
-**C. Incorrect:** Per kilometre crash rate calculate karne ke liye total distance driven ka data chahiye. Yahan woh denominator available nahi hai, isliye crash frequency ke baare mein yeh conclusion nahi nikal sakte.
+**C. Incorrect:** Per kilometre crash rate ke liye total distance driven ka data chahiye. Dono groups mein recorded crash counts equal hain, lekin distance unknown hai. Isliye crash incidence per kilometre compare nahi kar sakte.
 
-**D. Incorrect:** Reaction time ka data diya hi nahi gaya hai. Injury severity, physical vulnerability aur other factors bhi outcome affect kar sakte hain. Association ko ek specific cause ka proof nahi maanna chahiye.
+**D. Incorrect:** Deaths ki sankhya aur fatal crashes ki sankhya alag ho sakti hain, kyunki ek crash mein ek se zyada deaths ho sakti hain. Yahan fatal crashes ka count nahi diya gaya hai, isliye fatal crash probability ka ratio establish nahi hota.
 
 **Exam clue:** Denominator pehle dekho. Deaths per crash aur crashes per kilometre different measures hain.
 
-**Clinical reference:** https://www.cdc.gov/older-adult-drivers/about/index.html
+**Clinical reference:** https://www.cdc.gov/older-adult-drivers/about/
 
 **Video evidence:** Dedicated MCQ video and timestamp pending.
 
