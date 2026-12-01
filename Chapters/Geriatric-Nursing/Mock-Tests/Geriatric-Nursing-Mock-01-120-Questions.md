@@ -884,22 +884,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-031 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** A compatible assistive listening system with a microphone near the speaker
-- **B.** A magnifying reading lens
-- **C.** A vibrating medicine reminder
-- **D.** A standard visual acuity chart
+- **A.** A compatible remote microphone system positioned near the speaker
+- **B.** A personal amplifier with its microphone near the listener
+- **C.** A hearing aid program emphasizing sounds from nearby talkers
+- **D.** A telephone streaming accessory connected to the patient's phone
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. A compatible assistive listening system with a microphone near the speaker**
+**Correct answer: A. A compatible remote microphone system positioned near the speaker**
 
-**A. Correct:** Assistive listening system speaker ke microphone se sound ko hearing aid ya receiver tak deliver kar sakta hai. Isse distance aur background noise ka effect kam karne mein help milti hai. Compatibility audiology team verify karti hai.
+**A. Correct:** Speaker ke paas microphone se voice capture hoti hai aur compatible receiver ya hearing aid tak signal pahunchta hai. Distance aur room noise ka effect kam ho sakta hai. Audiology team compatibility aur real listening benefit check karti hai.
 
-**B. Incorrect:** Magnifying lens written text ko bada dikhata hai. Yeh sound signal improve nahi karta.
+**B. Incorrect:** Listener ke paas microphone nearby sounds ko amplify kar sakta hai, lekin distant speaker ke voice signal ko room noise se alag capture karna is setup ka main benefit nahi hai.
 
-**C. Incorrect:** Vibrating reminder medicine schedule ya alert ke liye useful ho sakta hai, lekin distant speech ko clearer nahi banata.
+**C. Incorrect:** Directional program kuch environments mein speech samajhne mein help kar sakta hai, lekin distant speaker ke paas microphone placement ka advantage provide nahi karta.
 
-**D. Incorrect:** Visual acuity chart sight assess karta hai. Isse speech signal transmission improve nahi hota.
+**D. Incorrect:** Phone streaming accessory phone ka audio deliver kar sakta hai. Clinic ke distant presenter ki voice capture karne ke liye suitable microphone link chahiye.
 
 **Exam clue:** Distance aur background noise ke liye assistive listening technology socho.
 
@@ -2546,13 +2546,13 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-088 | **Difficulty:** Difficult | **Priority:** Moderate | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** Record -1 because the transfer was supervised
-- **B.** Record +1 because the achieved outcome matches the pre-agreed six-day anchor
+- **B.** Record +1, matching the agreed six-day outcome anchor
 - **C.** Record +2 because the patient exceeded the target
 - **D.** Record 0 because the expected target was five days
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Record +1 because the achieved outcome matches the pre-agreed six-day anchor**
+**Correct answer: B. Record +1, matching the agreed six-day outcome anchor**
 
 **A. Incorrect:** Supervision goal ka pehle se agreed hissa tha. Isliye supervision ke reason se score reduce karna galat hoga. -1 ka anchor is example mein ek se chaar din tha.
 
@@ -3129,22 +3129,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-108 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Diagnose a specific neurological disorder from the asymmetric wear pattern alone
-- **B.** Continue the worn shoes because their length and width remain appropriate
-- **C.** Arrange safer replacement footwear and assess gait, balance and other possible causes of the new unsteadiness
-- **D.** Recommend changing to backless slippers to avoid pressure from the worn outsole
+- **A.** Assess the gait pattern first and defer footwear replacement until its cause is established
+- **B.** Replace the worn outsole first and assess balance only if unsteadiness continues afterward
+- **C.** Arrange secure replacement footwear and assess gait, balance and other causes concurrently
+- **D.** Refer for footwear modification and use the wear pattern to guide the initial diagnosis
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Arrange safer replacement footwear and assess gait, balance and other possible causes of the new unsteadiness**
+**Correct answer: C. Arrange secure replacement footwear and assess gait, balance and other causes concurrently**
 
-**A. Incorrect:** Uneven wear ek observation hai. Isse kisi specific neurological disease ka diagnosis confirm nahi hota. Walking pattern, foot structure aur other causes evaluate karne padte hain.
+**A. Incorrect:** Gait assessment important hai, lekin unsafe outsole ka known hazard address karne ke liye final cause establish hone ka wait zaroori nahi hai.
 
-**B. Incorrect:** Fit theek hone ke baad bhi outsole ki condition important hai. Smooth worn tread grip kam kar sakti hai, isliye sirf size correct hona safety establish nahi karta.
+**B. Incorrect:** Footwear replacement useful hai, lekin new unsteadiness ke other causes ko assess karna symptom continue hone tak delay nahi karna chahiye.
 
-**C. Correct:** Pehle immediate walking safety ka dhyan rakho. Suitable secure footwear with adequate tread arrange karo. New unsteadiness ko sirf shoe wear se explain mat karo. Nurse gait, balance, symptoms, medicines aur relevant clinical factors assess karwati hai. Sudden severe symptoms ya neurological changes ho toh urgent medical evaluation chahiye.
+**C. Correct:** Smooth worn tread grip kam kar sakti hai. Safe secure replacement footwear arrange karo aur gait, balance, medicine effects aur relevant symptoms assess karwao. Shoe wear ko final cause mat samjho. Sudden severe symptoms ya new neurological changes par urgent clinical evaluation chahiye.
 
-**D. Incorrect:** Backless slippers foot ko securely hold nahi kar sakti aur kuch patients mein trip risk badha sakti hain. Worn shoe replace karne ka matlab unsuitable alternative choose karna nahi hai.
+**D. Incorrect:** Footwear specialist ka input helpful ho sakta hai, lekin wear pattern se unsteadiness ka specific diagnosis confirm nahi hota. Clinical assessment bhi zaroori hai.
 
 **Exam clue:** Fit, condition aur function teen alag checks hain. Footwear finding ko final diagnosis mat samjho.
 
