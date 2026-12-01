@@ -1158,6 +1158,15 @@ with sync_playwright() as p:
         expect(page.locator(".question-stem .difficulty-label[data-level=easy]")).to_be_visible()
         page.get_by_role("button",name="Exit learning").click()
         page.goto(base+"?build="+commit)
+        for panel in (page.locator("#weak-topics-panel"), page.locator("#test-history-panel")):
+            expect(panel).not_to_have_attribute("open","")
+            expect(panel.locator(".study-panel-body")).to_be_hidden()
+            expect(panel.locator(".insight-count")).to_be_visible()
+            panel.locator("summary").click()
+            expect(panel).to_have_attribute("open","")
+            expect(panel.locator(".insight-card").first).to_be_visible()
+            assert panel.locator(".insight-card").first.bounding_box()["height"] <= 240
+            assert panel.locator(".insight-metric").evaluate_all("els=>new Set(els.map(e=>getComputedStyle(e).backgroundColor)).size >= 2")
         expect(page.locator("#weak-topics-panel")).to_contain_text("0 / 5 correct",timeout=30000)
         expect(page.locator("#test-history-panel")).to_contain_text("Date not recorded")
         expect(page.locator("#test-history-panel")).to_contain_text("Score 1.00 / 44")
