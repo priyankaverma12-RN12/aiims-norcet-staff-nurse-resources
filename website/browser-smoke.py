@@ -759,7 +759,10 @@ try:
         expect(page.locator(".review-option.correct-choice")).to_contain_text("Correct answer")
         expect(page.locator(".answer-comparison")).to_contain_text("Your answer: A")
         expect(page.locator(".answer-comparison")).to_contain_text("Correct answer: B")
-        print("Incorrect answer highlighting, negative marking and saved attempt resume passed.",flush=True)
+        archived_scores=page.evaluate("(p)=>readHistoryRows().filter(r=>r.path===p&&r.mode==='timed').map(r=>r.score)",sample)
+        assert len(archived_scores)==2 and abs(min(archived_scores)+1/3)<1e-8 and max(archived_scores)==1
+        assert page.evaluate("(p)=>readHistoryRows().filter(r=>r.path===p&&r.mode==='learning').length",sample)==1
+        print("Incorrect answer highlighting, negative marking, retained score history and saved attempt resume passed.",flush=True)
         # Learning mode must not replace the saved timed result.
         saved_before=page.evaluate("(p)=>localStorage.getItem('nursing-attempt-v1:'+p)",sample)
         page.get_by_role("button",name="Back to study material").click()
@@ -1311,6 +1314,46 @@ try:
             assert audit_page.evaluate("(p)=>JSON.parse(localStorage.getItem('nursing-attempt-v1:'+p)).selected['7-6']==='B'",legacy_path)
             no_overflow(audit_page)
             print(f"Informatics versioned bank history, saved attempt, bookmark, revision and inventory passed at {width}x{height}.",flush=True)
+            # Study insights: independently exercise new UI with synthetic, browser-local data.
+            audit_page.goto(base+"?"+urlencode({"doc":sample}),wait_until="domcontentloaded")
+            ready(audit_page)
+            fixture2=audit_page.evaluate("""async p=>{
+              const items=parseBank(await read(p)).items,d=emptyRoutine(),day=localDay();
+              const answers=Object.fromEntries(items.slice(0,5).map(q=>[q.id,[...'ABCD'].find(a=>a!==q.key)]));
+              updateRoutine(d,p,items,answers,day);
+              localStorage.setItem(routineKey,JSON.stringify(d));
+              const attempt={signature:bankSignature(items),selected:{[items[0].id]:items[0].key},at:0,deadline:Date.now()+600000,penalty:0,finished:true};
+              localStorage.setItem('nursing-attempt-v1:'+p,JSON.stringify(attempt));
+              return {counts:difficultyCounts(items),attempt:JSON.stringify(attempt)};
+            }""",sample)
+            audit_page.reload(wait_until="domcontentloaded")
+            ready(audit_page)
+            difficulty=audit_page.get_by_role("combobox",name="Learning difficulty")
+            expect(difficulty.locator("option[value=all]")).to_have_text(f"All ({fixture2['counts']['all']})")
+            expect(difficulty.locator("option[value=easy]")).to_have_text(f"Easy ({fixture2['counts']['easy']})")
+            difficulty.select_option("easy")
+            audit_page.get_by_role("button",name="Learn with instant feedback").click()
+            expect(audit_page.locator(".question-meta h3")).to_have_text(f"Question 1 / {fixture2['counts']['easy']}")
+            expect(audit_page.locator(".question-stem .difficulty-label[data-level=easy]")).to_be_visible()
+            audit_page.get_by_role("button",name="Exit learning").click()
+            assert audit_page.evaluate("(p)=>readHistoryRows().filter(r=>r.path===p&&r.completedAt===null&&r.score===1).length",sample)==1
+            assert audit_page.evaluate("(p)=>localStorage.getItem('nursing-attempt-v1:'+p)",sample)==fixture2["attempt"]
+            audit_page.goto(base,wait_until="domcontentloaded")
+            weak=audit_page.locator("#weak-topics-panel")
+            score_history=audit_page.locator("#test-history-panel")
+            expect(weak).to_contain_text("0 / 5 correct")
+            expect(score_history).to_contain_text("Date not recorded")
+            expect(score_history).to_contain_text("Score 1.00 / 44")
+            score_history.locator("select").select_option("Mock test")
+            expect(score_history).to_contain_text("No saved session scores yet")
+            score_history.locator("select").select_option("MCQ practice")
+            expect(score_history).to_contain_text("Score 1.00 / 44")
+            no_overflow(audit_page)
+            weak.get_by_role("link",name="Practise this topic").click()
+            expect(audit_page.locator("#practice[data-view=practice][data-learning=true]")).to_be_visible(timeout=30000)
+            expect(audit_page.locator(".question-meta h3")).to_have_text("Question 1 / 5")
+            no_overflow(audit_page)
+            print(f"Weak topic direct practice, difficulty counts/filter, archived legacy score and category history passed at {width}x{height}.",flush=True)
             audit.close()
         browser.close()
         print("Desktop/mobile integration, real diagram, hidden answers, score, bookmark reload, and timer expiry passed.", flush=True)
