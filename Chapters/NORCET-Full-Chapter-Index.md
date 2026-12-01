@@ -1,5 +1,57 @@
 # NORCET Full Chapter Index — curriculum-based study map
 
+## Latest verified production coverage — 1 December 2026
+
+**Equal primary examination priority:** AIIMS NORCET, HP Staff Nurse and all India Staff Nurse/Nursing Officer examinations, including central and state government recruitment. The permanent effort allocation remains 40% mocks, 40% authenticated PYQs and 20% topic MCQs. The original-only target is ten distinct 120-question mocks per chapter. Historical practice formats and learner history are preserved.
+
+**23,891 active question slots across 36 chapters** (20,669 topic MCQs, 2,610 mock slots, 442 reported PYQs, 90 imported and 80 embedded). Of the 30,000 target, 6,109 remain. Global video inventory: 661 unique video IDs and 1,454 topic placements. These are last verified production counts, not counts of pending drafts or globally distinct questions.
+
+[Production run 46659537403](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46659537403) · [Source coverage matrix in Issue #72](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/issues/72#issuecomment-7313924702) · [Live Study Hub](https://priyankaverma12-rn12.github.io/aiims-norcet-staff-nurse-resources/)
+
+| Chapter | Topic MCQ | Mock slots | Reported PYQ | Unique videos within chapter | Placements | Theory | MCQ video | PYQ video |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Fluids-Electrolytes-and-Acid-Base | 124 | 0 | 0 | 3 | 6 | 0 | 3 | 0 |
+| Mental-Health-Nursing | 184 | 0 | 11 | 11 | 20 | 1 | 8 | 2 |
+| Geriatric-Nursing | 203 | 0 | 0 | 8 | 14 | 2 | 6 | 0 |
+| Immunology-Allergy-and-Rheumatology | 223 | 0 | 0 | 5 | 7 | 4 | 1 | 0 |
+| Gastrointestinal-System | 224 | 0 | 2 | 13 | 16 | 6 | 7 | 0 |
+| Nursing-Management-and-Education | 224 | 0 | 1 | 4 | 4 | 1 | 3 | 0 |
+| Professional-Ethics-Law-and-Informatics | 244 | 0 | 0 | 6 | 9 | 2 | 4 | 0 |
+| Pharmacology | 264 | 0 | 4 | 14 | 27 | 4 | 9 | 1 |
+| Oncology-and-Palliative-Care | 284 | 0 | 0 | 9 | 20 | 4 | 4 | 1 |
+| Communicable-and-Tropical-Diseases | 304 | 0 | 0 | 2 | 2 | 1 | 1 | 0 |
+| Integumentary-System-and-Burns | 304 | 0 | 1 | 7 | 12 | 3 | 4 | 0 |
+| Nursing-Research-and-Statistics | 304 | 0 | 3 | 13 | 17 | 4 | 9 | 0 |
+| Child-Health-Nursing | 404 | 0 | 1 | 16 | 31 | 4 | 11 | 1 |
+| Emergency-and-Critical-Care-Nursing | 404 | 0 | 1 | 8 | 9 | 5 | 3 | 0 |
+| Musculoskeletal-System | 482 | 0 | 1 | 10 | 16 | 3 | 7 | 0 |
+| Perioperative-Nursing | 484 | 0 | 0 | 5 | 5 | 2 | 2 | 1 |
+| Biochemistry-and-Pathology | 544 | 0 | 1 | 9 | 20 | 1 | 8 | 0 |
+| Neonatal-Nursing | 576 | 0 | 1 | 5 | 10 | 0 | 5 | 0 |
+| Hematology-and-Blood-Disorders | 608 | 0 | 8 | 22 | 44 | 5 | 17 | 0 |
+| Gynecological-and-Reproductive-Nursing | 623 | 0 | 11 | 12 | 16 | 0 | 12 | 0 |
+| General-Knowledge-and-Aptitude | 844 | 0 | 64 | 39 | 80 | 13 | 24 | 3 |
+| Obstetric-and-Midwifery-Nursing | 920 | 0 | 30 | 50 | 127 | 21 | 28 | 1 |
+| Nutrition-and-Dietetics | 956 | 0 | 1 | 15 | 56 | 4 | 10 | 1 |
+| Hepatobiliary-and-Pancreatic-System | 1287 | 0 | 1 | 7 | 10 | 5 | 2 | 0 |
+| Renal-and-Urinary-System | 1382 | 0 | 32 | 37 | 70 | 16 | 20 | 1 |
+| Community-Health-Nursing | 1406 | 0 | 4 | 5 | 7 | 1 | 3 | 1 |
+| Infection-Control-and-Microbiology | 1653 | 0 | 74 | 71 | 96 | 26 | 44 | 1 |
+| Cardiovascular-System | 146 | 290 | 0 | 9 | 15 | 5 | 4 | 0 |
+| Nervous-System | 240 | 120 | 10 | 7 | 14 | 3 | 4 | 0 |
+| Neurological-System | 244 | 120 | 1 | 5 | 5 | 4 | 1 | 0 |
+| Psychology-and-Sociology | 244 | 120 | 0 | 10 | 15 | 1 | 9 | 0 |
+| Respiratory-System | 334 | 500 | 14 | 36 | 91 | 14 | 22 | 1 |
+| Anatomy-and-Physiology | 604 | 600 | 40 | 40 | 45 | 20 | 20 | 1 |
+| Endocrine-System | 850 | 140 | 26 | 20 | 43 | 14 | 6 | 0 |
+| Eye-and-ENT-Nursing | 1094 | 120 | 28 | 63 | 144 | 27 | 35 | 2 |
+| Nursing-Foundations | 1454 | 600 | 71 | 107 | 331 | 29 | 77 | 1 |
+
+27 of 36 chapters have zero published mock slots. Nine chapters have zero reported PYQs, which is not an authenticated-PYQ count. Fluids, Neonatal and Gynecological Nursing have no theory-video entries in this snapshot. Video IDs can recur across chapters and video categories can overlap. Chapter video counts must not be added to infer global unique videos. Topic-level gaps, authenticated PYQ totals, global semantic uniqueness and individual chapter mock-test counts remain unverified by this snapshot.
+
+**Historical material below:** The original 35-chapter curriculum map and dated mock-progress tables are retained for traceability. Their older counts, 5–6 test target and legacy mock reuse descriptions are not the current production inventory or publication policy. Use the dated snapshot above and the live Study Hub for current coverage. Drafts and unresolved clinical or source holds are excluded from active counts.
+
+
 <a name="current-mock-progress--26-november-2026"></a>
 
 ## Current mock progress — 27 November 2026
