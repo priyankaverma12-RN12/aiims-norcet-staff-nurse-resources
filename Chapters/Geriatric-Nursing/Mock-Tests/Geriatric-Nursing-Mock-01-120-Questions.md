@@ -2866,22 +2866,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-099 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** 15 out of 21, reflecting reported leakage burden and impact on daily life
-- **B.** 11 out of 21, establishing urinary retention
-- **C.** 8 out of 21, confirming stress incontinence
-- **D.** 19 out of 21, proving an active urinary infection
+- **A.** 15 out of 21, reflecting leakage burden and daily-life impact
+- **B.** 11 out of 21, combining all three scored responses
+- **C.** 15 out of 21, identifying the specific type of incontinence
+- **D.** 8 out of 21, summarizing the complete patient-reported burden
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. 15 out of 21, reflecting reported leakage burden and impact on daily life**
+**Correct answer: A. 15 out of 21, reflecting leakage burden and daily-life impact**
 
 **A. Correct:** 4 plus 4 plus 7 equals 15. ICIQ-UI SF ka total range 0 se 21 hai. Yeh leakage frequency, amount aur daily life par reported impact ko capture karta hai. Follow-up mein comparable scores useful hain, lekin cause determine karne ke liye further assessment chahiye.
 
-**B. Incorrect:** 11 tab milta hai jab ek 4 aur 7 add kiye jate hain. Teesra scored item omit nahi karna chahiye. Retention ke liye alag clinical assessment relevant hai.
+**B. Incorrect:** 11 tab milta hai jab ek 4 aur 7 add kiye jate hain. Teesra scored item omit ho gaya hai. Isliye yeh tino responses ka total nahi hai.
 
-**C. Incorrect:** 4 plus 4 se 8 milta hai, lekin daily-life interference ke 7 points bhi total mein add karne hote hain. Sirf questionnaire total se stress incontinence confirm nahi hoti.
+**C. Incorrect:** 15 calculation sahi hai, lekin total se incontinence ka specific type establish nahi hota. Type aur cause ko samajhne ke liye symptom history aur appropriate clinical assessment chahiye.
 
-**D. Incorrect:** 19 incorrect addition hai. Urinary infection ka diagnosis is questionnaire se prove nahi hota. Infection ke symptoms aur indicated tests alag assess kiye jate hain.
+**D. Incorrect:** 4 plus 4 se 8 milta hai. Lekin daily-life interference ke 7 points bhi total mein add karne hote hain. Isliye 8 complete symptom burden ka score nahi hai.
 
 **Exam clue:** Add all three scored ICIQ-UI SF items; the total measures symptom burden, not etiology.
 
@@ -3236,18 +3236,18 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-112 | **Difficulty:** Difficult | **Priority:** Moderate | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Their actual fracture risks must be identical because their calculated probabilities match
-- **B.** Enter the number of falls as the number of previous fractures even if no fracture occurred
-- **C.** Cancel fall assessment because femoral-neck BMD already measures balance
-- **D.** Recognize that standard FRAX does not take individual fall counts as an input and assess the recurrent falls separately
+- **A.** Use matching probabilities to schedule identical fracture-prevention follow-up for both adults
+- **B.** Record recent falls as previous fractures to incorporate them into the standard model
+- **C.** Repeat femoral-neck BMD before deciding whether the falls require separate assessment
+- **D.** Assess recurrent falls separately because individual fall counts are not standard FRAX inputs
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Recognize that standard FRAX does not take individual fall counts as an input and assess the recurrent falls separately**
+**Correct answer: D. Assess recurrent falls separately because individual fall counts are not standard FRAX inputs**
 
-**A. Incorrect:** Same calculated probability ka matlab real-world risk bilkul same hona zaroori nahi hai. Individual falls aur functional factors risk estimate se alag important information de sakte hain.
+**A. Incorrect:** Same calculated probability se identical follow-up plan decide nahi kar sakte. Individual falls aur functional factors risk estimate se alag important information de sakte hain. Nurse ko dono adults ki individual needs assess karni chahiye.
 **B. Incorrect:** Fall aur confirmed fracture alag events hain. Agar fracture nahi hua hai, toh falls ko previous fracture ke naam se record karne se input galat ho jayega.
-**C. Incorrect:** BMD bone mineral density ka measure hai. Yeh directly balance, gait ya recurrent falls assess nahi karta. Fall prevention assessment ka role phir bhi rehta hai.
+**C. Incorrect:** BMD bone mineral density ka measure hai. Yeh directly balance, gait ya recurrent falls assess nahi karta. Falls ki assessment repeat BMD ka wait kiye bina honi chahiye.
 **D. Correct:** Standard FRAX mein individual fall count enter nahi hota, halanki model population mein different fall risks represented hain. Nurse recurrent falls ki separate assessment, medication aur mobility review arrange karti hai aur clinician ko findings batati hai. Available validated adjustment methods alag se consider kiye ja sakte hain.
 
 **Exam clue:** Standard FRAX output does not replace an individualized falls assessment.
