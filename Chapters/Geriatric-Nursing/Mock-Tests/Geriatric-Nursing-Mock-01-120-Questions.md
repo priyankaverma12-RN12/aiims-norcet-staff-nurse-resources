@@ -1,6 +1,6 @@
 # Geriatric Nursing — Mock Test 01 (120 questions)
 
-**Conditional release candidate — not published.** Q064 remains subject to explicit selection adjudication (Issue #72, reservation 7258923127). No clinical or global semantic clearance implied. This chapter-local copy preserves all 120 existing question blocks verbatim from conditional source commit `9210d4bd0c390310e001834c231eb4ab26ed834e`. All original drafts and the authoritative 119-position staging remain intact.
+**Conditional release candidate — not published.** Q064 remains subject to explicit selection adjudication (Issue #72, reservation 7258923127). No clinical or global semantic clearance implied. This chapter-local copy uses all 120 existing question blocks from conditional source commit `9210d4bd0c390310e001834c231eb4ab26ed834e`. Answer-position permutations in this release candidate preserve the original question and rationale text, with Q064 unchanged. All original drafts and the authoritative 119-position staging remain intact.
 
 Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorrect, 0 skipped. Not an official exam format. 45 Easy, 45 Medium and 30 Difficult. Specific video evidence gaps remain explicit.
 
@@ -41,20 +41,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 - **A.** An infection of the tongue muscle
 - **B.** An ulcer on the hard palate
-- **C.** A fracture of the jaw
-- **D.** Decay affecting the root surface of a tooth
+- **C.** Decay affecting the root surface of a tooth
+- **D.** A fracture of the jaw
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Decay affecting the root surface of a tooth**
+**Correct answer: C. Decay affecting the root surface of a tooth**
 
 **A. Incorrect:** Tongue muscle ka infection tooth root ki decay nahi hota. Dono alag anatomical sites hain.
 
 **B. Incorrect:** Hard palate mouth ki roof ka bony part hai. Wahan ulcer hone par assessment chahiye, lekin usse root caries nahi kehte.
 
-**C. Incorrect:** Jaw fracture bone ki injury hai. Caries tooth ke hard tissue ki decay hai.
+**C. Correct:** Jab gums peeche hat jaate hain, toh tooth root expose ho sakta hai. Us root surface par hone wali decay ko root caries kehte hain.
 
-**D. Correct:** Jab gums peeche hat jaate hain, toh tooth root expose ho sakta hai. Us root surface par hone wali decay ko root caries kehte hain.
+**D. Incorrect:** Jaw fracture bone ki injury hai. Caries tooth ke hard tissue ki decay hai.
 
 **Exam clue:** Root caries ka naam hi affected tooth surface batata hai.
 
@@ -68,18 +68,18 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-003 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Kayser-Jones Brief Oral Health Status Examination
-- **B.** Modified Caregiver Strain Index
+- **A.** Modified Caregiver Strain Index
+- **B.** Kayser-Jones Brief Oral Health Status Examination
 - **C.** Timed Up and Go test
 - **D.** Geriatric Depression Scale
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Kayser-Jones Brief Oral Health Status Examination**
+**Correct answer: B. Kayser-Jones Brief Oral Health Status Examination**
 
-**A. Correct:** Kayser-Jones BOHSE mouth ki condition assess karne mein madad karta hai. Isse oral problems ko identify karke further dental assessment arrange ki ja sakti hai.
+**A. Incorrect:** Modified Caregiver Strain Index caregiver par padne wale care-related burden ko assess karta hai. Yeh mouth assessment tool nahi hai.
 
-**B. Incorrect:** Modified Caregiver Strain Index caregiver par padne wale care-related burden ko assess karta hai. Yeh mouth assessment tool nahi hai.
+**B. Correct:** Kayser-Jones BOHSE mouth ki condition assess karne mein madad karta hai. Isse oral problems ko identify karke further dental assessment arrange ki ja sakti hai.
 
 **C. Incorrect:** Timed Up and Go test functional mobility ko assess karta hai. Isme mouth ke tissues examine nahi hote.
 
@@ -97,20 +97,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-004 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Clean dentures only when food is visibly trapped
+- **A.** Remove dentures at night and store them as advised by the dental professional
 - **B.** Sleep with dentures in place after rinsing them
-- **C.** Remove dentures at night and store them as advised by the dental professional
+- **C.** Clean dentures only when food is visibly trapped
 - **D.** Discontinue cleaning if the dentures are comfortable
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Remove dentures at night and store them as advised by the dental professional**
+**Correct answer: A. Remove dentures at night and store them as advised by the dental professional**
 
-**A. Incorrect:** Denture par deposits hamesha clearly dikhai nahi dete. Regular cleaning se food residue aur plaque ko remove karne mein help milti hai.
+**A. Correct:** Removable dentures ko raat mein nikaalna aur dentist ki advice ke hisaab se store karna routine care ka hissa hai. Nurse patient ko suitable cleaning aur soaking product ke baare mein guide karti hai.
 
 **B. Incorrect:** Sirf rinse karna overnight removal ki need ko replace nahi karta. Mouth ke supporting tissues ko bhi care aur rest chahiye.
 
-**C. Correct:** Removable dentures ko raat mein nikaalna aur dentist ki advice ke hisaab se store karna routine care ka hissa hai. Nurse patient ko suitable cleaning aur soaking product ke baare mein guide karti hai.
+**C. Incorrect:** Denture par deposits hamesha clearly dikhai nahi dete. Regular cleaning se food residue aur plaque ko remove karne mein help milti hai.
 
 **D. Incorrect:** Comfortable denture par bhi deposits jama ho sakte hain. Isliye pain na hone par bhi regular cleaning zaroori hai.
 
@@ -155,22 +155,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-006 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Complete the procedure before the resident notices
+- **A.** Explain the action, demonstrate it and proceed when the resident understands and agrees
 - **B.** Ask another worker to hold the resident's arms routinely
 - **C.** Show the brush without explaining the intended action
-- **D.** Explain the action, demonstrate it and proceed when the resident understands and agrees
+- **D.** Complete the procedure before the resident notices
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Explain the action, demonstrate it and proceed when the resident understands and agrees**
+**Correct answer: A. Explain the action, demonstrate it and proceed when the resident understands and agrees**
 
-**A. Incorrect:** Bina bataye care karne se resident ko samajh nahi aata ki kya ho raha hai. Fear aur resistance badh sakti hai.
+**A. Correct:** Tell-show-do approach mein nurse pehle simple language mein batati hai, phir action dikhati hai aur resident ki cooperation ka dhyan rakhkar care karti hai. Distress continue ho toh rukkar reassess karna chahiye.
 
 **B. Incorrect:** Routine force use karna person-centred care nahi hai. Nurse distress ka reason samajhti hai aur safe consent-based approach apnati hai.
 
 **C. Incorrect:** Sirf brush dikhane se resident ko poora action samajh nahi aa sakta. Simple explanation aur demonstration dono helpful hain.
 
-**D. Correct:** Tell-show-do approach mein nurse pehle simple language mein batati hai, phir action dikhati hai aur resident ki cooperation ka dhyan rakhkar care karti hai. Distress continue ho toh rukkar reassess karna chahiye.
+**D. Incorrect:** Bina bataye care karne se resident ko samajh nahi aata ki kya ho raha hai. Fear aur resistance badh sakti hai.
 
 **Exam clue:** Tell, show, then do. Consent aur comfort preserve karo.
 
@@ -184,18 +184,18 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-007 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Consider possible denture-related inflammation and arrange oral assessment while reviewing denture hygiene
-- **B.** Document the finding as harmless because pain is absent
+- **A.** Document the finding as harmless because pain is absent
+- **B.** Consider possible denture-related inflammation and arrange oral assessment while reviewing denture hygiene
 - **C.** Diagnose oral candidiasis conclusively and prescribe treatment independently
 - **D.** Increase denture adhesive to conceal the red area
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Consider possible denture-related inflammation and arrange oral assessment while reviewing denture hygiene**
+**Correct answer: B. Consider possible denture-related inflammation and arrange oral assessment while reviewing denture hygiene**
 
-**A. Correct:** Denture ke neeche persistent redness inflammation ka sign ho sakti hai. Nurse denture use aur hygiene assess karti hai aur dental ya clinical review arrange karti hai, kyunki exact cause examination se pata chalega.
+**A. Incorrect:** Pain na hone par bhi oral tissue mein inflammation ho sakti hai. Persistent redness ko normal maan lena assessment delay kar sakta hai.
 
-**B. Incorrect:** Pain na hone par bhi oral tissue mein inflammation ho sakti hai. Persistent redness ko normal maan lena assessment delay kar sakta hai.
+**B. Correct:** Denture ke neeche persistent redness inflammation ka sign ho sakti hai. Nurse denture use aur hygiene assess karti hai aur dental ya clinical review arrange karti hai, kyunki exact cause examination se pata chalega.
 
 **C. Incorrect:** Fungal infection ek possible cause ho sakta hai, lekin sirf redness se diagnosis confirm nahi hota. Treatment authorized clinician ke assessment ke baad hona chahiye.
 
@@ -214,19 +214,19 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-008 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** Record the absence of teeth and monitor weight only
-- **B.** Offer a routine denture fitting before examining the mouth
-- **C.** Assess the lesion and swallowing or eating difficulties, support safe intake and arrange timely clinical or dental evaluation
+- **B.** Assess the lesion and swallowing or eating difficulties, support safe intake and arrange timely clinical or dental evaluation
+- **C.** Offer a routine denture fitting before examining the mouth
 - **D.** Treat the ulcer as normal aging unless tooth pain appears
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Assess the lesion and swallowing or eating difficulties, support safe intake and arrange timely clinical or dental evaluation**
+**Correct answer: B. Assess the lesion and swallowing or eating difficulties, support safe intake and arrange timely clinical or dental evaluation**
 
 **A. Incorrect:** Weight monitoring nutrition assessment mein useful hai, lekin ulcer ka cause aur eating difficulty bhi assess karni hogi. Sirf weight dekhne se problem miss ho sakti hai.
 
-**B. Incorrect:** Denture fitting se pehle mouth ki existing lesion ko assess karna zaroori hai. New denture irritation badha sakta hai agar underlying problem unresolved ho.
+**B. Correct:** Ulcer mouth ka damaged area hota hai aur persistent lesion ko ignore nahi karna chahiye. Nurse location, duration, intake aur swallowing safety assess karti hai, suitable nutrition support arrange karti hai aur timely professional evaluation karwati hai.
 
-**C. Correct:** Ulcer mouth ka damaged area hota hai aur persistent lesion ko ignore nahi karna chahiye. Nurse location, duration, intake aur swallowing safety assess karti hai, suitable nutrition support arrange karti hai aur timely professional evaluation karwati hai.
+**C. Incorrect:** Denture fitting se pehle mouth ki existing lesion ko assess karna zaroori hai. New denture irritation badha sakta hai agar underlying problem unresolved ho.
 
 **D. Incorrect:** Ulcer ko normal ageing maan lena unsafe hai. Natural teeth na hone par bhi oral disease ho sakti hai aur tooth pain zaroori sign nahi hai.
 
@@ -272,19 +272,19 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-010 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** Painless swelling of both ankles throughout the day
-- **B.** An urge to move the legs during rest, often worse in the evening
-- **C.** Loss of hearing while falling asleep
+- **B.** Loss of hearing while falling asleep
+- **C.** An urge to move the legs during rest, often worse in the evening
 - **D.** Persistent thirst after every meal
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. An urge to move the legs during rest, often worse in the evening**
+**Correct answer: C. An urge to move the legs during rest, often worse in the evening**
 
 **A. Incorrect:** Ankle swelling mein tissues mein fluid jama ho sakta hai. Yeh restless legs syndrome ki characteristic movement urge nahi hai.
 
-**B. Correct:** Restless legs syndrome mein rest ke samay legs hilane ki strong urge aa sakti hai. Movement se temporary relief milta hai aur symptoms aksar evening ya night mein badhte hain.
+**B. Incorrect:** Hearing loss ear ya auditory pathway ki problem ho sakti hai. Yeh restless legs ki characteristic complaint nahi hai.
 
-**C. Incorrect:** Hearing loss ear ya auditory pathway ki problem ho sakti hai. Yeh restless legs ki characteristic complaint nahi hai.
+**C. Correct:** Restless legs syndrome mein rest ke samay legs hilane ki strong urge aa sakti hai. Movement se temporary relief milta hai aur symptoms aksar evening ya night mein badhte hain.
 
 **D. Incorrect:** Thirst fluid balance ya glucose problem se related ho sakti hai. Iska characteristic restless legs pattern se direct match nahi hai.
 
@@ -302,20 +302,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 - **A.** Nocturia
 - **B.** Syncope
-- **C.** Insomnia
-- **D.** Dysphagia
+- **C.** Dysphagia
+- **D.** Insomnia
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Insomnia**
+**Correct answer: D. Insomnia**
 
 **A. Incorrect:** Nocturia mein patient raat ko urine pass karne ke liye uthta hai. Yeh sleep disturb kar sakta hai, lekin insomnia ka definition nahi hai.
 
 **B. Incorrect:** Syncope temporary loss of consciousness hota hai jo brain tak blood flow kam hone se ho sakta hai. Yeh sleep disorder nahi hai.
 
-**C. Correct:** Insomnia ka matlab hai sleep aane ya sleep maintain karne mein problem. Persistent symptoms aur daytime impact ko assess karna zaroori hai.
+**C. Incorrect:** Dysphagia ka matlab swallowing mein problem hai. Yeh sone mein difficulty ko describe nahi karta.
 
-**D. Incorrect:** Dysphagia ka matlab swallowing mein problem hai. Yeh sone mein difficulty ko describe nahi karta.
+**D. Correct:** Insomnia ka matlab hai sleep aane ya sleep maintain karne mein problem. Persistent symptoms aur daytime impact ko assess karna zaroori hai.
 
 **Exam clue:** Insomnia mein sleep shuru ya continue karne mein dikkat hoti hai.
 
@@ -329,22 +329,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-012 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Increase the duration of late-afternoon naps
+- **A.** Discuss reducing late-day naps and maintaining a consistent wake time
 - **B.** Advise the patient to stay in bed all day
 - **C.** Recommend a caffeinated drink shortly before bedtime
-- **D.** Discuss reducing late-day naps and maintaining a consistent wake time
+- **D.** Increase the duration of late-afternoon naps
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Discuss reducing late-day naps and maintaining a consistent wake time**
+**Correct answer: A. Discuss reducing late-day naps and maintaining a consistent wake time**
 
-**A. Incorrect:** Late nap ko aur lamba karne se night sleep ke liye natural sleep drive kam ho sakti hai. Isse current pattern aur bigad sakta hai.
+**A. Correct:** Consistent wake time aur late naps ko limit karna body ke sleep-wake rhythm ko support karta hai. Nurse persistent sleep complaints aur underlying illness ke liye further assessment bhi arrange karti hai.
 
 **B. Incorrect:** Poora din bed mein rehne se physical activity aur day-night routine disturb ho sakte hain. Individual health status ke hisaab se safe daytime activity helpful hai.
 
 **C. Incorrect:** Caffeine alertness badha sakta hai. Bedtime ke paas lene se neend aane mein aur difficulty ho sakti hai.
 
-**D. Correct:** Consistent wake time aur late naps ko limit karna body ke sleep-wake rhythm ko support karta hai. Nurse persistent sleep complaints aur underlying illness ke liye further assessment bhi arrange karti hai.
+**D. Incorrect:** Late nap ko aur lamba karne se night sleep ke liye natural sleep drive kam ho sakti hai. Isse current pattern aur bigad sakta hai.
 
 **Exam clue:** Late nap night sleep drive ko kam kar sakta hai.
 
@@ -358,20 +358,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-013 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Possible dream-enactment behaviour requiring safety measures and clinical evaluation
+- **A.** A definitive diagnosis of epilepsy based on this report alone
 - **B.** A normal feature of all older adults that requires no review
-- **C.** A definitive diagnosis of epilepsy based on this report alone
+- **C.** Possible dream-enactment behaviour requiring safety measures and clinical evaluation
 - **D.** An indication to physically restrain the resident every night
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Possible dream-enactment behaviour requiring safety measures and clinical evaluation**
+**Correct answer: C. Possible dream-enactment behaviour requiring safety measures and clinical evaluation**
 
-**A. Correct:** Dream-enactment behaviour mein sleep ke dauran patient dream se related movements kar sakta hai. REM sleep behaviour disorder ek possibility hai, lekin assessment se hi cause clear hoga. Nurse injury risk kam karti hai aur clinical evaluation arrange karti hai.
+**A. Incorrect:** Seizure bhi differential mein ho sakta hai, lekin witness report se epilepsy confirm nahi hoti. Detailed history aur specialist assessment chahiye.
 
 **B. Incorrect:** Age badhne se sabhi log dreams ko physically act out nahi karte. Repeated violent movements ko ignore karne se injury ka risk ho sakta hai.
 
-**C. Incorrect:** Seizure bhi differential mein ho sakta hai, lekin witness report se epilepsy confirm nahi hoti. Detailed history aur specialist assessment chahiye.
+**C. Correct:** Dream-enactment behaviour mein sleep ke dauran patient dream se related movements kar sakta hai. REM sleep behaviour disorder ek possibility hai, lekin assessment se hi cause clear hoga. Nurse injury risk kam karti hai aur clinical evaluation arrange karti hai.
 
 **D. Incorrect:** Routine restraint injury aur distress ka risk badha sakta hai. Safe sleep environment aur clinical review better first response hain.
 
@@ -388,19 +388,19 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-014 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** Measure blood pressure only on awakening on the following day
-- **B.** Record blood pressure before and at appropriate intervals after a meal in a consistent safe position, along with symptoms
-- **C.** Record only the pulse immediately before lunch
+- **B.** Record only the pulse immediately before lunch
+- **C.** Record blood pressure before and at appropriate intervals after a meal in a consistent safe position, along with symptoms
 - **D.** Assess only the change in blood pressure after standing, without considering the timing of meals
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Record blood pressure before and at appropriate intervals after a meal in a consistent safe position, along with symptoms**
+**Correct answer: C. Record blood pressure before and at appropriate intervals after a meal in a consistent safe position, along with symptoms**
 
 **A. Incorrect:** Subah ki reading se usual blood pressure ka idea mil sakta hai. Lekin lunch ke baad symptoms aate hain, isliye sirf agle din subah ki reading meal-related change ko establish nahi karti.
 
-**B. Correct:** Postprandial hypotension ka matlab khana khane ke baad blood pressure girna hai. Digestion ke liye digestive organs mein blood flow badhta hai. Kuch older adults mein body is change ko adequately compensate nahi kar pati. Nurse patient ki immediate safety ensure karke meal se pehle aur meal ke baad suitable intervals par same safe position mein BP aur symptoms record karti hai. Is comparison se clinician ko possible meal-related hypotension assess karne mein help milti hai. Severe symptoms, collapse ya persistent low BP ho toh urgent clinical assessment chahiye.
+**B. Incorrect:** Pulse ki reading useful additional information hai, lekin sirf pulse se blood pressure ka fall measure nahi hota. Meal se pehle aur baad BP compare karna zaroori hai.
 
-**C. Incorrect:** Pulse ki reading useful additional information hai, lekin sirf pulse se blood pressure ka fall measure nahi hota. Meal se pehle aur baad BP compare karna zaroori hai.
+**C. Correct:** Postprandial hypotension ka matlab khana khane ke baad blood pressure girna hai. Digestion ke liye digestive organs mein blood flow badhta hai. Kuch older adults mein body is change ko adequately compensate nahi kar pati. Nurse patient ki immediate safety ensure karke meal se pehle aur meal ke baad suitable intervals par same safe position mein BP aur symptoms record karti hai. Is comparison se clinician ko possible meal-related hypotension assess karne mein help milti hai. Severe symptoms, collapse ya persistent low BP ho toh urgent clinical assessment chahiye.
 
 **D. Incorrect:** Standing ke baad BP ka fall orthostatic hypotension se related ho sakta hai. Dono problems ek saath bhi ho sakti hain. Lekin patient ke symptoms baithe hue meal ke baad aa rahe hain, isliye meal timing ko ignore karne se important pattern miss ho sakta hai.
 
@@ -420,20 +420,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 - **A.** Routine prolonged bed rest
 - **B.** Regular alcohol use at bedtime
-- **C.** Cognitive behavioural therapy for insomnia
-- **D.** Unsupervised nightly antihistamine use
+- **C.** Unsupervised nightly antihistamine use
+- **D.** Cognitive behavioural therapy for insomnia
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Cognitive behavioural therapy for insomnia**
+**Correct answer: D. Cognitive behavioural therapy for insomnia**
 
 **A. Incorrect:** Prolonged bed rest daytime activity ko kam karta hai aur sleep routine disturb kar sakta hai. Yeh chronic insomnia ka targeted treatment nahi hai.
 
 **B. Incorrect:** Alcohol shuru mein drowsiness de sakta hai, lekin sleep quality disturb karta hai aur medicines ke saath interaction kar sakta hai.
 
-**C. Correct:** CBT-I ek structured treatment hai jo sleep-related habits aur thoughts ko modify karta hai. Chronic insomnia mein trained professional ke through is approach ko discuss karna useful hai, saath hi medical causes ka assessment hona chahiye.
+**C. Incorrect:** Sedating antihistamines older adults mein confusion, dry mouth aur falls jaise adverse effects de sakte hain. Bina review nightly lena safe long-term plan nahi hai.
 
-**D. Incorrect:** Sedating antihistamines older adults mein confusion, dry mouth aur falls jaise adverse effects de sakte hain. Bina review nightly lena safe long-term plan nahi hai.
+**D. Correct:** CBT-I ek structured treatment hai jo sleep-related habits aur thoughts ko modify karta hai. Chronic insomnia mein trained professional ke through is approach ko discuss karna useful hai, saath hi medical causes ka assessment hona chahiye.
 
 **Exam clue:** Chronic insomnia mein cause review aur CBT-I ko yaad rakho.
 
@@ -476,22 +476,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-017 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** The effect of pain on usual activities and sleep
+- **A.** The number of siblings in the family
 - **B.** The patient's blood group
 - **C.** The colour of the patient's prescription chart
-- **D.** The number of siblings in the family
+- **D.** The effect of pain on usual activities and sleep
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. The effect of pain on usual activities and sleep**
+**Correct answer: D. The effect of pain on usual activities and sleep**
 
-**A. Correct:** Pain interference ka matlab pain ki wajah se daily kaam, sleep aur participation kitni affect ho rahi hai. Isse nurse treatment ke functional goals set kar sakti hai.
+**A. Incorrect:** Family size social history mein relevant ho sakta hai, lekin yeh pain interference ka direct measure nahi hai.
 
 **B. Incorrect:** Blood group transfusion care mein important hota hai. Yeh pain ka daily life par effect measure nahi karta.
 
 **C. Incorrect:** Chart ka colour administrative information hai. Isse patient ki pain-related limitations assess nahi hoti.
 
-**D. Incorrect:** Family size social history mein relevant ho sakta hai, lekin yeh pain interference ka direct measure nahi hai.
+**D. Correct:** Pain interference ka matlab pain ki wajah se daily kaam, sleep aur participation kitni affect ho rahi hai. Isse nurse treatment ke functional goals set kar sakti hai.
 
 **Exam clue:** Pain intensity aur pain ka function par effect alag assessment domains hain.
 
@@ -505,18 +505,18 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-018 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Pupil diameter
-- **B.** Consolability
+- **A.** Consolability
+- **B.** Pupil diameter
 - **C.** Serum creatinine
 - **D.** Capillary blood glucose
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Consolability**
+**Correct answer: A. Consolability**
 
-**A. Incorrect:** Pupil diameter neurological assessment ka part ho sakta hai. Yeh PAINAD ke standard behavioural items mein nahi aata.
+**A. Correct:** Consolability ka matlab patient ko reassurance ya comfort se kitna shaant kiya ja sakta hai. PAINAD mein is behaviour ko baaki pain-related observations ke saath score kiya jaata hai.
 
-**B. Correct:** Consolability ka matlab patient ko reassurance ya comfort se kitna shaant kiya ja sakta hai. PAINAD mein is behaviour ko baaki pain-related observations ke saath score kiya jaata hai.
+**B. Incorrect:** Pupil diameter neurological assessment ka part ho sakta hai. Yeh PAINAD ke standard behavioural items mein nahi aata.
 
 **C. Incorrect:** Creatinine kidney function assess karne mein help karta hai. PAINAD laboratory test nahi hai.
 
@@ -534,20 +534,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-019 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Mini-Cog
+- **A.** Short Michigan Alcoholism Screening Test–Geriatric version
 - **B.** Short Physical Performance Battery
-- **C.** Short Michigan Alcoholism Screening Test–Geriatric version
+- **C.** Mini-Cog
 - **D.** Katz Index of Independence in Activities of Daily Living
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Short Michigan Alcoholism Screening Test–Geriatric version**
+**Correct answer: A. Short Michigan Alcoholism Screening Test–Geriatric version**
 
-**A. Incorrect:** Mini-Cog cognition ki brief screening karta hai. Yeh alcohol-related problems ke liye specifically designed nahi hai.
+**A. Correct:** SMAST-G older adults mein alcohol-related problems screen karne ke liye banaya gaya hai. Positive screen ke baad detailed clinical assessment aur support ki need determine ki jaati hai.
 
 **B. Incorrect:** Short Physical Performance Battery balance, gait aur chair stand performance ko assess karta hai. Yeh substance use history ka tool nahi hai.
 
-**C. Correct:** SMAST-G older adults mein alcohol-related problems screen karne ke liye banaya gaya hai. Positive screen ke baad detailed clinical assessment aur support ki need determine ki jaati hai.
+**C. Incorrect:** Mini-Cog cognition ki brief screening karta hai. Yeh alcohol-related problems ke liye specifically designed nahi hai.
 
 **D. Incorrect:** Katz Index basic daily self-care activities mein independence assess karta hai. Yeh alcohol use problems directly screen nahi karta.
 
@@ -563,22 +563,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-020 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Document normal hearing because the score is below 20
+- **A.** Arrange further hearing assessment and discuss the reported social and emotional difficulties
 - **B.** Determine the precise type of hearing loss from this score alone
 - **C.** Prescribe a hearing aid without assessment
-- **D.** Arrange further hearing assessment and discuss the reported social and emotional difficulties
+- **D.** Document normal hearing because the score is below 20
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Arrange further hearing assessment and discuss the reported social and emotional difficulties**
+**Correct answer: A. Arrange further hearing assessment and discuss the reported social and emotional difficulties**
 
-**A. Incorrect:** Cited referral threshold 10 se zyada hai. Score 16 is threshold ko cross karta hai, isliye normal hearing conclude karna correct nahi hai.
+**A. Correct:** Score 16 threshold se upar hai. Nurse specialist assessment arrange karti hai aur patient se poochti hai ki conversation aur social participation mein kaunsi difficulties aa rahi hain.
 
 **B. Incorrect:** HHIE-S person ke perceived social aur emotional hearing difficulties assess karta hai. Conductive ya sensorineural type confirm karne ke liye appropriate hearing evaluation chahiye.
 
 **C. Incorrect:** Screening result ke basis par hearing aid independently prescribe nahi karte. Audiology assessment se suitable management decide hota hai.
 
-**D. Correct:** Score 16 threshold se upar hai. Nurse specialist assessment arrange karti hai aur patient se poochti hai ki conversation aur social participation mein kaunsi difficulties aa rahi hain.
+**D. Incorrect:** Cited referral threshold 10 se zyada hai. Score 16 is threshold ko cross karta hai, isliye normal hearing conclude karna correct nahi hai.
 
 **Exam clue:** HHIE-S 10 se zyada ho toh cited pathway mein further assessment arrange karo.
 
@@ -594,20 +594,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-021 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** They describe concern about falling during activities, rather than a direct count of fall events
+- **A.** They replace physical mobility and balance assessments
 - **B.** They establish that a fracture has occurred
-- **C.** They replace physical mobility and balance assessments
+- **C.** They describe concern about falling during activities, rather than a direct count of fall events
 - **D.** They are invalid whenever no recent fall is reported
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. They describe concern about falling during activities, rather than a direct count of fall events**
+**Correct answer: C. They describe concern about falling during activities, rather than a direct count of fall events**
 
-**A. Correct:** FES-I mein person se different activities karte samay girne ki concern ke baare mein poocha jaata hai. Actual fall na hone par bhi concern daily activities ko restrict kar sakti hai.
+**A. Incorrect:** Concern about falling aur physical balance capacity different domains hain. Nurse dono ko assess karke appropriate prevention plan banati hai.
 
 **B. Incorrect:** FES-I fracture diagnose karne ka tool nahi hai. Suspected fracture ke liye clinical assessment aur suitable imaging chahiye.
 
-**C. Incorrect:** Concern about falling aur physical balance capacity different domains hain. Nurse dono ko assess karke appropriate prevention plan banati hai.
+**C. Correct:** FES-I mein person se different activities karte samay girne ki concern ke baare mein poocha jaata hai. Actual fall na hone par bhi concern daily activities ko restrict kar sakti hai.
 
 **D. Incorrect:** Recent fall na hone se fear ya concern impossible nahi ho jaati. Questionnaire person ki perceived concern identify kar sakta hai.
 
@@ -623,18 +623,18 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-022 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Hypoactive delirium
-- **B.** Charles Bonnet syndrome
+- **A.** Charles Bonnet syndrome
+- **B.** Hypoactive delirium
 - **C.** Primary auditory hallucinosis
 - **D.** Visual agnosia
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Charles Bonnet syndrome**
+**Correct answer: A. Charles Bonnet syndrome**
 
-**A. Incorrect:** Hypoactive delirium mein patient ka attention aur awareness achanak badal sakte hain. Patient unusually quiet ya sleepy bhi ho sakta hai. Is case mein attention maintained hai aur sight loss ke saath sirf visual hallucinations hain. Phir bhi nurse ko new hallucinations ke liye urgent clinical assessment karwana chahiye, kyunki delirium aur doosre medical causes ko sirf ek symptom se rule out nahi kar sakte.
+**A. Correct:** Charles Bonnet syndrome mein aankhon se brain ko visual information kam milti hai. Kabhi brain aisi images bana deta hai jo asal mein saamne nahi hoti hain. Patient aksar samajhta hai ki images real nahi hain. Nurse is possibility ko clinical team ke saamne rakhti hai aur new hallucinations ke other medical, medicine-related aur neurological causes ko evaluate karwane mein help karti hai. Patient ko automatically psychiatric label nahi dena chahiye.
 
-**B. Correct:** Charles Bonnet syndrome mein aankhon se brain ko visual information kam milti hai. Kabhi brain aisi images bana deta hai jo asal mein saamne nahi hoti hain. Patient aksar samajhta hai ki images real nahi hain. Nurse is possibility ko clinical team ke saamne rakhti hai aur new hallucinations ke other medical, medicine-related aur neurological causes ko evaluate karwane mein help karti hai. Patient ko automatically psychiatric label nahi dena chahiye.
+**B. Incorrect:** Hypoactive delirium mein patient ka attention aur awareness achanak badal sakte hain. Patient unusually quiet ya sleepy bhi ho sakta hai. Is case mein attention maintained hai aur sight loss ke saath sirf visual hallucinations hain. Phir bhi nurse ko new hallucinations ke liye urgent clinical assessment karwana chahiye, kyunki delirium aur doosre medical causes ko sirf ek symptom se rule out nahi kar sakte.
 
 **C. Incorrect:** Auditory hallucination mein aisi awaaz sunai deti hai jo asal mein nahi hoti. Is patient ko awaaz nahi sunai de rahi. Sirf visual images ka pattern sight loss se related syndrome ke zyada favour mein hai.
 
@@ -654,20 +654,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 - **A.** PAINAD 4, with no further assessment
 - **B.** PAINAD 8, equivalent to a verbal pain intensity of 8/10
-- **C.** PAINAD 6, indicating observed behaviours that require clinical interpretation
-- **D.** PAINAD 10, confirming the anatomical source of pain
+- **C.** PAINAD 10, confirming the anatomical source of pain
+- **D.** PAINAD 6, indicating observed behaviours that require clinical interpretation
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. PAINAD 6, indicating observed behaviours that require clinical interpretation**
+**Correct answer: D. PAINAD 6, indicating observed behaviours that require clinical interpretation**
 
 **A. Incorrect:** Scores add karne par 4 nahi aata. Aur low score bhi pain ke cause ya absence ko final confirm nahi karta.
 
 **B. Incorrect:** Total 8 nahi hai. Behavioural tool ka score direct patient-reported numeric intensity ke barabar assume nahi karna chahiye.
 
-**C. Correct:** Calculation 1 + 2 + 1 + 2 + 0 = 6 hai. PAINAD observed behaviours ko summarize karta hai. Nurse pain ke possible causes, other distress aur treatment response ko saath mein assess karti hai.
+**C. Incorrect:** Maximum score 10 ho sakta hai, lekin is case ka total 6 hai. PAINAD se anatomical source confirm nahi hota.
 
-**D. Incorrect:** Maximum score 10 ho sakta hai, lekin is case ka total 6 hai. PAINAD se anatomical source confirm nahi hota.
+**D. Correct:** Calculation 1 + 2 + 1 + 2 + 0 = 6 hai. PAINAD observed behaviours ko summarize karta hai. Nurse pain ke possible causes, other distress aur treatment response ko saath mein assess karti hai.
 
 **Exam clue:** PAINAD components add karo, self-reported NRS ke saath automatically equate mat karo.
 
@@ -682,21 +682,21 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-024 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** The score proves a fracture is present
-- **B.** Pain is excluded because the resident is breathless
+- **B.** The behaviours may reflect pain or other distress and require prompt respiratory and clinical assessment
 - **C.** A fixed opioid dose should be selected solely from the score
-- **D.** The behaviours may reflect pain or other distress and require prompt respiratory and clinical assessment
+- **D.** Pain is excluded because the resident is breathless
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. The behaviours may reflect pain or other distress and require prompt respiratory and clinical assessment**
+**Correct answer: B. The behaviours may reflect pain or other distress and require prompt respiratory and clinical assessment**
 
 **A. Incorrect:** Behavioural score distress show kar sakta hai, lekin fracture diagnose nahi karta. History aur physical assessment chahiye.
 
-**B. Incorrect:** Breathlessness aur pain ek saath ho sakte hain. Dono ke possible causes assess karne chahiye.
+**B. Correct:** Breathlessness immediate clinical concern ho sakti hai. PAINAD behaviours pain ke saath other distress mein bhi ho sakte hain, isliye nurse airway aur breathing assess karti hai, urgent help leti hai aur pain causes bhi evaluate karwati hai.
 
 **C. Incorrect:** Sirf behaviour score se opioid dose choose karna unsafe hai. Breathing, medicines, clinical cause aur authorized treatment plan consider karna hota hai.
 
-**D. Correct:** Breathlessness immediate clinical concern ho sakti hai. PAINAD behaviours pain ke saath other distress mein bhi ho sakte hain, isliye nurse airway aur breathing assess karti hai, urgent help leti hai aur pain causes bhi evaluate karwati hai.
+**D. Incorrect:** Breathlessness aur pain ek saath ho sakte hain. Dono ke possible causes assess karne chahiye.
 
 **Exam clue:** High behavioural pain score ko specific diagnosis mat samjho.
 
@@ -710,20 +710,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-025 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** It remains relevant when the individual wishes to discuss it
+- **A.** It is unnecessary after retirement
 - **B.** It is required only before the age of 50
-- **C.** It is unnecessary after retirement
+- **C.** It remains relevant when the individual wishes to discuss it
 - **D.** It should be replaced entirely by a relative's account
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. It remains relevant when the individual wishes to discuss it**
+**Correct answer: C. It remains relevant when the individual wishes to discuss it**
 
-**A. Correct:** Sexual wellbeing age ke saath automatically khatam nahi hoti. Nurse respectful aur private approach se patient ki concern sun sakti hai, bina assumptions ke.
+**A. Incorrect:** Retirement job status ka change hai. Isse person ki relationship needs ya health concerns automatically end nahi hote.
 
 **B. Incorrect:** Age 50 koi fixed boundary nahi hai. Older adults ko bhi appropriate sexual health education aur assessment milni chahiye.
 
-**C. Incorrect:** Retirement job status ka change hai. Isse person ki relationship needs ya health concerns automatically end nahi hote.
+**C. Correct:** Sexual wellbeing age ke saath automatically khatam nahi hoti. Nurse respectful aur private approach se patient ki concern sun sakti hai, bina assumptions ke.
 
 **D. Incorrect:** Relative ki account patient ki private concerns ko replace nahi karti. Patient ki consent aur confidentiality respect karna zaroori hai.
 
@@ -826,20 +826,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-029 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Facilitate appropriate privacy while confirming mutual willingness and respecting safeguarding policies
+- **A.** Prohibit contact solely because both residents are older
 - **B.** Require adult children to authorize all consensual social contact
-- **C.** Prohibit contact solely because both residents are older
+- **C.** Facilitate appropriate privacy while confirming mutual willingness and respecting safeguarding policies
 - **D.** Document that no safeguarding duties apply inside private spaces
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Facilitate appropriate privacy while confirming mutual willingness and respecting safeguarding policies**
+**Correct answer: C. Facilitate appropriate privacy while confirming mutual willingness and respecting safeguarding policies**
 
-**A. Correct:** Decision-making capacity aur mutual willingness respect karna person-centred care ka part hai. Facility appropriate privacy de sakti hai aur normal safety aur safeguarding responsibilities maintain karti hai.
+**A. Incorrect:** Sirf age ki wajah se contact prohibit karna age-based discrimination ho sakta hai. Individual circumstances assess karo.
 
 **B. Incorrect:** Cognitively intact adult ke consensual personal decisions ko adult children ki permission se replace karna generally appropriate nahi hai. Specific legal issues ho toh local policy follow hoti hai.
 
-**C. Incorrect:** Sirf age ki wajah se contact prohibit karna age-based discrimination ho sakta hai. Individual circumstances assess karo.
+**C. Correct:** Decision-making capacity aur mutual willingness respect karna person-centred care ka part hai. Facility appropriate privacy de sakti hai aur normal safety aur safeguarding responsibilities maintain karti hai.
 
 **D. Incorrect:** Private space dene se safeguarding duty disappear nahi hoti. Nurse actual concerns ko appropriate policy ke through address karti hai.
 
@@ -856,21 +856,21 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-030 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** They guarantee restoration of normal hearing in every setting
-- **B.** They may improve sound localization
+- **B.** They remove the need for communication strategies
 - **C.** They permanently eliminate all tinnitus
-- **D.** They remove the need for communication strategies
+- **D.** They may improve sound localization
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. They may improve sound localization**
+**Correct answer: D. They may improve sound localization**
 
 **A. Incorrect:** Hearing aids sound access improve kar sakte hain, lekin every situation mein normal hearing guarantee nahi karte. Realistic expectations zaroori hain.
 
-**B. Correct:** Dono ears ko suitable amplification milne se sound direction ke cues use karne mein help mil sakti hai. Audiologist benefit aur fitting individual hearing profile ke hisaab se evaluate karta hai.
+**B. Incorrect:** Hearing aids ke baad bhi background noise aur communication environment matter karte hain. Suitable communication strategies continue karni chahiye.
 
 **C. Incorrect:** Tinnitus ka response variable hota hai. Bilateral aid fitting se permanent cure guarantee nahi hota.
 
-**D. Incorrect:** Hearing aids ke baad bhi background noise aur communication environment matter karte hain. Suitable communication strategies continue karni chahiye.
+**D. Correct:** Dono ears ko suitable amplification milne se sound direction ke cues use karne mein help mil sakti hai. Audiologist benefit aur fitting individual hearing profile ke hisaab se evaluate karta hai.
 
 **Exam clue:** Bilateral hearing ka ek benefit sound localization hai.
 
@@ -884,20 +884,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-031 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** A vibrating medicine reminder
+- **A.** A compatible assistive listening system with a microphone near the speaker
 - **B.** A magnifying reading lens
-- **C.** A compatible assistive listening system with a microphone near the speaker
+- **C.** A vibrating medicine reminder
 - **D.** A standard visual acuity chart
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. A compatible assistive listening system with a microphone near the speaker**
+**Correct answer: A. A compatible assistive listening system with a microphone near the speaker**
 
-**A. Incorrect:** Vibrating reminder medicine schedule ya alert ke liye useful ho sakta hai, lekin distant speech ko clearer nahi banata.
+**A. Correct:** Assistive listening system speaker ke microphone se sound ko hearing aid ya receiver tak deliver kar sakta hai. Isse distance aur background noise ka effect kam karne mein help milti hai. Compatibility audiology team verify karti hai.
 
 **B. Incorrect:** Magnifying lens written text ko bada dikhata hai. Yeh sound signal improve nahi karta.
 
-**C. Correct:** Assistive listening system speaker ke microphone se sound ko hearing aid ya receiver tak deliver kar sakta hai. Isse distance aur background noise ka effect kam karne mein help milti hai. Compatibility audiology team verify karti hai.
+**C. Incorrect:** Vibrating reminder medicine schedule ya alert ke liye useful ho sakta hai, lekin distant speech ko clearer nahi banata.
 
 **D. Incorrect:** Visual acuity chart sight assess karta hai. Isse speech signal transmission improve nahi hota.
 
@@ -914,21 +914,21 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-032 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** The acute disease markers prove that independent function is restored
-- **B.** The patient's new dependence should be ignored because it is not a laboratory abnormality
+- **B.** The functional decline needs explicit assessment, rehabilitation planning and safe discharge support
 - **C.** All dependence is irreversible once it occurs during hospitalization
-- **D.** The functional decline needs explicit assessment, rehabilitation planning and safe discharge support
+- **D.** The patient's new dependence should be ignored because it is not a laboratory abnormality
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. The functional decline needs explicit assessment, rehabilitation planning and safe discharge support**
+**Correct answer: B. The functional decline needs explicit assessment, rehabilitation planning and safe discharge support**
 
 **A. Incorrect:** Laboratory ya disease markers improve hone se daily function necessarily recover nahi hota. Dressing aur transfer ability ko separately assess karna chahiye.
 
-**B. Incorrect:** New dependence patient safety aur home care needs ko affect karti hai. Yeh laboratory abnormality na hone ke bawajood important outcome hai.
+**B. Correct:** Hospital stay mein illness aur inactivity se daily activities ki ability kam ho sakti hai. Nurse actual functional loss document karti hai, possible reversible causes evaluate karwati hai aur rehab aur discharge assistance arrange karti hai.
 
 **C. Incorrect:** Hospital-associated decline ka kuch part appropriate rehabilitation se improve ho sakta hai. Recovery ki extent individual factors par depend karti hai.
 
-**D. Correct:** Hospital stay mein illness aur inactivity se daily activities ki ability kam ho sakti hai. Nurse actual functional loss document karti hai, possible reversible causes evaluate karwati hai aur rehab aur discharge assistance arrange karti hai.
+**D. Incorrect:** New dependence patient safety aur home care needs ko affect karti hai. Yeh laboratory abnormality na hone ke bawajood important outcome hai.
 
 **Exam clue:** Clinical recovery aur functional recovery ko separately assess karo.
 
@@ -971,18 +971,18 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-034 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Hyposmia
-- **B.** Anosmia
+- **A.** Anosmia
+- **B.** Hyposmia
 - **C.** Parosmia
 - **D.** Phantosmia
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Anosmia**
+**Correct answer: A. Anosmia**
 
-**A. Incorrect:** Hyposmia mein smell ki ability kam ho jaati hai, lekin kuch smell ab bhi mehsoos ho sakti hai. Patient total loss describe kar raha hai.
+**A. Correct:** Anosmia mein smell bilkul mehsoos nahi hoti. Nurse onset aur associated symptoms note karegi aur medical assessment arrange karegi, kyunki isse safety aur appetite par bhi asar pad sakta hai.
 
-**B. Correct:** Anosmia mein smell bilkul mehsoos nahi hoti. Nurse onset aur associated symptoms note karegi aur medical assessment arrange karegi, kyunki isse safety aur appetite par bhi asar pad sakta hai.
+**B. Incorrect:** Hyposmia mein smell ki ability kam ho jaati hai, lekin kuch smell ab bhi mehsoos ho sakti hai. Patient total loss describe kar raha hai.
 
 **C. Incorrect:** Parosmia mein asli smell ka perception badal jaata hai. Jaise familiar khushboo ajeeb lag sakti hai, lekin yeh total absence nahi hai.
 
@@ -1001,19 +1001,19 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-035 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** Send the linen and ask the laundry team to check later
-- **B.** Record the aid as lost and arrange a replacement immediately
-- **C.** Locate the aid with the patient and confirm its safe storage before releasing the linen
+- **B.** Locate the aid with the patient and confirm its safe storage before releasing the linen
+- **C.** Record the aid as lost and arrange a replacement immediately
 - **D.** Leave the linen in a corridor until the next shift
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Locate the aid with the patient and confirm its safe storage before releasing the linen**
+**Correct answer: B. Locate the aid with the patient and confirm its safe storage before releasing the linen**
 
 **A. Incorrect:** Laundry tak linen bhejne se device kho sakta hai ya damage ho sakta hai. Pehle patient ke paas aur bedding mein uski location confirm karna behtar hai.
 
-**B. Incorrect:** Lost ka record tab appropriate hoga jab search ke baad bhi device na mile. Bina check kiye replacement arrange karna jaldi ka decision hai.
+**B. Correct:** Nurse patient se poochkar hearing aid ki location confirm karegi aur use designated safe jagah par rakhwayegi. Isse unnecessary loss aur communication mein disruption dono prevent ho sakte hain.
 
-**C. Correct:** Nurse patient se poochkar hearing aid ki location confirm karegi aur use designated safe jagah par rakhwayegi. Isse unnecessary loss aur communication mein disruption dono prevent ho sakte hain.
+**C. Incorrect:** Lost ka record tab appropriate hoga jab search ke baad bhi device na mile. Bina check kiye replacement arrange karna jaldi ka decision hai.
 
 **D. Incorrect:** Corridor mein linen rakhna device ki safety confirm nahi karta aur infection control aur passage safety ko bhi affect kar sakta hai.
 
@@ -1030,21 +1030,21 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-036 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** Schedule a routine hearing-aid adjustment in four weeks
-- **B.** Reassess at the next scheduled annual hearing review
+- **B.** Arrange immediate specialist assessment, ideally within 24 hours
 - **C.** Advise increased amplification and observe for a week
-- **D.** Arrange immediate specialist assessment, ideally within 24 hours
+- **D.** Reassess at the next scheduled annual hearing review
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Arrange immediate specialist assessment, ideally within 24 hours**
+**Correct answer: B. Arrange immediate specialist assessment, ideally within 24 hours**
 
 **A. Incorrect:** Hearing aid adjustment chronic fitting problem mein useful ho sakta hai. Lekin functioning aid ke bawajood naya sudden unilateral loss medical emergency ho sakta hai, isliye chaar hafte ka wait unsafe hai.
 
-**B. Incorrect:** Annual review stable hearing loss ke liye follow-up ka hissa ho sakta hai. Kal se hua naya change routine review tak postpone nahi karna chahiye.
+**B. Correct:** Stable age-related loss ke upar achanak ek ear mein naya loss alag warning sign hai. External aur middle-ear cause na milne par nurse urgent ENT ya emergency pathway activate karegi. NICE immediate referral ke saath 24 ghante ke andar assessment recommend karta hai. Agar stroke ke signs develop hon toh stroke pathway follow karna hoga.
 
 **C. Incorrect:** Amplification badhane se underlying sudden hearing loss ka cause treat nahi hota. Observation mein delay se time-sensitive assessment ka mauka miss ho sakta hai.
 
-**D. Correct:** Stable age-related loss ke upar achanak ek ear mein naya loss alag warning sign hai. External aur middle-ear cause na milne par nurse urgent ENT ya emergency pathway activate karegi. NICE immediate referral ke saath 24 ghante ke andar assessment recommend karta hai. Agar stroke ke signs develop hon toh stroke pathway follow karna hoga.
+**D. Incorrect:** Annual review stable hearing loss ke liye follow-up ka hissa ho sakta hai. Kal se hua naya change routine review tak postpone nahi karna chahiye.
 
 **Exam clue:** Baseline chronic loss se naya abrupt unilateral change alag samjho aur urgent referral karo.
 
@@ -1088,19 +1088,19 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-038 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** Place every insulin pen directly against frozen ice packs
-- **B.** Protect insulin from freezing and excessive heat, following its product-specific storage instructions
-- **C.** Assume all insulin products have identical storage limits
+- **B.** Assume all insulin products have identical storage limits
+- **C.** Protect insulin from freezing and excessive heat, following its product-specific storage instructions
 - **D.** Discard every insulin pen immediately after any brief loss of refrigeration
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Protect insulin from freezing and excessive heat, following its product-specific storage instructions**
+**Correct answer: C. Protect insulin from freezing and excessive heat, following its product-specific storage instructions**
 
 **A. Incorrect:** Direct frozen ice contact insulin ko freeze kar sakta hai. Frozen insulin use nahi karna chahiye, kyunki uski effectiveness affect ho sakti hai.
 
-**B. Correct:** Insulin ki effectiveness extreme temperatures se affect ho sakti hai. Specific product ke storage instructions follow karo aur doubt mein pharmacist ya care team se advice lo.
+**B. Incorrect:** Different insulin formulations aur devices ke storage limits alag ho sakte hain. Ek universal limit assume karna unsafe hai.
 
-**C. Incorrect:** Different insulin formulations aur devices ke storage limits alag ho sakte hain. Ek universal limit assume karna unsafe hai.
+**C. Correct:** Insulin ki effectiveness extreme temperatures se affect ho sakti hai. Specific product ke storage instructions follow karo aur doubt mein pharmacist ya care team se advice lo.
 
 **D. Incorrect:** Kuch insulin products specified conditions mein limited time room temperature par reh sakte hain. Brief refrigeration loss alone se automatic discard decide nahi hota.
 
@@ -1118,20 +1118,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 - **A.** Ask the patient to choose a new dialysis schedule independently
 - **B.** Advise the patient to replace dialysis with extra oral fluids
-- **C.** Contact the dialysis team about an alternate treatment site and transport plan
-- **D.** Wait until the usual unit reopens without making contact
+- **C.** Wait until the usual unit reopens without making contact
+- **D.** Contact the dialysis team about an alternate treatment site and transport plan
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Contact the dialysis team about an alternate treatment site and transport plan**
+**Correct answer: D. Contact the dialysis team about an alternate treatment site and transport plan**
 
 **A. Incorrect:** Dialysis schedule clinical condition aur treatment prescription par depend karta hai. Patient ko independently schedule change karne ko kehna unsafe hai.
 
 **B. Incorrect:** Extra fluids dialysis ka replacement nahi hain. Kidney failure mein unnecessary fluids overload badha sakte hain.
 
-**C. Correct:** Dialysis team alternate facility aur safe transport coordinate kar sakti hai. Isse treatment interruption aur fluid ya electrolyte complications ka risk kam karne mein help milti hai.
+**C. Incorrect:** Closure ka wait karne se necessary dialysis delay ho sakti hai. Early communication se contingency plan ban sakta hai.
 
-**D. Incorrect:** Closure ka wait karne se necessary dialysis delay ho sakti hai. Early communication se contingency plan ban sakta hai.
+**D. Correct:** Dialysis team alternate facility aur safe transport coordinate kar sakti hai. Isse treatment interruption aur fluid ya electrolyte complications ka risk kam karne mein help milti hai.
 
 **Exam clue:** Disaster plan mein dialysis team aur alternate facility ka link rakho.
 
@@ -1146,21 +1146,21 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-040 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** Dry the tablets and return them to their original bottle
-- **B.** Rinse each tablet with drinking water before the next dose
+- **B.** Contact the pharmacist or treating team urgently for safe replacement and continuity instructions
 - **C.** Delay all essential treatment indefinitely without contacting anyone
-- **D.** Contact the pharmacist or treating team urgently for safe replacement and continuity instructions
+- **D.** Rinse each tablet with drinking water before the next dose
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Contact the pharmacist or treating team urgently for safe replacement and continuity instructions**
+**Correct answer: B. Contact the pharmacist or treating team urgently for safe replacement and continuity instructions**
 
 **A. Incorrect:** Dry karne se floodwater ke germs ya chemical contamination reliably remove nahi hote. Tablet ki quality bhi affect ho sakti hai.
 
-**B. Incorrect:** Tablet rinse karne se dose, coating aur stability change ho sakti hai. Yeh contamination ke liye validated solution nahi hai.
+**B. Correct:** Contaminated medicine ki safety establish nahi hai. Pharmacist ya treating team se urgent replacement aur interim plan arrange karna infection aur missed treatment dono risks ko address karta hai.
 
 **C. Incorrect:** Indefinite delay se essential disease treatment interrupt ho sakta hai. Nurse ko timely safe alternative arrange karna chahiye.
 
-**D. Correct:** Contaminated medicine ki safety establish nahi hai. Pharmacist ya treating team se urgent replacement aur interim plan arrange karna infection aur missed treatment dono risks ko address karta hai.
+**D. Incorrect:** Tablet rinse karne se dose, coating aur stability change ho sakti hai. Yeh contamination ke liye validated solution nahi hai.
 
 **Exam clue:** Contaminated medicine ko salvage karne ki jagah safe replacement coordinate karo.
 
@@ -1176,22 +1176,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-041 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Type 2 skin tear
+- **A.** Stage 2 pressure injury solely because the wound is superficial
 - **B.** Type 1 skin tear
 - **C.** Type 3 skin tear
-- **D.** Stage 2 pressure injury solely because the wound is superficial
+- **D.** Type 2 skin tear
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Type 2 skin tear**
+**Correct answer: D. Type 2 skin tear**
 
-**A. Correct:** Skin flap ka matlab skin ka woh hissa hai jo injury ke baad uth gaya hai. Jab uska kuch hissa missing ho aur bacha hua flap poore wound ko cover na kar sake, toh ISTAP system mein Type 2 category hoti hai. Sahi classification se nurse wound ki progress aur dressing ki zaroorat document kar sakti hai.
+**A. Incorrect:** Pressure injury pressure ya pressure ke saath shear se develop hoti hai. Sirf wound superficial hone se use pressure injury nahi keh sakte. Injury ka mechanism aur actual wound findings dekho.
 
 **B. Incorrect:** Type 1 mein skin loss nahi hota. Agar flap bana hai, toh use gently wapas rakhne se wound bed cover ho sakta hai. Yahan kuch skin missing hai.
 
 **C. Incorrect:** Type 3 mein flap ka poora hissa lost hota hai. Is patient ke wound mein kuch flap abhi present hai.
 
-**D. Incorrect:** Pressure injury pressure ya pressure ke saath shear se develop hoti hai. Sirf wound superficial hone se use pressure injury nahi keh sakte. Injury ka mechanism aur actual wound findings dekho.
+**D. Correct:** Skin flap ka matlab skin ka woh hissa hai jo injury ke baad uth gaya hai. Jab uska kuch hissa missing ho aur bacha hua flap poore wound ko cover na kar sake, toh ISTAP system mein Type 2 category hoti hai. Sahi classification se nurse wound ki progress aur dressing ki zaroorat document kar sakti hai.
 
 **Exam clue:** ISTAP Type 1 = no loss, Type 2 = partial flap loss, Type 3 = total flap loss.
 
@@ -1235,19 +1235,19 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-043 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** Remove the entire attached flap before applying the dressing
-- **B.** Stretch the flap beyond its natural resting position to close every gap
-- **C.** Gently return the viable flap to its natural position and protect it with an appropriate atraumatic dressing
+- **B.** Gently return the viable flap to its natural position and protect it with an appropriate atraumatic dressing
+- **C.** Stretch the flap beyond its natural resting position to close every gap
 - **D.** Cover the folded flap without first assessing whether it can be repositioned
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Gently return the viable flap to its natural position and protect it with an appropriate atraumatic dressing**
+**Correct answer: B. Gently return the viable flap to its natural position and protect it with an appropriate atraumatic dressing**
 
 **A. Incorrect:** Viable ka matlab tissue abhi zinda aur recover karne layak hai. Use routine mein remove karne se wound unnecessarily bada ho sakta hai. Nonviable tissue ka management trained clinician ki assessment par depend karta hai.
 
-**B. Incorrect:** Flap ko kheenchne se delicate tissue aur damage ho sakta hai. Nurse bina tension ke natural position tak hi gently reposition karti hai.
+**B. Correct:** Bacha hua viable skin flap wound bed ko cover karne mein help kar sakta hai. Gentle repositioning aur suitable nontraumatic dressing se fragile tissue ko further injury se bachaya ja sakta hai. Nurse local wound-care protocol, bleeding, exudate aur tissue condition ke hisab se dressing select karti hai.
 
-**C. Correct:** Bacha hua viable skin flap wound bed ko cover karne mein help kar sakta hai. Gentle repositioning aur suitable nontraumatic dressing se fragile tissue ko further injury se bachaya ja sakta hai. Nurse local wound-care protocol, bleeding, exudate aur tissue condition ke hisab se dressing select karti hai.
+**C. Incorrect:** Flap ko kheenchne se delicate tissue aur damage ho sakta hai. Nurse bina tension ke natural position tak hi gently reposition karti hai.
 
 **D. Incorrect:** Agar flap safely reposition ho sakta hai, toh bina assessment use folded position mein chhodna useful tissue coverage ka chance miss kar sakta hai. Forceful manipulation bhi avoid karni hai.
 
@@ -1263,22 +1263,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-044 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Follow the newest arrow without reviewing the wound documentation
+- **A.** Clarify the flap orientation from the wound record or treating clinician, then use a gentle flap-protecting removal technique and document the correct direction
 - **B.** Remove the dressing perpendicular to both arrows to standardize the procedure
 - **C.** Lift each end firmly to determine which direction offers the least resistance
-- **D.** Clarify the flap orientation from the wound record or treating clinician, then use a gentle flap-protecting removal technique and document the correct direction
+- **D.** Follow the newest arrow without reviewing the wound documentation
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Clarify the flap orientation from the wound record or treating clinician, then use a gentle flap-protecting removal technique and document the correct direction**
+**Correct answer: A. Clarify the flap orientation from the wound record or treating clinician, then use a gentle flap-protecting removal technique and document the correct direction**
 
-**A. Incorrect:** Newest arrow hona uski accuracy prove nahi karta. Galat direction mein dressing remove karne se healing flap wapas uth sakta hai.
+**A. Correct:** Arrow ka purpose next nurse ko safe removal direction batana hai. Jab arrows conflict karte hain, toh pehle available wound record ya treating clinician se orientation clarify karo. Dressing ko slowly remove karo aur surrounding skin ko support do. Agar uncertainty rahe, toh wound-care specialist ki help lo. Correct direction document karne se next dressing change mein injury ka risk kam hota hai.
 
 **B. Incorrect:** Perpendicular direction har wound ke liye safe nahi hoti. Direction actual flap orientation ke hisab se choose hoti hai, na ki ek fixed rule se.
 
 **C. Incorrect:** Dono ends ko forcefully kheenchne se skin ko damage ho sakta hai. Least resistance find karne ke liye tissue par trial-and-error traction lagana safe assessment nahi hai.
 
-**D. Correct:** Arrow ka purpose next nurse ko safe removal direction batana hai. Jab arrows conflict karte hain, toh pehle available wound record ya treating clinician se orientation clarify karo. Dressing ko slowly remove karo aur surrounding skin ko support do. Agar uncertainty rahe, toh wound-care specialist ki help lo. Correct direction document karne se next dressing change mein injury ka risk kam hota hai.
+**D. Incorrect:** Newest arrow hona uski accuracy prove nahi karta. Galat direction mein dressing remove karne se healing flap wapas uth sakta hai.
 
 **Exam clue:** Dressing arrow ek safety instruction hai. Conflicting information ko clarify karke hi proceed karo.
 
@@ -1292,18 +1292,18 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-045 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Thinning of the plantar fat pad
-- **B.** Thickening of the plantar fat pad
+- **A.** Thickening of the plantar fat pad
+- **B.** Thinning of the plantar fat pad
 - **C.** Increased elasticity of foot ligaments
 - **D.** Increased joint cartilage thickness
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Thinning of the plantar fat pad**
+**Correct answer: B. Thinning of the plantar fat pad**
 
-**A. Correct:** Plantar fat pad heel ke neeche soft cushioning deta hai. Age ke saath yeh patla ho sakta hai, isliye walking pressure kam absorb hota hai. Nurse heel pain aur shoe fit assess karti hai.
+**A. Incorrect:** Fat pad ki thickness badhne se cushioning loss ka mechanism explain nahi hota.
 
-**B. Incorrect:** Fat pad ki thickness badhne se cushioning loss ka mechanism explain nahi hota.
+**B. Correct:** Plantar fat pad heel ke neeche soft cushioning deta hai. Age ke saath yeh patla ho sakta hai, isliye walking pressure kam absorb hota hai. Nurse heel pain aur shoe fit assess karti hai.
 
 **C. Incorrect:** Ligaments joints ko support karte hain. Inki elasticity heel ke neeche fat pad loss ko directly explain nahi karti.
 
@@ -1322,21 +1322,21 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-046 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** Audiology
-- **B.** Podiatry
+- **B.** Optometry
 - **C.** Speech and language therapy
-- **D.** Optometry
+- **D.** Podiatry
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Podiatry**
+**Correct answer: D. Podiatry**
 
 **A. Incorrect:** Audiology hearing aur balance concerns mein help karta hai. Painful corn ka direct treatment is service ka kaam nahi hai.
 
-**B. Correct:** Podiatrist foot aur nail problems assess karta hai. Corn ke pressure ka cause aur suitable treatment identify karna walking comfort ke liye important hai.
+**B. Incorrect:** Optometry vision assess karti hai. Foot pressure lesion ke liye different specialist care chahiye.
 
 **C. Incorrect:** Speech therapy communication aur swallowing concerns mein help karti hai. Foot lesion iska specific scope nahi hai.
 
-**D. Incorrect:** Optometry vision assess karti hai. Foot pressure lesion ke liye different specialist care chahiye.
+**D. Correct:** Podiatrist foot aur nail problems assess karta hai. Corn ke pressure ka cause aur suitable treatment identify karna walking comfort ke liye important hai.
 
 **Exam clue:** Podiatry = foot health.
 
@@ -1380,21 +1380,21 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-048 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** Continue wearing the insole for gradually longer periods
-- **B.** Place a second loose insole above it
+- **B.** Stop using the poorly seated insole and arrange assessment of its size and fit
 - **C.** Increase sock thickness without reassessing the shoe
-- **D.** Stop using the poorly seated insole and arrange assessment of its size and fit
+- **D.** Place a second loose insole above it
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Stop using the poorly seated insole and arrange assessment of its size and fit**
+**Correct answer: B. Stop using the poorly seated insole and arrange assessment of its size and fit**
 
 **A. Incorrect:** Folded insole uneven pressure create kar sakta hai. Wear time badhane se skin injury ka risk badh sakta hai.
 
-**B. Incorrect:** Second loose layer shoe ke andar space kam kar sakti hai. Isse pressure aur fitting problem worsen ho sakti hai.
+**B. Correct:** Insole support aur comfort ke liye hota hai. Fold hone se localized pressure pad sakta hai. Nurse poorly fitting insole ka use rok kar foot skin assess karti hai aur suitable fitting ke liye relevant clinician se help arrange karti hai. Agar sore ya skin injury ho toh timely assessment karwana zaroori hai.
 
 **C. Incorrect:** Thicker socks foot ke around available space kam kar sakte hain. Yeh folded insole ki problem reliably solve nahi karta.
 
-**D. Correct:** Insole support aur comfort ke liye hota hai. Fold hone se localized pressure pad sakta hai. Nurse poorly fitting insole ka use rok kar foot skin assess karti hai aur suitable fitting ke liye relevant clinician se help arrange karti hai. Agar sore ya skin injury ho toh timely assessment karwana zaroori hai.
+**D. Incorrect:** Second loose layer shoe ke andar space kam kar sakti hai. Isse pressure aur fitting problem worsen ho sakti hai.
 
 **Exam clue:** Correct insole fit prevents avoidable pressure.
 
@@ -1408,22 +1408,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-049 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** To reduce the risk of losing or mixing up the resident's dentures
+- **A.** To correct an uneven biting surface
 - **B.** To improve the adhesive strength of the denture
 - **C.** To remove bacterial plaque from the denture
-- **D.** To correct an uneven biting surface
+- **D.** To reduce the risk of losing or mixing up the resident's dentures
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. To reduce the risk of losing or mixing up the resident's dentures**
+**Correct answer: D. To reduce the risk of losing or mixing up the resident's dentures**
 
-**A. Correct:** Care home mein kai residents removable dentures use karte hain. Jab denture par suitable identification marking hoti hai, toh staff uske owner ko pehchan sakta hai. Nurse resident ki permission lekar dental team aur local policy ke hisaab se marking arrange karti hai. Denture gum ho jane se patient ko khana khane aur bolne mein dikkat ho sakti hai.
+**A. Incorrect:** Uneven biting surface ki wajah se chewing mein problem ho sakti hai. Dentist biting alignment assess karke suitable correction karta hai. Identification marking is mechanical problem ko solve nahi karti.
 
 **B. Incorrect:** Denture adhesive ka kaam denture ko mouth mein stable rakhne mein help karna hai. Identification marking se adhesive ki strength nahi badhti. Agar denture loose hai, toh fitting ka dental assessment chahiye.
 
 **C. Incorrect:** Plaque germs aur dusre substances ki ek layer hoti hai. Isko hatane ke liye suitable brushing aur cleaning chahiye. Owner ka naam mark karne se plaque clean nahi hota.
 
-**D. Incorrect:** Uneven biting surface ki wajah se chewing mein problem ho sakti hai. Dentist biting alignment assess karke suitable correction karta hai. Identification marking is mechanical problem ko solve nahi karti.
+**D. Correct:** Care home mein kai residents removable dentures use karte hain. Jab denture par suitable identification marking hoti hai, toh staff uske owner ko pehchan sakta hai. Nurse resident ki permission lekar dental team aur local policy ke hisaab se marking arrange karti hai. Denture gum ho jane se patient ko khana khane aur bolne mein dikkat ho sakti hai.
 
 **Exam clue:** Denture identification marking ka main purpose loss aur mix-up ko prevent karna hai.
 
@@ -1468,20 +1468,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 - **A.** Bite down repeatedly until the denture locks into position
 - **B.** Bend the metal clasps outward using household tools
-- **C.** Avoid forcing the denture and arrange dental assessment of its fit
-- **D.** Apply additional adhesive and continue using the denture without review
+- **C.** Apply additional adhesive and continue using the denture without review
+- **D.** Avoid forcing the denture and arrange dental assessment of its fit
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Avoid forcing the denture and arrange dental assessment of its fit**
+**Correct answer: D. Avoid forcing the denture and arrange dental assessment of its fit**
 
 **A. Incorrect:** Jab denture apni position mein aasani se nahi baithta, toh forcefully bite karne se clasps ya mouth ke tissues damage ho sakte hain. Extraction ke baad support mein change bhi ho sakta hai. Isliye force karna problem ko safely solve nahi karta.
 
 **B. Incorrect:** Metal clasps partial denture ko remaining teeth par support dete hain. Ghar ke tools se inko bend karne par appliance damage ho sakta hai aur teeth par galat pressure pad sakta hai. Adjustment dental professional ko karna chahiye.
 
-**C. Correct:** Partial denture kuch natural teeth ke saath milkar fit hota hai. Jab extraction ke baad support badal jaye aur denture poora seat na ho, toh nurse patient ko force na karne ki salah deti hai aur dental assessment arrange karti hai. Nurse pain, sore areas aur khana khane mein difficulty bhi assess karti hai. Dental team decide karegi ki adjustment ya replacement ki zaroorat hai ya nahi.
+**C. Incorrect:** Extra adhesive mechanical fitting problem ka reliable solution nahi hai. Bina assessment ke poorly fitting appliance use karte rehne se oral injury ho sakti hai. Adhesive professional fitting ki jagah nahi le sakta.
 
-**D. Incorrect:** Extra adhesive mechanical fitting problem ka reliable solution nahi hai. Bina assessment ke poorly fitting appliance use karte rehne se oral injury ho sakti hai. Adhesive professional fitting ki jagah nahi le sakta.
+**D. Correct:** Partial denture kuch natural teeth ke saath milkar fit hota hai. Jab extraction ke baad support badal jaye aur denture poora seat na ho, toh nurse patient ko force na karne ki salah deti hai aur dental assessment arrange karti hai. Nurse pain, sore areas aur khana khane mein difficulty bhi assess karti hai. Dental team decide karegi ki adjustment ya replacement ki zaroorat hai ya nahi.
 
 **Exam clue:** Partial denture fit badal jaye toh force ya ghar par adjustment karne ke bajay dental review arrange karo.
 
@@ -1497,20 +1497,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 - **A.** Ask another staff member to hold the resident while brushing
 - **B.** Record the resident as permanently unable to perform mouth care
-- **C.** Remove mouth care from the daily plan without further discussion
-- **D.** Respect the refusal, discuss an acceptable alternative time and document the plan
+- **C.** Respect the refusal, discuss an acceptable alternative time and document the plan
+- **D.** Remove mouth care from the daily plan without further discussion
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Respect the refusal, discuss an acceptable alternative time and document the plan**
+**Correct answer: C. Respect the refusal, discuss an acceptable alternative time and document the plan**
 
 **A. Incorrect:** Resident is decision ko samajh raha hai aur koi urgent oral problem bhi nahi hai. Routine toothbrushing ke liye force use karna consent aur dignity ko ignore karta hai. Isse resident ka trust bhi kam ho sakta hai.
 
 **B. Incorrect:** Ek particular time par mouth care refuse karna permanent functional incapacity ka proof nahi hai. Nurse ko patient ki actual ability aur preference separately assess karni chahiye. Galat label future care ko unnecessarily dependent bana sakta hai.
 
-**C. Incorrect:** Mouth care ko poori tarah plan se remove karne se teeth aur gums ki health affect ho sakti hai. Resident ne timing par objection diya hai, isliye nurse ko acceptable arrangement explore karna chahiye. Future refusal ko bhi respect aur appropriate assessment ke saath handle karna hai.
+**C. Correct:** Resident ki informed choice ko respect karte hue nurse pooch sakti hai ki mouth care ka kaunsa time suitable hoga. Nurse oral health ka benefit simple language mein samjhati hai, agreed schedule document karti hai aur care ko dobara offer karti hai. Agar repeated refusal ya pain jaise concerns aayen, toh reasons assess karke local consent policy aur dental referral guidance follow karna chahiye.
 
-**D. Correct:** Resident ki informed choice ko respect karte hue nurse pooch sakti hai ki mouth care ka kaunsa time suitable hoga. Nurse oral health ka benefit simple language mein samjhati hai, agreed schedule document karti hai aur care ko dobara offer karti hai. Agar repeated refusal ya pain jaise concerns aayen, toh reasons assess karke local consent policy aur dental referral guidance follow karna chahiye.
+**D. Incorrect:** Mouth care ko poori tarah plan se remove karne se teeth aur gums ki health affect ho sakti hai. Resident ne timing par objection diya hai, isliye nurse ko acceptable arrangement explore karna chahiye. Future refusal ko bhi respect aur appropriate assessment ke saath handle karna hai.
 
 **Exam clue:** Routine care refusal par reason aur preference samjho, force mat karo aur individualized plan document karo.
 
@@ -1524,22 +1524,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-053 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Alcohol may create a sensation of warmth while increasing vulnerability to cold injury
+- **A.** Alcohol provides the same thermal protection as insulating clothing
 - **B.** Alcohol reliably increases core temperature for several hours
 - **C.** Alcohol prevents heat loss by maintaining skin vasoconstriction
-- **D.** Alcohol provides the same thermal protection as insulating clothing
+- **D.** Alcohol may create a sensation of warmth while increasing vulnerability to cold injury
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Alcohol may create a sensation of warmth while increasing vulnerability to cold injury**
+**Correct answer: D. Alcohol may create a sensation of warmth while increasing vulnerability to cold injury**
 
-**A. Correct:** Alcohol se skin warm feel ho sakti hai, lekin yeh actual core warmth ka reliable sign nahi hai. Skin blood vessels dilate ho sakti hain aur judgement bhi impair ho sakta hai. Safe heating, dry layers aur timely help cold injury se bachne ke liye important hain.
+**A. Incorrect:** Insulating clothes body se heat loss kam karte hain. Alcohol physical insulation provide nahi karta.
 
 **B. Incorrect:** Temporary warm sensation core temperature badhne ka evidence nahi hai. Alcohol ke effect mein cold exposure ka risk badh sakta hai.
 
 **C. Incorrect:** Cold mein vasoconstriction heat conserve karne mein help karta hai. Alcohol is protective response ko interfere kar sakta hai.
 
-**D. Incorrect:** Insulating clothes body se heat loss kam karte hain. Alcohol physical insulation provide nahi karta.
+**D. Correct:** Alcohol se skin warm feel ho sakti hai, lekin yeh actual core warmth ka reliable sign nahi hai. Skin blood vessels dilate ho sakti hain aur judgement bhi impair ho sakta hai. Safe heating, dry layers aur timely help cold injury se bachne ke liye important hain.
 
 **Exam clue:** Warm sensation after alcohol does not establish safe core temperature.
 
@@ -1583,19 +1583,19 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-055 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** Advise an unlimited fluid intake on every alert day
-- **B.** Advise stopping the diuretic for the duration of every alert
-- **C.** Coordinate a clinician-approved individualized heat-day fluid and medication plan with monitoring and explicit instructions for returning to the usual regimen
+- **B.** Coordinate a clinician-approved individualized heat-day fluid and medication plan with monitoring and explicit instructions for returning to the usual regimen
+- **C.** Advise stopping the diuretic for the duration of every alert
 - **D.** Retain the current plan without arranging a review because the patient is currently asymptomatic
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Coordinate a clinician-approved individualized heat-day fluid and medication plan with monitoring and explicit instructions for returning to the usual regimen**
+**Correct answer: B. Coordinate a clinician-approved individualized heat-day fluid and medication plan with monitoring and explicit instructions for returning to the usual regimen**
 
 **A. Incorrect:** Unlimited fluid intake heart failure mein congestion aur breathlessness worsen kar sakti hai. Hot weather mein dehydration risk important hai, lekin patient ki existing restriction ko bina assessment remove karna safe nahi hai.
 
-**B. Incorrect:** Loop diuretic dehydration aur electrolyte imbalance ka risk badha sakta hai. Lekin har hot day par independently medicine stop karne se fluid overload aur heart failure worsen ho sakta hai.
+**B. Correct:** Individualized plan mein current fluid status, BP, weight trend, symptoms, renal function aur medicines ka review hota hai. Prescriber zaroorat ke hisaab se hot days ke liye fluid ya medication instructions aur normal schedule resume karne ka samay decide karta hai. Nurse patient aur caregiver ko warning signs aur contact plan samjhati hai.
 
-**C. Correct:** Individualized plan mein current fluid status, BP, weight trend, symptoms, renal function aur medicines ka review hota hai. Prescriber zaroorat ke hisaab se hot days ke liye fluid ya medication instructions aur normal schedule resume karne ka samay decide karta hai. Nurse patient aur caregiver ko warning signs aur contact plan samjhati hai.
+**C. Incorrect:** Loop diuretic dehydration aur electrolyte imbalance ka risk badha sakta hai. Lekin har hot day par independently medicine stop karne se fluid overload aur heart failure worsen ho sakta hai.
 
 **D. Incorrect:** Asymptomatic hona future heat exposure ka risk eliminate nahi karta. Alert se pehle plan banane se dehydration aur overload dono ke liye timely response possible hota hai.
 
@@ -1612,21 +1612,21 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-056 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** Heat syncope
-- **B.** Heat cramps
+- **B.** Heat edema
 - **C.** Heat rash
-- **D.** Heat edema
+- **D.** Heat cramps
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Heat edema**
+**Correct answer: B. Heat edema**
 
 **A. Incorrect:** Heat syncope mein heat exposure ke sambandh mein dizziness ya fainting ho sakti hai. Ankle swelling is term ka main feature nahi hai.
 
-**B. Incorrect:** Heat cramps painful muscle spasms hote hain, jo exertion aur heat ke baad ho sakte hain. Yeh dependent swelling ka naam nahi hai.
+**B. Correct:** Heat edema ka term heat ke sambandh mein feet ya ankle swelling ke liye use hota hai. Clinical setting mein new swelling ko automatically heat edema nahi maan lena chahiye; heart, renal, venous aur medication causes bhi assess karne hote hain. New unilateral swelling, pain ya breathlessness timely urgent assessment maang sakte hain.
 
 **C. Incorrect:** Heat rash skin par prickly irritation aur small bumps ke roop mein ho sakta hai. Iska meaning ankle aur foot edema nahi hai.
 
-**D. Correct:** Heat edema ka term heat ke sambandh mein feet ya ankle swelling ke liye use hota hai. Clinical setting mein new swelling ko automatically heat edema nahi maan lena chahiye; heart, renal, venous aur medication causes bhi assess karne hote hain. New unilateral swelling, pain ya breathlessness timely urgent assessment maang sakte hain.
+**D. Incorrect:** Heat cramps painful muscle spasms hote hain, jo exertion aur heat ke baad ho sakte hain. Yeh dependent swelling ka naam nahi hai.
 
 **Exam clue:** Heat edema is a descriptive term, not a diagnosis for every new swollen ankle.
 
@@ -1640,20 +1640,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-057 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** UCLA Loneliness Scale
+- **A.** Timed Up and Go test
 - **B.** Katz Index of Independence in Activities of Daily Living
-- **C.** Timed Up and Go test
+- **C.** UCLA Loneliness Scale
 - **D.** Modified Caregiver Strain Index
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. UCLA Loneliness Scale**
+**Correct answer: C. UCLA Loneliness Scale**
 
-**A. Correct:** UCLA Loneliness Scale patient ke apne experience ko assess karti hai, jaise companionship ki kami ya doosron se disconnected feel karna. Yeh physical functioning ka test nahi hai. Nurse result ko clinical interview aur social circumstances ke saath interpret karti hai.
+**A. Incorrect:** Timed Up and Go test functional mobility ko assess karta hai, jisme chair se uthna, chalna, turn lena aur wapas baithna hota hai. Yeh emotional connection ka measure nahi hai.
 
 **B. Incorrect:** Katz Index bathing, dressing aur feeding jaise basic daily activities mein independence assess karta hai. Independent patient bhi lonely feel kar sakta hai; Katz score is feeling ko directly measure nahi karta.
 
-**C. Incorrect:** Timed Up and Go test functional mobility ko assess karta hai, jisme chair se uthna, chalna, turn lena aur wapas baithna hota hai. Yeh emotional connection ka measure nahi hai.
+**C. Correct:** UCLA Loneliness Scale patient ke apne experience ko assess karti hai, jaise companionship ki kami ya doosron se disconnected feel karna. Yeh physical functioning ka test nahi hai. Nurse result ko clinical interview aur social circumstances ke saath interpret karti hai.
 
 **D. Incorrect:** Modified Caregiver Strain Index caregiver ke care-related burden ko assess karta hai. Care recipient ki subjective loneliness ko directly measure karne ke liye yeh appropriate instrument nahi hai.
 
@@ -1669,18 +1669,18 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-058 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** The score establishes a diagnosis of major depressive disorder
-- **B.** The score suggests risk of social isolation and warrants further assessment of available social support
+- **A.** The score suggests risk of social isolation and warrants further assessment of available social support
+- **B.** The score establishes a diagnosis of major depressive disorder
 - **C.** The score confirms normal social connectedness because it exceeds zero
 - **D.** The score measures severity of cognitive impairment
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. The score suggests risk of social isolation and warrants further assessment of available social support**
+**Correct answer: A. The score suggests risk of social isolation and warrants further assessment of available social support**
 
-**A. Incorrect:** Depression diagnose karne ke liye mood symptoms, duration, functional effect aur clinical assessment chahiye. Lubben score social network assess karta hai, depression ka diagnostic score nahi hai.
+**A. Correct:** LSNS-6 family aur friends ke network aur support ke aspects ko assess karti hai. Is scale par 9, stated cutoff 12 se kam hai; isliye social isolation ka risk suggest hota hai. Nurse available support, patient ki preferences aur practical barriers explore kare. Screening result ko definitive diagnosis nahi samjhein.
 
-**B. Correct:** LSNS-6 family aur friends ke network aur support ke aspects ko assess karti hai. Is scale par 9, stated cutoff 12 se kam hai; isliye social isolation ka risk suggest hota hai. Nurse available support, patient ki preferences aur practical barriers explore kare. Screening result ko definitive diagnosis nahi samjhein.
+**B. Incorrect:** Depression diagnose karne ke liye mood symptoms, duration, functional effect aur clinical assessment chahiye. Lubben score social network assess karta hai, depression ka diagnostic score nahi hai.
 
 **C. Incorrect:** Zero se upar hona adequate social support prove nahi karta. Interpretation validated cutoff aur patient ke individual context ke according karni hoti hai.
 
@@ -1699,19 +1699,19 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-059 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** To independently change prescribed antidepressant doses
-- **B.** To provide a substitute for urgent assessment of new chest pain
-- **C.** To identify the person's practical and social needs and connect them with suitable community services and activities
+- **B.** To identify the person's practical and social needs and connect them with suitable community services and activities
+- **C.** To provide a substitute for urgent assessment of new chest pain
 - **D.** To certify eligibility for all disability payments without assessing local rules
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. To identify the person's practical and social needs and connect them with suitable community services and activities**
+**Correct answer: B. To identify the person's practical and social needs and connect them with suitable community services and activities**
 
 **A. Incorrect:** Social prescribing worker ka main role medicines ki dosing change karna nahi hai. Medication decision authorized prescriber aur clinical team ke scope mein aata hai.
 
-**B. Incorrect:** New chest pain possible urgent medical condition ho sakti hai. Community activity ya social support referral clinical emergency assessment ka replacement nahi hai.
+**B. Correct:** Social prescribing mein person ke goals aur needs ko samajhkar local groups, practical support aur meaningful activities se connection banaya jata hai. Nurse consent aur accessibility ko consider kare aur clinical care continue rakhe. Yeh service model jahan available ho wahan apply hota hai; Indian programme ka mandatory post assume na karein.
 
-**C. Correct:** Social prescribing mein person ke goals aur needs ko samajhkar local groups, practical support aur meaningful activities se connection banaya jata hai. Nurse consent aur accessibility ko consider kare aur clinical care continue rakhe. Yeh service model jahan available ho wahan apply hota hai; Indian programme ka mandatory post assume na karein.
+**C. Incorrect:** New chest pain possible urgent medical condition ho sakti hai. Community activity ya social support referral clinical emergency assessment ka replacement nahi hai.
 
 **D. Incorrect:** Benefit eligibility local scheme ke rules aur authorized agency decide karte hain. Link worker suitable advice services se connect kar sakta hai, lekin automatic certification nahi karta.
 
@@ -1729,20 +1729,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 - **A.** The number of bathing and dressing tasks completed independently
 - **B.** Whether the patient has an abnormal walking speed
-- **C.** Whether the patient has a greater number of community group memberships than recommended
-- **D.** Whether the patient lacks a close, trusted relationship despite having other social contacts
+- **C.** Whether the patient lacks a close, trusted relationship despite having other social contacts
+- **D.** Whether the patient has a greater number of community group memberships than recommended
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Whether the patient lacks a close, trusted relationship despite having other social contacts**
+**Correct answer: C. Whether the patient lacks a close, trusted relationship despite having other social contacts**
 
 **A. Incorrect:** Bathing aur dressing basic ADL ke domains hain. Functional dependence social opportunities ko affect kar sakti hai, lekin emotional loneliness subscore directly ADL dependence nahi batata.
 
 **B. Incorrect:** Walking speed mobility aur physical performance ka indicator hai. Emotional loneliness close relationship ki perceived kami se sambandhit hai; slow gait ka inference is score se nahi lagana chahiye.
 
-**C. Incorrect:** Social loneliness wider network aur belonging ki perceived kami ko reflect karti hai. Group memberships ka koi universal required number nahi hota, aur unki counting emotional closeness establish nahi karti.
+**C. Correct:** Emotional loneliness close, intimate ya trusted connection ki kami se related hoti hai, jabki social loneliness wider social network ki kami se related hoti hai. Nurse patient ki permission se explore kare ki kya koi aisa person hai jisse woh apni feelings share kar sake. Subscore interview guide karta hai, cause ya treatment ko independently establish nahi karta.
 
-**D. Correct:** Emotional loneliness close, intimate ya trusted connection ki kami se related hoti hai, jabki social loneliness wider social network ki kami se related hoti hai. Nurse patient ki permission se explore kare ki kya koi aisa person hai jisse woh apni feelings share kar sake. Subscore interview guide karta hai, cause ya treatment ko independently establish nahi karta.
+**D. Incorrect:** Social loneliness wider network aur belonging ki perceived kami ko reflect karti hai. Group memberships ka koi universal required number nahi hota, aur unki counting emotional closeness establish nahi karti.
 
 **Exam clue:** Emotional loneliness relates to close relationships; social loneliness relates to the wider network.
 
@@ -1788,19 +1788,19 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-062 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** Charge the disposable battery using a rechargeable hearing-aid dock
-- **B.** Check whether the battery polarity matches the markings and instructions for that model
-- **C.** Choose a larger battery that presses more tightly against the contacts
+- **B.** Choose a larger battery that presses more tightly against the contacts
+- **C.** Check whether the battery polarity matches the markings and instructions for that model
 - **D.** Force the battery drawer shut if it does not close normally
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Check whether the battery polarity matches the markings and instructions for that model**
+**Correct answer: C. Check whether the battery polarity matches the markings and instructions for that model**
 
 **A. Incorrect:** Disposable cell ko rechargeable battery ki tarah charge nahi karna chahiye. Aise cell ke liye suitable replacement aur manufacturer ki safety instructions follow karni chahiye.
 
-**B. Correct:** Battery ki positive aur negative sides ko device ke indicated direction mein lagana hota hai. Galat orientation se circuit theek se kaam nahi karega aur sound absent ho sakta hai. Nurse resident ko model-specific instructions ke saath correct placement samjha sakti hai.
+**B. Incorrect:** Har device ke liye specified cell size hota hai. Larger cell lagane se drawer ya contact damage ho sakta hai. Tight fit correct electrical connection ka proof nahi hai.
 
-**C. Incorrect:** Har device ke liye specified cell size hota hai. Larger cell lagane se drawer ya contact damage ho sakta hai. Tight fit correct electrical connection ka proof nahi hai.
+**C. Correct:** Battery ki positive aur negative sides ko device ke indicated direction mein lagana hota hai. Galat orientation se circuit theek se kaam nahi karega aur sound absent ho sakta hai. Nurse resident ko model-specific instructions ke saath correct placement samjha sakti hai.
 
 **D. Incorrect:** Drawer easily close nahi ho raha hai toh battery placement aur size dobara check karna chahiye. Force lagane se device break ho sakta hai.
 
@@ -1816,20 +1816,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-063 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** A loose mould converts conductive sound into electrical stimulation of the auditory nerve
+- **A.** Amplified sound can escape through the poor seal and return to the microphone, producing acoustic feedback
 - **B.** Whistling is proof that the battery has discharged completely
-- **C.** Amplified sound can escape through the poor seal and return to the microphone, producing acoustic feedback
+- **C.** A loose mould converts conductive sound into electrical stimulation of the auditory nerve
 - **D.** The sound indicates that the resident's eardrum has necessarily ruptured
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Amplified sound can escape through the poor seal and return to the microphone, producing acoustic feedback**
+**Correct answer: A. Amplified sound can escape through the poor seal and return to the microphone, producing acoustic feedback**
 
-**A. Incorrect:** Conventional hearing aid sound ko amplify karta hai. Yeh cochlear implant ki tarah nerve ko directly electrically stimulate nahi karta. Loose mould ko electrical stimulation se explain nahi kar sakte.
+**A. Correct:** Jab mould ka seal loose hota hai toh amplified sound bahar leak hokar microphone tak wapas ja sakti hai. Is sound loop ko acoustic feedback kehte hain. Audiology assessment se mould fit aur device setting check ho sakti hai, aur earwax bhi trained clinician assess kar sakta hai.
 
 **B. Incorrect:** Completely discharged battery se output absent ho sakta hai. Lekin persistent whistle ko battery discharge ka proof nahi maan sakte, kyunki device fit aur wax bhi check karne hote hain.
 
-**C. Correct:** Jab mould ka seal loose hota hai toh amplified sound bahar leak hokar microphone tak wapas ja sakti hai. Is sound loop ko acoustic feedback kehte hain. Audiology assessment se mould fit aur device setting check ho sakti hai, aur earwax bhi trained clinician assess kar sakta hai.
+**C. Incorrect:** Conventional hearing aid sound ko amplify karta hai. Yeh cochlear implant ki tarah nerve ko directly electrically stimulate nahi karta. Loose mould ko electrical stimulation se explain nahi kar sakte.
 
 **D. Incorrect:** Whistle sunai dena eardrum rupture ka diagnosis nahi hai. Ear symptoms ki proper clinical examination zaroori hai, lekin loose earmould ek specific device-related clue provide karta hai.
 
@@ -1874,20 +1874,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-065 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Flag the result for a multidimensional geriatric assessment before treatment planning
+- **A.** Treat the score as a confirmed diagnosis of dementia
 - **B.** Use the score to assign the tumour's anatomical stage
-- **C.** Treat the score as a confirmed diagnosis of dementia
+- **C.** Flag the result for a multidimensional geriatric assessment before treatment planning
 - **D.** Use the score alone to calculate a chemotherapy dose reduction
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Flag the result for a multidimensional geriatric assessment before treatment planning**
+**Correct answer: C. Flag the result for a multidimensional geriatric assessment before treatment planning**
 
-**A. Correct:** Original G8 scale 0 se 17 tak score deti hai. Specified ONCODAGE cutoff mein 11 abnormal screening result hai. Isse possible age-related vulnerabilities identify hoti hain aur detailed geriatric assessment ki zarurat highlight hoti hai. Nurse findings team ko report kare aur assessment arrange karne mein help kare. Local validated cutoffs vary kar sakte hain.
+**A. Incorrect:** G8 mein neuropsychological problems ka element ho sakta hai, lekin total score se dementia confirm nahi hota. Cognitive concern ko appropriate clinical assessment chahiye.
 
 **B. Incorrect:** Cancer stage tumour extent aur relevant staging investigations se decide hoti hai. G8 patient ki vulnerability screen karta hai, tumour spread measure nahi karta.
 
-**C. Incorrect:** G8 mein neuropsychological problems ka element ho sakta hai, lekin total score se dementia confirm nahi hota. Cognitive concern ko appropriate clinical assessment chahiye.
+**C. Correct:** Original G8 scale 0 se 17 tak score deti hai. Specified ONCODAGE cutoff mein 11 abnormal screening result hai. Isse possible age-related vulnerabilities identify hoti hain aur detailed geriatric assessment ki zarurat highlight hoti hai. Nurse findings team ko report kare aur assessment arrange karne mein help kare. Local validated cutoffs vary kar sakte hain.
 
 **D. Incorrect:** G8 score se direct chemotherapy dose formula calculate nahi hota. Treatment adjustment regimen, organ function, full assessment aur patient goals ke hisab se oncology team decide karti hai.
 
@@ -1934,20 +1934,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 - **A.** The two estimates represent separate anatomical tumour stages
 - **B.** The two estimates are current laboratory-confirmed toxicities
-- **C.** The estimates describe different categories of potential severe treatment toxicity
-- **D.** The nonhematologic estimate measures only the patient's risk of anaemia
+- **C.** The nonhematologic estimate measures only the patient's risk of anaemia
+- **D.** The estimates describe different categories of potential severe treatment toxicity
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. The estimates describe different categories of potential severe treatment toxicity**
+**Correct answer: D. The estimates describe different categories of potential severe treatment toxicity**
 
 **A. Incorrect:** Tumour staging malignancy ki extent describe karti hai. CRASH older patient mein chemotherapy toxicity risk estimate karne ka model hai, anatomical staging system nahi.
 
 **B. Incorrect:** Risk estimate future adverse effect ki probability ke baare mein information deta hai. Actual toxicity diagnose karne ke liye clinical signs, investigations aur treatment history evaluate karte hain.
 
-**C. Correct:** CRASH model severe blood-related aur non-blood-related toxicity ke liye separate estimates de sakta hai. Dono categories ka risk alag hone se monitoring aur counselling individualized karne mein help milti hai. Risk result ko confirmed adverse reaction samajhna galat hai.
+**C. Incorrect:** Anaemia blood-related adverse effect hai. Nonhematologic toxicity estimate anaemia-only measure nahi hai. Is category mein model ke specified non-blood adverse effects consider hote hain.
 
-**D. Incorrect:** Anaemia blood-related adverse effect hai. Nonhematologic toxicity estimate anaemia-only measure nahi hai. Is category mein model ke specified non-blood adverse effects consider hote hain.
+**D. Correct:** CRASH model severe blood-related aur non-blood-related toxicity ke liye separate estimates de sakta hai. Dono categories ka risk alag hone se monitoring aur counselling individualized karne mein help milti hai. Risk result ko confirmed adverse reaction samajhna galat hai.
 
 **Exam clue:** CRASH separates hematologic and nonhematologic toxicity risk.
 
@@ -1963,20 +1963,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 - **A.** Use chronological age alone as the estimated time available to benefit
 - **B.** Use a normal tumour marker result as proof of long-term survival from other diseases
-- **C.** Exclude the patient from treatment solely because a chronic illness is present
-- **D.** Consider validated noncancer life-expectancy estimates alongside treatment time to benefit, burdens and patient preferences
+- **C.** Consider validated noncancer life-expectancy estimates alongside treatment time to benefit, burdens and patient preferences
+- **D.** Exclude the patient from treatment solely because a chronic illness is present
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Consider validated noncancer life-expectancy estimates alongside treatment time to benefit, burdens and patient preferences**
+**Correct answer: C. Consider validated noncancer life-expectancy estimates alongside treatment time to benefit, burdens and patient preferences**
 
 **A. Incorrect:** Same age ke do patients ki general health aur competing mortality risks different ho sakte hain. Sirf age se individual life expectancy accurately decide nahi hoti.
 
 **B. Incorrect:** Tumour marker cancer-related information de sakta hai, lekin nonmalignant diseases se mortality ka complete estimate nahi hai. Normal result future survival guarantee nahi karta.
 
-**C. Incorrect:** Chronic illness ke presence se automatic exclusion justified nahi hota. Benefits, treatment burden, risks aur patient goals ko jointly evaluate karna chahiye.
+**C. Correct:** Agar benefit ka time horizon lamba hai, toh noncancer health conditions se expected survival aur competing risks ko consider karna important hai. ASCO validated prognosis tools ka use suggest karta hai jab applicable hon. Estimate uncertainty ke saath discuss hona chahiye. Nurse patient priorities aur functional concerns document kare aur oncology team ke shared decision process mein support kare. Yeh automatic refusal ya approval rule nahi hai.
 
-**D. Correct:** Agar benefit ka time horizon lamba hai, toh noncancer health conditions se expected survival aur competing risks ko consider karna important hai. ASCO validated prognosis tools ka use suggest karta hai jab applicable hon. Estimate uncertainty ke saath discuss hona chahiye. Nurse patient priorities aur functional concerns document kare aur oncology team ke shared decision process mein support kare. Yeh automatic refusal ya approval rule nahi hai.
+**D. Incorrect:** Chronic illness ke presence se automatic exclusion justified nahi hota. Benefits, treatment burden, risks aur patient goals ko jointly evaluate karna chahiye.
 
 **Exam clue:** Competing risks and time to benefit inform individualized decisions, not age alone.
 
@@ -2048,20 +2048,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-071 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** The number of calories required each day
+- **A.** The functional level of food and liquid intake by mouth, including restrictions or tube dependence
 - **B.** The frequency of material entering the airway during an instrumental swallowing test
-- **C.** The functional level of food and liquid intake by mouth, including restrictions or tube dependence
+- **C.** The number of calories required each day
 - **D.** The patient's independence in managing finances
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. The functional level of food and liquid intake by mouth, including restrictions or tube dependence**
+**Correct answer: A. The functional level of food and liquid intake by mouth, including restrictions or tube dependence**
 
-**A. Incorrect:** Daily calorie requirement ka assessment patient ki body weight, illness aur activity jaise factors par depend karta hai. FOIS calories calculate nahi karta. Dietitian ko energy aur protein ki zaroorat aur actual quantity alag se assess karni hoti hai.
+**A. Correct:** FOIS ek seven-level scale hai jo patient ke actual oral intake ki functional stage document karti hai. Isme tube feeding par dependence aur food ya liquid ki restrictions jaise factors consider hote hain. Nurse aur rehabilitation team is information se recovery ka trend samajh sakte hain. Sirf score improve hone par nurse diet apne aap advance nahi karti. Swallowing specialist ki assessment aur prescribed feeding plan follow karna zaroori hai.
 
 **B. Incorrect:** Airway mein food ya liquid jane ki assessment swallowing specialist relevant clinical aur instrumental findings se karta hai. FOIS batata hai ki patient practical life mein kis level par orally kha aur pee raha hai, lekin aspiration ko directly measure ya exclude nahi karta.
 
-**C. Correct:** FOIS ek seven-level scale hai jo patient ke actual oral intake ki functional stage document karti hai. Isme tube feeding par dependence aur food ya liquid ki restrictions jaise factors consider hote hain. Nurse aur rehabilitation team is information se recovery ka trend samajh sakte hain. Sirf score improve hone par nurse diet apne aap advance nahi karti. Swallowing specialist ki assessment aur prescribed feeding plan follow karna zaroori hai.
+**C. Incorrect:** Daily calorie requirement ka assessment patient ki body weight, illness aur activity jaise factors par depend karta hai. FOIS calories calculate nahi karta. Dietitian ko energy aur protein ki zaroorat aur actual quantity alag se assess karni hoti hai.
 
 **D. Incorrect:** Paise manage karna instrumental activities of daily living ka part hai. Isse independent living ability ke baare mein pata chal sakta hai, lekin yeh oral intake scale ka target nahi hai.
 
@@ -2079,22 +2079,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-072 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** The white image proves that the patient has aspirated
+- **A.** Pharyngeal tissue movement and reflected light can temporarily obscure the bolus during the swallow
 - **B.** The white image establishes a normal swallow with no aspiration risk
 - **C.** The endoscope must have entered the stomach
-- **D.** Pharyngeal tissue movement and reflected light can temporarily obscure the bolus during the swallow
+- **D.** The white image proves that the patient has aspirated
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Pharyngeal tissue movement and reflected light can temporarily obscure the bolus during the swallow**
+**Correct answer: A. Pharyngeal tissue movement and reflected light can temporarily obscure the bolus during the swallow**
 
-**A. Incorrect:** White-out apne aap mein aspiration ka proof nahi hai. Clinician swallow se pehle aur baad ki findings, residue aur airway mein material ki presence assess karta hai.
+**A. Correct:** Swallow ke dauran pharyngeal aur laryngeal tissues move karte hain aur light reflection se momentarily view obscure ho sakta hai. Isko white-out kehte hain. Trained clinician pre-swallow aur post-swallow views se findings interpret karta hai aur zaroorat par complementary instrumental assessment consider karta hai.
 
 **B. Incorrect:** White-out expected technical limitation ho sakti hai, lekin isse safe swallow guarantee nahi hota. Aspiration aur residue ke liye specialist overall findings interpret karta hai.
 
 **C. Incorrect:** FEES mein flexible endoscope nasal route se pharyngeal aur laryngeal structures visualize karta hai. Temporary white image ka matlab stomach mein scope pahunchna nahi hai.
 
-**D. Correct:** Swallow ke dauran pharyngeal aur laryngeal tissues move karte hain aur light reflection se momentarily view obscure ho sakta hai. Isko white-out kehte hain. Trained clinician pre-swallow aur post-swallow views se findings interpret karta hai aur zaroorat par complementary instrumental assessment consider karta hai.
+**D. Incorrect:** White-out apne aap mein aspiration ka proof nahi hai. Clinician swallow se pehle aur baad ki findings, residue aur airway mein material ki presence assess karta hai.
 
 **Exam clue:** FEES white-out limits direct visualization during the swallow; it is not a diagnostic sign by itself.
 
@@ -2108,22 +2108,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-073 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate
 
-- **A.** Cervical rotation
+- **A.** Elbow flexion
 - **B.** Ankle dorsiflexion
 - **C.** Wrist extension
-- **D.** Elbow flexion
+- **D.** Cervical rotation
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Cervical rotation**
+**Correct answer: D. Cervical rotation**
 
-**A. Correct:** Cervical rotation mein gardan ko right aur left taraf ghumaya jata hai. Jab yeh movement restricted hoti hai, toh driver ko side aur peeche ke un areas ko dekhne mein dikkat ho sakti hai jo mirror mein clear nahi dikhte. Nurse functional limitation note karke suitable assessment arrange karti hai.
+**A. Incorrect:** Elbow flexion mein kohni bend hoti hai. Yeh upper limb movement hai aur patient ki neck rotation ki problem ko directly assess nahi karti.
 
 **B. Incorrect:** Ankle dorsiflexion mein foot shin ki taraf move hota hai. Yeh pedal control mein relevant ho sakti hai, lekin gardan ghumane ki limitation ko measure nahi karti.
 
 **C. Incorrect:** Wrist extension mein haath wrist joint se peeche ki taraf move hota hai. Iski limitation hand tasks ko affect kar sakti hai, lekin head turning ka direct measure nahi hai.
 
-**D. Incorrect:** Elbow flexion mein kohni bend hoti hai. Yeh upper limb movement hai aur patient ki neck rotation ki problem ko directly assess nahi karti.
+**D. Correct:** Cervical rotation mein gardan ko right aur left taraf ghumaya jata hai. Jab yeh movement restricted hoti hai, toh driver ko side aur peeche ke un areas ko dekhne mein dikkat ho sakti hai jo mirror mein clear nahi dikhte. Nurse functional limitation note karke suitable assessment arrange karti hai.
 
 **Exam clue:** Blind spot check mein neck rotation ka role yaad rakho.
 
@@ -2138,21 +2138,21 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-074 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate
 
 - **A.** A statement that the patient is unsafe solely because of age
-- **B.** Separate dated accounts of the observed events, their circumstances and the person reporting each event
+- **B.** A conclusion that the incidents are unimportant because nobody was injured
 - **C.** A list of the patient's diagnoses without describing the incidents
-- **D.** A conclusion that the incidents are unimportant because nobody was injured
+- **D.** Separate dated accounts of the observed events, their circumstances and the person reporting each event
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Separate dated accounts of the observed events, their circumstances and the person reporting each event**
+**Correct answer: D. Separate dated accounts of the observed events, their circumstances and the person reporting each event**
 
 **A. Incorrect:** Sirf age se driving ability decide nahi hoti. Is tarah ka statement actual events ki details nahi deta aur patient par unfair judgement bhi laga sakta hai.
 
-**B. Correct:** Dated accounts se clinical team ko samajh aata hai ki kya hua, kis situation mein hua aur information kahan se aayi. Nurse reported information ko apni direct observation se alag rakhti hai. Isse risk assessment mein help milti hai bina kisi report ko automatically proven fact maan kar.
+**B. Incorrect:** Near miss mein injury nahi hui ho sakti hai, lekin future harm ka signal phir bhi mil sakta hai. Isliye injury na hona incident ko ignore karne ka reason nahi hai.
 
 **C. Incorrect:** Medical diagnoses useful background dete hain, lekin unse particular incident ka pattern samajhna zaroori nahi hai. Clinical review ke liye functional events ka description bhi chahiye.
 
-**D. Incorrect:** Near miss mein injury nahi hui ho sakti hai, lekin future harm ka signal phir bhi mil sakta hai. Isliye injury na hona incident ko ignore karne ka reason nahi hai.
+**D. Correct:** Dated accounts se clinical team ko samajh aata hai ki kya hua, kis situation mein hua aur information kahan se aayi. Nurse reported information ko apni direct observation se alag rakhti hai. Isse risk assessment mein help milti hai bina kisi report ko automatically proven fact maan kar.
 
 **Exam clue:** Objective dated descriptions ko age-based judgement se alag rakho.
 
@@ -2166,20 +2166,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-075 | **Difficulty:** Difficult | **Priority:** Moderate | **Provenance:** Original mock candidate
 
-- **A.** Group X experiences twice as many crashes per kilometre driven
+- **A.** Group X has twice the recorded deaths per crash, but crash incidence cannot be inferred from these data
 - **B.** Every older driver has twice the individual risk of crashing
-- **C.** Group X has twice the recorded deaths per crash, but crash incidence cannot be inferred from these data
+- **C.** Group X experiences twice as many crashes per kilometre driven
 - **D.** The difference proves that slower reaction time caused every additional death
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Group X has twice the recorded deaths per crash, but crash incidence cannot be inferred from these data**
+**Correct answer: A. Group X has twice the recorded deaths per crash, but crash incidence cannot be inferred from these data**
 
-**A. Incorrect:** Per kilometre crash rate calculate karne ke liye total distance driven ka data chahiye. Yahan woh denominator available nahi hai, isliye crash frequency ke baare mein yeh conclusion nahi nikal sakte.
+**A. Correct:** Group X mein har 1000 recorded crashes par 20 deaths aur group Y mein har 1000 crashes par 10 deaths hain. In rates ka ratio 2 hai. Yeh crash hone ke baad recorded death burden ka comparison hai, crash incidence ka nahi. Older adults mein injury vulnerability relevant ho sakti hai, lekin is example se mechanism establish nahi hota.
 
 **B. Incorrect:** Group ka aggregate result har individual ke liye same risk prove nahi karta. Individual risk mein health, exposure aur driving conditions jaise kai factors ho sakte hain.
 
-**C. Correct:** Group X mein har 1000 recorded crashes par 20 deaths aur group Y mein har 1000 crashes par 10 deaths hain. In rates ka ratio 2 hai. Yeh crash hone ke baad recorded death burden ka comparison hai, crash incidence ka nahi. Older adults mein injury vulnerability relevant ho sakti hai, lekin is example se mechanism establish nahi hota.
+**C. Incorrect:** Per kilometre crash rate calculate karne ke liye total distance driven ka data chahiye. Yahan woh denominator available nahi hai, isliye crash frequency ke baare mein yeh conclusion nahi nikal sakte.
 
 **D. Incorrect:** Reaction time ka data diya hi nahi gaya hai. Injury severity, physical vulnerability aur other factors bhi outcome affect kar sakte hain. Association ko ek specific cause ka proof nahi maanna chahiye.
 
@@ -2195,22 +2195,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-076 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate
 
-- **A.** Provide a printed list of transport providers and close the care plan
+- **A.** With the patient's agreement, arrange a supported trial journey including the return trip, then review any difficulties
 - **B.** Arrange transport only for medical appointments and omit the social activity
 - **C.** Ask the patient to rely exclusively on a relative who is unavailable in the evening
-- **D.** With the patient's agreement, arrange a supported trial journey including the return trip, then review any difficulties
+- **D.** Provide a printed list of transport providers and close the care plan
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. With the patient's agreement, arrange a supported trial journey including the return trip, then review any difficulties**
+**Correct answer: A. With the patient's agreement, arrange a supported trial journey including the return trip, then review any difficulties**
 
-**A. Incorrect:** Printed information helpful ho sakti hai, lekin usse yeh confirm nahi hota ki patient booking kar pa raha hai ya service ka return time suitable hai. Practical barriers samajhne ke liye follow-up chahiye.
+**A. Correct:** Supported trial journey se patient ko booking, pickup, accessible entry, fare aur evening return ka experience milta hai. Nurse trial ke baad patient se feedback leti hai aur identified barriers ke liye transport provider ya care team ke saath plan adjust karti hai. Isse independence aur safety dono ko support milta hai.
 
 **B. Incorrect:** Medical visits important hain, par social activity bhi emotional wellbeing aur community participation ke liye meaningful ho sakti hai. Patient ke chosen goal ko bina reason exclude nahi karna chahiye.
 
 **C. Incorrect:** Agar relative us waqt available nahi hai, toh plan real situation mein fail ho sakta hai. Nurse ko feasible arrangement patient ke saath milkar identify karna chahiye.
 
-**D. Correct:** Supported trial journey se patient ko booking, pickup, accessible entry, fare aur evening return ka experience milta hai. Nurse trial ke baad patient se feedback leti hai aur identified barriers ke liye transport provider ya care team ke saath plan adjust karti hai. Isse independence aur safety dono ko support milta hai.
+**D. Incorrect:** Printed information helpful ho sakti hai, lekin usse yeh confirm nahi hota ki patient booking kar pa raha hai ya service ka return time suitable hai. Practical barriers samajhne ke liye follow-up chahiye.
 
 **Exam clue:** Transport plan ko sirf paper par nahi, actual use ke through assess karo.
 
@@ -2224,20 +2224,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-077 | **Difficulty:** Easy | **Priority:** Medium | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Total time awake between initial sleep onset and the final awakening
+- **A.** Total duration of sleep during the night
 - **B.** Time required to fall asleep initially
-- **C.** Total duration of sleep during the night
+- **C.** Total time awake between initial sleep onset and the final awakening
 - **D.** Time between the final awakening and getting out of bed
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Total time awake between initial sleep onset and the final awakening**
+**Correct answer: C. Total time awake between initial sleep onset and the final awakening**
 
-**A. Correct:** WASO se pata chalta hai ki pehli baar so jaane ke baad final awakening se pehle patient kitni der jagta raha. Baar baar neend tootne ki duration ko samajhne mein yeh measure useful hai. Is definition mein final awakening ke baad ka time alag record hota hai.
+**A. Incorrect:** Total sleep time sirf actual neend ke intervals ka sum hai. WASO mein actual neend ki jagah raat ke beech jagne ka time measure karte hain.
 
 **B. Incorrect:** Shuru mein neend aane tak ka interval sleep onset latency hai. Yeh pehli baar so jaane ke baad jagne ka time nahi hai.
 
-**C. Incorrect:** Total sleep time sirf actual neend ke intervals ka sum hai. WASO mein actual neend ki jagah raat ke beech jagne ka time measure karte hain.
+**C. Correct:** WASO se pata chalta hai ki pehli baar so jaane ke baad final awakening se pehle patient kitni der jagta raha. Baar baar neend tootne ki duration ko samajhne mein yeh measure useful hai. Is definition mein final awakening ke baad ka time alag record hota hai.
 
 **D. Incorrect:** Final awakening ke baad bed se uthne tak ka interval alag measure hai. Is question mein WASO ki defined boundary final awakening tak hai.
 
@@ -2311,22 +2311,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-080 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Increased sleep onset latency alone
+- **A.** Excessive chin or limb muscle activity during REM sleep consistent with loss of normal REM atonia
 - **B.** A greater number of brief awakenings during non-REM sleep alone
 - **C.** Reduced total sleep time without abnormal muscle activity
-- **D.** Excessive chin or limb muscle activity during REM sleep consistent with loss of normal REM atonia
+- **D.** Increased sleep onset latency alone
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Excessive chin or limb muscle activity during REM sleep consistent with loss of normal REM atonia**
+**Correct answer: A. Excessive chin or limb muscle activity during REM sleep consistent with loss of normal REM atonia**
 
-**A. Incorrect:** Sleep onset latency badhne se neend shuru hone mein difficulty ka pata chal sakta hai. Is finding se REM ke waqt normal muscle relaxation lose hone ka evidence nahi milta.
+**A. Correct:** Normal REM sleep mein skeletal muscle tone largely suppressed hota hai. REM sleep without atonia mein chin ya limb EMG par abnormal muscle activity record ho sakti hai. Video polysomnography aur clinical history ko specialist saath interpret karta hai, aur other disorders ya medicines jaise explanations bhi evaluate karta hai. Nurse isolated finding ko final diagnosis na declare kare.
 
 **B. Incorrect:** Non-REM awakenings sleep fragmentation show kar sakti hain. Yeh apne aap mein REM-specific muscle activity ka proof nahi hain aur alag causes ho sakte hain.
 
 **C. Incorrect:** Kam total sleep duration nonspecific finding hai. Yeh sleep behaviour disorder ki specific physiological abnormality establish nahi karti.
 
-**D. Correct:** Normal REM sleep mein skeletal muscle tone largely suppressed hota hai. REM sleep without atonia mein chin ya limb EMG par abnormal muscle activity record ho sakti hai. Video polysomnography aur clinical history ko specialist saath interpret karta hai, aur other disorders ya medicines jaise explanations bhi evaluate karta hai. Nurse isolated finding ko final diagnosis na declare kare.
+**D. Incorrect:** Sleep onset latency badhne se neend shuru hone mein difficulty ka pata chal sakta hai. Is finding se REM ke waqt normal muscle relaxation lose hone ka evidence nahi milta.
 
 **Exam clue:** RBD physiological support = REM without normal atonia on PSG, interpreted with history.
 
@@ -2342,20 +2342,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-081 | **Difficulty:** Easy | **Priority:** Moderate | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Apply a distinct raised tactile marker to the selected control after confirming its function
+- **A.** Increase the size of the numbers on the display only
 - **B.** Cover all controls with one continuous smooth protective sheet
-- **C.** Increase the size of the numbers on the display only
+- **C.** Apply a distinct raised tactile marker to the selected control after confirming its function
 - **D.** Use identical raised markers on every control without a recognizable pattern
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Apply a distinct raised tactile marker to the selected control after confirming its function**
+**Correct answer: C. Apply a distinct raised tactile marker to the selected control after confirming its function**
 
-**A. Correct:** Jab patient label padh nahi paata lekin touch se chhota ubhra hua nishan pehchan leta hai, toh tactile marker uski bachi hui sensory ability ka use karta hai. Pehle correct button confirm karna aur patient se safe operation demonstrate karwana zaroori hai. Isse patient familiar appliance ko zyada independently use kar sakta hai.
+**A. Incorrect:** Bade numbers kuch low-vision patients ko help karte hain, lekin yahan specific problem flat control ki touch se pehchan hai. Display bada karne se woh tactile information nahi milegi.
 
 **B. Incorrect:** Smooth sheet sabhi buttons par ek jaisa feel de sakti hai. Is wajah se jis control ki pehchan chahiye uska distinct tactile signal nahi milega.
 
-**C. Incorrect:** Bade numbers kuch low-vision patients ko help karte hain, lekin yahan specific problem flat control ki touch se pehchan hai. Display bada karne se woh tactile information nahi milegi.
+**C. Correct:** Jab patient label padh nahi paata lekin touch se chhota ubhra hua nishan pehchan leta hai, toh tactile marker uski bachi hui sensory ability ka use karta hai. Pehle correct button confirm karna aur patient se safe operation demonstrate karwana zaroori hai. Isse patient familiar appliance ko zyada independently use kar sakta hai.
 
 **D. Incorrect:** Agar sab markers ek jaise hon aur koi pehchanne layak pattern na ho, toh patient ko correct button distinguish karne mein difficulty ho sakti hai. Marking individual patient ke liye meaningful honi chahiye.
 
@@ -2372,21 +2372,21 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-082 | **Difficulty:** Easy | **Priority:** Moderate | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** Talking weighing scale
-- **B.** Audible or vibrating liquid-level indicator
+- **B.** Raised-line writing guide
 - **C.** Handheld optical magnifier
-- **D.** Raised-line writing guide
+- **D.** Audible or vibrating liquid-level indicator
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Audible or vibrating liquid-level indicator**
+**Correct answer: D. Audible or vibrating liquid-level indicator**
 
 **A. Incorrect:** Talking weighing scale weight ki reading awaaz mein batata hai. Yeh cup mein liquid kisi particular height tak pahunchne ka direct signal dene ke liye design nahi hota.
 
-**B. Correct:** Liquid-level indicator cup ke rim par lagaya ja sakta hai aur liquid sensor tak pahunchne par sound ya vibration se alert deta hai. Nurse patient ko device ka correct use aur functioning check karna sikhati hai. Garam drink se pehle thande paani ke saath safe practice useful ho sakti hai.
+**B. Incorrect:** Raised-line writing guide pen ko page par sahi jagah rakhne mein help karti hai. Iska kaam liquid level measure karna nahi hai.
 
 **C. Incorrect:** Magnifier kisi cheez ka visual image bada karta hai. Agar patient liquid ka level reliably dekh hi nahi pa raha hai, toh magnification alone nonvisual alert provide nahi karegi.
 
-**D. Incorrect:** Raised-line writing guide pen ko page par sahi jagah rakhne mein help karti hai. Iska kaam liquid level measure karna nahi hai.
+**D. Correct:** Liquid-level indicator cup ke rim par lagaya ja sakta hai aur liquid sensor tak pahunchne par sound ya vibration se alert deta hai. Nurse patient ko device ka correct use aur functioning check karna sikhati hai. Garam drink se pehle thande paani ke saath safe practice useful ho sakti hai.
 
 **Exam clue:** Liquid-level indicators use a nonvisual alert to support safer pouring.
 
@@ -2430,21 +2430,21 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-084 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** Increase the lamp brightness while keeping the beam directed at the eyes
-- **B.** Turn off all local lighting regardless of the patient's reading response
+- **B.** Reposition and shade the lamp to illuminate the page without directing glare into the eyes, then reassess reading
 - **C.** Place a shiny reflective sheet behind the leaflet to intensify reflected light
-- **D.** Reposition and shade the lamp to illuminate the page without directing glare into the eyes, then reassess reading
+- **D.** Turn off all local lighting regardless of the patient's reading response
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Reposition and shade the lamp to illuminate the page without directing glare into the eyes, then reassess reading**
+**Correct answer: B. Reposition and shade the lamp to illuminate the page without directing glare into the eyes, then reassess reading**
 
 **A. Incorrect:** Light ki quantity badhana tab useful ho sakta hai jab page insufficiently lit ho. Yahan direct glare se letters wash out ho rahe hain, isliye beam waise hi rakhne se problem aur badh sakti hai.
 
-**B. Incorrect:** Puri local lighting band karne se glare kam ho sakta hai, lekin patient ki useful reading illumination bhi kam ho jayegi. Patient ke response ke hisaab se light adjust karni chahiye.
+**B. Correct:** Task lighting ka matlab kisi particular kaam ki jagah par useful light dena hai. Lamp ki direction aur shade adjust karne se page illuminated reh sakta hai aur direct glare kam ho sakta hai. Nurse dobara check kare ki patient leaflet ki information accurately padh pa raha hai ya accessible medication instructions aur chahiye.
 
 **C. Incorrect:** Shiny surface se light reflect hokar aur glare create kar sakti hai. Patient ko readable page chahiye, reflected brightness badhana goal nahi hai.
 
-**D. Correct:** Task lighting ka matlab kisi particular kaam ki jagah par useful light dena hai. Lamp ki direction aur shade adjust karne se page illuminated reh sakta hai aur direct glare kam ho sakta hai. Nurse dobara check kare ki patient leaflet ki information accurately padh pa raha hai ya accessible medication instructions aur chahiye.
+**D. Incorrect:** Puri local lighting band karne se glare kam ho sakta hai, lekin patient ki useful reading illumination bhi kam ho jayegi. Patient ke response ke hisaab se light adjust karni chahiye.
 
 **Exam clue:** Useful illumination and glare control must be balanced individually.
 
@@ -2458,22 +2458,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-085 | **Difficulty:** Easy | **Priority:** Moderate | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Physical mobility
+- **A.** Subjective social loneliness
 - **B.** Caregiver emotional burden
 - **C.** Swallowing symptom severity
-- **D.** Subjective social loneliness
+- **D.** Physical mobility
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Physical mobility**
+**Correct answer: D. Physical mobility**
 
-**A. Correct:** DEMMI mobility ko assess karta hai. Ismein bed mobility se lekar standing aur walking tak alag functional tasks evaluate hote hain. Older inpatient mein mobility ki recovery ko track karne ke liye trained assessment useful hai.
+**A. Incorrect:** Loneliness ek subjective social experience hai. Mobility limitation aur loneliness saath ho sakte hain, lekin DEMMI loneliness scale nahi hai.
 
 **B. Incorrect:** Caregiver burden caregiver ke experience aur strain se related hai. DEMMI patient ki physical movement assess karta hai, caregiver ka emotional load nahi.
 
 **C. Incorrect:** Swallowing symptoms ko alag swallowing assessment aur appropriate screening se evaluate karte hain. DEMMI safe swallowing confirm nahi karta.
 
-**D. Incorrect:** Loneliness ek subjective social experience hai. Mobility limitation aur loneliness saath ho sakte hain, lekin DEMMI loneliness scale nahi hai.
+**D. Correct:** DEMMI mobility ko assess karta hai. Ismein bed mobility se lekar standing aur walking tak alag functional tasks evaluate hote hain. Older inpatient mein mobility ki recovery ko track karne ke liye trained assessment useful hai.
 
 **Exam clue:** DEMMI = observed mobility performance, not a psychosocial or swallowing scale.
 
@@ -2488,21 +2488,21 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-086 | **Difficulty:** Medium | **Priority:** Moderate | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** Standardized four-metre gait speed alone
-- **B.** University of Alabama at Birmingham Life-Space Assessment
+- **B.** Resting pulse rate
 - **C.** Isolated handgrip dynamometry
-- **D.** Resting pulse rate
+- **D.** University of Alabama at Birmingham Life-Space Assessment
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. University of Alabama at Birmingham Life-Space Assessment**
+**Correct answer: D. University of Alabama at Birmingham Life-Space Assessment**
 
 **A. Incorrect:** Gait speed ek fixed distance par walking capacity batata hai. Achha test result hone se yeh confirm nahi hota ki patient ghar ke bahar kitni baar ja raha hai.
 
-**B. Correct:** Life-Space Assessment pichhle chaar hafton mein patient kitne door ke areas tak gaya, kitni baar gaya aur kis tarah ki assistance use hui, in dimensions ko assess karta hai. Isse real-world mobility aur clinic performance ke beech ka difference samajh aata hai.
+**B. Incorrect:** Resting pulse cardiovascular observation hai. Normal pulse bhi restricted community mobility ko exclude nahi karta.
 
 **C. Incorrect:** Handgrip dynamometry haath ki grip strength measure karta hai. Isse travel ka actual pattern aur assistance ka use nahi pata chalta.
 
-**D. Incorrect:** Resting pulse cardiovascular observation hai. Normal pulse bhi restricted community mobility ko exclude nahi karta.
+**D. Correct:** Life-Space Assessment pichhle chaar hafton mein patient kitne door ke areas tak gaya, kitni baar gaya aur kis tarah ki assistance use hui, in dimensions ko assess karta hai. Isse real-world mobility aur clinic performance ke beech ka difference samajh aata hai.
 
 **Exam clue:** Life-space describes where a person actually goes, how often, and with what assistance.
 
@@ -2546,21 +2546,21 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-088 | **Difficulty:** Difficult | **Priority:** Moderate | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** Record -1 because the transfer was supervised
-- **B.** Record 0 because the expected target was five days
+- **B.** Record +1 because the achieved outcome matches the pre-agreed six-day anchor
 - **C.** Record +2 because the patient exceeded the target
-- **D.** Record +1 because the achieved outcome matches the pre-agreed six-day anchor
+- **D.** Record 0 because the expected target was five days
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Record +1 because the achieved outcome matches the pre-agreed six-day anchor**
+**Correct answer: B. Record +1 because the achieved outcome matches the pre-agreed six-day anchor**
 
 **A. Incorrect:** Supervision goal ka pehle se agreed hissa tha. Isliye supervision ke reason se score reduce karna galat hoga. -1 ka anchor is example mein ek se chaar din tha.
 
-**B. Incorrect:** Zero expected goal achieve karne ka level hai. Paanch din ke liye 0 hota, lekin actual achievement chhe din hai.
+**B. Correct:** GAS mein individual goal aur uske measurable anchors pehle decide kiye jaate hain. Chhe din ka observed result +1 anchor se match karta hai. Score ko baad mein goal badalkar adjust nahi karna chahiye. Yeh ek goal ka raw level hai, composite GAS T-score nahi.
 
 **C. Incorrect:** Target se upar jaana har baar maximum score nahi banata. +2 ke liye is hypothetical plan mein saat din chahiye the.
 
-**D. Correct:** GAS mein individual goal aur uske measurable anchors pehle decide kiye jaate hain. Chhe din ka observed result +1 anchor se match karta hai. Score ko baad mein goal badalkar adjust nahi karna chahiye. Yeh ek goal ka raw level hai, composite GAS T-score nahi.
+**D. Incorrect:** Zero expected goal achieve karne ka level hai. Paanch din ke liye 0 hota, lekin actual achievement chhe din hai.
 
 **Exam clue:** Match observed performance to the pre-specified goal anchor. Zero means expected outcome.
 
@@ -2604,21 +2604,21 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-090 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** The two sheets use the same font size
-- **B.** Each duplicate label is reliably matched to its own verified prescription container
+- **B.** The sheets are arranged in the order in which the medicines were purchased
 - **C.** Both bottles have identical caps
-- **D.** The sheets are arranged in the order in which the medicines were purchased
+- **D.** Each duplicate label is reliably matched to its own verified prescription container
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Each duplicate label is reliably matched to its own verified prescription container**
+**Correct answer: D. Each duplicate label is reliably matched to its own verified prescription container**
 
 **A. Incorrect:** Readable font useful hai, lekin dono sheets ka font same hona correct bottle ki identity establish nahi karta. Galat sheet se dose padhne ka risk phir bhi rahega.
 
-**B. Correct:** Pharmacy ke matching identifier aur original verified prescription details se har sheet ko uski bottle ke saath confirm karna chahiye. Phir patient se apne words mein dose aur timing batane ko kahna useful hai. Isse readable instructions galat medicine par apply hone ka risk kam hota hai.
+**B. Incorrect:** Purchase order badal sakta hai aur refills bhi alag time par aate hain. Isliye purchase sequence ko medicine aur label ke reliable match ke badle use nahi karna chahiye.
 
 **C. Incorrect:** Identical caps se bottles alag pehchanna aur mushkil ho sakta hai. Cap ka shape ya colour drug identity verify nahi karta.
 
-**D. Incorrect:** Purchase order badal sakta hai aur refills bhi alag time par aate hain. Isliye purchase sequence ko medicine aur label ke reliable match ke badle use nahi karna chahiye.
+**D. Correct:** Pharmacy ke matching identifier aur original verified prescription details se har sheet ko uski bottle ke saath confirm karna chahiye. Phir patient se apne words mein dose aur timing batane ko kahna useful hai. Isse readable instructions galat medicine par apply hone ka risk kam hota hai.
 
 **Exam clue:** Readable label ke saath correct container mapping bhi zaroori hai.
 
@@ -2634,20 +2634,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 - **A.** Attach the old marker to the new container based on its shape
 - **B.** Identify the medicine by comparing tablet texture with the previous supply
-- **C.** Confirm the new container and directions with the pharmacist, then restore the agreed tactile identifier
-- **D.** Ask the patient to remember which container was placed first on the shelf
+- **C.** Ask the patient to remember which container was placed first on the shelf
+- **D.** Confirm the new container and directions with the pharmacist, then restore the agreed tactile identifier
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Confirm the new container and directions with the pharmacist, then restore the agreed tactile identifier**
+**Correct answer: D. Confirm the new container and directions with the pharmacist, then restore the agreed tactile identifier**
 
 **A. Incorrect:** Bottle shape manufacturer ya dispensing pharmacy ke saath badal sakti hai. Purana marker bina identity verify kiye lagane se wrong medicine choose ho sakti hai.
 
 **B. Incorrect:** Tablet ka texture reliable drug identifier nahi hai. Alag medicines similar feel ho sakti hain aur ek hi medicine ka formulation bhi badal sakta hai.
 
-**C. Correct:** Pharmacist se exact medicine, strength aur directions confirm karne ke baad agreed raised marker dobara lagaya ja sakta hai. Marker original label ko cover nahi karna chahiye. Agar dose due hai aur identity unclear hai, toh guessing ke bajay timely professional guidance lena zaroori hai.
+**C. Incorrect:** Shelf par bottle ki position badal sakti hai. Memory aur placement alone par depend karna verified identification ka substitute nahi hai.
 
-**D. Incorrect:** Shelf par bottle ki position badal sakti hai. Memory aur placement alone par depend karna verified identification ka substitute nahi hai.
+**D. Correct:** Pharmacist se exact medicine, strength aur directions confirm karne ke baad agreed raised marker dobara lagaya ja sakta hai. Marker original label ko cover nahi karna chahiye. Agar dose due hai aur identity unclear hai, toh guessing ke bajay timely professional guidance lena zaroori hai.
 
 **Exam clue:** Tactile marker ek accessibility aid hai, drug identity ki independent proof nahi.
 
@@ -2692,18 +2692,18 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-093 | **Difficulty:** Easy | **Priority:** Moderate | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Telecoil
-- **B.** Ear mould vent
+- **A.** Ear mould vent
+- **B.** Telecoil
 - **C.** Volume control
 - **D.** Battery compartment
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Telecoil**
+**Correct answer: B. Telecoil**
 
-**A. Correct:** Telecoil hearing aid ke andar ek chhoti receiving coil hoti hai. Jab reception par induction loop system se speech ka signal aata hai, toh compatible hearing aid ka T mode us signal ko receive kar sakta hai. Isse background noise ke beech announcement samajhne mein help mil sakti hai.
+**A. Incorrect:** Ear mould ka vent hawa aur sound ke passage ko affect karta hai. Yeh fitting aur comfort mein kaam aa sakta hai, lekin loop ke magnetic signal ko receive karne wala electrical component nahi hai.
 
-**B. Incorrect:** Ear mould ka vent hawa aur sound ke passage ko affect karta hai. Yeh fitting aur comfort mein kaam aa sakta hai, lekin loop ke magnetic signal ko receive karne wala electrical component nahi hai.
+**B. Correct:** Telecoil hearing aid ke andar ek chhoti receiving coil hoti hai. Jab reception par induction loop system se speech ka signal aata hai, toh compatible hearing aid ka T mode us signal ko receive kar sakta hai. Isse background noise ke beech announcement samajhne mein help mil sakti hai.
 
 **C. Incorrect:** Volume control sound ki loudness adjust karta hai. Sirf volume badhane se hearing aid installed loop ke signal ko receive karna shuru nahi karta.
 
@@ -2722,21 +2722,21 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-094 | **Difficulty:** Medium | **Priority:** Moderate | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** A louder ringtone
-- **B.** Real-time call captions
+- **B.** A speed-dial memory
 - **C.** A vibrating call alert
-- **D.** A speed-dial memory
+- **D.** Real-time call captions
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Real-time call captions**
+**Correct answer: D. Real-time call captions**
 
 **A. Incorrect:** Louder ringtone phone bajne ki information de sakti hai. Jab patient call receive kar chuka hai, toh caller ki speech samajhne mein ringtone help nahi karti.
 
-**B. Correct:** Call captions incoming speech ko screen par text ke roop mein dikhate hain. Patient apni awaaz se baat jaari rakh sakta hai aur jo words sunne mein miss ho jayein unko padh sakta hai. Nurse ko availability, language, caption accuracy aur patient ki preference check karni chahiye.
+**B. Incorrect:** Speed dial frequently used numbers ko jaldi dial karne mein help karta hai. Isse caller ke words ko samajhne ya padhne ki problem directly solve nahi hoti.
 
 **C. Incorrect:** Vibrating alert patient ko incoming call notice karne mein help karta hai. Yeh call ke andar boli gayi baat ko text mein convert nahi karta.
 
-**D. Incorrect:** Speed dial frequently used numbers ko jaldi dial karne mein help karta hai. Isse caller ke words ko samajhne ya padhne ki problem directly solve nahi hoti.
+**D. Correct:** Call captions incoming speech ko screen par text ke roop mein dikhate hain. Patient apni awaaz se baat jaari rakh sakta hai aur jo words sunne mein miss ho jayein unko padh sakta hai. Nurse ko availability, language, caption accuracy aur patient ki preference check karni chahiye.
 
 **Exam clue:** Alert aane wali call ki khabar deta hai, jabki captions conversation ka readable support dete hain.
 
@@ -2751,19 +2751,19 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-095 | **Difficulty:** Medium | **Priority:** Moderate | **Provenance:** Original mock candidate
 
 - **A.** A patient questionnaire about satisfaction with hearing aids
-- **B.** A record of daily hours of hearing-aid use
-- **C.** Real-ear probe microphone measurement performed by the audiologist
+- **B.** Real-ear probe microphone measurement performed by the audiologist
+- **C.** A record of daily hours of hearing-aid use
 - **D.** Visual inspection of the hearing-aid casing alone
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Real-ear probe microphone measurement performed by the audiologist**
+**Correct answer: B. Real-ear probe microphone measurement performed by the audiologist**
 
 **A. Incorrect:** Satisfaction questionnaire se patient ka perceived benefit aur daily life experience samajh aata hai. Yeh fitting ki validation mein useful hai, lekin ear canal mein measured acoustic output ko prescribed target se directly compare nahi karta.
 
-**B. Incorrect:** Daily use ka record adherence aur device use pattern samajhne mein help karta hai. Zyada hours tak aid pehenna objective proof nahi hai ki amplification har relevant frequency par prescribed target match karti hai.
+**B. Correct:** Trained audiologist real-ear measurement mein probe microphone ke through individual ear canal mein hearing aid ka sound output assess karta hai. Is output ko appropriate prescribed targets ke saath compare kiya ja sakta hai. Patient ka reported benefit bhi important hai, lekin verification aur validation alag complementary steps hain.
 
-**C. Correct:** Trained audiologist real-ear measurement mein probe microphone ke through individual ear canal mein hearing aid ka sound output assess karta hai. Is output ko appropriate prescribed targets ke saath compare kiya ja sakta hai. Patient ka reported benefit bhi important hai, lekin verification aur validation alag complementary steps hain.
+**C. Incorrect:** Daily use ka record adherence aur device use pattern samajhne mein help karta hai. Zyada hours tak aid pehenna objective proof nahi hai ki amplification har relevant frequency par prescribed target match karti hai.
 
 **D. Incorrect:** Casing ka visual inspection external damage ya obvious maintenance problem identify kar sakta hai. Isse ear canal ka sound pressure level aur frequency response measure nahi hota.
 
@@ -2781,20 +2781,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 - **A.** Radio-frequency transmission can cross walls, so use the same channel in both rooms
 - **B.** A public-address loudspeaker makes speech private by increasing its volume
-- **C.** An induction loop guarantees that its magnetic field never extends beyond the room
-- **D.** Infrared light transmission is blocked by opaque walls
+- **C.** Infrared light transmission is blocked by opaque walls
+- **D.** An induction loop guarantees that its magnetic field never extends beyond the room
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Infrared light transmission is blocked by opaque walls**
+**Correct answer: C. Infrared light transmission is blocked by opaque walls**
 
 **A. Incorrect:** Radio-frequency signal kuch walls ke paar bhi pahunch sakta hai. Adjacent rooms mein same channel use karne se unintended reception ka risk ho sakta hai, isliye yeh requirement ko directly meet nahi karta.
 
 **B. Incorrect:** Public-address speaker sound ko room mein spread karta hai. Volume badhane se confidentiality improve nahi hoti aur paas ke log baat sun sakte hain.
 
-**C. Incorrect:** Induction loop ek useful assistive system hai, lekin uski magnetic field ki boundary installation par depend karti hai. Nurse ya service ko bina technical verification ke guarantee nahi deni chahiye ki signal room se bahar nahi ja sakta.
+**C. Correct:** Infrared system sound ka signal light ke through receiver tak bhejta hai. Opaque walls infrared light ko block karti hain, isliye closed room mein signal containment ke liye yeh useful characteristic hai. Transmitter aur receiver ke beech clear path chahiye. Equipment choice ke saath private room, consent aur sound leakage control bhi zaroori hain.
 
-**D. Correct:** Infrared system sound ka signal light ke through receiver tak bhejta hai. Opaque walls infrared light ko block karti hain, isliye closed room mein signal containment ke liye yeh useful characteristic hai. Transmitter aur receiver ke beech clear path chahiye. Equipment choice ke saath private room, consent aur sound leakage control bhi zaroori hain.
+**D. Incorrect:** Induction loop ek useful assistive system hai, lekin uski magnetic field ki boundary installation par depend karti hai. Nurse ya service ko bina technical verification ke guarantee nahi deni chahiye ki signal room se bahar nahi ja sakta.
 
 **Exam clue:** Infrared aur radio signal ka difference yaad rakho. Infrared opaque wall ko cross nahi karta, lekin poori confidentiality ke liye alag safeguards chahiye.
 
@@ -2808,22 +2808,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-097 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Penile circumference at the location specified by the manufacturer's guide
+- **A.** Volume of urine passed during the last void
 - **B.** Waist circumference
 - **C.** Length of the urethral canal
-- **D.** Volume of urine passed during the last void
+- **D.** Penile circumference at the location specified by the manufacturer's guide
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Penile circumference at the location specified by the manufacturer's guide**
+**Correct answer: D. Penile circumference at the location specified by the manufacturer's guide**
 
-**A. Correct:** Correct size select karne ke liye manufacturer ke instructions ke according penis ki circumference measure ki jati hai. Alag brands ke sizing guides interchange nahi karne chahiye. Sahi fit se leakage aur excessive constriction ka risk kam karne mein madad milti hai.
+**A. Incorrect:** Urine volume drainage bag ki capacity select karne mein relevant ho sakta hai, lekin sheath ki circumference determine nahi karta.
 
 **B. Incorrect:** Waist measurement garment ya belt fit ke liye useful ho sakti hai, lekin penile sheath ka size isse decide nahi hota.
 
 **C. Incorrect:** External sheath urethra ke andar insert nahi hoti. Urethral canal length measure karna is external device ke sizing ka appropriate method nahi hai.
 
-**D. Incorrect:** Urine volume drainage bag ki capacity select karne mein relevant ho sakta hai, lekin sheath ki circumference determine nahi karta.
+**D. Correct:** Correct size select karne ke liye manufacturer ke instructions ke according penis ki circumference measure ki jati hai. Alag brands ke sizing guides interchange nahi karne chahiye. Sahi fit se leakage aur excessive constriction ka risk kam karne mein madad milti hai.
 
 **Exam clue:** External sheath sizing uses a manufacturer-specific penile measurement.
 
@@ -2838,19 +2838,19 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-098 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** Inside the urethra to drain retained urine
-- **B.** Externally against the perineal area as directed by the device instructions
-- **C.** Inside the vaginal canal to form a tight seal
+- **B.** Inside the vaginal canal to form a tight seal
+- **C.** Externally against the perineal area as directed by the device instructions
 - **D.** Inside the rectum to prevent urine reaching the skin
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Externally against the perineal area as directed by the device instructions**
+**Correct answer: C. Externally against the perineal area as directed by the device instructions**
 
 **A. Incorrect:** External wick urethra mein insert nahi ki jati. Urinary retention ko external collection system se treat nahi kiya ja sakta. Retention ke symptoms ho to clinical assessment chahiye.
 
-**B. Correct:** Device ko manufacturer ke instructions ke according external perineal area mein position karte hain taaki spontaneously passed urine collect ho sake. Nurse skin condition, comfort aur device function assess kare aur prescribed suction setting follow kare.
+**B. Incorrect:** Vagina ke andar insertion external-use device ke intended use ke opposite hai. Isse injury aur discomfort ho sakte hain. Device ko kisi body opening mein insert na karein.
 
-**C. Incorrect:** Vagina ke andar insertion external-use device ke intended use ke opposite hai. Isse injury aur discomfort ho sakte hain. Device ko kisi body opening mein insert na karein.
+**C. Correct:** Device ko manufacturer ke instructions ke according external perineal area mein position karte hain taaki spontaneously passed urine collect ho sake. Nurse skin condition, comfort aur device function assess kare aur prescribed suction setting follow kare.
 
 **D. Incorrect:** Rectal insertion se urine collection ka correct mechanism achieve nahi hota aur harm ho sakta hai. Bowel incontinence ho to separate assessment aur appropriate containment plan chahiye.
 
@@ -2866,20 +2866,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-099 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** 8 out of 21, confirming stress incontinence
+- **A.** 15 out of 21, reflecting reported leakage burden and impact on daily life
 - **B.** 11 out of 21, establishing urinary retention
-- **C.** 15 out of 21, reflecting reported leakage burden and impact on daily life
+- **C.** 8 out of 21, confirming stress incontinence
 - **D.** 19 out of 21, proving an active urinary infection
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. 15 out of 21, reflecting reported leakage burden and impact on daily life**
+**Correct answer: A. 15 out of 21, reflecting reported leakage burden and impact on daily life**
 
-**A. Incorrect:** 4 plus 4 se 8 milta hai, lekin daily-life interference ke 7 points bhi total mein add karne hote hain. Sirf questionnaire total se stress incontinence confirm nahi hoti.
+**A. Correct:** 4 plus 4 plus 7 equals 15. ICIQ-UI SF ka total range 0 se 21 hai. Yeh leakage frequency, amount aur daily life par reported impact ko capture karta hai. Follow-up mein comparable scores useful hain, lekin cause determine karne ke liye further assessment chahiye.
 
 **B. Incorrect:** 11 tab milta hai jab ek 4 aur 7 add kiye jate hain. Teesra scored item omit nahi karna chahiye. Retention ke liye alag clinical assessment relevant hai.
 
-**C. Correct:** 4 plus 4 plus 7 equals 15. ICIQ-UI SF ka total range 0 se 21 hai. Yeh leakage frequency, amount aur daily life par reported impact ko capture karta hai. Follow-up mein comparable scores useful hain, lekin cause determine karne ke liye further assessment chahiye.
+**C. Incorrect:** 4 plus 4 se 8 milta hai, lekin daily-life interference ke 7 points bhi total mein add karne hote hain. Sirf questionnaire total se stress incontinence confirm nahi hoti.
 
 **D. Incorrect:** 19 incorrect addition hai. Urinary infection ka diagnosis is questionnaire se prove nahi hota. Infection ke symptoms aur indicated tests alag assess kiye jate hain.
 
@@ -2926,18 +2926,18 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-101 | **Difficulty:** Easy | **Priority:** Moderate | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Typoscope
-- **B.** Distance telescope
+- **A.** Distance telescope
+- **B.** Typoscope
 - **C.** Prism for diplopia
 - **D.** Opaque eye patch
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Typoscope**
+**Correct answer: B. Typoscope**
 
-**A. Correct:** Typoscope ek reading guide hota hai jisme opening se ek line dikhai deti hai. Baaki text cover hone se patient ko current line par focus karne mein help mil sakti hai.
+**A. Incorrect:** Distance telescope door ke target ko bada dikhane ke liye use hota hai. Yeh printed page ki ek line ko isolate nahi karta.
 
-**B. Incorrect:** Distance telescope door ke target ko bada dikhane ke liye use hota hai. Yeh printed page ki ek line ko isolate nahi karta.
+**B. Correct:** Typoscope ek reading guide hota hai jisme opening se ek line dikhai deti hai. Baaki text cover hone se patient ko current line par focus karne mein help mil sakti hai.
 
 **C. Incorrect:** Prism light ki direction change kar sakta hai aur selected double vision cases mein specialist prescribe kar sakta hai. Iska purpose printed lines cover karna nahi hai.
 
@@ -2956,21 +2956,21 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-102 | **Difficulty:** Medium | **Priority:** Moderate | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** A stronger handheld magnifier with no support
-- **B.** A suitably selected stand magnifier resting at its designed distance from the page
+- **B.** A typoscope without magnification
 - **C.** A distance telescope used in the same unsupported position
-- **D.** A typoscope without magnification
+- **D.** A suitably selected stand magnifier resting at its designed distance from the page
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. A suitably selected stand magnifier resting at its designed distance from the page**
+**Correct answer: D. A suitably selected stand magnifier resting at its designed distance from the page**
 
 **A. Incorrect:** Stronger handheld lens se letters bade ho sakte hain, lekin tremor ki wajah se lens ki distance unstable reh sakti hai. Sirf power badhana demonstrated difficulty ka direct solution nahi hai.
 
-**B. Correct:** Stand magnifier apni base ki help se page ke paas designed distance maintain karta hai. Patient ko lens hawa mein stable hold nahi karna padta. Vision rehabilitation team correct magnification, working distance aur suitable near spectacles ka assessment karke device trial kar sakti hai.
+**B. Incorrect:** Typoscope reading line guide karta hai, lekin apne aap optical magnification nahi deta. Patient ko magnification ke saath stable positioning chahiye.
 
 **C. Incorrect:** Distance telescope aam taur par distant target ke liye select hota hai. Is case mein unsupported device ko steady rakhne ki problem bhi solve nahi hoti.
 
-**D. Incorrect:** Typoscope reading line guide karta hai, lekin apne aap optical magnification nahi deta. Patient ko magnification ke saath stable positioning chahiye.
+**D. Correct:** Stand magnifier apni base ki help se page ke paas designed distance maintain karta hai. Patient ko lens hawa mein stable hold nahi karna padta. Vision rehabilitation team correct magnification, working distance aur suitable near spectacles ka assessment karke device trial kar sakti hai.
 
 **Exam clue:** Tremor mein magnifier ki stability bhi assess karo, sirf lens power nahi.
 
@@ -3013,22 +3013,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-104 | **Difficulty:** Difficult | **Priority:** Moderate | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** The improved reaching confirms that binocular stereopsis has returned
+- **A.** The patient can learn compensatory depth cues without restoration of binocular stereopsis, and safety should be assessed separately for other activities
 - **B.** Normal acuity in the remaining eye excludes a functional depth-judgement problem
 - **C.** The practice shows that immediate unsupervised mobility is safe in every unfamiliar environment
-- **D.** The patient can learn compensatory depth cues without restoration of binocular stereopsis, and safety should be assessed separately for other activities
+- **D.** The improved reaching confirms that binocular stereopsis has returned
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. The patient can learn compensatory depth cues without restoration of binocular stereopsis, and safety should be assessed separately for other activities**
+**Correct answer: A. The patient can learn compensatory depth cues without restoration of binocular stereopsis, and safety should be assessed separately for other activities**
 
-**A. Incorrect:** Binocular stereopsis ke liye dono eyes se aane wale suitable visual signals chahiye. Cup tak accurately pahunchne mein improvement se lost binocular vision restore hona prove nahi hota.
+**A. Correct:** Ek eye ki permanent vision loss ke baad patient object size, relative position, movement aur touch jaise available cues se distance judge karna seekh sakta hai. Supervised improvement compensation show karta hai, cure nahi. Rehabilitation team transfers, stairs aur daily tasks ki safety separately assess karti hai.
 
 **B. Incorrect:** Visual acuity fine detail dekhne ki ability batati hai. Ek eye ki acuity acceptable hone par bhi distance judge karne aur visual field se related functional difficulty ho sakti hai.
 
 **C. Incorrect:** Ek familiar stationary target tak reach karna aur unfamiliar steps ya busy environment mein safely move karna alag tasks hain. Nurse ek successful task se sabhi activities ki safety conclude nahi karti.
 
-**D. Correct:** Ek eye ki permanent vision loss ke baad patient object size, relative position, movement aur touch jaise available cues se distance judge karna seekh sakta hai. Supervised improvement compensation show karta hai, cure nahi. Rehabilitation team transfers, stairs aur daily tasks ki safety separately assess karti hai.
+**D. Incorrect:** Binocular stereopsis ke liye dono eyes se aane wale suitable visual signals chahiye. Cup tak accurately pahunchne mein improvement se lost binocular vision restore hona prove nahi hota.
 
 **Exam clue:** Better task performance compensation ho sakta hai, binocular vision recovery ka proof nahi.
 
@@ -3042,20 +3042,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-105 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Start with a size accommodating the larger foot and assess comfort and secure fit on both feet
+- **A.** Use the average foot length regardless of the width of either foot
 - **B.** Start with a size matching the shorter foot and expect the other shoe to stretch
-- **C.** Use the average foot length regardless of the width of either foot
+- **C.** Start with a size accommodating the larger foot and assess comfort and secure fit on both feet
 - **D.** Use the shoe size recorded ten years ago without reassessing the current fit
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Start with a size accommodating the larger foot and assess comfort and secure fit on both feet**
+**Correct answer: C. Start with a size accommodating the larger foot and assess comfort and secure fit on both feet**
 
-**A. Correct:** Age ke saath foot ka shape aur size badal sakta hai. Dono feet ka size ek jaisa hona bhi zaroori nahi hai. Bade foot ko accommodate karne wali fitting se shuru karo aur dono shoes pehenkar check karo ki toes par pressure na ho aur heel safely hold ho. Sirf number dekhna enough nahi hai.
+**A. Incorrect:** Average length lene se larger foot ki actual length ya width ignore ho sakti hai. Footwear fitting mein width aur shape bhi important hain.
 
 **B. Incorrect:** Chhote foot ke size ka shoe doosre foot par tight ho sakta hai. Shoe stretch hone ka wait karte hue skin par friction, pain aur injury ho sakti hai.
 
-**C. Incorrect:** Average length lene se larger foot ki actual length ya width ignore ho sakti hai. Footwear fitting mein width aur shape bhi important hain.
+**C. Correct:** Age ke saath foot ka shape aur size badal sakta hai. Dono feet ka size ek jaisa hona bhi zaroori nahi hai. Bade foot ko accommodate karne wali fitting se shuru karo aur dono shoes pehenkar check karo ki toes par pressure na ho aur heel safely hold ho. Sirf number dekhna enough nahi hai.
 
 **D. Incorrect:** Purana size current foot dimensions ki guarantee nahi deta. Har nayi fitting mein actual feet aur walking comfort assess karna chahiye.
 
@@ -3071,18 +3071,18 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-106 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Record the size printed inside the patient's shoes
-- **B.** Observe a safe attempt to remove and put on shoes and socks, using the person's usual aids
+- **A.** Observe a safe attempt to remove and put on shoes and socks, using the person's usual aids
+- **B.** Record the size printed inside the patient's shoes
 - **C.** Ask the patient to name three types of socks without demonstrating their use
 - **D.** Record ankle circumference without examining the footwear task
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Observe a safe attempt to remove and put on shoes and socks, using the person's usual aids**
+**Correct answer: A. Observe a safe attempt to remove and put on shoes and socks, using the person's usual aids**
 
-**A. Incorrect:** Shoe size fitting ke liye useful hai, lekin isse pata nahi chalta ki patient shoe ko independently pehen aur utaar sakta hai ya nahi.
+**A. Correct:** Patient ko safe position mein usual shoe aur sock task karte hue observe karo. Hip stiffness ke kaaran reach kam ho sakti hai. Agar patient usual aids ke saath task nahi kar pata, toh occupational therapy, suitable dressing aid ya practical assistance ki need assess ki ja sakti hai. Painful movement force mat karvao.
 
-**B. Correct:** Patient ko safe position mein usual shoe aur sock task karte hue observe karo. Hip stiffness ke kaaran reach kam ho sakti hai. Agar patient usual aids ke saath task nahi kar pata, toh occupational therapy, suitable dressing aid ya practical assistance ki need assess ki ja sakti hai. Painful movement force mat karvao.
+**B. Incorrect:** Shoe size fitting ke liye useful hai, lekin isse pata nahi chalta ki patient shoe ko independently pehen aur utaar sakta hai ya nahi.
 
 **C. Incorrect:** Socks ke naam yaad hona knowledge batata hai. Knowledge se physical ability automatically prove nahi hoti.
 
@@ -3101,19 +3101,19 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-107 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** Select a shorter shoe of the same depth
-- **B.** Tighten the forefoot closure to press the raised joint downward
-- **C.** Select an appropriately fitted shoe with a deeper toe box, seeking specialist advice when needed
+- **B.** Select an appropriately fitted shoe with a deeper toe box, seeking specialist advice when needed
+- **C.** Tighten the forefoot closure to press the raised joint downward
 - **D.** Add a thick insole without checking whether it reduces the available space above the toe
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Select an appropriately fitted shoe with a deeper toe box, seeking specialist advice when needed**
+**Correct answer: B. Select an appropriately fitted shoe with a deeper toe box, seeking specialist advice when needed**
 
 **A. Incorrect:** Length already adequate hai. Shoe ko chhota karne se toes ke saamne pressure badh sakta hai aur upper surface ki rubbing solve nahi hogi.
 
-**B. Incorrect:** Fixed hammer toe ko tight closure se forcefully seedha karna suitable fitting nahi hai. Isse joint aur skin par pressure badh sakta hai.
+**B. Correct:** Toe box shoe ka front portion hai jisme toes rehte hain. Hammer toe mein toe joint upar nikla hua ho sakta hai. Length aur width sufficient hone ke baad bhi depth kam pad sakti hai. Extra depth se raised joint ko jagah milti hai. Nurse skin inspect karti hai aur deformity, pain ya high-risk foot ke liye appropriate foot-care professional se assessment arrange karti hai.
 
-**C. Correct:** Toe box shoe ka front portion hai jisme toes rehte hain. Hammer toe mein toe joint upar nikla hua ho sakta hai. Length aur width sufficient hone ke baad bhi depth kam pad sakti hai. Extra depth se raised joint ko jagah milti hai. Nurse skin inspect karti hai aur deformity, pain ya high-risk foot ke liye appropriate foot-care professional se assessment arrange karti hai.
+**C. Incorrect:** Fixed hammer toe ko tight closure se forcefully seedha karna suitable fitting nahi hai. Isse joint aur skin par pressure badh sakta hai.
 
 **D. Incorrect:** Thick insole shoe ke andar available height kam kar sakti hai. Insole useful ho sakti hai agar professionally selected ho, lekin space check kiye bina add karna is problem ko worsen kar sakta hai.
 
@@ -3131,20 +3131,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 - **A.** Diagnose a specific neurological disorder from the asymmetric wear pattern alone
 - **B.** Continue the worn shoes because their length and width remain appropriate
-- **C.** Recommend changing to backless slippers to avoid pressure from the worn outsole
-- **D.** Arrange safer replacement footwear and assess gait, balance and other possible causes of the new unsteadiness
+- **C.** Arrange safer replacement footwear and assess gait, balance and other possible causes of the new unsteadiness
+- **D.** Recommend changing to backless slippers to avoid pressure from the worn outsole
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Arrange safer replacement footwear and assess gait, balance and other possible causes of the new unsteadiness**
+**Correct answer: C. Arrange safer replacement footwear and assess gait, balance and other possible causes of the new unsteadiness**
 
 **A. Incorrect:** Uneven wear ek observation hai. Isse kisi specific neurological disease ka diagnosis confirm nahi hota. Walking pattern, foot structure aur other causes evaluate karne padte hain.
 
 **B. Incorrect:** Fit theek hone ke baad bhi outsole ki condition important hai. Smooth worn tread grip kam kar sakti hai, isliye sirf size correct hona safety establish nahi karta.
 
-**C. Incorrect:** Backless slippers foot ko securely hold nahi kar sakti aur kuch patients mein trip risk badha sakti hain. Worn shoe replace karne ka matlab unsuitable alternative choose karna nahi hai.
+**C. Correct:** Pehle immediate walking safety ka dhyan rakho. Suitable secure footwear with adequate tread arrange karo. New unsteadiness ko sirf shoe wear se explain mat karo. Nurse gait, balance, symptoms, medicines aur relevant clinical factors assess karwati hai. Sudden severe symptoms ya neurological changes ho toh urgent medical evaluation chahiye.
 
-**D. Correct:** Pehle immediate walking safety ka dhyan rakho. Suitable secure footwear with adequate tread arrange karo. New unsteadiness ko sirf shoe wear se explain mat karo. Nurse gait, balance, symptoms, medicines aur relevant clinical factors assess karwati hai. Sudden severe symptoms ya neurological changes ho toh urgent medical evaluation chahiye.
+**D. Incorrect:** Backless slippers foot ko securely hold nahi kar sakti aur kuch patients mein trip risk badha sakti hain. Worn shoe replace karne ka matlab unsuitable alternative choose karna nahi hai.
 
 **Exam clue:** Fit, condition aur function teen alag checks hain. Footwear finding ko final diagnosis mat samjho.
 
@@ -3185,17 +3185,17 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-110 | **Difficulty:** Easy | **Priority:** Moderate | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** A blood marker of calcium absorption
-- **B.** An image-texture measure that adds information about fracture risk
-- **C.** A direct measurement of walking speed
+- **B.** A direct measurement of walking speed
+- **C.** An image-texture measure that adds information about fracture risk
 - **D.** A numerical count of existing vertebral fractures
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. An image-texture measure that adds information about fracture risk**
+**Correct answer: C. An image-texture measure that adds information about fracture risk**
 
 **A. Incorrect:** Calcium absorption se related assessment aur blood investigations alag hote hain. TBS blood sample se calculate nahi hota.
-**B. Correct:** TBS lumbar DXA image ki texture information se derive hota hai. Yeh fracture risk assessment ko additional information de sakta hai. Isko BMD aur clinical risk factors ke saath interpret karna chahiye, treatment ka akela basis nahi banana chahiye.
-**C. Incorrect:** Walking speed older adult ki mobility assess karne mein useful hai. TBS gait test ka result nahi hai.
+**B. Incorrect:** Walking speed older adult ki mobility assess karne mein useful hai. TBS gait test ka result nahi hai.
+**C. Correct:** TBS lumbar DXA image ki texture information se derive hota hai. Yeh fracture risk assessment ko additional information de sakta hai. Isko BMD aur clinical risk factors ke saath interpret karna chahiye, treatment ka akela basis nahi banana chahiye.
 **D. Incorrect:** Existing vertebral fractures ko appropriate imaging se identify kiya jata hai. TBS un fractures ki direct counting nahi karta.
 
 **Exam clue:** TBS adds fracture-risk information to DXA assessment.
@@ -3262,18 +3262,18 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-113 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Both arms and both legs
-- **B.** The trunk alone
+- **A.** The trunk alone
+- **B.** Both arms and both legs
 - **C.** The head and neck alone
 - **D.** The abdominal organs alone
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Both arms and both legs**
+**Correct answer: B. Both arms and both legs**
 
-**A. Correct:** Appendicular ka matlab limbs se related hota hai. Dono arms aur dono legs ki muscle mass ko mila kar limb muscle quantity ka estimate milta hai. Isse sarcopenia ki assessment mein help mil sakti hai.
+**A. Incorrect:** Trunk ki muscles posture ke liye important hain, lekin appendicular measurement mein trunk ko include nahi karte.
 
-**B. Incorrect:** Trunk ki muscles posture ke liye important hain, lekin appendicular measurement mein trunk ko include nahi karte.
+**B. Correct:** Appendicular ka matlab limbs se related hota hai. Dono arms aur dono legs ki muscle mass ko mila kar limb muscle quantity ka estimate milta hai. Isse sarcopenia ki assessment mein help mil sakti hai.
 
 **C. Incorrect:** Head aur neck ki muscles alag regions mein hoti hain. Appendicular muscle quantity ka matlab in regions ki mass nahi hai.
 
@@ -3292,19 +3292,19 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-114 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** Hearing Handicap Inventory for the Elderly Screening Version
-- **B.** SARC-F
-- **C.** International Consultation on Incontinence Questionnaire–Urinary Incontinence Short Form
+- **B.** International Consultation on Incontinence Questionnaire–Urinary Incontinence Short Form
+- **C.** SARC-F
 - **D.** Eating Assessment Tool-10
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. SARC-F**
+**Correct answer: C. SARC-F**
 
 **A. Incorrect:** HHIE-S hearing difficulty ke daily aur social impact ko screen karta hai. Yeh sarcopenia case finding ka questionnaire nahi hai. Dono tools older adults ki assessment mein useful ho sakte hain, lekin inka purpose alag hai.
 
-**B. Correct:** SARC-F mein strength, walking assistance, chair se uthna, stairs chadhna aur falls se related self-reported difficulties poochhi jaati hain. Yeh possible sarcopenia identify karne mein help karta hai. Screening result se diagnosis akela confirm nahi hota. Low sensitivity ki wajah se clinical suspicion ho toh negative screening ke bawajood further assessment relevant ho sakti hai.
+**B. Incorrect:** ICIQ-UI SF urine leakage aur uske daily life impact ko assess karta hai. Yeh muscle weakness case finding ke liye specifically designed nahi hai.
 
-**C. Incorrect:** ICIQ-UI SF urine leakage aur uske daily life impact ko assess karta hai. Yeh muscle weakness case finding ke liye specifically designed nahi hai.
+**C. Correct:** SARC-F mein strength, walking assistance, chair se uthna, stairs chadhna aur falls se related self-reported difficulties poochhi jaati hain. Yeh possible sarcopenia identify karne mein help karta hai. Screening result se diagnosis akela confirm nahi hota. Low sensitivity ki wajah se clinical suspicion ho toh negative screening ke bawajood further assessment relevant ho sakti hai.
 
 **D. Incorrect:** EAT-10 swallowing difficulty ke symptoms screen karta hai. Yeh sarcopenia-specific case finding tool nahi hai, chahe swallowing aur muscle function ki problems ek patient mein saath ho sakti hain.
 
@@ -3320,20 +3320,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-115 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Edema makes limb length impossible to measure in every patient
+- **A.** Altered hydration can affect the estimated lean tissue quantity
 - **B.** Edema permanently increases skeletal muscle strength
-- **C.** Altered hydration can affect the estimated lean tissue quantity
+- **C.** Edema makes limb length impossible to measure in every patient
 - **D.** Bioelectrical impedance directly counts individual muscle fibres
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Altered hydration can affect the estimated lean tissue quantity**
+**Correct answer: A. Altered hydration can affect the estimated lean tissue quantity**
 
-**A. Incorrect:** Edema se circumference badal sakti hai, lekin har patient mein limb length measure karna impossible nahi hota. Yeh impedance result ki main limitation nahi hai.
+**A. Correct:** Bioelectrical impedance body mein electrical signal ke opposition se body composition estimate karta hai. Jab hydration badalti hai, estimate ki accuracy affect ho sakti hai. Nurse new edema report karti hai aur team ko suitable timing ya alternative measurement decide karne deti hai.
 
 **B. Incorrect:** Tissue mein fluid jama hona muscle strength badhne ka evidence nahi hai. Nurse swelling aur strength ko separately assess karti hai.
 
-**C. Correct:** Bioelectrical impedance body mein electrical signal ke opposition se body composition estimate karta hai. Jab hydration badalti hai, estimate ki accuracy affect ho sakti hai. Nurse new edema report karti hai aur team ko suitable timing ya alternative measurement decide karne deti hai.
+**C. Incorrect:** Edema se circumference badal sakti hai, lekin har patient mein limb length measure karna impossible nahi hota. Yeh impedance result ki main limitation nahi hai.
 
 **D. Incorrect:** Bioelectrical impedance ek indirect estimate deta hai. Yeh microscope ki tarah individual muscle fibres ko count nahi karta.
 
@@ -3351,20 +3351,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 - **A.** No possible sarcopenia because muscle quantity is normal
 - **B.** Confirmed severe sarcopenia based on poor performance alone
-- **C.** Confirmed sarcopenia based solely on poor performance and low strength
-- **D.** Probable sarcopenia, requiring further assessment before confirmation or severity classification
+- **C.** Probable sarcopenia, requiring further assessment before confirmation or severity classification
+- **D.** Confirmed sarcopenia based solely on poor performance and low strength
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Probable sarcopenia, requiring further assessment before confirmation or severity classification**
+**Correct answer: C. Probable sarcopenia, requiring further assessment before confirmation or severity classification**
 
 **A. Incorrect:** EWGSOP2 mein low muscle strength probable sarcopenia ka criterion hai. Normal quantity result se strength finding automatically cancel nahi hoti.
 
 **B. Incorrect:** Poor physical performance severe category mein relevant hai, lekin severe sarcopenia bolne se pehle sarcopenia confirm karna zaroori hai. Performance alone se final category decide nahi hoti.
 
-**C. Incorrect:** Low strength aur poor performance important warning findings hain. Lekin named European framework mein confirmation ke liye low muscle quantity ya quality ka evidence bhi chahiye. Dusre consensus frameworks ke criteria alag ho sakte hain.
+**C. Correct:** EWGSOP2 mein strength kam hone par probable sarcopenia consider hoti hai. Quantity normal hai aur low muscle quality establish nahi hui, isliye confirmation aur severe label abhi supported nahi hain. Nurse low performance ke other causes aur further specialist assessment ko care plan mein include karti hai.
 
-**D. Correct:** EWGSOP2 mein strength kam hone par probable sarcopenia consider hoti hai. Quantity normal hai aur low muscle quality establish nahi hui, isliye confirmation aur severe label abhi supported nahi hain. Nurse low performance ke other causes aur further specialist assessment ko care plan mein include karti hai.
+**D. Incorrect:** Low strength aur poor performance important warning findings hain. Lekin named European framework mein confirmation ke liye low muscle quantity ya quality ka evidence bhi chahiye. Dusre consensus frameworks ke criteria alag ho sakte hain.
 
 **Exam clue:** EWGSOP2: strength for probable, quantity or quality for confirmation, performance for severity.
 
@@ -3378,22 +3378,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-117 | **Difficulty:** Easy | **Priority:** Moderate | **Provenance:** Original mock candidate
 
-- **A.** Climbing a flight of stairs without assistance
+- **A.** Maintaining urinary continence
 - **B.** Remembering a three-word list
 - **C.** Recognizing a familiar face
-- **D.** Maintaining urinary continence
+- **D.** Climbing a flight of stairs without assistance
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Climbing a flight of stairs without assistance**
+**Correct answer: D. Climbing a flight of stairs without assistance**
 
-**A. Correct:** FRAIL scale mein Resistance ka matlab stairs chadhne ki reported ability se hai. Yeh physical function ka screening item hai. Positive finding se further evaluation plan kar sakte hain, lekin patient ko unsafe stair test karne ke liye force nahi karna chahiye.
+**A. Incorrect:** Continence assessment bladder aur bowel control ke liye important hai, lekin five-item FRAIL scale mein Resistance ka meaning stair-climbing difficulty hai.
 
 **B. Incorrect:** Three-word recall memory screening ka task hai. Yeh FRAIL ke Resistance component ka measure nahi hai.
 
 **C. Incorrect:** Familiar face recognition visual recognition aur cognition se related hai. FRAIL Resistance mein is task ka score nahi liya jata.
 
-**D. Incorrect:** Continence assessment bladder aur bowel control ke liye important hai, lekin five-item FRAIL scale mein Resistance ka meaning stair-climbing difficulty hai.
+**D. Correct:** FRAIL scale mein Resistance ka matlab stairs chadhne ki reported ability se hai. Yeh physical function ka screening item hai. Positive finding se further evaluation plan kar sakte hain, lekin patient ko unsafe stair test karne ke liye force nahi karna chahiye.
 
 **Exam clue:** FRAIL Resistance = reported stair-climbing difficulty.
 
@@ -3407,18 +3407,18 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-118 | **Difficulty:** Easy | **Priority:** Moderate | **Provenance:** Original mock candidate
 
-- **A.** Social support
-- **B.** Cognition
+- **A.** Cognition
+- **B.** Social support
 - **C.** Medication use
 - **D.** Nutritional status
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Cognition**
+**Correct answer: A. Cognition**
 
-**A. Incorrect:** Social support domain se available help aur support ki information milti hai. Clock drawing se support network ka assessment nahi hota.
+**A. Correct:** Original Edmonton Frail Scale clock drawing ko cognition domain mein use karta hai. Is task mein planning, visuospatial aur cognitive abilities contribute kar sakti hain. Abnormal result akela dementia diagnose nahi karta, aur vision ya motor limitation ka dhyan rakhna chahiye.
 
-**B. Correct:** Original Edmonton Frail Scale clock drawing ko cognition domain mein use karta hai. Is task mein planning, visuospatial aur cognitive abilities contribute kar sakti hain. Abnormal result akela dementia diagnose nahi karta, aur vision ya motor limitation ka dhyan rakhna chahiye.
+**B. Incorrect:** Social support domain se available help aur support ki information milti hai. Clock drawing se support network ka assessment nahi hota.
 
 **C. Incorrect:** Medication use domain mein medicines aur unke management ke related questions hote hain. Clock drawing medicine count ka measure nahi hai.
 
@@ -3436,20 +3436,20 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-119 | **Difficulty:** Medium | **Priority:** Moderate | **Provenance:** Original mock candidate
 
-- **A.** A single current grip-strength measurement
+- **A.** Coded health deficits in routine primary-care electronic records
 - **B.** An unstructured prediction based solely on chronological age
-- **C.** Coded health deficits in routine primary-care electronic records
+- **C.** A single current grip-strength measurement
 - **D.** An independent laboratory test that directly measures biological frailty
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Coded health deficits in routine primary-care electronic records**
+**Correct answer: A. Coded health deficits in routine primary-care electronic records**
 
-**A. Incorrect:** Grip strength physical weakness ke assessment mein useful hai, lekin original electronic frailty index sirf grip test par based nahi tha.
+**A. Correct:** Original eFI routine electronic primary-care records mein available coded deficits ko combine karta hai. Isse risk identification mein help milti hai. Incomplete ya inaccurate records score ko affect kar sakte hain, isliye clinical confirmation aur individualized assessment important hain.
 
 **B. Incorrect:** Age badhne se frailty risk badh sakta hai, lekin same age ke patients ka functional status alag ho sakta hai. Age alone coded-deficit index nahi hai.
 
-**C. Correct:** Original eFI routine electronic primary-care records mein available coded deficits ko combine karta hai. Isse risk identification mein help milti hai. Incomplete ya inaccurate records score ko affect kar sakte hain, isliye clinical confirmation aur individualized assessment important hain.
+**C. Incorrect:** Grip strength physical weakness ke assessment mein useful hai, lekin original electronic frailty index sirf grip test par based nahi tha.
 
 **D. Incorrect:** Frailty ek multidimensional clinical vulnerability hai. Is index ke liye koi single direct laboratory frailty test required nahi tha.
 
