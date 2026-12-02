@@ -42,3 +42,20 @@ console.log('Score-based learning and exam feedback boundaries passed.');
 
 // Legacy attempts explicitly without deductions must remain valid after the new default.
 assert.deepEqual(validateAttempt({...saved,penalty:0},bank.items),{...saved,penalty:0});
+
+
+const {questionDifficulty,difficultyCounts,filterDifficulty,historyRow,saveHistoryRow,readHistoryRows,weakTopicRows}=require('./quiz.js');
+const levels=['**Difficulty:** Easy','Difficulty: 🟡 Medium','Difficulty: Hard','No label'].map((x,i)=>({...bank.items[0],id:String(i),extra:x}));
+assert.deepEqual(difficultyCounts(levels),{all:4,easy:1,medium:1,difficult:1,unknown:1});
+assert.equal(filterDifficulty(levels,'medium')[0].id,'1');
+assert.equal(questionDifficulty({extra:'This is an easy question.'}),'unknown');
+const p='Chapters/Test/MCQs/Example.md',m=new Map(),store={get length(){return m.size},key:i=>[...m.keys()][i],getItem:k=>m.get(k)??null,setItem:(k,v)=>m.set(k,v)};
+const first=historyRow(p,'first','timed',bank.items,{'1-0':'A'},1/3,null);
+assert(saveHistoryRow(first,store));assert(saveHistoryRow({...first,score:999},store));
+assert(saveHistoryRow(historyRow(p,'second','learning',bank.items,{'1-0':'A','2-1':'B'},0,123),store));
+assert.deepEqual(readHistoryRows(store).map(x=>x.score),[2,1]);
+assert.equal(saveHistoryRow(first,{getItem(){throw Error('storage unavailable')} }),false);
+const outcomes={'2026-11-30':{[p]:{a:'correct',b:'incorrect',c:'incorrect',d:'incorrect',e:'incorrect',f:'skipped'}},'2026-12-01':{[p]:{b:'correct',c:'skipped'}}};
+assert.deepEqual(weakTopicRows({outcomes,banks:{}}),[{path:p,attempted:5,correct:2,accuracy:40}]);
+assert.equal(weakTopicRows({outcomes,banks:{}},6).length,0);
+console.log('Difficulty, additive test history and weak topic checks passed.');
