@@ -414,30 +414,30 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q015. An older adult requests a sleeping tablet for months of difficulty falling asleep despite enough opportunity for sleep. A medication review and clinical evaluation are planned. Which long-term non-drug treatment should the nurse discuss for chronic insomnia?
+### Q015. An older adult receiving clinician-guided cognitive behavioural therapy for chronic insomnia uses a walker and has recently fallen when walking to the bathroom at night. The therapist recommends leaving the bed when unable to sleep. Which nursing action best preserves the therapeutic purpose while addressing the new safety concern?
 
 **Candidate ID:** GER-M01-015 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Routine prolonged bed rest
-- **B.** Regular alcohol use at bedtime
-- **C.** Unsupervised nightly antihistamine use
-- **D.** Cognitive behavioural therapy for insomnia
+- **A.** Continue the original nighttime instructions and arrange additional lighting without reviewing the patient's mobility limitations
+- **B.** Replace the structured therapy with sleep hygiene education until the patient can walk without assistance
+- **C.** Retain a fixed bedtime and advise remaining awake in bed without reviewing the therapist's instructions
+- **D.** Coordinate adapted stimulus-control instructions and an assisted, safe alternative location with the therapist
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Cognitive behavioural therapy for insomnia**
+**Correct answer: D. Coordinate adapted stimulus-control instructions and an assisted, safe alternative location with the therapist**
 
-**A. Incorrect:** Prolonged bed rest daytime activity ko kam karta hai aur sleep routine disturb kar sakta hai. Yeh chronic insomnia ka targeted treatment nahi hai.
+**A. Incorrect:** Additional lighting useful ho sakti hai, lekin recent fall aur mobility limitations ke baare mein therapist se plan review karna zaroori hai. Existing instructions ko bina safety review continue mat karo.
 
-**B. Incorrect:** Alcohol shuru mein drowsiness de sakta hai, lekin sleep quality disturb karta hai aur medicines ke saath interaction kar sakta hai.
+**B. Incorrect:** Sleep hygiene mein helpful habits sikhayi jaati hain. Lekin chronic insomnia ki multicomponent therapy ko sirf sleep hygiene se replace karna recommended treatment ka substitute nahi hai.
 
-**C. Incorrect:** Sedating antihistamines older adults mein confusion, dry mouth aur falls jaise adverse effects de sakte hain. Bina review nightly lena safe long-term plan nahi hai.
+**C. Incorrect:** Bedtime routine useful ho sakti hai. Lekin bed mein lambe samay tak jaagte rehne ki advice stimulus control ke aim se conflict kar sakti hai. Therapist se individual plan clarify karna zaroori hai.
 
-**D. Correct:** CBT-I ek structured treatment hai jo sleep-related habits aur thoughts ko modify karta hai. Chronic insomnia mein trained professional ke through is approach ko discuss karna useful hai, saath hi medical causes ka assessment hona chahiye.
+**D. Correct:** Stimulus control ka aim bed aur sleep ke beech association improve karna hai. Recent fall aur walker use ke kaaran raat mein uthne ki instructions adapt karni chahiye. Therapist ke saath safe assisted movement ya suitable alternative location plan karo, zaroorat ke mutabik lighting aur walking aid arrange karo, aur patient ki mobility ke hisab se plan reassess karo.
 
-**Exam clue:** Chronic insomnia mein cause review aur CBT-I ko yaad rakho.
+**Exam clue:** Stimulus control ka therapeutic purpose preserve karo, lekin mobility aur fall risk ke hisab se instructions individualize karo.
 
-**Clinical reference:** https://www.nia.nih.gov/health/sleep/sleep-and-older-adults
+**Clinical reference:** https://www.nia.nih.gov/health/sleep/sleep-and-older-adults and https://doi.org/10.5664/jcsm.8986
 
 **Video evidence:** Specific question-level video pending.
 
@@ -648,30 +648,30 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q023. An older patient unable to self-report has PAINAD component scores of 1 for breathing, 2 for negative vocalization, 1 for facial expression, 2 for body language and 0 for consolability. Which documentation is most accurate?
+### Q023. An older patient with advanced dementia cannot reliably self-report pain. Before prescribed analgesia, PAINAD during a routine assisted transfer is 6. At the planned reassessment after analgesia, the nurse records PAINAD 2 while the patient rests quietly in bed. No new acute instability is present. Which documentation and follow-up best evaluate the response to treatment?
 
 **Candidate ID:** GER-M01-023 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** PAINAD 4, with no further assessment
-- **B.** PAINAD 8, equivalent to a verbal pain intensity of 8/10
-- **C.** PAINAD 10, confirming the anatomical source of pain
-- **D.** PAINAD 6, indicating observed behaviours that require clinical interpretation
+- **A.** Document a four-point reduction as definitive analgesic efficacy and discontinue further behavioural assessment
+- **B.** Record the resting score as a verbal pain rating of two and base subsequent dosing on that rating
+- **C.** Use the pre-treatment transfer score as current pain severity because activity reveals more behaviours
+- **D.** Document both observation contexts and reassess during comparable safe care activity, alongside clinical findings
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. PAINAD 6, indicating observed behaviours that require clinical interpretation**
+**Correct answer: D. Document both observation contexts and reassess during comparable safe care activity, alongside clinical findings**
 
-**A. Incorrect:** Scores add karne par 4 nahi aata. Aur low score bhi pain ke cause ya absence ko final confirm nahi karta.
+**A. Incorrect:** Four points ka difference calculation mein sahi hai, lekin pehla observation transfer ke samay aur doosra rest mein hua. Context alag hone ki wajah se change ko sirf analgesia ka effect confirm nahi kar sakte.
 
-**B. Incorrect:** Total 8 nahi hai. Behavioural tool ka score direct patient-reported numeric intensity ke barabar assume nahi karna chahiye.
+**B. Incorrect:** PAINAD observed behaviours ka score hai. Yeh patient ke khud bataye pain intensity ke numeric score ke barabar automatically nahi hota. Medicine decisions authorized clinical plan aur comprehensive assessment se hone chahiye.
 
-**C. Incorrect:** Maximum score 10 ho sakta hai, lekin is case ka total 6 hai. PAINAD se anatomical source confirm nahi hota.
+**C. Incorrect:** Movement ke samay pain behaviours zyada nazar aa sakte hain, lekin purana score current patient state ka measurement nahi hai. Response evaluate karne ke liye naya assessment zaroori hai.
 
-**D. Correct:** Calculation 1 + 2 + 1 + 2 + 0 = 6 hai. PAINAD observed behaviours ko summarize karta hai. Nurse pain ke possible causes, other distress aur treatment response ko saath mein assess karti hai.
+**D. Correct:** Dono scores aur observation conditions record karo. Jab routine care mein safe aur appropriate ho, comparable assisted activity ke dauran reassess karo. Patient ki possible self-report, observed behaviour, comfort, function aur medicine ke adverse effects bhi evaluate karo. Sirf score compare karne ke liye unsafe ya unnecessary painful movement mat karwao.
 
-**Exam clue:** PAINAD components add karo, self-reported NRS ke saath automatically equate mat karo.
+**Exam clue:** PAINAD response compare karte samay observation context record karo. Behavioural score ko self-reported intensity mat samjho.
 
-**Clinical reference:** https://hign.org/consultgeri/try-this-series/assessing-pain-older-adults-dementia
+**Clinical reference:** https://hign.org/consultgeri/try-this-series/assessing-pain-older-adults-dementia and https://pmc.ncbi.nlm.nih.gov/articles/PMC9828226/
 
 **Video evidence:** Specific question-level video pending.
 
