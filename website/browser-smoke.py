@@ -224,7 +224,25 @@ def verify_video_folders(page):
         assert done.bounding_box()["height"]>=43
         assert row.evaluate("e=>Math.abs(e.querySelector('.video-watch-link').getBoundingClientRect().top-e.querySelector('.video-done-toggle').getBoundingClientRect().top)<e.querySelector('.video-watch-link').getBoundingClientRect().height")
         saved_before=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>k!=='nursing-video-done-v1'))")
+        video_status=page.locator(".progress-video-summary .video-overall-status")
+        completed_before=int(video_status.get_attribute("data-video-completed"))
+        folder_status=folder.locator(":scope > summary [data-video-progress]")
+        topic_status=topic.locator(":scope > summary [data-video-progress]")
+        folder_before=int(folder_status.get_attribute("data-video-completed"))
+        topic_before=int(topic_status.get_attribute("data-video-completed"))
+        metrics_page=page.context.new_page()
+        metrics_page.goto(page.url.split("?")[0]+"?metrics=1&chapter=Nursing-Foundations")
+        tile=metrics_page.locator("#metrics-totals [data-category=videos]")
+        expect(tile).to_be_visible(timeout=30000)
+        metric_status=tile.locator(".video-overall-status")
+        expect(metric_status).to_have_attribute("data-video-total",str(page.evaluate("async()=>new Set((await getMetrics()).videoCatalog['Nursing-Foundations'].map(v=>v.id)).size")))
+        metric_before=int(metric_status.get_attribute("data-video-completed"))
+        expect(tile.get_by_role("link",name="My videos")).to_have_attribute("href","./?progress=1&kind=videos&chapter=Nursing-Foundations")
         done.click()
+        expect(video_status).to_have_attribute("data-video-completed",str(completed_before+1))
+        expect(folder_status).to_have_attribute("data-video-completed",str(folder_before+1))
+        expect(topic_status).to_have_attribute("data-video-completed",str(topic_before+1))
+        expect(metric_status).to_have_attribute("data-video-completed",str(metric_before+1))
         expect(done).to_have_attribute("aria-pressed","true")
         assert page.evaluate("id=>JSON.parse(localStorage.getItem('nursing-video-done-v1')).includes(id)",vid)
         assert abs(row.bounding_box()["height"]-height)<2
@@ -236,6 +254,11 @@ def verify_video_folders(page):
             assert other.evaluate("id=>loadVideoDone().has(id)",vid)
             other.close()
         done.click()
+        expect(video_status).to_have_attribute("data-video-completed",str(completed_before))
+        expect(folder_status).to_have_attribute("data-video-completed",str(folder_before))
+        expect(topic_status).to_have_attribute("data-video-completed",str(topic_before))
+        expect(metric_status).to_have_attribute("data-video-completed",str(metric_before))
+        metrics_page.close()
         expect(done).to_have_attribute("aria-pressed","false")
         assert not page.evaluate("id=>JSON.parse(localStorage.getItem('nursing-video-done-v1')).includes(id)",vid)
         assert page.evaluate("()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>k!=='nursing-video-done-v1'))")==saved_before
@@ -511,8 +534,8 @@ try:
             ready(page)
         print(f"All {count} chapter pages loaded in Chromium", flush=True)
         page.goto(base+"?metrics=1&chapter=Nursing-Foundations")
-        expect(page.locator("#metrics-totals .metric-tile")).to_have_count(6,timeout=30000)
-        verify_ambient_cards(page,"#metrics-totals .metric-tile",6)
+        expect(page.locator("#metrics-totals .metric-tile")).to_have_count(7,timeout=30000)
+        verify_ambient_cards(page,"#metrics-totals .metric-tile",7)
         expect(page.locator(".mock-draft-total")).to_have_count(0)
         expect(page.locator("#metrics-method")).to_have_count(0)
         expect(page.locator("#metrics-chapter")).to_have_value("Nursing-Foundations")
@@ -759,7 +782,10 @@ try:
         expect(page.locator(".review-option.correct-choice")).to_contain_text("Correct answer")
         expect(page.locator(".answer-comparison")).to_contain_text("Your answer: A")
         expect(page.locator(".answer-comparison")).to_contain_text("Correct answer: B")
-        print("Incorrect answer highlighting, negative marking and saved attempt resume passed.",flush=True)
+        archived_scores=page.evaluate("(p)=>readHistoryRows().filter(r=>r.path===p&&r.mode==='timed').map(r=>r.score)",sample)
+        assert len(archived_scores)==2 and abs(min(archived_scores)+1/3)<1e-8 and max(archived_scores)==1
+        assert page.evaluate("(p)=>readHistoryRows().filter(r=>r.path===p&&r.mode==='learning').length",sample)==1
+        print("Incorrect answer highlighting, negative marking, retained score history and saved attempt resume passed.",flush=True)
         # Learning mode must not replace the saved timed result.
         saved_before=page.evaluate("(p)=>localStorage.getItem('nursing-attempt-v1:'+p)",sample)
         page.get_by_role("button",name="Back to study material").click()
@@ -1085,8 +1111,8 @@ try:
                 no_overflow(mobile)
                 expect(mobile.locator(".metric-chapter")).to_have_count(0)
                 expect(mobile.locator("#metrics-list")).to_have_count(0)
-                expect(mobile.locator("#metrics-totals .metric-tile")).to_have_count(6)
-                verify_ambient_cards(mobile,"#metrics-totals .metric-tile",6)
+                expect(mobile.locator("#metrics-totals .metric-tile")).to_have_count(7)
+                verify_ambient_cards(mobile,"#metrics-totals .metric-tile",7)
                 no_overflow(mobile)
                 expect(mobile.locator("#metrics-filter-panel")).to_be_hidden()
                 icon=mobile.locator("#metrics-filter-toggle")
@@ -1311,6 +1337,66 @@ try:
             assert audit_page.evaluate("(p)=>JSON.parse(localStorage.getItem('nursing-attempt-v1:'+p)).selected['7-6']==='B'",legacy_path)
             no_overflow(audit_page)
             print(f"Informatics versioned bank history, saved attempt, bookmark, revision and inventory passed at {width}x{height}.",flush=True)
+            # Study insights: independently exercise new UI with synthetic, browser-local data.
+            audit_page.goto(base+"?"+urlencode({"doc":sample}),wait_until="domcontentloaded")
+            ready(audit_page)
+            fixture2=audit_page.evaluate("""async p=>{
+              const items=parseBank(await read(p)).items,d=emptyRoutine(),day=localDay();
+              const answers=Object.fromEntries(items.slice(0,5).map(q=>[q.id,[...'ABCD'].find(a=>a!==q.key)]));
+              updateRoutine(d,p,items,answers,day);
+              localStorage.setItem(routineKey,JSON.stringify(d));
+              const attempt={signature:bankSignature(items),selected:{[items[0].id]:items[0].key},at:0,deadline:Date.now()+600000,penalty:0,finished:true};
+              localStorage.setItem('nursing-attempt-v1:'+p,JSON.stringify(attempt));
+              return {counts:difficultyCounts(items),attempt:JSON.stringify(attempt)};
+            }""",sample)
+            audit_page.reload(wait_until="domcontentloaded")
+            ready(audit_page)
+            difficulty=audit_page.get_by_role("combobox",name="Learning difficulty")
+            expect(difficulty.locator("option[value=all]")).to_have_text(f"All ({fixture2['counts']['all']})")
+            expect(difficulty.locator("option[value=easy]")).to_have_text(f"Easy ({fixture2['counts']['easy']})")
+            difficulty.select_option("easy")
+            audit_page.get_by_role("button",name="Learn with instant feedback").click()
+            expect(audit_page.locator(".question-meta h3")).to_have_text(f"Question 1 / {fixture2['counts']['easy']}")
+            expect(audit_page.locator(".question-stem .difficulty-label[data-level=easy]")).to_be_visible()
+            audit_page.get_by_role("button",name="Exit learning").click()
+            assert audit_page.evaluate("(p)=>readHistoryRows().filter(r=>r.path===p&&r.completedAt===null&&r.score===1).length",sample)==1
+            assert audit_page.evaluate("(p)=>localStorage.getItem('nursing-attempt-v1:'+p)",sample)==fixture2["attempt"]
+            audit_page.goto(base,wait_until="domcontentloaded")
+            weak=audit_page.locator("#weak-topics-panel")
+            score_history=audit_page.locator("#test-history-panel")
+            for theme in ("light","dark"):
+                audit_page.evaluate("(t)=>localStorage.setItem('nursing-theme',t)",theme)
+                audit_page.reload(wait_until="domcontentloaded")
+                expect(audit_page.locator("html")).to_have_attribute("data-theme",theme)
+                for panel in (audit_page.locator("#weak-topics-panel"), audit_page.locator("#test-history-panel")):
+                    expect(panel).not_to_have_attribute("open","")
+                    expect(panel.locator(".study-panel-body")).to_be_hidden()
+                    expect(panel.locator(".insight-count")).to_be_visible()
+                    panel.locator("summary").click()
+                    expect(panel).to_have_attribute("open","")
+                    expect(panel.locator(".insight-card").first).to_be_visible()
+                    assert panel.locator(".insight-card").first.bounding_box()["height"] <= 240
+                    assert panel.locator(".insight-metric").evaluate_all("els=>new Set(els.map(e=>getComputedStyle(e).backgroundColor)).size >= 2")
+                    assert panel.locator("summary").bounding_box()["height"]>=44
+                    panel.locator("summary").click()
+                    expect(panel.locator(".study-panel-body")).to_be_hidden()
+                    panel.locator("summary").click()
+                    expect(panel.locator(".insight-card").first).to_be_visible()
+                no_overflow(audit_page)
+                print(f"Compact study insights {theme} {width}x{height}: collapsed defaults, count, color, size and reversible disclosure passed.",flush=True)
+            expect(weak).to_contain_text("0 / 5 correct")
+            expect(score_history).to_contain_text("Date not recorded")
+            expect(score_history).to_contain_text("Score 1.00 / 44")
+            score_history.locator("select").select_option("Mock test")
+            expect(score_history).to_contain_text("No saved session scores yet")
+            score_history.locator("select").select_option("MCQ practice")
+            expect(score_history).to_contain_text("Score 1.00 / 44")
+            no_overflow(audit_page)
+            weak.get_by_role("link",name="Practise this topic").click()
+            expect(audit_page.locator("#practice[data-view=practice][data-learning=true]")).to_be_visible(timeout=30000)
+            expect(audit_page.locator(".question-meta h3")).to_have_text("Question 1 / 5")
+            no_overflow(audit_page)
+            print(f"Weak topic direct practice, difficulty counts/filter, archived legacy score and category history passed at {width}x{height}.",flush=True)
             audit.close()
         browser.close()
         print("Desktop/mobile integration, real diagram, hidden answers, score, bookmark reload, and timer expiry passed.", flush=True)
