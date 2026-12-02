@@ -450,6 +450,7 @@ with sync_playwright() as p:
         expect(page.locator(".performance-period[data-period=daily] .period-accuracy .period-badge-value")).to_have_text("—")
         assert page.locator(".hero").bounding_box()["height"]<=(300 if width<600 else 240)
         assert page.locator("#performance-panel").bounding_box()["y"]<page.locator("#daily-study").bounding_box()["y"]
+        assert page.evaluate("()=>{const a=document.querySelector('#performance-panel'),b=document.querySelector('#daily-panel'),w=document.querySelector('#weak-topics-panel'),h=document.querySelector('#test-history-panel');return a.nextElementSibling===b&&!!(b.compareDocumentPosition(w)&Node.DOCUMENT_POSITION_FOLLOWING)&&!!(w.compareDocumentPosition(h)&Node.DOCUMENT_POSITION_FOLLOWING)}")
         expect(page.locator(".daily-week-details")).to_have_attribute("open","")
         expect(page.locator(".study-day.today")).to_be_visible()
         expect(page.locator(".week-highlights .week-highlight")).to_have_count(3)

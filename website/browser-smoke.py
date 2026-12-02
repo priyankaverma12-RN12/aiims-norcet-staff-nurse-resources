@@ -451,6 +451,7 @@ try:
         expect(page.locator(".performance-period[data-period=daily] strong")).to_have_text("0")
         assert page.locator(".hero").bounding_box()["height"]<=240
         assert page.locator("#performance-panel").bounding_box()["y"]<page.locator("#daily-study").bounding_box()["y"]
+        assert page.evaluate("()=>{const a=document.querySelector('#performance-panel'),b=document.querySelector('#daily-panel'),w=document.querySelector('#weak-topics-panel'),h=document.querySelector('#test-history-panel');return a.nextElementSibling===b&&!!(b.compareDocumentPosition(w)&Node.DOCUMENT_POSITION_FOLLOWING)&&!!(w.compareDocumentPosition(h)&Node.DOCUMENT_POSITION_FOLLOWING)}")
         expect(page.locator(".daily-week-details")).to_have_attribute("open","")
         expect(page.locator(".study-day.today")).to_be_visible()
         expect(page.locator(".week-highlights .week-highlight")).to_have_count(3)
@@ -949,6 +950,7 @@ try:
                 assert mobile.locator(".hero-actions .cta").bounding_box()["height"]>=43
                 assert mobile.locator(".hero-secondary").bounding_box()["height"]>=43
                 assert mobile.locator("#performance-panel").bounding_box()["y"]<mobile.locator("#daily-study").bounding_box()["y"]
+                assert mobile.evaluate("()=>{const a=document.querySelector('#performance-panel'),b=document.querySelector('#daily-panel'),w=document.querySelector('#weak-topics-panel'),h=document.querySelector('#test-history-panel');return a.nextElementSibling===b&&!!(b.compareDocumentPosition(w)&Node.DOCUMENT_POSITION_FOLLOWING)&&!!(w.compareDocumentPosition(h)&Node.DOCUMENT_POSITION_FOLLOWING)}")
                 assert mobile.locator(".daily-milestones").evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")==2
                 expect(mobile.locator(".daily-week-details")).to_have_attribute("open","")
                 expect(mobile.locator(".study-day.today")).to_be_visible()
