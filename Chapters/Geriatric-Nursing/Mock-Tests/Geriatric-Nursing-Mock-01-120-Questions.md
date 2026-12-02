@@ -913,22 +913,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-032 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** The acute disease markers prove that independent function is restored
-- **B.** The functional decline needs explicit assessment, rehabilitation planning and safe discharge support
-- **C.** All dependence is irreversible once it occurs during hospitalization
-- **D.** The patient's new dependence should be ignored because it is not a laboratory abnormality
+- **A.** Use improved disease markers to plan discharge and repeat the functional assessment at the first community visit
+- **B.** Compare task-specific function with baseline, assess reversible contributors and coordinate rehabilitation and safe discharge support
+- **C.** Document current dependence and arrange daily assistance without reviewing the change from admission function
+- **D.** Arrange transfer rehabilitation and defer assessment of dressing ability until the first scheduled outpatient review
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. The functional decline needs explicit assessment, rehabilitation planning and safe discharge support**
+**Correct answer: B. Compare task-specific function with baseline, assess reversible contributors and coordinate rehabilitation and safe discharge support**
 
-**A. Incorrect:** Laboratory ya disease markers improve hone se daily function necessarily recover nahi hota. Dressing aur transfer ability ko separately assess karna chahiye.
+**A. Incorrect:** Disease markers acute illness ki recovery batate hain, lekin independent dressing aur transfers ki guarantee nahi dete. Community visit tak assessment delay karne se discharge par unsafe assistance needs miss ho sakti hain.
 
-**B. Correct:** Hospital stay mein illness aur inactivity se daily activities ki ability kam ho sakti hai. Nurse actual functional loss document karti hai, possible reversible causes evaluate karwati hai aur rehab aur discharge assistance arrange karti hai.
+**B. Correct:** Admission aur current task performance compare karne se nayi functional decline identify hoti hai. Reversible causes jaise pain, weakness, medicine effects aur inactivity ko assess karwana, rehabilitation coordinate karna aur discharge support confirm karna zaroori hai. Acute disease recovery ko function ka substitute nahi banana chahiye.
 
-**C. Incorrect:** Hospital-associated decline ka kuch part appropriate rehabilitation se improve ho sakta hai. Recovery ki extent individual factors par depend karti hai.
+**C. Incorrect:** Current dependence document karna useful hai, lekin admission baseline se compare na karne par hospital ke dauran change aur potentially reversible factors miss ho sakte hain. Assistance aur rehabilitation needs dono assess karo.
 
-**D. Incorrect:** New dependence patient safety aur home care needs ko affect karti hai. Yeh laboratory abnormality na hone ke bawajood important outcome hai.
+**D. Incorrect:** Transfer rehabilitation helpful hai, lekin dressing bhi basic ADL hai. Dono activities ko discharge se pehle assess karne se actual assistance aur rehabilitation plan ban sakta hai.
 
 **Exam clue:** Clinical recovery aur functional recovery ko separately assess karo.
 
@@ -1961,22 +1961,22 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-068 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Use chronological age alone as the estimated time available to benefit
-- **B.** Use a normal tumour marker result as proof of long-term survival from other diseases
-- **C.** Consider validated noncancer life-expectancy estimates alongside treatment time to benefit, burdens and patient preferences
-- **D.** Exclude the patient from treatment solely because a chronic illness is present
+- **A.** Compare age-specific population survival with the treatment horizon and use current function to plan supportive services
+- **B.** Compare cancer-specific survival with the treatment horizon and use predicted treatment toxicity to estimate overall benefit
+- **C.** Compare applicable noncancer prognosis and time to benefit while discussing treatment burdens and the patient's functional priorities
+- **D.** Compare current performance status with comorbidity count and use these findings to estimate the treatment's long-term benefit
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Consider validated noncancer life-expectancy estimates alongside treatment time to benefit, burdens and patient preferences**
+**Correct answer: C. Compare applicable noncancer prognosis and time to benefit while discussing treatment burdens and the patient's functional priorities**
 
-**A. Incorrect:** Same age ke do patients ki general health aur competing mortality risks different ho sakte hain. Sirf age se individual life expectancy accurately decide nahi hoti.
+**A. Incorrect:** Age-based population estimates context de sakte hain, lekin advanced nonmalignant disease aur individual health status ke competing mortality risk ko adequately capture nahi karte. Patient ki function-related preference bhi shared decision ka part hai.
 
-**B. Incorrect:** Tumour marker cancer-related information de sakta hai, lekin nonmalignant diseases se mortality ka complete estimate nahi hai. Normal result future survival guarantee nahi karta.
+**B. Incorrect:** Cancer-specific survival aur toxicity estimates useful hain, lekin noncancer causes se expected survival ka alag assessment bhi chahiye jab benefit kai saal baad aane wala ho. Dono risks ko integrate karna chahiye.
 
-**C. Correct:** Agar benefit ka time horizon lamba hai, toh noncancer health conditions se expected survival aur competing risks ko consider karna important hai. ASCO validated prognosis tools ka use suggest karta hai jab applicable hon. Estimate uncertainty ke saath discuss hona chahiye. Nurse patient priorities aur functional concerns document kare aur oncology team ke shared decision process mein support kare. Yeh automatic refusal ya approval rule nahi hai.
+**C. Correct:** Applicable validated prognosis tool se noncancer life expectancy ka estimate treatment ke time to benefit se compare karne mein help mil sakti hai. Treatment burden aur patient ke function-related goals bhi discuss karo. Estimate uncertain hota hai, automatic refusal ya approval rule nahi. Nurse priorities document karke oncology team ke shared decision ko support kare.
 
-**D. Incorrect:** Chronic illness ke presence se automatic exclusion justified nahi hota. Benefits, treatment burden, risks aur patient goals ko jointly evaluate karna chahiye.
+**D. Incorrect:** Performance status aur comorbidities important inputs hain, lekin inko alone dekhne se delayed benefit aur competing mortality ka structured estimate establish nahi hota. Suitable validated prognosis tools aur individualized discussion additional context dete hain.
 
 **Exam clue:** Competing risks and time to benefit inform individualized decisions, not age alone.
 
