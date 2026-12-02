@@ -880,30 +880,30 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q031. An older patient uses compatible hearing aids but cannot follow a clinic presentation because the speaker is far away and room noise is prominent. Which technology is most directly intended to improve access to the speaker's voice in this situation?
+### Q031. An older patient uses hearing aids and a compatible remote microphone worn by the presenter during a group education session. The patient now understands the distant presenter but misses questions from people sitting nearby. The hearing aids support simultaneous local and remote microphone input. Which nursing plan best addresses both communication needs?
 
 **Candidate ID:** GER-M01-031 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** A compatible remote microphone system positioned near the speaker
-- **B.** A personal amplifier with its microphone near the listener
-- **C.** A hearing aid program emphasizing sounds from nearby talkers
-- **D.** A telephone streaming accessory connected to the patient's phone
+- **A.** Coordinate audiology review of both microphone inputs and reassess near and distant speech understanding
+- **B.** Increase remote microphone input further and reassess the clarity of the presenter's speech alone
+- **C.** Disconnect remote microphone input and reassess nearby speech using the hearing aid microphones alone
+- **D.** Increase hearing aid volume uniformly and reassess the patient's overall perception of sound loudness
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. A compatible remote microphone system positioned near the speaker**
+**Correct answer: A. Coordinate audiology review of both microphone inputs and reassess near and distant speech understanding**
 
-**A. Correct:** Speaker ke paas microphone se voice capture hoti hai aur compatible receiver ya hearing aid tak signal pahunchta hai. Distance aur room noise ka effect kam ho sakta hai. Audiology team compatibility aur real listening benefit check karti hai.
+**A. Correct:** Presenter ke paas remote microphone hone se distance aur background noise ka effect kam ho sakta hai. Lekin agar remote signal local microphone ke signal par bahut dominate kare, toh paas baithe logon ki baat samajhna mushkil ho sakta hai. Audiology team compatible device mein dono inputs ka balance aur suitable settings assess kar sakti hai. Nurse near aur distant speech ki understanding, comfort aur patient ki actual communication needs ko dobara assess karti hai. Zarurat par presenter se nearby questions repeat karwane ka arrangement bhi helpful hai.
 
-**B. Incorrect:** Listener ke paas microphone nearby sounds ko amplify kar sakta hai, lekin distant speaker ke voice signal ko room noise se alag capture karna is setup ka main benefit nahi hai.
+**B. Incorrect:** Remote signal aur badhane se presenter ki voice ko priority mil sakti hai, lekin nearby speech ki existing difficulty solve hona zaroori nahi. Sirf presenter ki clarity check karne se doosri communication need assess nahi hoti.
 
-**C. Incorrect:** Directional program kuch environments mein speech samajhne mein help kar sakta hai, lekin distant speaker ke paas microphone placement ka advantage provide nahi karta.
+**C. Incorrect:** Local microphones alone nearby talkers ke liye useful ho sakte hain, lekin remote input hatane se distant presenter ki speech samajhne mein jo benefit mila tha, woh kam ho sakta hai. Dono needs ko assess karna chahiye.
 
-**D. Incorrect:** Phone streaming accessory phone ka audio deliver kar sakta hai. Clinic ke distant presenter ki voice capture karne ke liye suitable microphone link chahiye.
+**D. Incorrect:** Overall volume badhane se speech aur background noise dono louder ho sakte hain. Loudness aur speech understanding ek hi cheez nahi hain. Input balance aur listening benefit ki targeted assessment zyada appropriate hai.
 
-**Exam clue:** Distance aur background noise ke liye assistive listening technology socho.
+**Exam clue:** Remote aur local microphone ke benefits ko patient ki alag listening situations mein assess karo.
 
-**Clinical reference:** https://www.nice.org.uk/guidance/ng98/chapter/recommendations
+**Clinical reference:** https://www.nice.org.uk/guidance/ng98/chapter/recommendations and https://pubmed.ncbi.nlm.nih.gov/30322342/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC6194921/
 
 **Video evidence:** Specific question-level video pending.
 
@@ -2864,30 +2864,30 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q099. An older adult completes the ICIQ-UI Short Form. The three scored items have values of 4 for leakage frequency, 4 for amount and 7 for interference with everyday life. Which documentation correctly combines the score with its clinical meaning?
+### Q099. An older adult completes the ICIQ-UI Short Form before and after a continence care intervention. At baseline, the three scored items for leakage frequency, amount and daily-life impact are 4, 4 and 3. At follow-up, the respective scores are 2, 2 and 7. Both assessments use the same validated form. Which interpretation should guide the nursing review?
 
 **Candidate ID:** GER-M01-099 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** 15 out of 21, reflecting leakage burden and daily-life impact
-- **B.** 11 out of 21, combining all three scored responses
-- **C.** 15 out of 21, identifying the specific type of incontinence
-- **D.** 8 out of 21, summarizing the complete patient-reported burden
+- **A.** Both totals are 11 — explore increased daily-life impact despite improved leakage responses
+- **B.** Both totals are 11 — conclude that all symptom dimensions remained unchanged
+- **C.** Follow-up total is 4 — conclude that the overall continence burden improved
+- **D.** Follow-up total is 11 — identify the specific incontinence type from that score
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. 15 out of 21, reflecting leakage burden and daily-life impact**
+**Correct answer: A. Both totals are 11 — explore increased daily-life impact despite improved leakage responses**
 
-**A. Correct:** 4 plus 4 plus 7 equals 15. ICIQ-UI SF ka total range 0 se 21 hai. Yeh leakage frequency, amount aur daily life par reported impact ko capture karta hai. Follow-up mein comparable scores useful hain, lekin cause determine karne ke liye further assessment chahiye.
+**A. Correct:** Baseline total 4 + 4 + 3 = 11 hai aur follow-up total 2 + 2 + 7 = 11 hai. Leakage frequency aur amount ke reported scores kam hue hain, lekin daily life par impact ka score badh gaya hai. Same total alag symptom patterns ko chhupa sakta hai. Nurse patient se poochti hai ki activities, comfort ya participation par kya asar pad raha hai aur uske hisaab se care plan review karti hai. Sirf score se incontinence ka cause confirm nahi hota.
 
-**B. Incorrect:** 11 tab milta hai jab ek 4 aur 7 add kiye jate hain. Teesra scored item omit ho gaya hai. Isliye yeh tino responses ka total nahi hai.
+**B. Incorrect:** Total same hai, lekin individual responses change hue hain. Frequency aur amount ke scores kam hue hain aur impact score badha hai. Isliye har dimension unchanged bolna galat hai.
 
-**C. Incorrect:** 15 calculation sahi hai, lekin total se incontinence ka specific type establish nahi hota. Type aur cause ko samajhne ke liye symptom history aur appropriate clinical assessment chahiye.
+**C. Incorrect:** 2 + 2 = 4 sirf frequency aur amount ka sum hai. Daily-life impact ke 7 points bhi total mein include hote hain. Follow-up total 11 hai aur patient ki reported impact concern abhi review karni chahiye.
 
-**D. Incorrect:** 4 plus 4 se 8 milta hai. Lekin daily-life interference ke 7 points bhi total mein add karne hote hain. Isliye 8 complete symptom burden ka score nahi hai.
+**D. Incorrect:** Total 11 calculate karna sahi hai, lekin ICIQ-UI SF ka total incontinence ka specific type diagnose nahi karta. Symptom history aur appropriate clinical assessment alag se chahiye.
 
-**Exam clue:** Add all three scored ICIQ-UI SF items; the total measures symptom burden, not etiology.
+**Exam clue:** Same total score ke andar bhi individual symptom aur impact responses change ho sakte hain.
 
-**Clinical reference:** https://iciq.net/iciq-ui-sf
+**Clinical reference:** https://iciq.net/iciq-ui-sf and https://www.sralab.org/rehabilitation-measures/international-consultation-incontinence-questionnaire-short-form
 
 **Video evidence:** Specific question-level video pending.
 
