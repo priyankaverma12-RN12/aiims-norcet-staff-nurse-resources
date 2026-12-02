@@ -16,6 +16,8 @@ AIIMS NORCET, HP Staff Nurse aur desh bhar ke central, state aur institutional n
 
 **23,891 available question slots · 20,669 topic MCQs · 36 chapters**
 
+**National publication mission: 40,000+ quality-validated live question slots.** The milestone replaces 30,000; progress uses the verified live inventory, not unpublished drafts. AIIMS NORCET, HP Staff Nurse and all India Staff Nurse/Nursing Officer examinations remain equal primary priorities. See [Issue #72](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/issues/72) for the latest verified checkpoint.
+
 | Question category | Published slots |
 |---|---:|
 | Topic MCQs | 20,669 |
