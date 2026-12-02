@@ -28,7 +28,17 @@ Sodium bahut kam ho toh water brain cells mein ja sakta hai aur swelling ho sakt
 
 ### Acid-base
 
-pH kam hai, isliye blood acidic hai. Bicarbonate kam hai aur CO2 bhi kam hai. Main problem metabolic acidosis hai aur lungs CO2 nikaalkar compensate kar rahe hain.
+Agar blood ka pH kam hai aur bicarbonate (HCO3) bhi kam hai, toh metabolic acidosis ko consider karo. Lungs zyada carbon dioxide nikaalkar pH ko normal ki taraf laane ki koshish karte hain. Lekin PaCO2 kam hone se akele yeh confirm nahi hota ki respiratory compensation appropriate hai.
+
+**Expected compensation kaise check karein:** Metabolic acidosis mein Winter's formula se expected arterial PaCO2 estimate karte hain: 1.5 × HCO3 (mmol/L) + 8 ± 2 mmHg. Maan lo HCO3 16 mmol/L hai. Expected PaCO2 32 ± 2 mmHg, yaani 30–34 mmHg hai.
+
+- Measured PaCO2 32 mmHg ho toh respiratory response expected range mein hai. Isse doosra metabolic disorder exclude nahi hota.
+- Measured PaCO2 38 mmHg ho toh expected range se zyada hai. Saath mein respiratory acidosis ya inadequate ventilation ka concern hota hai.
+- Measured PaCO2 25 mmHg ho toh expected range se kam hai. Saath mein respiratory alkalosis ka concern hota hai.
+
+Nurse ABG (arterial blood gas), breathing pattern, oxygenation, clinical condition aur electrolyte results ko saath dekhkar abnormal findings promptly report karti hai. Formula clinical assessment ya cause-specific treatment ka substitute nahi hai.
+
+**Clinical reading:** [Merck Manual — expected compensation table](https://www.merckmanuals.com/professional/multimedia/table/primary-changes-and-compensations-in-simple-acid-base-disorders) and [Mixed Acid-Base Disturbances: Core Curriculum 2025](https://www.sciencedirect.com/science/article/pii/S0272638625009072). [Existing ABG practice](../MCQs/03-ABG-Sampling-and-Interpretation-32-MCQs.md) aur [fluid therapy practice](../MCQs/04-Fluid-Therapy-and-Acid-Base-Application-32-MCQs.md) se revise karo. Specific question-solving video verification pending hai.
 
 ## Sources
 
