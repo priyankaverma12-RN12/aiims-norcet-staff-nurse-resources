@@ -3463,30 +3463,30 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q120. A research protocol uses a 40-deficit frailty index and permits up to three missing deficit measurements per participant. It calculates the index from observed deficits only. For an older participant, 10 measured deficits are present, 28 measured deficits are absent and two measurements are missing. Which frailty index should the nurse researcher record to two decimal places?
+### Q120. A research protocol uses a 40-deficit frailty index, assigns 1 to a full deficit and 0.5 to a partial deficit, excludes records with more than three missing measurements, and divides the deficit sum by the number observed. Participant X has 8 full, 4 partial, 26 absent and 2 missing deficits. Participant Y has 12 full, 24 absent and 4 missing deficits. Which entry should the nurse researcher make, with any calculated score rounded to two decimal places?
 
 **Candidate ID:** GER-M01-120 | **Difficulty:** Difficult | **Priority:** Moderate | **Provenance:** Original mock candidate
 
-- **A.** 0.25
-- **B.** 0.30
-- **C.** 0.74
-- **D.** 0.26
+- **A.** X: 0.25, Y: 0.30
+- **B.** X: 0.32, Y: excluded
+- **C.** X: 0.26, Y: 0.33
+- **D.** X: 0.26, Y: excluded
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. 0.26**
+**Correct answer: D. X: 0.26, Y: excluded**
 
-**A. Incorrect:** 0.25 tab milta hai jab 10 ko poore 40 se divide karte hain. Is protocol mein missing items ko denominator mein include nahi karna hai, kyunki unki status unknown hai.
+**A. Incorrect:** X ka weighted sum 8 + (4 × 0.5) = 10 hai. Lekin 10 ko poore 40 se divide karna galat hai, kyunki do deficits ki information missing hai. Y mein chaar missing measurements allowed limit se zyada hain, isliye 12/40 ka score record nahi karna chahiye.
 
-**B. Incorrect:** 0.30 tab milta hai jab do missing deficits ko present maan kar 12 ko 40 se divide karte hain. Protocol aisa assumption allow nahi karta.
+**B. Incorrect:** Y ko exclude karna sahi hai. Lekin X mein chaar partial deficits ko full deficit maan kar 12/38 calculate karne se score zyada ho jata hai. Protocol ke hisaab se partial deficit ko aadha point milta hai.
 
-**C. Incorrect:** 0.74 approximately 28 divided by 38 hai. Ismein denominator observed items ka hai, lekin numerator galat hai kyunki yeh absent deficits ka proportion hai.
+**C. Incorrect:** X ka score sahi hai. Y ke observed 36 items se 12/36 calculate karna mathematically possible hai, lekin protocol chaar missing measurements wale record ko allow nahi karta. Isliye Y ka score analysis mein include nahi karna chahiye.
 
-**D. Correct:** Do missing measurements allowed limit ke andar hain. Observed denominator 10 + 28 = 38 hai. Present deficits 10 hain. Frailty index 10/38 = 0.26316, jo do decimal tak 0.26 hai. Yeh hypothetical research protocol ka score hai, kisi universal clinical cutoff ka claim nahi.
+**D. Correct:** Pehle dono records ki eligibility check karo. X mein do measurements missing hain, jo allowed limit ke andar hain. Weighted sum 8 + (4 × 0.5) = 10 hai aur observed denominator 38 hai. Frailty index 10/38 = 0.26316 hai, jo round karne par 0.26 hota hai. Y mein chaar missing measurements hain, isliye record is hypothetical protocol ke analysis mein eligible nahi hai. Yeh study-specific calculation hai, universal clinical cutoff nahi.
 
-**Exam clue:** Missing-data rule follow karo: observed deficit sum / observed eligible items.
+**Exam clue:** Pehle missing-data eligibility check karo, phir observed items par weighted deficit score calculate karo.
 
-**Clinical reference:** https://bmjopen.bmj.com/content/13/7/e071842
+**Clinical reference:** https://bmjopen.bmj.com/content/13/7/e071842 and https://academic.oup.com/ageing/article/52/12/afad221/7479754
 
 **Video evidence:** Specific question-level video pending.
 
