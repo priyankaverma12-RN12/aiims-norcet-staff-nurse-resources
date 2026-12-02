@@ -271,20 +271,25 @@ def verify_video_folders(page):
         assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
     toggle.click()
     # Status filters operate on unique video IDs, not question completion.
+    original_chapter=page.locator("#progress-chapter").input_value()
     page.locator("#progress-chapter").select_option("Nursing-Foundations")
     total=page.evaluate("async()=>new Set((await getMetrics()).videoCatalog['Nursing-Foundations'].map(v=>v.id)).size")
     expect(page.locator("#progress-status")).to_have_text(f"{total} linked videos")
     page.locator("#progress-filter").select_option("done")
     expect(page.locator("#progress-status")).to_have_text("0 linked videos")
     expect(page.get_by_text("No matching videos.",exact=True)).to_be_visible()
-    page.evaluate("id=>setVideoDone(id,true)",vid)
+    other=page.context.new_page()
+    other.goto(page.url.split("?")[0]+"?metrics=1&chapter=Nursing-Foundations")
+    expect(other.locator("#metrics-totals [data-category=videos]")).to_be_visible(timeout=30000)
+    other.evaluate("id=>setVideoDone(id,true)",vid)
     expect(page.locator("#progress-status")).to_have_text("1 linked videos")
     page.locator("#progress-filter").select_option("pending")
     expect(page.locator("#progress-status")).to_have_text(f"{total-1} linked videos")
-    page.evaluate("id=>setVideoDone(id,false)",vid)
+    other.evaluate("id=>setVideoDone(id,false)",vid)
     expect(page.locator("#progress-status")).to_have_text(f"{total} linked videos")
+    other.close()
     page.locator("#progress-filter").select_option("")
-    page.locator("#progress-chapter").select_option("")
+    page.locator("#progress-chapter").select_option(original_chapter)
     page.locator("#progress-kind").select_option("")
     expect(page.locator("#progress-filter option[value=active]")).to_have_text("In progress")
     if not originally_open: toggle.click()
@@ -451,6 +456,7 @@ try:
         expect(page.locator(".performance-period[data-period=daily] strong")).to_have_text("0")
         assert page.locator(".hero").bounding_box()["height"]<=240
         assert page.locator("#performance-panel").bounding_box()["y"]<page.locator("#daily-study").bounding_box()["y"]
+        assert page.evaluate("()=>{const a=document.querySelector('#performance-panel'),b=document.querySelector('#daily-panel'),w=document.querySelector('#weak-topics-panel'),h=document.querySelector('#test-history-panel');return a.nextElementSibling===b&&!!(b.compareDocumentPosition(w)&Node.DOCUMENT_POSITION_FOLLOWING)&&!!(w.compareDocumentPosition(h)&Node.DOCUMENT_POSITION_FOLLOWING)}")
         expect(page.locator(".daily-week-details")).to_have_attribute("open","")
         expect(page.locator(".study-day.today")).to_be_visible()
         expect(page.locator(".week-highlights .week-highlight")).to_have_count(3)
@@ -948,6 +954,7 @@ try:
                 assert mobile.locator(".hero-actions .cta").bounding_box()["height"]>=43
                 assert mobile.locator(".hero-secondary").bounding_box()["height"]>=43
                 assert mobile.locator("#performance-panel").bounding_box()["y"]<mobile.locator("#daily-study").bounding_box()["y"]
+                assert mobile.evaluate("()=>{const a=document.querySelector('#performance-panel'),b=document.querySelector('#daily-panel'),w=document.querySelector('#weak-topics-panel'),h=document.querySelector('#test-history-panel');return a.nextElementSibling===b&&!!(b.compareDocumentPosition(w)&Node.DOCUMENT_POSITION_FOLLOWING)&&!!(w.compareDocumentPosition(h)&Node.DOCUMENT_POSITION_FOLLOWING)}")
                 assert mobile.locator(".daily-milestones").evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")==2
                 expect(mobile.locator(".daily-week-details")).to_have_attribute("open","")
                 expect(mobile.locator(".study-day.today")).to_be_visible()
