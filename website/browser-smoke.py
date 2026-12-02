@@ -295,6 +295,22 @@ def verify_video_folders(page):
     expect(page.locator(".completion-resource")).to_have_count(0)
     print("Polished YouTube folders, direct links, compact question cards and priority badges passed.",flush=True)
 
+def verify_mission_goal(page, inventory):
+    goal=inventory["missionGoal"]
+    active=sum(inventory["totals"][k] for k in ("mcq","mock","pyq","imported","embedded"))
+    assert goal["targetSlots"]==40000 and goal["activeSlots"]==active
+    assert goal["remainingSlots"]==max(0,40000-active)
+    assert abs(goal["completionPercent"]-active*100/40000)<=0.0050001
+    section=page.locator("#mission-goal")
+    expect(section).to_have_count(1)
+    expect(section).to_be_visible()
+    expected_text=page.evaluate("(g)=>[g.activeSlots,g.targetSlots,g.completionPercent,g.remainingSlots].map(n=>n.toLocaleString('en-IN'))",goal)
+    expect(section.locator("p")).to_have_text(f"{expected_text[0]} / {expected_text[1]} active question slots · {expected_text[2]}% · {expected_text[3]} remaining")
+    meter=section.locator("progress")
+    assert meter.evaluate("e=>[e.max,e.value]")==[40000,min(active,40000)]
+    expect(page.locator("#metrics-totals .metric-tile")).to_have_count(7)
+
+
 def expand_chapter(page, kind="metric"):
     card=page.locator(".metric-chapter" if kind=="metric" else ".completion-chapter").first
     expect(card).to_be_visible(timeout=30000)
@@ -536,6 +552,7 @@ try:
         page.goto(base+"?metrics=1&chapter=Nursing-Foundations")
         expect(page.locator("#metrics-totals .metric-tile")).to_have_count(7,timeout=30000)
         verify_ambient_cards(page,"#metrics-totals .metric-tile",7)
+        verify_mission_goal(page,inventory_at_start)
         expect(page.locator(".mock-draft-total")).to_have_count(0)
         expect(page.locator("#metrics-method")).to_have_count(0)
         expect(page.locator("#metrics-chapter")).to_have_value("Nursing-Foundations")
@@ -1113,6 +1130,7 @@ try:
                 expect(mobile.locator("#metrics-list")).to_have_count(0)
                 expect(mobile.locator("#metrics-totals .metric-tile")).to_have_count(7)
                 verify_ambient_cards(mobile,"#metrics-totals .metric-tile",7)
+                verify_mission_goal(mobile,inventory_at_start)
                 no_overflow(mobile)
                 expect(mobile.locator("#metrics-filter-panel")).to_be_hidden()
                 icon=mobile.locator("#metrics-filter-toggle")
@@ -1122,6 +1140,7 @@ try:
                 expect(mobile.locator("#metrics-filter-panel")).to_be_visible()
                 assert mobile.locator("#metrics-chapter").bounding_box()["height"]>=43
                 mobile.locator("#metrics-chapter").select_option("")
+                verify_mission_goal(mobile,inventory_at_start)
                 expect(mobile.locator('#metrics-totals [data-category=mcq] strong')).to_have_text(mobile.evaluate("(n)=>n.toLocaleString('en-IN')",totals["mcq"]))
                 icon.tap()
                 expect(mobile.locator("#metrics-filter-panel")).to_be_hidden()
