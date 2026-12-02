@@ -1723,30 +1723,30 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q060. An older adult completes the six-item de Jong Gierveld scale and has a higher emotional loneliness subscore than social loneliness subscore. Which aspect of the interview deserves particular exploration?
+### Q060. Two older adults complete the six-item de Jong Gierveld loneliness scale. Resident X has high emotional but low social loneliness and regularly attends group activities. Resident Y has low emotional but high social loneliness, has a trusted confidant, and reports difficulty accessing community activities. Which initial nursing plan best uses both assessments?
 
 **Candidate ID:** GER-M01-060 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** The number of bathing and dressing tasks completed independently
-- **B.** Whether the patient has an abnormal walking speed
-- **C.** Whether the patient lacks a close, trusted relationship despite having other social contacts
-- **D.** Whether the patient has a greater number of community group memberships than recommended
+- **A.** Offer both residents the same group programme and reassess attendance before discussing their individual relationship needs
+- **B.** Explore additional trusted relationships for both residents and defer assessment of community access until the next review
+- **C.** Explore X's need for meaningful closeness and Y's barriers to wider social participation, respecting individual preferences
+- **D.** Explore community access for X and arrange individual companionship for Y without reviewing their subscale profiles
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Whether the patient lacks a close, trusted relationship despite having other social contacts**
+**Correct answer: C. Explore X's need for meaningful closeness and Y's barriers to wider social participation, respecting individual preferences**
 
-**A. Incorrect:** Bathing aur dressing basic ADL ke domains hain. Functional dependence social opportunities ko affect kar sakti hai, lekin emotional loneliness subscore directly ADL dependence nahi batata.
+**A. Incorrect:** Group programme dono residents ke liye useful ho sakta hai, lekin same plan unki different needs ko automatically address nahi karta. Attendance badhne se meaningful close relationship develop hona zaroori nahi hai.
 
-**B. Incorrect:** Walking speed mobility aur physical performance ka indicator hai. Emotional loneliness close relationship ki perceived kami se sambandhit hai; slow gait ka inference is score se nahi lagana chahiye.
+**B. Incorrect:** Trusted relationship ka assessment important hai, lekin Y already ek confidant report karta hai. Y ki community access difficulty ko next visit tak postpone karne ke bajay ab explore karo.
 
-**C. Correct:** Emotional loneliness close, intimate ya trusted connection ki kami se related hoti hai, jabki social loneliness wider social network ki kami se related hoti hai. Nurse patient ki permission se explore kare ki kya koi aisa person hai jisse woh apni feelings share kar sake. Subscore interview guide karta hai, cause ya treatment ko independently establish nahi karta.
+**C. Correct:** Emotional loneliness close aur trusted connection ki perceived kami ko reflect karti hai. Social loneliness wider network ki perceived kami se related hoti hai. X ke saath meaningful closeness aur Y ke saath transport, access aur wider participation ki needs discuss karo. Dono ki choice respect karo. Subscale akela cause ya treatment decide nahi karta.
 
-**D. Incorrect:** Social loneliness wider network aur belonging ki perceived kami ko reflect karti hai. Group memberships ka koi universal required number nahi hota, aur unki counting emotional closeness establish nahi karti.
+**D. Incorrect:** Community access X ke liye bhi relevant ho sakta hai aur individual companionship Y ke liye useful ho sakti hai. Lekin existing subscale findings aur patient ki apni report ko ignore karke plan choose karna person-centred assessment nahi hai.
 
-**Exam clue:** Emotional loneliness relates to close relationships; social loneliness relates to the wider network.
+**Exam clue:** Use emotional and social loneliness profiles to guide individualized interviews, not a single standard intervention.
 
-**Clinical reference:** https://www.ncbi.nlm.nih.gov/books/NBK557967/
+**Clinical reference:** https://www.ncbi.nlm.nih.gov/books/NBK557967/ | https://journals.sagepub.com/doi/10.1177/0164027506289723
 
 **Video evidence:** Specific question-level video pending.
 
@@ -2278,30 +2278,30 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q079. An older adult with chronic insomnia reports lying awake without moving for prolonged periods. Wrist actigraphy estimates substantially more sleep than the patient's diary. Which limitation best explains why the nurse should report both estimates rather than dismiss the diary?
+### Q079. An older adult with chronic insomnia keeps a sleep diary and wears a wrist actigraph for two consecutive weeks. In week two, painful knee symptoms reduce nighttime movement. The device estimates 90 minutes more sleep per night, but the diary records unchanged prolonged wakefulness and the patient reports no improvement in daytime function. What should the nurse document and review before interpreting a treatment response?
 
 **Candidate ID:** GER-M01-079 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Actigraphy directly measures cortical electrical activity
-- **B.** A diary independently identifies every REM sleep epoch
-- **C.** Movement-based algorithms may classify motionless wakefulness as sleep
-- **D.** Actigraphy records only time spent in deep sleep
+- **A.** Document improved sleep duration from the device and review daytime symptoms separately at the next appointment
+- **B.** Document unchanged sleep duration from the diary and disregard the device estimates because the patient reports insomnia
+- **C.** Document the discrepancy and review wear time, reduced movement and diary timing before concluding sleep improved
+- **D.** Average the two sleep-duration estimates and compare that value with the previous week's combined average
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Movement-based algorithms may classify motionless wakefulness as sleep**
+**Correct answer: C. Document the discrepancy and review wear time, reduced movement and diary timing before concluding sleep improved**
 
-**A. Incorrect:** Cortical electrical activity EEG se record hoti hai. Wrist actigraphy mainly movement data se sleep aur wake ka estimate banati hai, isliye direct brain recording nahi hai.
+**A. Incorrect:** Device ki estimated duration badhna actual sleep improvement ka definitive proof nahi hai. Knee pain se nighttime movement kam hua hai, isliye motionless wakefulness ko device sleep samajh sakti hai. Daytime function aur diary ki information ko abhi consider karo.
 
-**B. Incorrect:** Diary mein patient apne experience aur estimated timings note karta hai. Patient diary se har REM epoch objectively identify nahi kar sakta. Dono methods ki information aur limitations clinical team ko batani chahiye.
+**B. Incorrect:** Patient diary important subjective information deti hai, lekin har sleep-wake interval objectively measure nahi karti. Device ko completely discard karne ke bajay dono records ki limitations aur timing assess karo.
 
-**C. Correct:** Agar patient bed mein bina movement ke jaga hua hai, toh movement-based device kabhi kabhi use sleep classify kar sakti hai. Isliye actual sleep time overestimate ho sakta hai. Nurse discrepancy, patient report aur device results document kare, aur clinician ko further assessment decide karne de.
+**C. Correct:** Actigraphy movement se sleep aur wake estimate karti hai. Pain ki wajah se patient jaga hua hote hue bhi kam move kar sakta hai. Wear time, diary entries, reduced activity aur daytime functioning ko saath review karo. Clinical team ko discrepancy batao aur improvement confirm karne se pehle further assessment ki zaroorat discuss karo.
 
-**D. Incorrect:** Actigraphy sirf deep sleep record nahi karti. Yeh activity aur inactivity se sleep-wake estimates generate karti hai, lekin standard polysomnography ki tarah sleep stages establish nahi karti.
+**D. Incorrect:** Dono measurements ki limitations different hain. Inka average automatically true sleep duration nahi ban jata. Pehle record quality aur discrepant estimates ki possible reasons review karni chahiye.
 
-**Exam clue:** Stillness does not always equal sleep.
+**Exam clue:** Reduced movement can falsely suggest improved sleep on actigraphy. Compare context and complementary measurements.
 
-**Clinical reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC11467053/
+**Clinical reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC11467053/ | https://pubmed.ncbi.nlm.nih.gov/17068990/
 
 **Video evidence:** Exact question-level teaching and practice video pending.
 
