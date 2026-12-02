@@ -61,6 +61,11 @@ async function showMetrics(){
  progressCatalog=completionRecords(data);const requested=params.get('chapter'),select=$('metrics-chapter'),grid=$('metrics-totals');
  for(const c of data.chapters){const o=node('option',c.name);o.value=c.id;select.append(o)}if(data.chapters.some(c=>c.id===requested))select.value=requested;
  $('metrics-status').textContent='Counts updated '+new Date(data.generatedAt).toLocaleDateString('en-IN',{dateStyle:'medium'});$('metrics-status').title='Source commit '+data.sourceCommit;
+ const goal=data.missionGoal;
+ if(goal&&Number.isSafeInteger(goal.targetSlots)&&goal.targetSlots>0&&Number.isSafeInteger(goal.activeSlots)&&goal.activeSlots>=0&&Number.isSafeInteger(goal.remainingSlots)&&goal.remainingSlots>=0&&Number.isFinite(goal.completionPercent)){
+  const fmt=n=>n.toLocaleString('en-IN'),summary=node('section',undefined,'mission-goal'),heading=node('h2','National question mission'),meter=node('progress');summary.id='mission-goal';summary.setAttribute('aria-label','National publication progress');meter.max=goal.targetSlots;meter.value=Math.min(goal.activeSlots,goal.targetSlots);meter.setAttribute('aria-label','Published question slots toward mission');
+  summary.append(heading,node('p',fmt(goal.activeSlots)+' / '+fmt(goal.targetSlots)+' active question slots · '+fmt(goal.completionPercent)+'% · '+fmt(goal.remainingSlots)+' remaining'),meter,node('small','All chapters combined. Published slots may repeat across categories; unfinished drafts are excluded. This is not your personal study progress.','muted'));$('metrics-status').after(summary);
+ }
  function draw(){
   const chapters=select.value?data.chapters.filter(c=>c.id===select.value):data.chapters;grid.replaceChildren();
   const theory=chapters.flatMap(c=>theoryRecords(data,'Chapters/'+c.id+'/README.md')),theoryTile=metricCard('Theory topics',theory.length);theoryTile.dataset.category='theory';const theoryDone=node('small',undefined,'theory-metric-completed');theoryTile.append(theoryDone);grid.append(theoryTile);liveProgressRefresh(()=>{const ids=new Set(theory.map(r=>r.path)),s=completionSummary(progressCatalog.filter(r=>r.kind==='theory'&&ids.has(r.path)),loadCompletion(),loadRoutine());theoryDone.textContent=s.done+' completed · '+scopeProgressText(progressCatalog.filter(r=>r.kind==='theory'&&ids.has(r.path)))},theoryTile);
