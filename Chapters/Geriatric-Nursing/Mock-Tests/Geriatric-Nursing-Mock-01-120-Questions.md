@@ -2541,30 +2541,30 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q088. A geriatric rehabilitation team and patient agree on a Goal Attainment Scaling (GAS) target: after two weeks the patient will complete a supervised transfer on five of seven days. The pre-agreed anchors are -2 for zero days, -1 for one to four days, 0 for five days, +1 for six days and +2 for seven days. The patient completes the transfer on six days under the agreed supervision conditions. Which conclusion is appropriate?
+### Q088. An older adult has a pre-agreed Goal Attainment Scaling (GAS) transfer goal at a two-week review. Only transfers completed with supervision and no physical assistance count. The anchors are -2 for zero qualifying days, -1 for one to four, 0 for five, +1 for six and +2 for seven. Records confirm five qualifying days, one day requiring physical assistance and one day with missing documentation. What is the best way to report the result?
 
 **Candidate ID:** GER-M01-088 | **Difficulty:** Difficult | **Priority:** Moderate | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Record -1 because the transfer was supervised
-- **B.** Record +1, matching the agreed six-day outcome anchor
-- **C.** Record +2 because the patient exceeded the target
-- **D.** Record 0 because the expected target was five days
+- **A.** Record 0 as the final score, counting the missing observation as unsuccessful
+- **B.** Document five qualifying days and clarify the missing observation before finalizing 0 or +1
+- **C.** Record +1 by counting the physically assisted transfer as a qualifying day
+- **D.** Record +2 based on all seven days being scheduled for transfer practice
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Record +1, matching the agreed six-day outcome anchor**
+**Correct answer: B. Document five qualifying days and clarify the missing observation before finalizing 0 or +1**
 
-**A. Incorrect:** Supervision goal ka pehle se agreed hissa tha. Isliye supervision ke reason se score reduce karna galat hoga. -1 ka anchor is example mein ek se chaar din tha.
+**A. Incorrect:** Missing record se failure confirm nahi hoti. Paanch qualifying days confirm hain, lekin missing day ka result final anchor change kar sakta hai. Isliye abhi 0 ko final score declare karna jaldi hoga.
 
-**B. Correct:** GAS mein individual goal aur uske measurable anchors pehle decide kiye jaate hain. Chhe din ka observed result +1 anchor se match karta hai. Score ko baad mein goal badalkar adjust nahi karna chahiye. Yeh ek goal ka raw level hai, composite GAS T-score nahi.
+**B. Correct:** Paanch din agreed condition meet karte hain. Ek din physical assistance ki wajah se count nahi hota aur ek din ka result unknown hai. Nurse existing documentation aur responsible team se observation clarify karti hai. Agar missing din qualify karta hai toh +1 hoga, aur agar qualify nahi karta hai toh 0 hoga. Agar result verify nahi hota toh uncertainty document karo, bina evidence final score invent mat karo. Yeh scenario mein pre-agreed goal ka raw level hai, composite GAS T-score nahi.
 
-**C. Incorrect:** Target se upar jaana har baar maximum score nahi banata. +2 ke liye is hypothetical plan mein saat din chahiye the.
+**C. Incorrect:** Physical assistance agreed condition mein allowed nahi thi. Isliye us din ko qualifying transfer nahi maan sakte. Goal ki definition baad mein badalne se assessment ki validity affect hoti hai.
 
-**D. Incorrect:** Zero expected goal achieve karne ka level hai. Paanch din ke liye 0 hota, lekin actual achievement chhe din hai.
+**D. Incorrect:** Scheduled practice aur actual goal achievement alag hain. Saat qualifying days confirm nahi hain, aur physical assistance wale din ne agreed condition meet nahi ki.
 
-**Exam clue:** Match observed performance to the pre-specified goal anchor. Zero means expected outcome.
+**Exam clue:** Pehle actual performance ko agreed criteria se compare karo aur missing observation ko confirmed failure ya success mat maano.
 
-**Clinical reference:** https://www.sralab.org/rehabilitation-measures/goal-attainment-scale
+**Clinical reference:** https://www.sralab.org/rehabilitation-measures/goal-attainment-scale and https://pubmed.ncbi.nlm.nih.gov/19179355/ and https://pubmed.ncbi.nlm.nih.gov/23562111/
 
 **Video evidence:** Specific question-level video pending.
 
