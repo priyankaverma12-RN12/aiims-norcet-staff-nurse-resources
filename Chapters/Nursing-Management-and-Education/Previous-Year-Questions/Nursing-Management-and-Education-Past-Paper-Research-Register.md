@@ -1,6 +1,6 @@
 # Nursing Management and Education — Past-paper research register
 
-**Research queue.** The archive links below are starting points for source checking, not proof that a specific question appeared in an exam. Question-level evidence must be added separately. No official question or key is claimed here.
+**Research queue.** The archive links below are starting points for source checking, not proof that a specific question appeared in an exam. Question-level evidence must be added separately. Archive listings alone do not establish an official question or key. Separately documented historical evidence appears below.
 
 ## Exam archives and official portals
 
@@ -23,3 +23,11 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 
 - [Chapter](../README.md)
 - [Original questions](../MCQs/Nursing-Management-and-Education-Topic-Wise-Starter-MCQs.md)
+
+## Official Kerala PSC 038/2021 reference — non-scored
+
+[Official Staff Nurse Grade II paper](https://keralapsc.gov.in/sites/default/files/2021-07/staff_nurse_gr_ii__qp.pdf) and [official final key](https://www.keralapsc.gov.in/sites/default/files/2021-07/038_2021.pdf). Booklet A item 96, printed pages 14–15 evidence range, official key D. Earlier visual source verification and canonical comparison are preserved in the [source crosswalk](../../../Drafts/PYQ-Research/Kerala-PSC-038-2021-Research-Management-Dedup-Crosswalk.md).
+
+**Span of control:** Span of control ka matlab hai ki ek supervisor ko directly kitne staff members report karte hain. Unity of command ka matlab routine reporting mein ek immediate superior hona hai. Existing [Organizational Design bank, Q98 / NME-B02-098](../MCQs/10-Organizational-Design-and-Operational-Planning-24-MCQs.md) uses a numerical direct-report example and has its own key A. Historical D and original-practice A must not be conflated. This is a reference only, not an additional scored question. Q94 and Q99 remain in the research crosswalk pending further screening.
+
+Coaching evidence: Nursing Wallah by PW, Utkarsh, NPrep, Adda247 and Vijay Education searched on 2 December 2026. No exact item-specific video coverage was verified. No new video placement or timestamp is claimed.
