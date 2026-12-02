@@ -4,7 +4,9 @@
 
 ### Easy Hinglish notes • English MCQs • Previous Year Questions • Diagrams
 
-**NORCET 12 + HP Staff Nurse (HPRCA) preparation**
+**AIIMS NORCET • HP Staff Nurse (HPRCA) • All India Staff Nurse / Nursing Officer preparation**
+
+AIIMS NORCET, HP Staff Nurse aur desh bhar ke central, state aur institutional nursing recruitment exams ko barabar priority di jaati hai. Hum existing syllabus gaps aur verified study resources ke hisaab se preparation ko expand karte hain.
 
 **[🚀 Launch Nursing Study Hub](https://priyankaverma12-rn12.github.io/aiims-norcet-staff-nurse-resources/)**
 
