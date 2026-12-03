@@ -244,6 +244,10 @@ function videoCompletionMetrics(videos,done,kind){
  const completed=[...ids].filter(id=>done.has(id)).length,total=ids.size;
  return {total,completed,pending:total-completed,percent:total?Math.round(completed*100/total):0};
 }
+// Video view preferences are URL-backed and never write to learner history.
+function normalizeVideoStatus(value){return value==='pending'||value==='done'?value:''}
+function pendingVideoHref(chapter=''){return './?progress=1&kind=videos&videoStatus=pending'+(chapter?'&chapter='+encodeURIComponent(chapter):'')}
+function pendingVideoLink(chapter=''){const link=node('a','Pending videos →','panel-text-link');link.href=pendingVideoHref(chapter);link.dataset.pendingVideos='';return link}
 // A video's manual status is independent of written-resource completion.
 function filterStudyVideos(videos,done,state='',search='',chapterName=''){
  return (videos||[]).filter(v=>v&&validVideoId(v.id)&&
@@ -267,11 +271,11 @@ function drawVideoResume(){
  const host=document.getElementById('home-video-resume');if(!host)return;
  const done=loadVideoDone(),last=parseVideoRecent(storage(videoRecentKey)).find(v=>!done.has(v.id));
  host.replaceChildren();
- if(!last){const browse=node('a','Explore YouTube videos →','panel-text-link');browse.href='./?progress=1&kind=videos';host.append(browse);return}
+ if(!last){const browse=node('a','Explore YouTube videos →','panel-text-link');browse.href='./?progress=1&kind=videos';host.append(browse,pendingVideoLink());return}
  const row=node('div',undefined,'home-video-resume-row'),watch=node('a',undefined,'video-watch-link');
  watch.href='https://www.youtube.com/watch?v='+last.id;watch.target='_blank';watch.rel='noopener noreferrer';watch.append(youtubeIcon(),node('span',last.title));watch.onclick=()=>rememberVideo(last,last.chapter);
  const info=node('div',undefined,'home-video-resume-info');info.append(watch,node('small',last.chapter.replace(/-/g,' ')+' · '+videoLabels[last.kind]));
- const button=videoDoneButton(last);row.append(info,button);host.append(row);
+ const button=videoDoneButton(last);row.append(info,button);host.append(row,pendingVideoLink());
 }
 if(typeof window!=='undefined'){
  window.addEventListener('storage',e=>{if(e.key===videoRecentKey||e.key===videoDoneKey||e.key===null)drawVideoResume()});
@@ -304,11 +308,12 @@ async function showProgress(){
  for(const c of data.chapters){const o=node('option',c.name);o.value=c.id;chapter.append(o)}for(const [key,label] of Object.entries(progressTypes)){const o=node('option',label);o.value=key;kind.append(o)}const videoOption=node('option','YouTube videos');videoOption.value='videos';kind.append(videoOption)
  const requested=params.get('chapter');if(data.chapters.some(c=>c.id===requested))chapter.value=requested;if(params.get('kind')==='videos')kind.value='videos';
  const opened=new Set(),openedGroups=new Set(),openedVideos=new Set();
- const writtenOptions=[...filter.options].map(o=>[o.value,o.textContent]);
+ const writtenOptions=[...filter.options].map(o=>[o.value,o.textContent]);let writtenFilter='',videoFilter=normalizeVideoStatus(params.get('videoStatus'));
  function syncVideoFilter(){
   const video=kind.value==='videos',mode=video?'video':'written';if(filter.dataset.mode===mode)return;
-  const previous=filter.value;filter.replaceChildren();for(const [value,label] of video?[['','All videos'],['pending','Pending videos'],['done','Completed videos']]:writtenOptions){const option=node('option',label);option.value=value;filter.append(option)}
-  filter.value=[...filter.options].some(o=>o.value===previous)?previous:'';filter.dataset.mode=mode;
+  if(filter.dataset.mode==='video')videoFilter=normalizeVideoStatus(filter.value);else if(filter.dataset.mode==='written')writtenFilter=filter.value;
+  filter.replaceChildren();for(const [value,label] of video?[['','All videos'],['pending','Pending videos'],['done','Completed videos']]:writtenOptions){const option=node('option',label);option.value=value;filter.append(option)}
+  filter.value=video?videoFilter:writtenFilter;filter.dataset.mode=mode;
  }
  syncVideoFilter();
  function scope(){return records.filter(r=>!chapter.value||r.chapter===chapter.value)}
@@ -340,7 +345,7 @@ const marks=loadCompletion(),routine=loadRoutine(),scoped=scope(),s=completionSu
    const caption=node('span',label,'inventory-tile-label');
    tile.append(node('span',count.toLocaleString('en-IN'),'inventory-tile-count'),caption);tiles.append(tile);
   }
-  inventoryBody.append(distribution,tiles);inv.append(heading,inventoryBody);summary.append(inv);const videos=inventoryChapters.flatMap(c=>data.videoCatalog?.[c.id]||[]),videoSummary=node('section',undefined,'completion-stat progress-video-summary');const videoHead=node('div',undefined,'video-library-head'),videoTitle=node('div',undefined,'video-library-title'),videoTotal=node('div',undefined,'video-library-total');videoTitle.append(youtubeIcon(),node('h3','YouTube video library'));videoTotal.append(node('strong',new Set(videos.map(v=>v.id)).size.toLocaleString('en-IN')),node('span','linked videos'));videoHead.append(videoTitle,videoTotal);const videoGrid=node('div',undefined,'video-library-grid');for(const type of Object.keys(videoSectionNames)){const tile=node('div',undefined,'video-library-tile');tile.dataset.kind=type;tile.append(node('strong',new Set(videos.filter(v=>v.kind===type).map(v=>v.id)).size.toLocaleString('en-IN')),node('span',videoSectionNames[type]));tile.append(bindVideoProgress(node('small',undefined,'muted'),videos,type));videoGrid.append(tile)}videoGrid.title='Videos may appear in more than one category';const videoMeter=completionMeter(0,'Video completion');const videoStatus=bindVideoProgress(node('small',undefined,'video-overall-status'),videos,undefined,videoMeter);videoStatus.setAttribute('aria-live','polite');videoSummary.append(videoHead,videoStatus,videoMeter,videoGrid);summary.append(videoSummary);
+  inventoryBody.append(distribution,tiles);inv.append(heading,inventoryBody);summary.append(inv);const videos=inventoryChapters.flatMap(c=>data.videoCatalog?.[c.id]||[]),videoSummary=node('section',undefined,'completion-stat progress-video-summary');const videoHead=node('div',undefined,'video-library-head'),videoTitle=node('div',undefined,'video-library-title'),videoTotal=node('div',undefined,'video-library-total');videoTitle.append(youtubeIcon(),node('h3','YouTube video library'));videoTotal.append(node('strong',new Set(videos.map(v=>v.id)).size.toLocaleString('en-IN')),node('span','linked videos'));videoHead.append(videoTitle,videoTotal);const videoGrid=node('div',undefined,'video-library-grid');for(const type of Object.keys(videoSectionNames)){const tile=node('div',undefined,'video-library-tile');tile.dataset.kind=type;tile.append(node('strong',new Set(videos.filter(v=>v.kind===type).map(v=>v.id)).size.toLocaleString('en-IN')),node('span',videoSectionNames[type]));tile.append(bindVideoProgress(node('small',undefined,'muted'),videos,type));videoGrid.append(tile)}videoGrid.title='Videos may appear in more than one category';const videoMeter=completionMeter(0,'Video completion');const videoStatus=bindVideoProgress(node('small',undefined,'video-overall-status'),videos,undefined,videoMeter);videoStatus.setAttribute('aria-live','polite');videoSummary.append(videoHead,videoStatus,videoMeter,videoGrid,pendingVideoLink(chapter.value));summary.append(videoSummary);
 
   const search=query.value.trim().toLowerCase(),selected=kind.value,show=filter.value;
   list.replaceChildren();let visible=0;const visibleVideoIds=new Set(),videoDone=loadVideoDone();
@@ -391,9 +396,15 @@ const marks=loadCompletion(),routine=loadRoutine(),scoped=scope(),s=completionSu
   if(!list.children.length)list.append(node('p',selected==='videos'?'No matching videos.':'No matching study resources.','empty-state'));
   message.textContent=selected==='videos'?visibleVideoIds.size+' linked videos':visible+' study resources';$('clear-progress').hidden=!chapter.value&&!selected&&!show&&!search;if(focusPath)[...list.querySelectorAll('input[data-progress-path]')].find(x=>x.dataset.progressPath===focusPath)?.focus({preventScroll:true});if(focusVideo){const next=[...list.querySelectorAll('button[data-video-done]')].find(x=>x.dataset.videoDone===focusVideo&&x.getClientRects().length);(next||message).focus({preventScroll:true})}
  }
- chapter.onchange=()=>{const u=new URL(location.href);if(chapter.value)u.searchParams.set('chapter',chapter.value);else u.searchParams.delete('chapter');history.replaceState(history.state,'',u.href);draw(true)};
- kind.onchange=()=>{syncVideoFilter();draw(true)};query.oninput=()=>draw(true);filter.onchange=()=>draw(true);$('clear-progress').onclick=()=>{chapter.value='';kind.value='';syncVideoFilter();filter.value='';query.value='';chapter.onchange();query.focus()};
+ function syncProgressUrl(){
+  const u=new URL(location.href);if(chapter.value)u.searchParams.set('chapter',chapter.value);else u.searchParams.delete('chapter');
+  if(kind.value==='videos'){u.searchParams.set('kind','videos');u.searchParams.set('videoStatus',normalizeVideoStatus(filter.value)||'all')}
+  else{if(u.searchParams.get('kind')==='videos')u.searchParams.delete('kind');u.searchParams.delete('videoStatus')}
+  history.replaceState(history.state,'',u.href)
+ }
+ chapter.onchange=()=>{syncProgressUrl();draw(true)};
+ kind.onchange=()=>{syncVideoFilter();syncProgressUrl();draw(true)};query.oninput=()=>draw(true);filter.onchange=()=>{syncProgressUrl();draw(true)};$('clear-progress').onclick=()=>{chapter.value='';kind.value='';syncVideoFilter();writtenFilter='';videoFilter='';filter.value='';query.value='';chapter.onchange();query.focus()};
  const resetAll=$('reset-progress'),resetScope=$('reset-progress-scope');function syncResetScope(){resetAll.textContent=chapter.value?'Reset chapter progress':'Reset all progress';resetScope.textContent=chapter.value?'Selected: '+chapter.options[chapter.selectedIndex].textContent:'All chapters selected.'}syncResetScope();chapter.addEventListener('change',syncResetScope);resetAll.onclick=()=>resetCompletionScope(scope(),chapter.value?'this chapter':'all tracked chapters');
  message.tabIndex=-1;document.addEventListener('video-progress-change',()=>{if(kind.value==='videos'&&filter.value)draw()});document.addEventListener('study-progress-change',()=>draw());draw(true);
 }
-if(typeof module!=='undefined')module.exports={filterStudyVideos,videoCompletionMetrics,resourceInScope,scopedInventoryRecords,uniqueVideoCount,scopedVideoCounts,videoCountText,sectionResourceText,parseVideoRecent,parseVideoDone,validVideoId,videoProvider,chapterStudyPriority,priorityNames,completionRecords,completionState,completionSummary,clearScope,countSlots,mockSummary,mockCountText,inventoryLabelParts,progressTagInfo,resourceProgressPercent,aggregateProgress,theoryRecords,theoryCountText};
+if(typeof module!=='undefined')module.exports={normalizeVideoStatus,pendingVideoHref,filterStudyVideos,videoCompletionMetrics,resourceInScope,scopedInventoryRecords,uniqueVideoCount,scopedVideoCounts,videoCountText,sectionResourceText,parseVideoRecent,parseVideoDone,validVideoId,videoProvider,chapterStudyPriority,priorityNames,completionRecords,completionState,completionSummary,clearScope,countSlots,mockSummary,mockCountText,inventoryLabelParts,progressTagInfo,resourceProgressPercent,aggregateProgress,theoryRecords,theoryCountText};

@@ -3208,25 +3208,25 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q111. A 79-year-old woman's lumbar DXA report states that three of the four lumbar vertebrae have been excluded because of severe local artifacts. Only L2 is evaluable. A technically valid femoral-neck measurement is available. Under the 2023 ISCD adult positions, which basis should the team use for densitometric diagnostic classification?
+### Q111. A 79-year-old woman's DXA report excludes three lumbar vertebrae because of local artifacts. The remaining L2 has a T-score of -3.1. The technically valid femoral-neck and total-hip T-scores are -2.6 and -1.8 respectively. Under the ISCD adult positions, which interpretation should the nurse verify with the reporting clinician?
 
 **Candidate ID:** GER-M01-111 | **Difficulty:** Difficult | **Priority:** Moderate | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Average the excluded vertebral values with L2 to retain four levels
-- **B.** Use the isolated L2 result because it is the only usable lumbar measurement
-- **C.** Use a valid alternative diagnostic skeletal site, such as the femoral neck
-- **D.** Calculate the arithmetic mean of L2 and the femoral-neck T-score
+- **A.** Osteoporosis based on the isolated L2 result because it is the lowest score
+- **B.** Low bone mass based on the total-hip score because it represents a larger region
+- **C.** Osteoporosis based on the valid femoral-neck score, excluding the single lumbar level
+- **D.** Low bone mass based on the average of the two valid hip-region scores
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Use a valid alternative diagnostic skeletal site, such as the femoral neck**
+**Correct answer: C. Osteoporosis based on the valid femoral-neck score, excluding the single lumbar level**
 
-**A. Incorrect:** Artifact wale vertebral readings actual bone density ko misleading bana sakte hain. Unko average mein wapas include karne se result ki reliability improve nahi hoti.
-**B. Incorrect:** Sirf ek valid lumbar vertebra se diagnostic classification nahi karni chahiye. Is situation mein dusri valid skeletal site ka result use karna chahiye.
-**C. Correct:** Jab exclusion ke baad ek hi lumbar vertebra assess karne layak bache, toh ISCD diagnostic classification ke liye dusri valid skeletal site use karne ko kehta hai. Yahan femoral-neck measurement technically valid hai. Nurse invalid spine result ko independent diagnostic proof na maan kar documented alternative site aur clinician review confirm karti hai.
-**D. Incorrect:** Alag skeletal sites ke T-scores ka simple arithmetic mean standard diagnostic method nahi hai. Har valid site ko applicable interpretation rules ke according assess karna chahiye.
+**A. Incorrect:** L2 ka score sabse kam hai, lekin sirf ek lumbar vertebra se diagnostic classification nahi karni chahiye. Isliye us reading ko diagnosis ka basis banana galat hoga.
+**B. Incorrect:** Total hip ka -1.8 low bone mass range mein aata hai, lekin femoral neck ka valid -2.6 score osteoporosis range mein hai. Sirf total hip ki reading choose karke lower valid site ko ignore nahi karna chahiye.
+**C. Correct:** Pehle dekho ki kaunsi readings diagnostic interpretation ke liye valid hain. Sirf L2 bachne ki wajah se lumbar spine ko classification ka basis nahi bana sakte. Valid femoral-neck score -2.6 hai, jo -2.5 ya usse kam wale osteoporosis threshold ko meet karta hai. Nurse reporting clinician ke saath valid-site interpretation confirm karti hai aur fracture-risk assessment ko support karti hai.
+**D. Incorrect:** Dono valid hip-region scores ka average -2.2 aayega, lekin diagnostic classification ke liye unka simple average use nahi hota. Is tarah lower valid score ki important information chhup sakti hai.
 
-**Exam clue:** One evaluable lumbar level is insufficient for spine diagnostic classification.
+**Exam clue:** Pehle measurement ki validity check karo, phir valid diagnostic sites mein lowest applicable T-score interpret karo.
 
 **Clinical reference:** https://iscd.org/official-positions-2023/
 
@@ -3318,30 +3318,27 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q115. An older patient scheduled for bioelectrical impedance analysis of muscle quantity has developed marked new peripheral edema. Which measurement limitation should the nurse report before the result is interpreted?
+### Q115. An older patient has a higher estimated lean tissue quantity on repeat bioelectrical impedance analysis during an episode of new peripheral edema. Handgrip strength has not improved. Which interpretation should the nurse communicate to the assessment team?
 
 **Candidate ID:** GER-M01-115 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Altered hydration can affect the estimated lean tissue quantity
-- **B.** Edema permanently increases skeletal muscle strength
-- **C.** Edema makes limb length impossible to measure in every patient
-- **D.** Bioelectrical impedance directly counts individual muscle fibres
+- **A.** Hydration may distort the estimate, so reassess under comparable fluid conditions
+- **B.** The higher estimate demonstrates muscle gain even without improved handgrip strength
+- **C.** The unchanged handgrip result proves the measured muscle quantity is unchanged
+- **D.** The higher estimate can be accepted after correcting only for height
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Altered hydration can affect the estimated lean tissue quantity**
+**Correct answer: A. Hydration may distort the estimate, so reassess under comparable fluid conditions**
 
-**A. Correct:** Bioelectrical impedance body mein electrical signal ke opposition se body composition estimate karta hai. Jab hydration badalti hai, estimate ki accuracy affect ho sakti hai. Nurse new edema report karti hai aur team ko suitable timing ya alternative measurement decide karne deti hai.
+**A. Correct:** Bioelectrical impedance analysis (BIA) body mein electrical signal ke opposition se body composition ka estimate nikaalta hai. Edema mein extra fluid jama hota hai, jo reading ko affect kar sakta hai. Nurse edema aur test conditions document karti hai, new swelling ko clinical team ko report karti hai aur suitable timing ya alternate assessment ke baare mein team se guidance leti hai.
+**B. Incorrect:** Higher estimated lean tissue quantity se actual muscle gain confirm nahi hota, especially jab fluid status change hua hai. Handgrip strength bhi alag functional measurement hai.
+**C. Incorrect:** Handgrip strength se muscle function ka ek hissa assess hota hai. Unchanged grip se exact muscle quantity unchanged hona prove nahi hota. Dono measurements ko clinical context mein interpret karna chahiye.
+**D. Incorrect:** Height-based adjustment kuch body-composition indices mein useful hota hai, lekin edema se aane wali hydration-related measurement limitation ko akele remove nahi karta.
 
-**B. Incorrect:** Tissue mein fluid jama hona muscle strength badhne ka evidence nahi hai. Nurse swelling aur strength ko separately assess karti hai.
+**Exam clue:** BIA ka estimate hydration se affect ho sakta hai, isliye serial readings ko comparable test conditions mein interpret karo.
 
-**C. Incorrect:** Edema se circumference badal sakti hai, lekin har patient mein limb length measure karna impossible nahi hota. Yeh impedance result ki main limitation nahi hai.
-
-**D. Incorrect:** Bioelectrical impedance ek indirect estimate deta hai. Yeh microscope ki tarah individual muscle fibres ko count nahi karta.
-
-**Exam clue:** BIA estimates depend partly on hydration.
-
-**Clinical reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC6322506/
+**Clinical reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC6322506/ and https://pubmed.ncbi.nlm.nih.gov/35536459/
 
 **Video evidence:** Specific question-level video pending.
 
