@@ -285,10 +285,27 @@ def verify_video_folders(page):
     other.evaluate("id=>setVideoDone(id,false)",vid)
     expect(page.locator("#progress-status")).to_have_text(f"{total} linked videos")
     other.close()
+    # URL-backed video preferences survive reload and do not touch learner storage.
+    saved_storage=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
+    assert "kind=videos" in page.url and "videoStatus=pending" in page.url and "chapter=Nursing-Foundations" in page.url
+    restored=page.context.new_page()
+    restored.goto(page.url)
+    expect(restored.locator("#progress-status")).to_have_text(f"{total} linked videos",timeout=30000)
+    expect(restored.locator("#progress-chapter")).to_have_value("Nursing-Foundations")
+    expect(restored.locator("#progress-kind")).to_have_value("videos")
+    expect(restored.locator("#progress-filter")).to_have_value("pending")
+    restored.reload()
+    expect(restored.locator("#progress-filter")).to_have_value("pending",timeout=30000)
+    expect(restored.locator("#progress-status")).to_have_text(f"{total} linked videos")
+    expect(restored.locator(".progress-video-summary [data-pending-videos]")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=pending&chapter=Nursing-Foundations")
+    restored.close()
+    assert page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==saved_storage
     page.locator("#progress-filter").select_option("")
+    assert "videoStatus=all" in page.url
     page.locator("#progress-chapter").select_option(original_chapter)
     page.locator("#progress-kind").select_option("")
     expect(page.locator("#progress-filter option[value=active]")).to_have_text("In progress")
+    assert "videoStatus=" not in page.url and "kind=videos" not in page.url
     if not originally_open: toggle.click()
     card=page.locator('.completion-chapter[data-chapter="Nursing-Foundations"]')
     if card.get_attribute("open") is None: card.locator(":scope > summary").click()

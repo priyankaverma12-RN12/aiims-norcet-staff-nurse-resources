@@ -119,3 +119,10 @@ assert.equal(filterStudyVideos(videoProgressFixture,doneVideos,'done').length,3)
 assert.equal(filterStudyVideos(videoProgressFixture,doneVideos,'','nursing','Nursing Foundations').length,4);
 assert.equal(filterStudyVideos(videoProgressFixture,doneVideos,'done','unmatched').length,0);
 assert.equal(videoCompletionMetrics(filterStudyVideos(videoProgressFixture,doneVideos,'done'),doneVideos).total,1);
+
+// URL status is allowlisted and scoped pending links encode chapter IDs.
+const {normalizeVideoStatus,pendingVideoHref}=require('./progress.js');
+assert.equal(normalizeVideoStatus('pending'),'pending');assert.equal(normalizeVideoStatus('done'),'done');
+for(const value of [null,'all','active','invalid',''])assert.equal(normalizeVideoStatus(value),'');
+assert.equal(pendingVideoHref(),'./?progress=1&kind=videos&videoStatus=pending');
+assert.equal(pendingVideoHref('A & B'),'./?progress=1&kind=videos&videoStatus=pending&chapter=A%20%26%20B');
