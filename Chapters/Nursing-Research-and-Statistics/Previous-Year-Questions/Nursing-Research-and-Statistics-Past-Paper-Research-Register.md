@@ -1,6 +1,6 @@
 # Nursing Research and Statistics — Past-paper research register
 
-**Research queue.** The archive links below are starting points for source checking, not proof that a specific question appeared in an exam. Question-level evidence must be added separately. No official question or key is claimed here.
+**Research queue.** The archive links below are starting points for source checking, not proof that a specific question appeared in an exam. Question-level evidence must be added separately. Archive listings alone do not establish an official question or key. Separately documented historical evidence appears below.
 
 ## Exam archives and official portals
 
@@ -26,3 +26,11 @@ Further research targets include JIPMER, SGPGI, KGMU, RML, NIMHANS, DSSSB, RRB, 
 
 ## Question-level evidence added
 [1 source-linked reported questions with English options and Hinglish answers](Nursing-Research-and-Statistics-Source-Linked-Reported-PYQs.md). Official paper/key matching remains pending.
+
+## Official Kerala PSC 038/2021 reference — non-scored
+
+[Official Staff Nurse Grade II paper](https://keralapsc.gov.in/sites/default/files/2021-07/staff_nurse_gr_ii__qp.pdf) and [official final key](https://www.keralapsc.gov.in/sites/default/files/2021-07/038_2021.pdf). Booklet A item 89, printed pages 14–15 evidence range, official key C. Earlier visual source verification and canonical comparison are preserved in the [source crosswalk](../../../Drafts/PYQ-Research/Kerala-PSC-038-2021-Research-Management-Dedup-Crosswalk.md).
+
+**Observer reactivity / Hawthorne effect:** Jab participant ko pata hota hai ki researcher usko observe kar raha hai, toh uska behavior usual routine se badal sakta hai. Isliye researcher ko findings interpret karte waqt observer reactivity consider karni chahiye. Existing [Data Collection Methods bank, Q8](../MCQs/04-Data-Collection-Methods-and-Research-Tools-20-MCQs.md) assesses the same learning objective and has its own key C. Keep its original-practice classification. This historical source is a reference, not another scored question. The remaining Q90 related application stays in the research crosswalk pending further screening.
+
+Coaching evidence: Nursing Wallah by PW, Utkarsh, NPrep, Adda247 and Vijay Education searched on 2 December 2026. Utkarsh has a topic-level Hawthorne effect short (bwK2Am2Rx3M), but playback and exact-question coverage were not verified. No new video placement or timestamp is claimed.
