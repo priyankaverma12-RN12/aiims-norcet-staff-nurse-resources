@@ -1,6 +1,6 @@
 # Geriatric Nursing — Mock Test 01 (120 questions)
 
-**Conditional release candidate — not published.** Q064 remains subject to explicit selection adjudication (Issue #72, reservation 7258923127). No clinical or global semantic clearance implied. This chapter-local copy uses all 120 existing question blocks from conditional source commit `9210d4bd0c390310e001834c231eb4ab26ed834e`. Answer-position permutations in this release candidate preserve the original question and rationale text, with Q064 unchanged. All original drafts and the authoritative 119-position staging remain intact.
+**Conditional release candidate — not published.** The existing GER-M01-064 prevention objective and D key were selected in the learner-authorized independent review recorded in PR #165 comment 7372684091, with the calibrated options and rationales implemented. This is not original author assent or final clinical, semantic or difficulty clearance. The chapter-local candidate retains all 120 stable question IDs from conditional source commit `9210d4bd0c390310e001834c231eb4ab26ed834e`, with subsequent documented answer-position and same-ID academic refinements. Original drafts and the historical 119-position staging remain intact. Final academic review and verified production are required before published count credit.
 
 Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorrect, 0 skipped. Not an official exam format. 45 Easy, 45 Medium and 30 Difficult. Specific video evidence gaps remain explicit.
 
