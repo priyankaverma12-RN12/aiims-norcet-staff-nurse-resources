@@ -97,14 +97,14 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-004 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Remove dentures at night and store them as advised by the dental professional
+- **A.** Remove dentures nightly and follow advised storage instructions
 - **B.** Sleep with dentures in place after rinsing them
 - **C.** Clean dentures only when food is visibly trapped
 - **D.** Discontinue cleaning if the dentures are comfortable
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Remove dentures at night and store them as advised by the dental professional**
+**Correct answer: A. Remove dentures nightly and follow advised storage instructions**
 
 **A. Correct:** Removable dentures ko raat mein nikaalna aur dentist ki advice ke hisaab se store karna routine care ka hissa hai. Nurse patient ko suitable cleaning aur soaking product ke baare mein guide karti hai.
 
@@ -596,12 +596,12 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 - **A.** They replace physical mobility and balance assessments
 - **B.** They establish that a fracture has occurred
-- **C.** They describe concern about falling during activities, rather than a direct count of fall events
+- **C.** They measure concern about falling, not actual fall events
 - **D.** They are invalid whenever no recent fall is reported
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. They describe concern about falling during activities, rather than a direct count of fall events**
+**Correct answer: C. They measure concern about falling, not actual fall events**
 
 **A. Incorrect:** Concern about falling aur physical balance capacity different domains hain. Nurse dono ko assess karke appropriate prevention plan banati hai.
 
@@ -1380,13 +1380,13 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-048 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** Continue wearing the insole for gradually longer periods
-- **B.** Stop using the poorly seated insole and arrange assessment of its size and fit
+- **B.** Stop using the insole and arrange size and fit assessment
 - **C.** Increase sock thickness without reassessing the shoe
 - **D.** Place a second loose insole above it
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Stop using the poorly seated insole and arrange assessment of its size and fit**
+**Correct answer: B. Stop using the insole and arrange size and fit assessment**
 
 **A. Incorrect:** Folded insole uneven pressure create kar sakta hai. Wear time badhane se skin injury ka risk badh sakta hai.
 
@@ -1669,14 +1669,14 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-058 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** The score suggests risk of social isolation and warrants further assessment of available social support
+- **A.** Risk of social isolation warrants further social-support assessment
 - **B.** The score establishes a diagnosis of major depressive disorder
 - **C.** The score confirms normal social connectedness because it exceeds zero
 - **D.** The score measures severity of cognitive impairment
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. The score suggests risk of social isolation and warrants further assessment of available social support**
+**Correct answer: A. Risk of social isolation warrants further social-support assessment**
 
 **A. Correct:** LSNS-6 family aur friends ke network aur support ke aspects ko assess karti hai. Is scale par 9, stated cutoff 12 se kam hai; isliye social isolation ka risk suggest hota hai. Nurse available support, patient ki preferences aur practical barriers explore kare. Screening result ko definitive diagnosis nahi samjhein.
 
@@ -1699,13 +1699,13 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 **Candidate ID:** GER-M01-059 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
 - **A.** To independently change prescribed antidepressant doses
-- **B.** To identify the person's practical and social needs and connect them with suitable community services and activities
+- **B.** To assess practical and social needs and connect with community resources
 - **C.** To provide a substitute for urgent assessment of new chest pain
 - **D.** To certify eligibility for all disability payments without assessing local rules
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. To identify the person's practical and social needs and connect them with suitable community services and activities**
+**Correct answer: B. To assess practical and social needs and connect with community resources**
 
 **A. Incorrect:** Social prescribing worker ka main role medicines ki dosing change karna nahi hai. Medication decision authorized prescriber aur clinical team ke scope mein aata hai.
 
