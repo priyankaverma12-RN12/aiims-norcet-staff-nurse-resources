@@ -21,7 +21,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - name: Compare candidate files, main and last verified deployment
-        uses: actions/github-script@v7
+        uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7
         with:
           script: |
             const fs = require('node:fs');
@@ -75,7 +75,7 @@ jobs:
             if (report.errors.length) core.setFailed('Incomplete scan; inspect artifact and re-run');
       - name: Retain reconciliation ledger
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: publication-reconciliation
           path: publication-reconciliation.json
