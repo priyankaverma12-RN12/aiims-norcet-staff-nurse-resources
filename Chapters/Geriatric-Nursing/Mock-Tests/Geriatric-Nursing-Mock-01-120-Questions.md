@@ -2075,30 +2075,30 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q072. During a flexible endoscopic evaluation of swallowing (FEES) in an older adult, the image briefly becomes white at the instant of swallowing. What is the correct interpretation of this limitation?
+### Q072. During FEES in an older patient with post-stroke dysphagia, no coloured test bolus is visible in the airway immediately before a complete white-out. When the view returns, coloured material is visible below the true vocal folds, but the patient has not coughed. The team needs to determine the exact timing of airway entry relative to the swallow to guide rehabilitation. Which interpretation and next assessment plan are best?
 
 **Candidate ID:** GER-M01-072 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Reflected light briefly obscures bolus passage during the swallow
-- **B.** The white image establishes a normal swallow with no aspiration risk
-- **C.** The endoscope must have entered the stomach
-- **D.** The white image proves that the patient has aspirated
+- **A.** Recognize aspiration despite absent cough and request specialist consideration of VFSS to clarify the timing of airway entry
+- **B.** Recognize aspiration despite absent cough and conclude that airway entry was directly observed during the complete white-out
+- **C.** Classify the finding as laryngeal penetration and request VFSS to establish whether material ever crossed the vocal folds
+- **D.** Classify the finding as aspiration occurring after the swallow because material first became visible when the image returned
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Reflected light briefly obscures bolus passage during the swallow**
+**Correct answer: A. Recognize aspiration despite absent cough and request specialist consideration of VFSS to clarify the timing of airway entry**
 
-**A. Correct:** Swallow ke dauran pharyngeal aur laryngeal tissues move karte hain aur light reflection se momentarily view obscure ho sakta hai. Isko white-out kehte hain. Trained clinician pre-swallow aur post-swallow views se findings interpret karta hai aur zaroorat par complementary instrumental assessment consider karta hai.
+**A. Correct:** True vocal folds ke neeche test bolus dikhna aspiration ka evidence hai. Cough na hona silent aspiration ke saath consistent hai; cough absent hone ka matlab safe swallow nahi hai. Complete white-out mein reflected light ki wajah se bolus ka movement directly nahi dikhta. Pre aur post-swallow findings se timing infer ho sakti hai, lekin exact moment directly observe nahi hua. Agar timing se rehabilitation plan change hoga, swallowing specialist patient ki suitability assess karke videofluoroscopic swallow study (VFSS) consider kar sakta hai. Nurse finding communicate kare aur prescribed swallowing safety plan follow kare.
 
-**B. Incorrect:** White-out expected technical limitation ho sakti hai, lekin isse safe swallow guarantee nahi hota. Aspiration aur residue ke liye specialist overall findings interpret karta hai.
+**B. Incorrect:** Aspiration recognize karna sahi hai, lekin complete white-out mein bolus airway mein kab gaya, uska direct visual record available nahi hai. Timing infer karna aur directly observe karna alag baatein hain.
 
-**C. Incorrect:** FEES mein flexible endoscope nasal route se pharyngeal aur laryngeal structures visualize karta hai. Temporary white image ka matlab stomach mein scope pahunchna nahi hai.
+**C. Incorrect:** Laryngeal penetration mein material vocal folds ke neeche nahi jata. Yahan coloured bolus true vocal folds ke neeche visible hai, isliye aspiration established hai. VFSS consider karne ka purpose timing aur swallowing mechanism clarify karna hai.
 
-**D. Incorrect:** White-out apne aap mein aspiration ka proof nahi hai. Clinician swallow se pehle aur baad ki findings, residue aur airway mein material ki presence assess karta hai.
+**D. Incorrect:** Image return par material pehli baar dikhna aur material ka usi instant airway mein enter hona same cheez nahi hai. White-out ne interval hide kiya tha. Post-swallow aspiration possible hai, lekin image return se exact timing prove nahi hoti.
 
-**Exam clue:** FEES white-out limits direct visualization during the swallow; it is not a diagnostic sign by itself.
+**Exam clue:** Below vocal folds = aspiration; no cough does not exclude aspiration. FEES white-out limits direct timing; VFSS can show dynamic bolus passage when clinically appropriate.
 
-**Clinical reference:** https://www.asha.org/practice-portal/resources/flexible-endoscopic-evaluation-of-swallowing/
+**Clinical reference:** https://www.asha.org/practice-portal/resources/flexible-endoscopic-evaluation-of-swallowing/ and https://www.asha.org/practice-portal/resources/videofluoroscopic-swallow-study/
 
 **Video evidence:** Specific question-level video pending.
 
