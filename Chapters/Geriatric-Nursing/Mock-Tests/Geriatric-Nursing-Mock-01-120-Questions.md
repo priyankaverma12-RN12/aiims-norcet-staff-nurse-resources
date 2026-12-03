@@ -1841,32 +1841,32 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q064. An older resident with dementia benefits from hearing aids but repeatedly opens their battery compartments and places loose button batteries beside tablets in a medicine organizer. All batteries are accounted for and there is no suspected ingestion. The resident cannot reliably distinguish batteries from tablets. Which individualized plan best addresses both identified exposure routes while preserving access to hearing support?
+### Q064. An older resident with dementia and severe hearing loss depends on amplification to understand care instructions. During a safety review, the nurse finds that the resident can open a previously fitted battery lock without the intended tool. Spare batteries are locked away, but used batteries were found on the medication trolley after a device change. All batteries are accounted for and ingestion is not suspected. Audiology can provide a suitable alternative amplifier with an inaccessible battery compartment today. Which plan best manages the risk until the usual hearing aid is reassessed?
 
 **Candidate ID:** GER-M01-064 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Secure spare and used batteries away from medicines, retain accessible battery compartments and review handling at follow-up.
-- **B.** Arrange a secure battery compartment, retain loose batteries in the resident-accessible medicine organizer and assist battery changes.
-- **C.** Arrange supervised hearing-aid use during activities, retain existing battery compartments and separate loose batteries only during medication rounds.
-- **D.** Arrange audiology-approved secure devices, secure spare and used batteries away from medicines, and individualize handling assistance.
+- **A.** Arrange an early lock inspection, secure used batteries, and continue the current aid between scheduled staff checks.
+- **B.** Use the alternative amplifier, secure new batteries, and retain the existing used-battery collection point on the medication trolley.
+- **C.** Withhold both amplifiers until reassessment, secure all batteries separately, and substitute written instructions for spoken communication.
+- **D.** Use the assessed alternative amplifier, secure new and used batteries away from medicines, and reassess the failed lock before reuse.
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Arrange audiology-approved secure devices, secure spare and used batteries away from medicines, and individualize handling assistance.**
+**Correct answer: D. Use the assessed alternative amplifier, secure new and used batteries away from medicines, and reassess the failed lock before reuse.**
 
-**A. Incorrect:** Spare aur used batteries alag secure rakhne se ek risk kam hota hai, lekin resident abhi bhi hearing aid ka battery compartment khol sakta hai. Isliye device ke andar ki battery tak access ka risk baaki rahega. Audiology team se compatible secure compartment ke baare mein baat karni chahiye.
+**A. Incorrect:** Lock ki jaldi inspection arrange karna aur used batteries secure karna useful hai. Lekin resident staff ke do checks ke beech bhi compartment khol sakta hai. Purane lock ko effective maan kar aid ka independent use continue karna safe nahi hai jab actual access already demonstrate ho chuka hai.
 
-**B. Incorrect:** Secure compartment device ke andar ki battery tak access ko kam kar sakta hai. Lekin resident-accessible medicine organizer mein loose battery rakhne se tablet aur battery ke beech confusion ka risk bana rehta hai. Used batteries bhi accessible nahi rehni chahiye.
+**B. Incorrect:** Assessed alternative amplifier se resident ki hearing support continue reh sakti hai. Lekin medication trolley par used batteries collect karne se battery aur tablet mix hone ka risk bana rehta hai. Discarded battery bhi injury kar sakti hai, isliye new aur used dono batteries medicines se alag secure handling aur disposal maangti hain.
 
-**C. Incorrect:** Supervised use kuch situations mein helpful hai, lekin existing accessible compartment se battery nikaalne ka risk baaki rahega. Sirf medicine round ke dauran loose batteries alag karna baaki samay ki tablet confusion ko prevent nahi karta.
+**C. Incorrect:** Dono types ki batteries secure karna achha step hai. Lekin suitable safer amplifier available hone ke bawajood hearing support rokna zaroori nahi hai. Dementia mein written instruction ko samajhne ki ability assess karni padti hai. Care instructions samajhne ke liye individualized communication support continue rakho.
 
-**D. Correct:** Is patient mein do alag exposure routes hain. Pehla hearing aid se battery nikaalna aur doosra medicine organizer mein battery ko tablet samajhna. Compatible secure compartment ya assessed safer device, medicine se alag secure battery storage aur assisted handling dono routes ko address karte hain. Hearing support continue rehne se communication aur participation mein help mil sakti hai. Agar battery missing ho aur swallowing ka doubt ho, toh symptoms ka wait kiye bina emergency medical evaluation arrange karo. Nurse suspected ingestion ko sirf routine audiology follow-up par nahi chhodti.
+**D. Correct:** Yahan pehle se fitted lock actual use mein fail ho gaya hai aur used battery medication area tak pahunch gayi hai. Sirf lock laga hone ka record safety prove nahi karta. Audiology se assessed safer amplifier use karo, new aur used batteries ko medicines se alag secure rakho aur purane device ka lock reassess karke effective protection establish hone par hi use plan revise karo. Staff ko battery changes aur disposal ka clear handover do. Agar battery missing mile aur ingestion ka doubt ho, symptoms ka wait kiye bina urgent medical assessment arrange karo.
 
-**Exam clue:** Device se battery nikaalne aur tablet samajhkar nigalne ke risk ko separately address karo. Hearing support ko bina assessment permanently band mat karo.
+**Exam clue:** Existing safety measure fail ho toh label par bharosa mat karo. Actual access risk, used-battery handling aur communication support teeno ko reassess karo.
 
-**Clinical reference:** https://www.guysandstthomas.nhs.uk/health-information/hearing-aids-dangers-batteries and https://www.poison.org/battery/tips and https://www.poison.org/battery/guideline and https://www.canada.ca/en/public-health/services/reports-publications/health-promotion-chronic-disease-prevention-canada-research-policy-practice/vol-46-no-1-2026/profiling-cases-button-battery-ingestion-poison-centre-data.html
+**Clinical reference:** https://www.england.nhs.uk/2019/12/risk-of-harm-to-babies-and-children-from-coin-button-batteries-in-hearing-aids/ and https://www.guysandstthomas.nhs.uk/health-information/hearing-aids-dangers-batteries and https://www.poison.org/battery/tips and https://www.poison.org/battery/guideline and https://www.canada.ca/en/public-health/services/reports-publications/health-promotion-chronic-disease-prevention-canada-research-policy-practice/vol-46-no-1-2026/profiling-cases-button-battery-ingestion-poison-centre-data.html
 
-**Video evidence:** Specific question-level video pending. Five coaching-channel searches did not establish a relevant item or timestamp.
+**Video evidence:** Indexed searches of Nursing Wallah by PW, Utkarsh Nursing Classes, NPrep Nursing Classes, Adda247 Nursing and Vijay Education did not establish exact question-level coverage or a timestamp. Specific video pending.
 
 </details>
 
