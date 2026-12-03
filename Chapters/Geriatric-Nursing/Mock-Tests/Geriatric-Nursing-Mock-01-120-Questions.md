@@ -2307,32 +2307,32 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q080. An older patient is referred for overnight video polysomnography because a clinician suspects REM sleep behaviour disorder. Which recorded physiological finding would specifically support the suspected disorder rather than simply demonstrate fragmented sleep?
+### Q080. An older adult with dream-enactment episodes undergoes video polysomnography. Obstructive respiratory events and associated movements occur during REM sleep. Which additional finding most strongly supports a coexisting REM sleep behaviour disorder rather than movements caused solely by respiratory arousals?
 
 **Candidate ID:** GER-M01-080 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Excessive chin or limb muscle activity during REM sleep
-- **B.** A greater number of brief awakenings during non-REM sleep alone
-- **C.** Reduced total sleep time without abnormal muscle activity
-- **D.** Increased sleep onset latency alone
+- **A.** Excessive chin and limb muscle activity during REM periods without respiratory events, with compatible dream enactment
+- **B.** Limb movements occurring only at the termination of obstructive respiratory events, with normal intervening REM muscle tone
+- **C.** Repeated complex movements during deep non-REM sleep, with normal muscle tone suppression throughout recorded REM sleep
+- **D.** Repetitive periodic leg movements during sleep, without abnormal REM muscle tone apart from those periodic movements
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Excessive chin or limb muscle activity during REM sleep**
+**Correct answer: A. Excessive chin and limb muscle activity during REM periods without respiratory events, with compatible dream enactment**
 
-**A. Correct:** Normal REM sleep mein skeletal muscle tone largely suppressed hota hai. REM sleep without atonia mein chin ya limb EMG par abnormal muscle activity record ho sakti hai. Video polysomnography aur clinical history ko specialist saath interpret karta hai, aur other disorders ya medicines jaise explanations bhi evaluate karta hai. Nurse isolated finding ko final diagnosis na declare kare.
+**A. Correct:** Normal REM sleep mein brain zyada tar skeletal muscles ko relax rakhta hai, jise atonia kehte hain. Agar breathing rukne wale episodes se alag REM periods mein bhi chin aur limb EMG par abnormal muscle activity milti hai aur dream enactment ki history usse match karti hai, toh coexisting REM sleep behaviour disorder ka suspicion strong hota hai. Sleep specialist ko poora recording, medicines aur doosre possible causes check karne chahiye. Nurse ko patient aur bed partner ki injury risk assess karke safe sleeping environment ke baare mein education deni chahiye.
 
-**B. Incorrect:** Non-REM awakenings sleep fragmentation show kar sakti hain. Yeh apne aap mein REM-specific muscle activity ka proof nahi hain aur alag causes ho sakte hain.
+**B. Incorrect:** Obstructive sleep apnea mein jab breathing dobara shuru hoti hai, toh patient briefly jag sakta hai aur body movement kar sakta hai. Agar movements sirf in respiratory arousals ke saath mil rahe hain aur beech mein REM muscle relaxation normal hai, toh yeh pattern apnea-related movements ko support karta hai. Is finding se coexisting RBD confirm nahi hota. Agar REM sleep bahut fragmented ho, toh specialist ko apnea treatment ke baad repeat testing ki zaroorat pad sakti hai.
 
-**C. Incorrect:** Kam total sleep duration nonspecific finding hai. Yeh sleep behaviour disorder ki specific physiological abnormality establish nahi karti.
+**C. Incorrect:** Deep non-REM sleep se uthte waqt complex behaviour kuch non-REM parasomnias mein ho sakta hai. Yahan behaviour ka sleep stage aur REM muscle relaxation ka pattern alag hai. Isliye yeh finding RBD ke bajay non-REM parasomnia evaluate karne ka reason deti hai.
 
-**D. Incorrect:** Sleep onset latency badhne se neend shuru hone mein difficulty ka pata chal sakta hai. Is finding se REM ke waqt normal muscle relaxation lose hone ka evidence nahi milta.
+**D. Incorrect:** Periodic limb movements mein legs ek repetitive pattern mein move kar sakti hain. Sirf periodic movements ko REM without atonia ka independent evidence nahi maana jaata. Specialist ko muscle activity ka pattern, sleep stage aur respiratory events ke saath relation dekhna padta hai.
 
-**Exam clue:** RBD physiological support = REM without normal atonia on PSG, interpreted with history.
+**Exam clue:** RBD mein REM atonia loss ko respiratory arousal se independent muscle activity aur clinical history ke saath samjho. Sirf raat mein movement dekhkar diagnosis mat lagao. Yaad rakho ki REM mein normally muscles relax hote hain, aur breathing events ke bina abnormal movement ek important clue hai.
 
-**Clinical reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC10756822/
+**Clinical references:** https://pmc.ncbi.nlm.nih.gov/articles/PMC10756822/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC10071381/ (AASM systematic review, diagnostic uncertainty with coexisting OSA and independent REM motor activity); https://pubmed.ncbi.nlm.nih.gov/34694408/ (v-PSG technical guideline abstract).
 
-**Video evidence:** Exact question-level teaching and practice video pending.
+**Video evidence:** Exact question-level teaching and practice video pending. Five named provider searches documented in PR165 comment 7378830171.
 
 </details>
 
