@@ -22,7 +22,7 @@ jobs:
       actions: read
       pages: read
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
       - name: Check website scripts and parser
@@ -48,8 +48,8 @@ jobs:
         run: python website/build-site-data.py
       - name: Browser integration gate
         run: python website/browser-smoke.py
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+      - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
         with:
           path: website
       - name: Confirm Pages artifact is visible to deployment API
@@ -69,7 +69,7 @@ jobs:
       # Retain the exact generated JSON used by the existing published-site gate.
       # This artifact contains only public inventory/audit files, not credentials or learner data.
       - name: Retain public verification snapshot
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: pages-verification-snapshot
           path: |
@@ -96,8 +96,7 @@ jobs:
       # No source checkout, package installation or project scripts in the privileged job.
       - name: Deploy
         id: deployment
-        uses: actions/deploy-pages@v4
-
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
   verify:
     needs: deploy
     if: github.ref == 'refs/heads/main' && github.repository == 'priyankaverma12-RN12/aiims-norcet-staff-nurse-resources'
@@ -106,11 +105,11 @@ jobs:
       contents: read
       actions: read
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
       - name: Restore exact public verification snapshot
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
           name: pages-verification-snapshot
           path: website
