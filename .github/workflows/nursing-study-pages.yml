@@ -8,23 +8,23 @@ on:
       - 'Chapters/**'
       - 'Assets/**'
       - '.github/workflows/nursing-study-pages.yml'
-permissions:
-  contents: read
-  actions: read
-  pages: write
-  id-token: write
+# Default-deny: grant permissions only to the job that needs them.
+permissions: {}
 concurrency:
   group: nursing-study-pages
   cancel-in-progress: false
 jobs:
-  deploy:
-    if: github.ref == 'refs/heads/main'
+  build:
+    if: github.ref == 'refs/heads/main' && github.repository == 'priyankaverma12-RN12/aiims-norcet-staff-nurse-resources'
     runs-on: ubuntu-24.04
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: read
+      actions: read
+      pages: read
     steps:
       - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
       - name: Check website scripts and parser
         run: |
           node --check website/media.js
@@ -66,12 +66,61 @@ jobs:
           done
           echo "::error::Pages artifact is not visible to the workflow token."
           exit 1
+      # Retain the exact generated JSON used by the existing published-site gate.
+      # This artifact contains only public inventory/audit files, not credentials or learner data.
+      - name: Retain public verification snapshot
+        uses: actions/upload-artifact@v4
+        with:
+          name: pages-verification-snapshot
+          path: |
+            website/study-metrics.json
+            website/source-audit.json
+            website/title-audit.json
+          if-no-files-found: error
+          retention-days: 1
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.repository == 'priyankaverma12-RN12/aiims-norcet-staff-nurse-resources'
+    runs-on: ubuntu-24.04
+    permissions:
+      actions: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      # No source checkout, package installation or project scripts in the privileged job.
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+
+  verify:
+    needs: deploy
+    if: github.ref == 'refs/heads/main' && github.repository == 'priyankaverma12-RN12/aiims-norcet-staff-nurse-resources'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Restore exact public verification snapshot
+        uses: actions/download-artifact@v4
+        with:
+          name: pages-verification-snapshot
+          path: website
+      - name: Install browser test dependencies
+        run: |
+          python -m pip install playwright==1.56.0
+          python -m playwright install --with-deps chromium
       - name: Verify published homepage
         env:
-          SITE_URL: ${{ steps.deployment.outputs.page_url }}
+          SITE_URL: ${{ needs.deploy.outputs.page_url }}
         run: |
           test -n "$SITE_URL"
           curl --fail --location --retry 5 --retry-all-errors --retry-delay 5 --max-time 30 "$SITE_URL" -o /tmp/nursing-home.html
@@ -80,5 +129,5 @@ jobs:
 
       - name: Verify published metrics and study UI
         env:
-          SITE_URL: ${{ steps.deployment.outputs.page_url }}
+          SITE_URL: ${{ needs.deploy.outputs.page_url }}
         run: python website/published-smoke.py
