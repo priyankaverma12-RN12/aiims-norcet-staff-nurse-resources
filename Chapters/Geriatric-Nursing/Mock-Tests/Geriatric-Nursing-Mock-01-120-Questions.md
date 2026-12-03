@@ -2777,30 +2777,30 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q096. Two adjacent private counselling rooms use assistive listening systems. The service wants an audio signal that normally remains within a closed room rather than passing through its walls. Both rooms can maintain a clear path between transmitter and receiver. Which system characteristic best supports this design, while still requiring ordinary confidentiality safeguards?
+### Q096. During a trial of an infrared assistive listening system in a private geriatric counselling room, an older wheelchair user hears speech clearly until a movable opaque privacy screen is placed between the transmitter and receiver. The adjacent room must not receive the counselling audio. Which plan best addresses the loss of reception while preserving accessibility and confidentiality?
 
 **Candidate ID:** GER-M01-096 | **Difficulty:** Difficult | **Priority:** Moderate | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Radio-frequency transmission can cross walls, so use the same channel in both rooms
-- **B.** A public-address loudspeaker makes speech private by increasing its volume
-- **C.** Infrared light transmission is blocked by opaque walls
-- **D.** An induction loop guarantees that its magnetic field never extends beyond the room
+- **A.** Increase transmitter output with the screen unchanged, then check speech clarity at the patient's seat
+- **B.** Change to an FM system and check reception at the patient's seat without testing adjacent rooms
+- **C.** Reposition infrared equipment around the screen, verify compatible reception and check privacy in both rooms
+- **D.** Install an induction loop and verify reception within the counselling room without measuring its field outside
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Infrared light transmission is blocked by opaque walls**
+**Correct answer: C. Reposition infrared equipment around the screen, verify compatible reception and check privacy in both rooms**
 
-**A. Incorrect:** Radio-frequency signal kuch walls ke paar bhi pahunch sakta hai. Adjacent rooms mein same channel use karne se unintended reception ka risk ho sakta hai, isliye yeh requirement ko directly meet nahi karta.
+**A. Incorrect:** Infrared light ka path opaque screen block kar sakti hai. Sirf output badhane se obstructed path restore hona establish nahi hota. Equipment ki placement aur actual reception check karna pehle zaroori hai.
 
-**B. Incorrect:** Public-address speaker sound ko room mein spread karta hai. Volume badhane se confidentiality improve nahi hoti aur paas ke log baat sun sakte hain.
+**B. Incorrect:** FM system ko generally direct line of sight ki zaroorat nahi hoti, isliye obstruction ke bawajood speech reception improve ho sakti hai. Lekin radio signal room se bahar bhi pahunch sakta hai. Adjacent room mein unintended reception test kiye bina privacy establish nahi hoti.
 
-**C. Correct:** Infrared system sound ka signal light ke through receiver tak bhejta hai. Opaque walls infrared light ko block karti hain, isliye closed room mein signal containment ke liye yeh useful characteristic hai. Transmitter aur receiver ke beech clear path chahiye. Equipment choice ke saath private room, consent aur sound leakage control bhi zaroori hain.
+**C. Correct:** Screen ke aane se infrared signal ka path block ho sakta hai. Nurse audiology ya technical team ke saath transmitter aur receiver ko reposition karwati hai taaki patient ko accessible position mein clear reception mile aur screen ka privacy purpose bhi preserve rahe. Compatible receiver aur patient ki speech understanding check karo. Adjacent room mein unintended reception aur ordinary sound leakage bhi check karna zaroori hai. Equipment alone confidentiality guarantee nahi karta.
 
-**D. Incorrect:** Induction loop ek useful assistive system hai, lekin uski magnetic field ki boundary installation par depend karti hai. Nurse ya service ko bina technical verification ke guarantee nahi deni chahiye ki signal room se bahar nahi ja sakta.
+**D. Incorrect:** Induction loop kuch hearing aid users ke liye useful ho sakta hai, agar compatible telecoil ya receiver available ho. Magnetic field installation ke hisab se room boundary ke bahar bhi extend ho sakti hai. Field containment verify kiye bina yeh plan adjacent room ki privacy requirement ko adequately address nahi karta.
 
-**Exam clue:** Infrared aur radio signal ka difference yaad rakho. Infrared opaque wall ko cross nahi karta, lekin poori confidentiality ke liye alag safeguards chahiye.
+**Exam clue:** Signal obstruction aur signal containment alag problems hain. Dono ko functional testing se address karo.
 
-**Clinical reference:** https://www.nidcd.nih.gov/health/assistive-devices-people-hearing-voice-speech-or-language-disorders
+**Clinical reference:** https://www.nidcd.nih.gov/health/assistive-devices-people-hearing-voice-speech-or-language-disorders and https://www.access-board.gov/research/communication/assistive-listening-systems/background/ and https://ood.ohio.gov/accessible-ohio/ao-resources/assistive-listening-systems-and-devices
 
 **Video evidence:** Specific question-solving video and timestamp pending.
 

@@ -110,3 +110,12 @@ const videoProgressFixture=[{id:'abcdefghijk',kind:'theory'},{id:'abcdefghijk',k
 assert.deepEqual(videoCompletionMetrics(videoProgressFixture,new Set(['abcdefghijk','ZZZZZZZZZZZ'])),{total:2,completed:1,pending:1,percent:50});
 assert.deepEqual(videoCompletionMetrics(videoProgressFixture,new Set(['abcdefghijk']),'theory'),{total:1,completed:1,pending:0,percent:100});
 assert.deepEqual(videoCompletionMetrics([],new Set(['abcdefghijk'])),{total:0,completed:0,pending:0,percent:0});
+
+// Video filters keep valid placements and match manual video completion only.
+const {filterStudyVideos}=require('./progress.js');
+const doneVideos=new Set(['abcdefghijk']);
+assert.deepEqual(filterStudyVideos(videoProgressFixture,doneVideos,'pending').map(v=>v.id),['12345678901']);
+assert.equal(filterStudyVideos(videoProgressFixture,doneVideos,'done').length,3);
+assert.equal(filterStudyVideos(videoProgressFixture,doneVideos,'','nursing','Nursing Foundations').length,4);
+assert.equal(filterStudyVideos(videoProgressFixture,doneVideos,'done','unmatched').length,0);
+assert.equal(videoCompletionMetrics(filterStudyVideos(videoProgressFixture,doneVideos,'done'),doneVideos).total,1);
