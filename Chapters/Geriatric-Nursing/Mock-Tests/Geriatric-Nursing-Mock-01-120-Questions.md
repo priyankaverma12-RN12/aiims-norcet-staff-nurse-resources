@@ -1845,26 +1845,26 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 **Candidate ID:** GER-M01-064 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Store the spare batteries separately but leave battery compartments accessible because the resident can hear better with the devices
-- **B.** Arrange a secure battery compartment but continue storing loose replacement batteries in the medicine organizer for convenient staff access
-- **C.** Replace the hearing aids with a rechargeable model without assessing the resident's ability to handle the device or small components
-- **D.** Arrange an audiology-approved secure battery compartment or suitable safer device, store all loose and used batteries securely away from medicines, and provide individualized assistance with device handling
+- **A.** Secure spare and used batteries away from medicines, retain accessible battery compartments and review handling at follow-up.
+- **B.** Arrange a secure battery compartment, retain loose batteries in the resident-accessible medicine organizer and assist battery changes.
+- **C.** Arrange supervised hearing-aid use during activities, retain existing battery compartments and separate loose batteries only during medication rounds.
+- **D.** Arrange audiology-approved secure devices, secure spare and used batteries away from medicines, and individualize handling assistance.
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Arrange an audiology-approved secure battery compartment or suitable safer device, store all loose and used batteries securely away from medicines, and provide individualized assistance with device handling**
+**Correct answer: D. Arrange audiology-approved secure devices, secure spare and used batteries away from medicines, and individualize handling assistance.**
 
-**A. Incorrect:** Spare batteries alag rakhne se ek risk kam hota hai, lekin resident abhi bhi hearing aid ka battery compartment khol sakta hai. Isliye device ke andar ki battery tak access ka risk baaki rahega. Audiology team se compatible secure compartment ke baare mein baat karni chahiye.
+**A. Incorrect:** Spare aur used batteries alag secure rakhne se ek risk kam hota hai, lekin resident abhi bhi hearing aid ka battery compartment khol sakta hai. Isliye device ke andar ki battery tak access ka risk baaki rahega. Audiology team se compatible secure compartment ke baare mein baat karni chahiye.
 
-**B. Incorrect:** Secure compartment device ke andar ki battery tak access ko kam kar sakta hai. Lekin medicine organizer mein loose battery rakhne se tablet aur battery ke beech confusion ka risk bana rehta hai. Used batteries bhi accessible nahi rehni chahiye.
+**B. Incorrect:** Secure compartment device ke andar ki battery tak access ko kam kar sakta hai. Lekin resident-accessible medicine organizer mein loose battery rakhne se tablet aur battery ke beech confusion ka risk bana rehta hai. Used batteries bhi accessible nahi rehni chahiye.
 
-**C. Incorrect:** Rechargeable device selected patients ke liye suitable ho sakta hai, lekin sirf battery type change karne se har risk khatam nahi hota. Device ya uske chhote components ko handle karne ki ability assess karna zaroori hai. Audiologist suitable design aur support plan choose karne mein help kar sakta hai.
+**C. Incorrect:** Supervised use kuch situations mein helpful hai, lekin existing accessible compartment se battery nikaalne ka risk baaki rahega. Sirf medicine round ke dauran loose batteries alag karna baaki samay ki tablet confusion ko prevent nahi karta.
 
 **D. Correct:** Is patient mein do alag exposure routes hain. Pehla hearing aid se battery nikaalna aur doosra medicine organizer mein battery ko tablet samajhna. Compatible secure compartment ya assessed safer device, medicine se alag secure battery storage aur assisted handling dono routes ko address karte hain. Hearing support continue rehne se communication aur participation mein help mil sakti hai. Agar battery missing ho aur swallowing ka doubt ho, toh symptoms ka wait kiye bina emergency medical evaluation arrange karo. Nurse suspected ingestion ko sirf routine audiology follow-up par nahi chhodti.
 
 **Exam clue:** Device se battery nikaalne aur tablet samajhkar nigalne ke risk ko separately address karo. Hearing support ko bina assessment permanently band mat karo.
 
-**Clinical reference:** https://www.guysandstthomas.nhs.uk/health-information/hearing-aids-dangers-batteries and https://www.poison.org/battery/tips
+**Clinical reference:** https://www.guysandstthomas.nhs.uk/health-information/hearing-aids-dangers-batteries and https://www.poison.org/battery/tips and https://www.poison.org/battery/guideline and https://www.canada.ca/en/public-health/services/reports-publications/health-promotion-chronic-disease-prevention-canada-research-policy-practice/vol-46-no-1-2026/profiling-cases-button-battery-ingestion-poison-centre-data.html
 
 **Video evidence:** Specific question-level video pending. Five coaching-channel searches did not establish a relevant item or timestamp.
 
