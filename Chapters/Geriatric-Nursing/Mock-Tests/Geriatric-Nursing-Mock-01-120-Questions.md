@@ -3431,32 +3431,32 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q119. A primary-care nurse is reviewing a list of older patients generated using the original electronic frailty index developed by Clegg and colleagues. Which information source principally supports calculation of that index?
+### Q119. A primary-care team uses an electronic frailty index (eFI) derived from recorded health deficits to identify older adults who may need a review. One patient's record flags a high frailty risk, but recent functional information is missing. What should the nurse recommend?
 
-**Candidate ID:** GER-M01-119 | **Difficulty:** Medium | **Priority:** Moderate | **Provenance:** Original mock candidate
+**Candidate ID:** GER-M01-119 | **Difficulty:** Medium | **Priority:** Moderate | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Coded health deficits in routine primary-care electronic records
-- **B.** An unstructured prediction based solely on chronological age
-- **C.** A single current grip-strength measurement
-- **D.** An independent laboratory test that directly measures biological frailty
+- **A.** Arrange clinical assessment and reconcile recorded deficits before confirming the patient's frailty status
+- **B.** Record severe frailty as a confirmed diagnosis solely from the high electronic score
+- **C.** Remove the patient from frailty follow-up because the record lacks recent functional information
+- **D.** Replace the electronic risk result with a frailty diagnosis based on chronological age
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Coded health deficits in routine primary-care electronic records**
+**Correct answer: A. Arrange clinical assessment and reconcile recorded deficits before confirming the patient's frailty status**
 
-**A. Correct:** Original eFI routine electronic primary-care records mein available coded deficits ko combine karta hai. Isse risk identification mein help milti hai. Incomplete ya inaccurate records score ko affect kar sakte hain, isliye clinical confirmation aur individualized assessment important hain.
+**A. Correct:** Frailty ka matlab hai ki body ki reserve capacity kam ho gayi hai aur chhoti illness ya stress se bhi patient ki daily functioning bigad sakti hai. Electronic frailty index health record mein documented problems ko combine karke aise log identify karta hai jinhe clinical review ki zaroorat ho sakti hai. Agar recent mobility ya daily activity ki information missing hai, toh nurse patient ki actual functioning, medicines aur available support ke baare mein information collect karti hai. Clinical assessment aur updated records ke basis par team individualized care plan banati hai.
 
-**B. Incorrect:** Age badhne se frailty risk badh sakta hai, lekin same age ke patients ka functional status alag ho sakta hai. Age alone coded-deficit index nahi hai.
+**B. Incorrect:** High electronic score review ki zaroorat batata hai, lekin yeh patient ki confirmed clinical diagnosis nahi hai. Purane records ya coding errors score ko affect kar sakte hain. Bina clinical assessment severe frailty label karne se inappropriate care decisions ho sakte hain.
 
-**C. Incorrect:** Grip strength physical weakness ke assessment mein useful hai, lekin original electronic frailty index sirf grip test par based nahi tha.
+**C. Incorrect:** Missing functional information ke karan patient ko follow-up se hata dena safe nahi hai. Isse real vulnerability miss ho sakti hai. Nurse ko missing details collect karke appropriate assessment arrange karna chahiye.
 
-**D. Incorrect:** Frailty ek multidimensional clinical vulnerability hai. Is index ke liye koi single direct laboratory frailty test required nahi tha.
+**D. Incorrect:** Chronological age sirf batati hai ki patient kitne saal ka hai. Ek hi age ke do adults ki mobility, health problems aur independence alag ho sakti hain. Age alone frailty confirm nahi karti, isliye actual clinical findings zaroori hain.
 
-**Exam clue:** Original eFI = electronic record-derived deficit accumulation, not age alone.
+**Exam clue:** Electronic risk flag ko diagnosis nahi samjho. Yaad rakho ki record se risk identify hota hai aur clinical assessment se individual care decide hoti hai.
 
-**Clinical reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC4846793/
+**Clinical reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC4846793/ and https://www.england.nhs.uk/ourwork/clinical-policy/older-people/frailty/efi/ and https://www.nice.org.uk/guidance/ng56/chapter/recommendations
 
-**Video evidence:** Specific question-level video pending.
+**Video evidence:** Specific question-level video pending. Five indexed provider searches on 3 December 2026 for geriatric frailty assessment nursing MCQs did not return an inspectable exact question match.
 
 </details>
 
