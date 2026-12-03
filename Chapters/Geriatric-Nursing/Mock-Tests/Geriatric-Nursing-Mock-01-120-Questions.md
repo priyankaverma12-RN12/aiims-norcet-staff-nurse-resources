@@ -180,32 +180,32 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q007. An older denture wearer reports no pain but has persistent redness beneath the upper denture at two assessments. Which nursing interpretation and action are most appropriate?
+### Q007. During oral assessment, an older denture wearer has diffuse painless erythema confined to the upper denture-bearing palate and wears the denture overnight. Another wearer has a small tender erosion where a new denture flange presses against the mucosa. Which interpretation should guide the nurse's documentation and dental referral?
 
 **Candidate ID:** GER-M01-007 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Review denture cleaning and monitor the redness before arranging further oral assessment
-- **B.** Arrange oral assessment for possible denture inflammation and review fit and hygiene
-- **C.** Request antifungal treatment for presumed candidiasis before assessing denture fit
-- **D.** Arrange denture adjustment as the initial intervention before examining the oral tissues
+- **A.** The first pattern suggests a denture material reaction and the second suggests localized Candida inflammation
+- **B.** The first pattern suggests denture-associated stomatitis and the second suggests localized mechanical trauma
+- **C.** The first pattern suggests inflammation unrelated to the denture and the second suggests a denture material reaction
+- **D.** The first pattern suggests focal pressure trauma and the second suggests diffuse denture-associated stomatitis
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Arrange oral assessment for possible denture inflammation and review fit and hygiene**
+**Correct answer: B. The first pattern suggests denture-associated stomatitis and the second suggests localized mechanical trauma**
 
-**A. Incorrect:** Cleaning ka review useful hai, lekin do assessments mein persistent redness milne par oral assessment ko delay nahi karna chahiye.
+**A. Incorrect:** Dental material reaction ek possible cause hai, lekin pehle patient mein overnight denture use aur denture-bearing palate ki diffuse redness stomatitis ki taraf ishara karte hain. Doosre patient mein erosion exact flange pressure point par hai, jo mechanical injury ka stronger clue hai. Candida involvement ko sirf appearance se confirm nahi kar sakte.
 
-**B. Correct:** Denture ke neeche pain ke bina bhi inflammation ho sakti hai. Nurse mucosa, fit, denture use aur hygiene assess karti hai aur dental ya clinical review arrange karti hai. Exact cause ko examination se clarify karna chahiye.
+**B. Correct:** Pehle patient ke palate par denture ke contact area mein faili hui redness denture-associated stomatitis ka pattern ho sakti hai. Continuous overnight wearing, biofilm aur traumatic fit ismein contribute kar sakte hain. Doosre patient ki chhoti tender erosion exact pressure point par hai, isliye local mechanical trauma suspect hota hai. Nurse lesion ki location, size, symptoms, denture fit aur cleaning routine document karti hai aur dental review arrange karti hai. Sirf appearance se exact cause prove nahi hota.
 
-**C. Incorrect:** Candida ek possible cause hai, lekin redness alone se fungal cause confirm nahi hota. Treatment clinician ke assessment ke hisaab se hona chahiye.
+**C. Incorrect:** Pehle patient ki redness denture ke contact area mein hi hai. Isliye denture se unrelated inflammation maan lena sahi nahi hai. Doosre patient mein pressure point par erosion material allergy se zyada local trauma ka clue hai. Dono mein clinical review zaroori hai.
 
-**D. Incorrect:** Fit ka review useful hai, lekin adjustment se pehle mucosa ko examine karna zaroori hai, kyunki redness ke alag causes ho sakte hain.
+**D. Incorrect:** Yeh option dono patterns ko ulta interpret karta hai. Pehle patient mein redness focal pressure point ke bajay diffuse hai, jabki doosre mein lesion flange ke contact point par localized hai. Fit ki problem dono mein contribute kar sakti hai, lekin nurse ko lesion ka distribution aur use ki history alag-alag document karni chahiye.
 
-**Exam clue:** Persistent abnormal mucosa needs assessment even without pain.
+**Exam clue:** Diffuse redness under a denture and a focal pressure-point erosion suggest different patterns. Pattern ko identify karo, lekin cause ko confirm karne ke liye clinical review zaroori hai.
 
-**Clinical reference:** https://www.ncbi.nlm.nih.gov/books/NBK578296/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC11122031/
+**Clinical reference:** https://doi.org/10.1111/jopr.13687 and https://pmc.ncbi.nlm.nih.gov/articles/PMC11122031/
 
-**Video evidence:** Specific question-level video pending.
+**Video evidence:** 3 Dec 2026 indexed YouTube searches attempted for Nursing Wallah by PW, Utkarsh Nursing, NPrep, Adda247 Nursing and Vijay Education with denture oral care nursing MCQ. Vijay Education broad nursing MCQ lead zA2-dwg-Asw returned, but specific denture-related coverage and playback were not verified. Other providers returned no suitable exact match in the search results. Question-specific video and timestamp pending for all five.
 
 </details>
 
