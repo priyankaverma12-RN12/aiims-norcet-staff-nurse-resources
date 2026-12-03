@@ -235,6 +235,7 @@ def verify_video_folders(page):
         expect(metric_status).to_have_attribute("data-video-total",str(page.evaluate("async()=>new Set((await getMetrics()).videoCatalog['Nursing-Foundations'].map(v=>v.id)).size")))
         metric_before=int(metric_status.get_attribute("data-video-completed"))
         expect(tile.get_by_role("link",name="My videos")).to_have_attribute("href","./?progress=1&kind=videos&chapter=Nursing-Foundations")
+        expect(tile.locator("[data-pending-videos]")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=pending&chapter=Nursing-Foundations")
         done.click()
         expect(video_status).to_have_attribute("data-video-completed",str(completed_before+1))
         expect(folder_status).to_have_attribute("data-video-completed",str(folder_before+1))
@@ -255,6 +256,20 @@ def verify_video_folders(page):
         expect(folder_status).to_have_attribute("data-video-completed",str(folder_before))
         expect(topic_status).to_have_attribute("data-video-completed",str(topic_before))
         expect(metric_status).to_have_attribute("data-video-completed",str(metric_before))
+        if kind=="theory":
+            # Both global and chapter-specific links must follow the current Metrics scope.
+            metrics_page.evaluate("()=>{const s=document.querySelector('#metrics-chapter');s.value='';s.dispatchEvent(new Event('change'))}")
+            expect(tile.locator("[data-pending-videos]")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=pending")
+            metrics_page.evaluate("()=>{const s=document.querySelector('#metrics-chapter');s.value='Nursing-Foundations';s.dispatchEvent(new Event('change'))}")
+            expect(tile.locator("[data-pending-videos]")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=pending&chapter=Nursing-Foundations")
+            storage_before_link=metrics_page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
+            tile.locator("[data-pending-videos]").click()
+            expect(metrics_page.locator("#progress-kind")).to_have_value("videos",timeout=30000)
+            expect(metrics_page.locator("#progress-chapter")).to_have_value("Nursing-Foundations")
+            expect(metrics_page.locator("#progress-filter")).to_have_value("pending")
+            expected_pending=metrics_page.evaluate("async()=>{const d=await getMetrics();return videoCompletionMetrics(d.videoCatalog['Nursing-Foundations'],loadVideoDone()).pending}")
+            expect(metrics_page.locator("#progress-status")).to_have_text(f"{expected_pending} linked videos")
+            assert metrics_page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==storage_before_link
         metrics_page.close()
         expect(done).to_have_attribute("aria-pressed","false")
         assert not page.evaluate("id=>JSON.parse(localStorage.getItem('nursing-video-done-v1')).includes(id)",vid)
