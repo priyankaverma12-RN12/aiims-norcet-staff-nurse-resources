@@ -6,7 +6,7 @@
 
 | Mock | Target | Published |
 |---|---:|---|
-| 1 | 120 | Pending |
+| 1 | 120 | [Release candidate — review only](Geriatric-Nursing-Mock-01-120-Questions.md), publication pending |
 | 2 | 120 | Pending |
 | 3 | 120 | Pending |
 | 4 | 120 | Pending |
