@@ -209,32 +209,32 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q008. A frail older resident with no natural teeth has a new persistent oral ulcer and declining food intake. The family requests that oral assessment be omitted because the resident does not wear dentures. What is the most appropriate nursing plan?
+### Q008. An older edentulous resident has an unexplained lateral tongue ulcer documented for four weeks. Oral moisturization and analgesia have improved food intake, but the ulcer remains unchanged and has a firm margin. The resident is clinically stable and can swallow safely. Which nursing plan best addresses the response to supportive care and the remaining risk?
 
 **Candidate ID:** GER-M01-008 | **Difficulty:** Difficult | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Assess oral comfort and food intake, then arrange nutritional review before considering dental assessment
-- **B.** Assess ulcer and eating safety, support intake and arrange timely clinical or dental evaluation
-- **C.** Assess denture needs and chewing ability, then arrange prosthetic review as the primary investigation
-- **D.** Assess mouth dryness and oral hygiene, then review response to supportive care before referral
+- **A.** Continue intake support and reassess after another two weeks before escalating if the lesion remains unchanged
+- **B.** Continue safe intake support and promptly escalate for suspected oral malignancy assessment through the local referral pathway
+- **C.** Continue intake support and arrange routine dental review because improved eating indicates a satisfactory clinical response
+- **D.** Promptly escalate for suspected oral malignancy assessment and withhold existing oral nutrition until the lesion diagnosis is established
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Assess ulcer and eating safety, support intake and arrange timely clinical or dental evaluation**
+**Correct answer: B. Continue safe intake support and promptly escalate for suspected oral malignancy assessment through the local referral pathway**
 
-**A. Incorrect:** Nutrition review useful hai, lekin persistent ulcer ko investigate karne mein delay nahi hona chahiye. Reduced intake ka cause mouth lesion bhi ho sakta hai.
+**A. Incorrect:** Pain kam hona aur food intake improve hona supportive care ka response ho sakta hai, lekin lesion ki healing ka proof nahi hai. Chaar hafton se unexplained ulcer unchanged hai aur margin firm hai. Ab aur do hafte wait karne se potentially serious cause ki assessment delay hogi. Nurse duration aur lesion findings document karke prompt escalation kare.
 
-**B. Correct:** Natural teeth na hone par bhi mouth disease ho sakti hai. Nurse ulcer ki duration, location, pain, intake aur swallowing safety assess karti hai. Safe nutrition support aur timely clinician ya dentist review arrange karti hai. Persistent unexplained lesion ko local urgent referral pathway ke hisab se evaluate karwana zaroori ho sakta hai.
+**B. Correct:** Edentulous ka matlab natural teeth nahi hain, oral mucosa ki disease impossible hona nahi hai. NICE NG12 mein teen hafton se zyada unexplained oral ulcer ke liye suspected cancer pathway referral consider karne ko kaha gaya hai. Is case mein firm margin aur unchanged ulcer concern badhate hain, lekin cancer confirm nahi karte. Nurse timely clinician/dental specialist assessment ke liye local pathway follow kare, lesion ka site, duration aur appearance report kare, aur safe oral intake, hydration, pain relief aur nutrition monitoring parallel continue rakhe. Final diagnosis specialist evaluation aur zaroorat ke mutabik biopsy se hota hai.
 
-**C. Incorrect:** Denture aur chewing assessment important ho sakti hai, lekin prosthetic fitting ya review se pehle existing lesion ka cause evaluate hona chahiye.
+**C. Incorrect:** Improved eating se symptom control ka pata chalta hai, lesion benign hone ka nahi. Persistent unexplained ulcer ke liye routine delayed review adequate nahi ho sakta. Nutritional response aur lesion assessment do alag outcomes hain; nurse ko dono monitor karne hain.
 
-**D. Incorrect:** Dry mouth aur oral hygiene ka assessment helpful hai. Lekin supportive care ka response wait karna persistent unexplained ulcer ki timely investigation ka substitute nahi hai.
+**D. Incorrect:** Prompt referral sahi hai, lekin patient clinically stable hai aur swallow safe hai. Sirf ulcer ka diagnosis pending hone ki wajah se existing safe nutrition rokna indicated nahi hai. Agar swallowing safety badle, aspiration signs aaye, ya procedure ke liye fasting order mile toh plan reassess karo. Unnecessary intake restriction frail patient mein dehydration aur malnutrition ka risk badha sakti hai.
 
-**Exam clue:** No teeth does not mean no oral disease. Persistent lesion and reduced intake require evaluation.
+**Exam clue:** Symptom improvement is not lesion resolution. Memory trick: Relief ≠ Resolution; referral aur safe nutrition parallel chalte hain.
 
-**Clinical reference:** https://hign.org/consultgeri/resources/protocols/oral-healthcare-older-adults
+**Clinical reference:** https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer and https://hign.org/consultgeri/resources/protocols/oral-healthcare-older-adults and https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention/chapter-6-oral-cancer
 
-**Video evidence:** Specific question-level video pending.
+**Video evidence:** Supplementary clinical teaching lead: The ENT Resident, Oral cancer - Clinical Case Presentation (28 Oct 2025), https://www.youtube.com/watch?v=7R8AXSNANwc&t=3420s (publisher chapter label 57:00 benign vs malignant oral ulcer; 59:15 malignant ulcer features). Chapter metadata verified, playback and exact nursing decision coverage not verified; no placement credit until reviewed.
 
 </details>
 
