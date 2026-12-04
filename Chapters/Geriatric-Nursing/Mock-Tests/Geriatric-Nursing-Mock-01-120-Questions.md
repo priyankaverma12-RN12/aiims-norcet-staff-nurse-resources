@@ -3185,32 +3185,32 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q110. A family caregiver reports repeated back pain while helping a dependent older adult move from bed to chair at home. Which assessment most directly addresses the caregiver's injury risk?
+### Q110. Which age-associated change in kidney function can make it harder for an otherwise stable older adult to conserve water during a period of reduced fluid intake?
 
 **Candidate ID:** GER-M01-110 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Assessment of the older adult's visual acuity
-- **B.** Review of the caregiver's knowledge of meal planning
-- **C.** Individual moving-and-handling assessment of the transfer
-- **D.** Review of the older adult's hearing aid settings
+- **A.** Increased maximum urinary concentrating capacity
+- **B.** Increased renal tubular response to vasopressin
+- **C.** Reduced maximum urinary concentrating capacity
+- **D.** Increased ability to retain water during dehydration
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. Individual moving-and-handling assessment of the transfer**
+**Correct answer: C. Reduced maximum urinary concentrating capacity**
 
-**A. Incorrect:** Vision ka assessment older adult ki safety mein useful ho sakta hai. Lekin caregiver ki back pain ka direct transfer-related risk is test se assess nahi hoga.
+**A. Incorrect:** Urine concentrate karne ki maximum capacity badhne se body paani ko zyada conserve kar sakti hai. Aging mein kai older adults mein yeh capacity kam ho sakti hai, isliye option A expected change ke opposite hai.
 
-**B. Incorrect:** Meal planning nutrition care mein important hai. Isse unsafe lifting ya physical strain ki wajah identify nahi hoti.
+**B. Incorrect:** Vasopressin ko antidiuretic hormone bhi kehte hain. Kidney ka is hormone ke prati response aging mein kam effective ho sakta hai. Increased response se water reabsorption badhne mein help milti, jo question mein poochhe gaye risk ko explain nahi karta.
 
-**C. Correct:** Moving-and-handling assessment mein patient ki movement ability, caregiver ki physical capacity, ghar ki jagah aur suitable transfer equipment ko dekha jata hai. Nurse unsafe transfer ko continue karne ke liye pressure nahi banati. Trained team se safe technique aur zaroori help arrange karti hai. Caregiver ki back pain ke liye bhi suitable clinical assessment encourage karti hai. Isse dono logon ki safety aur independence protect hoti hai.
+**C. Correct:** Aging ke saath kidney ki maximum urine concentrating capacity kam ho sakti hai. Jab fluid intake kam ho, toh kidney har situation mein utni efficiently paani conserve nahi kar pati. Isse dehydration ka risk badh sakta hai. Nurse actual intake, output, clinical findings aur prescribed fluid limits ko consider karti hai. Age alone se dehydration ya kidney disease diagnose nahi hoti.
 
-**D. Incorrect:** Hearing aid settings communication improve kar sakti hain. Lekin ye caregiver par lagne wale physical load ka direct assessment nahi hai.
+**D. Incorrect:** Dehydration ke time body mein paani retain karne ki better ability risk ko kam karne mein help karti. Aging mein water conservation ki capacity kam ho sakti hai. Isliye increased water retention is specific age-associated mechanism ka sahi explanation nahi hai.
 
-**Exam clue:** Caregiver strain during transfers requires an individualized handling-risk assessment.
+**Exam clue:** Aging may reduce renal concentrating reserve. Assess actual hydration rather than assuming fluid status from age alone.
 
-**Clinical reference:** https://www.nhs.uk/social-care-and-support/practical-tips-if-you-care-for-someone/how-to-move-lift-and-handle-someone-else/ and https://www.hse.gov.uk/healthservices/moving-handling/manage-the-risk.htm
+**Clinical reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC11491666/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC3682932/ and https://www.kidney.org/kidney-topics/aging-and-kidney-disease
 
-**Video evidence:** Indexed coaching search performed. Exact question-level explanation and timestamp remain unverified.
+**Video evidence:** Exact question-level video and timestamp pending. No placement credited.
 
 </details>
 
