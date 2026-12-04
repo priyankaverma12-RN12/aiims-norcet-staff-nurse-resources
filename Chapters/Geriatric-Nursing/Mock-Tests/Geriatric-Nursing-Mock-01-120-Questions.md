@@ -1899,61 +1899,61 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q066. Which tool was developed by the Cancer and Aging Research Group to estimate severe chemotherapy-related toxicity risk in older adults?
+### Q066. An older adult wearing a prescribed transdermal medicine patch is transferred to another ward. Which patch-specific information must accompany the medication handover?
 
 **Candidate ID:** GER-M01-066 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Braden Scale
-- **B.** CARG chemotherapy toxicity calculator
-- **C.** Glasgow Coma Scale
-- **D.** Numeric Rating Scale for pain
+- **A.** The patient's preferred oral medication time
+- **B.** Patch location, last application time and next change due
+- **C.** The manufacturer's address on the outer carton
+- **D.** The time of the patient's last meal
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. CARG chemotherapy toxicity calculator**
+**Correct answer: B. Patch location, last application time and next change due**
 
-**A. Incorrect:** Braden Scale pressure injury risk assess karne ke liye use hoti hai. Yeh chemotherapy adverse effects ka dedicated prediction model nahi hai.
+**A. Incorrect:** Oral medicines ka time alag record karna zaroori hai. Lekin isse pata nahi chalega ki skin par laga medicine patch kab badalna hai.
 
-**B. Correct:** CARG calculator older adults ke liye chemotherapy se serious toxicity ka estimated risk provide karta hai. Patient factors aur planned treatment ki information use hoti hai. Estimate clinical judgement aur counselling ko support karta hai, individual outcome guarantee nahi karta.
+**B. Correct:** Transdermal patch skin ke through dawa release karta hai. Handover mein verified medicine name, strength aur prescribed schedule ke saath current patch ki jagah, last application ka time aur next change ka due time batana chahiye. Isse receiving nurse patch ko locate kar sakti hai aur galti se extra dose ya missed change se bach sakti hai. Agar information incomplete ho, toh medicine record aur clinical team se verify karo.
 
-**C. Incorrect:** Glasgow Coma Scale eye, verbal aur motor responses assess karti hai. Yeh chemotherapy toxicity prediction ke liye developed nahi hui.
+**C. Incorrect:** Manufacturer ki information product identify karne mein kabhi useful ho sakti hai. Lekin address se current patch ki location ya next dose ka time confirm nahi hota.
 
-**D. Incorrect:** Numeric pain rating patient ke pain intensity ka self-report measure hai. Yeh systemic treatment toxicity ke future risk ko calculate nahi karta.
+**D. Incorrect:** Last meal ka time kuch oral medicines ke liye relevant ho sakta hai. Isse skin patch ke change ka schedule establish nahi hota.
 
-**Exam clue:** CARG = chemotherapy toxicity risk estimate in older adults.
+**Exam clue:** Patch handover = location + last application + next change, with verified medicine and dose.
 
-**Clinical reference:** https://ascopubs.org/doi/full/10.1200/JCO.2018.78.8687
+**Clinical reference:** https://sps.nhs.uk/articles/using-transdermal-patches-safely-in-healthcare-settings/
 
-**Video evidence:** ASCO geriatric oncology resources linked above, item-specific practice video and playback pending.
+**Video evidence:** Indexed coaching search performed. Exact question-level explanation and timestamp remain unverified.
 
 </details>
 
-### Q067. During prechemotherapy assessment of an older patient, the oncology team reports separate CRASH tool estimates for hematologic and nonhematologic toxicity. Which interpretation is appropriate?
+### Q067. An older inpatient was diagnosed with delirium during an infection. After treatment of the infection, the patient is medically stable but attention still fluctuates and the family reports that cognition has not returned to its usual baseline. Which follow-up plan is most appropriate?
 
 **Candidate ID:** GER-M01-067 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** The two estimates represent separate anatomical tumour stages
-- **B.** The two estimates are current laboratory-confirmed toxicities
-- **C.** The nonhematologic estimate measures only the patient's risk of anaemia
-- **D.** The estimates describe different categories of potential severe treatment toxicity
+- **A.** Record established dementia solely because confusion persists
+- **B.** Stop cognitive observations once the infection has improved
+- **C.** Arrange dementia assessment without reviewing persistent delirium
+- **D.** Escalate for reassessment of causes and arrange appropriate cognitive follow-up
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. The estimates describe different categories of potential severe treatment toxicity**
+**Correct answer: D. Escalate for reassessment of causes and arrange appropriate cognitive follow-up**
 
-**A. Incorrect:** Tumour staging malignancy ki extent describe karti hai. CRASH older patient mein chemotherapy toxicity risk estimate karne ka model hai, anatomical staging system nahi.
+**A. Incorrect:** Delirium mein attention aur awareness ka sudden change hota hai. Agar recovery slow ho, toh is finding se dementia automatically confirm nahi hota. Jaldi permanent diagnosis likhne se treatable cause miss ho sakta hai.
 
-**B. Incorrect:** Risk estimate future adverse effect ki probability ke baare mein information deta hai. Actual toxicity diagnose karne ke liye clinical signs, investigations aur treatment history evaluate karte hain.
+**B. Incorrect:** Infection improve hone ke baad bhi delirium continue ho sakta hai. Nursing observation, safety support aur clinical reassessment abhi bhi important hain.
 
-**C. Incorrect:** Anaemia blood-related adverse effect hai. Nonhematologic toxicity estimate anaemia-only measure nahi hai. Is category mein model ke specified non-blood adverse effects consider hote hain.
+**C. Incorrect:** Possible dementia ka follow-up useful ho sakta hai. Lekin pehle persistent delirium ke possible causes dobara assess karna zaroori hai. Sirf dementia assessment par focus karne se ongoing problems miss ho sakti hain.
 
-**D. Correct:** CRASH model severe blood-related aur non-blood-related toxicity ke liye separate estimates de sakta hai. Dono categories ka risk alag hone se monitoring aur counselling individualized karne mein help milti hai. Risk result ko confirmed adverse reaction samajhna galat hai.
+**D. Correct:** Nurse ongoing fluctuation aur family se mili usual baseline information document karti hai aur clinical team ko promptly batati hai. Team possible causes jaise medicines, dehydration, pain ya doosri illness ko dobara assess kar sakti hai. Delirium manage karte hue appropriate follow-up mein possible dementia ka assessment arrange hota hai. Nayi clinical deterioration ho toh urgent escalation chahiye.
 
-**Exam clue:** CRASH separates hematologic and nonhematologic toxicity risk.
+**Exam clue:** Persistent delirium means reassess causes and plan cognitive follow-up, not automatic dementia diagnosis.
 
-**Clinical reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC6041128/
+**Clinical reference:** https://www.nice.org.uk/guidance/cg103/chapter/Recommendations (recommendation 1.7.5)
 
-**Video evidence:** Specific teaching and MCQ video verification pending.
+**Video evidence:** Nursing Wallah by PW mental disorders topic lead https://www.youtube.com/watch?v=BLTK0NRYh8U. Exact question coverage and timestamp not verified.
 
 </details>
 
@@ -3182,29 +3182,32 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q110. Which description best explains the trabecular bone score (TBS) reported alongside an older adult's lumbar DXA result?
+### Q110. A family caregiver reports repeated back pain while helping a dependent older adult move from bed to chair at home. Which assessment most directly addresses the caregiver's injury risk?
 
-**Candidate ID:** GER-M01-110 | **Difficulty:** Easy | **Priority:** Moderate | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
+**Candidate ID:** GER-M01-110 | **Difficulty:** Easy | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** A blood marker of calcium absorption
-- **B.** A direct measurement of walking speed
-- **C.** An image-texture measure that adds information about fracture risk
-- **D.** A numerical count of existing vertebral fractures
+- **A.** Assessment of the older adult's visual acuity
+- **B.** Review of the caregiver's knowledge of meal planning
+- **C.** Individual moving-and-handling assessment of the transfer
+- **D.** Review of the older adult's hearing aid settings
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: C. An image-texture measure that adds information about fracture risk**
+**Correct answer: C. Individual moving-and-handling assessment of the transfer**
 
-**A. Incorrect:** Calcium absorption se related assessment aur blood investigations alag hote hain. TBS blood sample se calculate nahi hota.
-**B. Incorrect:** Walking speed older adult ki mobility assess karne mein useful hai. TBS gait test ka result nahi hai.
-**C. Correct:** TBS lumbar DXA image ki texture information se derive hota hai. Yeh fracture risk assessment ko additional information de sakta hai. Isko BMD aur clinical risk factors ke saath interpret karna chahiye, treatment ka akela basis nahi banana chahiye.
-**D. Incorrect:** Existing vertebral fractures ko appropriate imaging se identify kiya jata hai. TBS un fractures ki direct counting nahi karta.
+**A. Incorrect:** Vision ka assessment older adult ki safety mein useful ho sakta hai. Lekin caregiver ki back pain ka direct transfer-related risk is test se assess nahi hoga.
 
-**Exam clue:** TBS adds fracture-risk information to DXA assessment.
+**B. Incorrect:** Meal planning nutrition care mein important hai. Isse unsafe lifting ya physical strain ki wajah identify nahi hoti.
 
-**Clinical reference:** https://iscd.org/official-positions-2023/
+**C. Correct:** Moving-and-handling assessment mein patient ki movement ability, caregiver ki physical capacity, ghar ki jagah aur suitable transfer equipment ko dekha jata hai. Nurse unsafe transfer ko continue karne ke liye pressure nahi banati. Trained team se safe technique aur zaroori help arrange karti hai. Caregiver ki back pain ke liye bhi suitable clinical assessment encourage karti hai. Isse dono logon ki safety aur independence protect hoti hai.
 
-**Video evidence:** Dedicated question-level MCQ video and timestamp pending.
+**D. Incorrect:** Hearing aid settings communication improve kar sakti hain. Lekin ye caregiver par lagne wale physical load ka direct assessment nahi hai.
+
+**Exam clue:** Caregiver strain during transfers requires an individualized handling-risk assessment.
+
+**Clinical reference:** https://www.nhs.uk/social-care-and-support/practical-tips-if-you-care-for-someone/how-to-move-lift-and-handle-someone-else/ and https://www.hse.gov.uk/healthservices/moving-handling/manage-the-risk.htm
+
+**Video evidence:** Indexed coaching search performed. Exact question-level explanation and timestamp remain unverified.
 
 </details>
 
