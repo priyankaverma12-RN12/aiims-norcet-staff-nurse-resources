@@ -59,3 +59,6 @@ const outcomes={'2026-11-30':{[p]:{a:'correct',b:'incorrect',c:'incorrect',d:'in
 assert.deepEqual(weakTopicRows({outcomes,banks:{}}),[{path:p,attempted:5,correct:2,accuracy:40}]);
 assert.equal(weakTopicRows({outcomes,banks:{}},6).length,0);
 console.log('Difficulty, additive test history and weak topic checks passed.');
+
+// Run the root master-paper regression with the existing required quiz test entry point.
+require('./master-mocks.test.cjs');
