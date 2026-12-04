@@ -2690,30 +2690,30 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q093. At a hospital reception displaying a hearing-loop sign, which component of a compatible hearing aid receives the loop's electromagnetic signal?
+### Q093. Under the WHO definition of elder abuse, which feature distinguishes mistreatment of an older person by a trusted caregiver from violence by an unknown stranger?
 
 **Candidate ID:** GER-M01-093 | **Difficulty:** Easy | **Priority:** Moderate | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Ear mould vent
-- **B.** Telecoil
-- **C.** Volume control
-- **D.** Battery compartment
+- **A.** The presence of an injury requiring hospital admission
+- **B.** A relationship in which the older person expects trust
+- **C.** The occurrence of several incidents over many months
+- **D.** The location of the incident within a care institution
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Telecoil**
+**Correct answer: B. A relationship in which the older person expects trust**
 
-**A. Incorrect:** Ear mould ka vent hawa aur sound ke passage ko affect karta hai. Yeh fitting aur comfort mein kaam aa sakta hai, lekin loop ke magnetic signal ko receive karne wala electrical component nahi hai.
+**A. Incorrect:** Hospital admission zaroori criterion nahi hai. Emotional distress ya financial harm bhi elder abuse mein ho sakta hai.
 
-**B. Correct:** Telecoil hearing aid ke andar ek chhoti receiving coil hoti hai. Jab reception par induction loop system se speech ka signal aata hai, toh compatible hearing aid ka T mode us signal ko receive kar sakta hai. Isse background noise ke beech announcement samajhne mein help mil sakti hai.
+**B. Correct:** WHO definition mein harm ya distress aise relationship mein hota hai jahan trust ki expectation ho. Trusted caregiver, relative ya care worker ka harmful act ya zaroori care na dena is definition mein aa sakta hai.
 
-**C. Incorrect:** Volume control sound ki loudness adjust karta hai. Sirf volume badhane se hearing aid installed loop ke signal ko receive karna shuru nahi karta.
+**C. Incorrect:** Repeated incidents ho sakte hain, lekin ek harmful incident bhi definition mein aa sakta hai. Nurse ko repeat hone ka wait nahi karna chahiye.
 
-**D. Incorrect:** Battery compartment power source ko hold karta hai. Device chalane ke liye power zaroori hai, lekin loop signal receive karna telecoil ka kaam hai.
+**D. Incorrect:** Elder abuse ghar, community ya care institution mein ho sakta hai. Stranger ki violence bhi serious hai aur assessment aur safety action chahiye; sirf location se elder abuse define nahi hota.
 
-**Exam clue:** Hearing loop aur T mode ka connection yaad rakho. Har hearing aid mein telecoil hona zaroori nahi hai.
+**Exam clue:** WHO elder abuse definition: trust relationship plus harm or distress; ek incident bhi kaafi ho sakta hai.
 
-**Clinical reference:** https://ayjnishd.nic.in/aids-appliances/
+**Clinical reference:** https://www.who.int/news-room/fact-sheets/detail/abuse-of-older-people
 
 **Video evidence:** Specific question-solving video and timestamp pending.
 
