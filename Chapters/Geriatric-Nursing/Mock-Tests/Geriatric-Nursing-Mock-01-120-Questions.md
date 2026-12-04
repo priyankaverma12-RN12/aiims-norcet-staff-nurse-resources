@@ -2748,34 +2748,35 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q095. An older adult reports improved conversation after receiving new hearing aids. The audiologist still wants to determine objectively whether amplification in the individual's ear canal matches the prescribed acoustic targets. Which assessment best answers this particular question?
+### Q095. An older resident taking a prescribed opioid has passed no usual formed stool for five days. Small amounts of watery stool now leak into the pad. The abdomen is mildly uncomfortable but there is no vomiting or acute instability. Which nursing action best guides the initial clinical review?
 
-**Candidate ID:** GER-M01-095 | **Difficulty:** Medium | **Priority:** Moderate | **Provenance:** Original mock candidate
+**Candidate ID:** GER-M01-095 | **Difficulty:** Medium | **Priority:** Moderate | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** A patient questionnaire about satisfaction with hearing aids
-- **B.** Real-ear probe microphone measurement performed by the audiologist
-- **C.** A record of daily hours of hearing-aid use
-- **D.** Visual inspection of the hearing-aid casing alone
+- **A.** Assess recent food and fluid exposure primarily for an infectious diarrhoea episode
+- **B.** Review bowel records and medicines, and arrange assessment for faecal loading
+- **C.** Review toilet access primarily for an isolated functional continence problem
+- **D.** Review absorbent pad fit primarily for a mechanical containment problem
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Real-ear probe microphone measurement performed by the audiologist**
+**Correct answer: B. Review bowel records and medicines, and arrange assessment for faecal loading**
 
-**A. Incorrect:** Satisfaction questionnaire se patient ka perceived benefit aur daily life experience samajh aata hai. Yeh fitting ki validation mein useful hai, lekin ear canal mein measured acoustic output ko prescribed target se directly compare nahi karta.
+**A. Incorrect:** Infectious diarrhoea bhi older adults mein possible hai aur exposure, fever ya outbreak history relevant ho sakti hai. Lekin yahan pehle se paanch din tak normal stool na aana aur opioid use important clues hain. Sirf infection par focus karne se retained stool miss ho sakta hai; infection ko history aur clinical findings ke hisaab se evaluate karo.
 
-**B. Correct:** Trained audiologist real-ear measurement mein probe microphone ke through individual ear canal mein hearing aid ka sound output assess karta hai. Is output ko appropriate prescribed targets ke saath compare kiya ja sakta hai. Patient ka reported benefit bhi important hai, lekin verification aur validation alag complementary steps hain.
+**B. Correct:** Opioids bowel movement ko slow kar sakte hain. Jab hard stool jama ho jata hai, uske aas-paas se thoda liquid stool leak ho sakta hai; ise overflow leakage kehte hain. Watery pad ka matlab hamesha bowel achchhi tarah empty ho gaya nahi hota. Nurse last normal stool, bowel chart, medicine changes, abdominal symptoms aur vital signs review karke trained clinician se faecal loading ki assessment arrange karti hai. Bina cause assess kiye antidiarrhoeal dena appropriate nahi hai. Severe pain, vomiting, increasing distension ya acute deterioration ho toh urgent escalation chahiye.
 
-**C. Incorrect:** Daily use ka record adherence aur device use pattern samajhne mein help karta hai. Zyada hours tak aid pehenna objective proof nahi hai ki amplification har relevant frequency par prescribed target match karti hai.
+**C. Incorrect:** Toilet access aur mobility ki problem functional incontinence mein contribute kar sakti hai. Lekin patient ko toilet tak pahunchane se retained stool ka cause identify nahi hota. Functional support ke saath bowel history aur clinical assessment zaroori hai.
 
-**D. Incorrect:** Casing ka visual inspection external damage ya obvious maintenance problem identify kar sakta hai. Isse ear canal ka sound pressure level aur frequency response measure nahi hota.
+**D. Incorrect:** Sahi pad aur skin care leakage se discomfort aur skin damage kam karne mein help karte hain. Lekin pad fit badalne se bowel mein jama stool identify ya treat nahi hota. Containment care ko underlying cause ki assessment ke saath use karo.
 
-**Exam clue:** Objective acoustic verification = real-ear measurement. Patient-perceived benefit = complementary outcome validation.
+**Exam clue:** Constipation ke baad small-volume watery leakage = possible overflow, not automatically primary diarrhoea. Bowel history aur medication review se shuru karo.
 
-**Clinical reference:** https://www.asha.org/practice-portal/professional-issues/hearing-aids-for-adults ; https://apps.asha.org/EvidenceMaps/Articles/ArticleSummary/9a7acb2a-5874-4415-bae5-069a9d7f733f ; https://pmc.ncbi.nlm.nih.gov/articles/PMC8083001/
+**Clinical reference:** https://www.nice.org.uk/guidance/cg49/chapter/Recommendations ; https://www.aafp.org/afp/2015/0915/p500 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC7145116/
 
-**Video evidence:** Specific question-level video pending.
+**Video evidence:** Specific question-level teaching video and timestamp pending; no placement credited.
 
 </details>
+
 
 ### Q096. During a trial of an infrared assistive listening system in a private geriatric counselling room, an older wheelchair user hears speech clearly until a movable opaque privacy screen is placed between the transmitter and receiver. The adjacent room must not receive the counselling audio. Which plan best addresses the loss of reception while preserving accessibility and confidentiality?
 
