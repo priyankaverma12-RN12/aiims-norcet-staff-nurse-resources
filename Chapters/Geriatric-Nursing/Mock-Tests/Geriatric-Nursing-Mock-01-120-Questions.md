@@ -151,30 +151,30 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q006. During assisted mouth care, a resident with cognitive impairment becomes frightened when an unfamiliar toothbrush approaches. Which communication sequence best supports cooperation?
+### Q006. During assisted mouth care, a resident with cognitive impairment becomes frightened and turns away when an unfamiliar toothbrush approaches. There is no urgent oral problem. Which communication sequence best supports safe cooperation before trying again?
 
 **Candidate ID:** GER-M01-006 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Explain the action, demonstrate it and proceed when the resident understands and agrees
-- **B.** Ask another worker to hold the resident's arms routinely
-- **C.** Show the brush without explaining the intended action
-- **D.** Complete the procedure before the resident notices
+- **A.** Pause, explain one step, demonstrate and check agreement before proceeding
+- **B.** Explain the entire brushing routine at once and repeat the original approach
+- **C.** Replace the unfamiliar brush with a familiar one and restart the procedure immediately
+- **D.** Obtain the family's approval and continue the routine despite the resident's persistent fear
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: A. Explain the action, demonstrate it and proceed when the resident understands and agrees**
+**Correct answer: A. Pause, explain one step, demonstrate and check agreement before proceeding**
 
-**A. Correct:** Tell-show-do approach mein nurse pehle simple language mein batati hai, phir action dikhati hai aur resident ki cooperation ka dhyan rakhkar care karti hai. Distress continue ho toh rukkar reassess karna chahiye.
+**A. Correct:** Cognitive impairment mein ek saath bahut saari instructions samajhna mushkil ho sakta hai. Pehle brush hata kar resident ko shaant hone ka mauka do. Phir simple language mein ek step samjhao, action dikhao aur willingness check karo. Agar darr ya refusal continue ho, toh routine care ko force na karo. Pain, discomfort aur communication needs assess karke individualized care plan aur local consent policy follow karo.
 
-**B. Incorrect:** Routine force use karna person-centred care nahi hai. Nurse distress ka reason samajhti hai aur safe consent-based approach apnati hai.
+**B. Incorrect:** Puri routine ek saath samjhana information overload kar sakta hai. Original approach se fear dobara trigger ho sakta hai. Ek-ek step ki explanation aur demonstration resident ko action predict karne mein help karti hai.
 
-**C. Incorrect:** Sirf brush dikhane se resident ko poora action samajh nahi aa sakta. Simple explanation aur demonstration dono helpful hain.
+**C. Incorrect:** Familiar brush useful adaptation ho sakti hai, lekin sirf brush badalna resident ki readiness establish nahi karta. Immediately restart karne se fear continue ho sakta hai. Nurse ko pehle reassurance aur agreement check karna chahiye.
 
-**D. Incorrect:** Bina bataye care karne se resident ko samajh nahi aata ki kya ho raha hai. Fear aur resistance badh sakti hai.
+**D. Incorrect:** Family resident ki preferences aur history samajhne mein help kar sakti hai, lekin family approval ke basis par ongoing distress ignore nahi karna chahiye. Cognitive impairment alone decision-making incapacity establish nahi karta. Agar capacity ka concern hai toh appropriate assessment aur local consent framework follow karo.
 
-**Exam clue:** Tell, show, then do. Consent aur comfort preserve karo.
+**Exam clue:** Tell, show, then do with agreement. Distress ho toh pause, reassess aur simple stepwise communication use karo.
 
-**Clinical reference:** https://www.hrsa.gov/oral-health/professionals/older-adults
+**Clinical reference:** https://www.hrsa.gov/oral-health/professionals/older-adults ; NICE NG48 sections 1.1–1.4, https://www.nice.org.uk/guidance/ng48/chapter/recommendations
 
 **Video evidence:** Specific question-level video pending.
 
