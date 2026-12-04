@@ -55,14 +55,32 @@ function mountStudyHistory(){
  window.addEventListener('storage',e=>{if(e.key===routineKey||e.key===completionKey||e.key===null)render()});
  window.addEventListener('focus',render);
 }
+// Separate chapter breakdown: individual chapters deduplicate IDs; global totals remain distinct.
+function chapterVideoDashboard(){
+ const panel=node('details',undefined,'study-panel');panel.id='metrics-video-chapters';
+ const head=node('summary');head.append(node('span','Chapter video progress'));
+ const body=node('div',undefined,'study-panel-body'),rows=node('div',undefined,'chapter-video-rows');
+ body.append(node('p','Videos may belong to more than one chapter. The overall video total counts each video once.','chapter-video-note'),rows);panel.append(head,body);
+ return {panel,draw(chapters,catalog){
+  rows.replaceChildren();
+  for(const chapter of chapters){
+   const videos=catalog?.[chapter.id]||[],total=videoCompletionMetrics(videos,new Set()).total,row=node('div',undefined,'chapter-video-row');row.dataset.chapter=chapter.id;
+   const title=node('strong',chapter.name),stats=node('div',undefined,'chapter-video-stats');row.append(title,stats);
+   if(total){const meter=completionMeter(0,chapter.name+' video completion');stats.append(bindVideoProgress(node('small',undefined,'chapter-video-status'),videos,undefined,meter),meter);const link=pendingVideoLink(chapter.id);link.setAttribute('aria-label','Pending videos: '+chapter.name);row.append(link)}
+   else stats.append(node('small','No videos added yet.'));
+   rows.append(row)
+  }
+ }};
+}
 async function showMetrics(){
  $('home').hidden=true;$('reader').hidden=true;$('metrics').hidden=false;document.title='Study metrics | Nursing Study Hub';mountStudyHistory();
  const data=await getMetrics();if(!data){$('metrics-status').textContent='Question counts could not load. Your study progress is safe.';const retry=node('button','Try again');retry.type='button';retry.onclick=()=>location.reload();$('metrics-status').after(retry);return}
  progressCatalog=completionRecords(data);const requested=params.get('chapter'),select=$('metrics-chapter'),grid=$('metrics-totals');
  for(const c of data.chapters){const o=node('option',c.name);o.value=c.id;select.append(o)}if(data.chapters.some(c=>c.id===requested))select.value=requested;
+ const videoDashboard=chapterVideoDashboard();$('metrics-summary-panel').after(videoDashboard.panel);
  $('metrics-status').textContent='Counts updated '+new Date(data.generatedAt).toLocaleDateString('en-IN',{dateStyle:'medium'});$('metrics-status').title='Source commit '+data.sourceCommit;
  function draw(){
-  const chapters=select.value?data.chapters.filter(c=>c.id===select.value):data.chapters;grid.replaceChildren();
+  const chapters=select.value?data.chapters.filter(c=>c.id===select.value):data.chapters;grid.replaceChildren();videoDashboard.draw(chapters,data.videoCatalog);
   const theory=chapters.flatMap(c=>theoryRecords(data,'Chapters/'+c.id+'/README.md')),theoryTile=metricCard('Theory topics',theory.length);theoryTile.dataset.category='theory';const theoryDone=node('small',undefined,'theory-metric-completed');theoryTile.append(theoryDone);grid.append(theoryTile);liveProgressRefresh(()=>{const ids=new Set(theory.map(r=>r.path)),s=completionSummary(progressCatalog.filter(r=>r.kind==='theory'&&ids.has(r.path)),loadCompletion(),loadRoutine());theoryDone.textContent=s.done+' completed · '+scopeProgressText(progressCatalog.filter(r=>r.kind==='theory'&&ids.has(r.path)))},theoryTile);
   const videos=chapters.flatMap(c=>data.videoCatalog?.[c.id]||[]),videoTile=metricCard('YouTube videos',videoCompletionMetrics(videos,loadVideoDone()).total),videoMeter=completionMeter(0,'Video completion');videoTile.dataset.category='videos';videoTile.append(bindVideoProgress(node('small',undefined,'video-overall-status'),videos,undefined,videoMeter),videoMeter);const videoLink=node('a','My videos →');videoLink.href='./?progress=1&kind=videos'+(select.value?'&chapter='+encodeURIComponent(select.value):'');videoTile.append(videoLink,pendingVideoLink(select.value));grid.append(videoTile);
   const totals={};for(const key of Object.keys(metricLabels)){totals[key]=chapters.reduce((sum,c)=>sum+(c.totals[key]||0),0);const mock=key==='mock'?mockSummary(data,chapters.flatMap(c=>c.records)):null;const tile=metricCard(mock?'Mock tests':metricLabels[key],mock?mock.tests:totals[key]);tile.dataset.category=key;if(mock){tile.append(node('small',countPhrase(mock.questions,'question'),'mock-question-total'));if(mock.otherQuestions)tile.append(node('small',countPhrase(mock.otherQuestions,'other mock question')))}if(['mcq','mock','pyq'].includes(key)){const ids=new Set(chapters.map(c=>c.id)),status=node('small',undefined,'metric-study-status');tile.append(bindScopeStatus(status,progressCatalog.filter(r=>ids.has(r.chapter)&&studyFolderKind(r.kind)===key)))}grid.append(tile)}

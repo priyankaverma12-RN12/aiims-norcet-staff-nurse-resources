@@ -1756,3 +1756,14 @@ html[data-theme=dark] :is(.study-tag[data-kind=pyq],.study-tag[data-kind=video-p
 .insight-filter{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem;font-size:.75rem}
 .insight-filter>select{max-width:100%;min-height:44px;font-size:.8rem}
 @media(max-width:600px){.insight-card{flex-wrap:wrap;gap:.2rem;padding:.4rem .5rem}.insight-copy{flex-basis:100%}.insight-card>.panel-text-link{justify-content:flex-start;min-height:44px}.insight-count{font-size:.65rem}}
+
+/* Chapter video breakdown stays separate from resource totals and personal history. */
+#metrics-video-chapters .chapter-video-note{font-size:.78rem;color:var(--muted);margin:0 0 .35rem;line-height:1.4}
+#metrics-video-chapters .chapter-video-rows{display:grid;gap:.3rem;min-width:0}
+#metrics-video-chapters .chapter-video-row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.3fr) auto;align-items:center;gap:.35rem .65rem;border:1px solid var(--line);border-radius:7px;padding:.35rem .5rem;min-width:0}
+#metrics-video-chapters .chapter-video-row>strong{font-size:.86rem;overflow-wrap:anywhere;line-height:1.35}
+#metrics-video-chapters .chapter-video-stats{display:grid;gap:.25rem;min-width:0}
+#metrics-video-chapters .chapter-video-stats small{font-size:.76rem;line-height:1.4;color:var(--muted);overflow-wrap:anywhere}
+#metrics-video-chapters .completion-meter{width:100%;max-width:100%;height:6px}
+#metrics-video-chapters [data-pending-videos]{justify-self:end;white-space:normal;min-height:44px}
+@media(max-width:600px){#metrics-video-chapters .chapter-video-row{grid-template-columns:minmax(0,1fr) auto;gap:.2rem .45rem}#metrics-video-chapters .chapter-video-row>strong{grid-column:1/-1}#metrics-video-chapters [data-pending-videos]{font-size:.75rem}}
