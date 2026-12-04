@@ -6,7 +6,7 @@
 
 **AIIMS NORCET • HP Staff Nurse (HPRCA) • All India Staff Nurse / Nursing Officer preparation**
 
-AIIMS NORCET, HP Staff Nurse aur desh bhar ke central, state aur institutional nursing recruitment exams ko barabar priority di jaati hai. Hum existing syllabus gaps aur verified study resources ke hisaab se preparation ko expand karte hain.
+HP Staff Nurse/HPRCA aur AIIMS NORCET Prelims/Mains ko sabse zyada priority di jaati hai. PGIMER Chandigarh bhi primary target hai. Desh bhar ke central, state aur institutional nursing recruitment exams ko systematically cover kiya jaata hai. Hum existing syllabus gaps aur verified study resources ke hisaab se preparation ko expand karte hain.
 
 **[🚀 Launch Nursing Study Hub](https://priyankaverma12-rn12.github.io/aiims-norcet-staff-nurse-resources/)**
 
@@ -16,7 +16,7 @@ AIIMS NORCET, HP Staff Nurse aur desh bhar ke central, state aur institutional n
 
 **23,891 available question slots · 20,669 topic MCQs · 36 chapters**
 
-**National publication mission: 40,000+ quality-validated live question slots.** The milestone replaces 30,000; progress uses the verified live inventory, not unpublished drafts. AIIMS NORCET, HP Staff Nurse and all India Staff Nurse/Nursing Officer examinations remain equal primary priorities. See [Issue #72](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/issues/72) for the latest verified checkpoint.
+**National publication mission: 40,000+ quality-validated live question slots.** The milestone replaces 30,000; progress uses the verified live inventory, not unpublished drafts. HP Staff Nurse/HPRCA and AIIMS NORCET receive highest priority, PGIMER Chandigarh remains a primary target, and all-India recruitment coverage continues. See [Issue #72](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/issues/72) for the latest verified checkpoint.
 
 | Question category | Published slots |
 |---|---:|
@@ -27,7 +27,7 @@ AIIMS NORCET, HP Staff Nurse aur desh bhar ke central, state aur institutional n
 | Embedded MCQs | 80 |
 | **Total** | **23,891** |
 
-Verified snapshot: 1 December 2026 (IST), [successful production deployment](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46659537403). The 240 unfinished Eye & ENT draft slots are preserved separately and excluded from the active inventory. Slots may repeat across categories; this is not a unique-question count. Reported PYQs are not all authenticated official questions. For the latest dynamic inventory, open the [Nursing Study Hub](https://priyankaverma12-rn12.github.io/aiims-norcet-staff-nurse-resources/).
+Verified snapshot: 3 December 2026 (IST), [successful production deployment](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/47141583805), all 23 build, deploy and published verification steps passed. The totals were reconciled from the 36 chapter inventory rows in the published verification logs. The 240 unfinished Eye & ENT draft slots are preserved separately and excluded from the active inventory. Slots may repeat across categories; this is not a unique-question count. Reported PYQs are not all authenticated official questions. For the latest dynamic inventory, open the [Nursing Study Hub](https://priyankaverma12-rn12.github.io/aiims-norcet-staff-nurse-resources/).
 
 > Ye hamari step-by-step nursing preparation ka repo hai. **Study-ready material bhi publish kiya ja sakta hai jab learner explicitly poora syllabus taiyar karne ko bole.** Medical words English mein, explanation simple Hindi-English mein.
 
