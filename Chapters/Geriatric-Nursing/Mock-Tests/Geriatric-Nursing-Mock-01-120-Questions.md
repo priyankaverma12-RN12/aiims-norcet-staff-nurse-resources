@@ -2924,32 +2924,32 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 ## Block 6
 
-### Q101. Which non-optical reading aid uses a narrow opening to isolate a single printed line for an older adult with low vision?
+### Q101. Under the National Programme for Health Care of the Elderly (NPHCE) service package, which facility is assigned a weekly geriatric clinic run by a trained medical officer?
 
 **Candidate ID:** GER-M01-101 | **Difficulty:** Easy | **Priority:** Moderate | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Distance telescope
-- **B.** Typoscope
-- **C.** Prism for diplopia
-- **D.** Opaque eye patch
+- **A.** Sub-centre or village outreach point
+- **B.** Primary Health Centre (PHC)
+- **C.** Community Health Centre (CHC)
+- **D.** Regional Geriatric Centre (RGC)
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: B. Typoscope**
+**Correct answer: B. Primary Health Centre (PHC)**
 
-**A. Incorrect:** Distance telescope door ke target ko bada dikhane ke liye use hota hai. Yeh printed page ki ek line ko isolate nahi karta.
+**A. Incorrect:** Sub-centre level par community health workers older persons ki needs identify karne, health education aur referral mein help karte hain. Lekin question mein jo weekly trained medical officer wali geriatric clinic ka national service package diya hai, woh PHC level se match karta hai.
 
-**B. Correct:** Typoscope ek reading guide hota hai jisme opening se ek line dikhai deti hai. Baaki text cover hone se patient ko current line par focus karne mein help mil sakti hai.
+**B. Correct:** NPHCE mein PHC level par trained medical officer ki weekly geriatric clinic describe ki gayi hai. Ismein older adults ki clinical assessment, basic care aur zaroorat ke hisaab se higher centre referral ka role hota hai. Nurse local clinic schedule verify karke patient ko sahi service se connect karti hai. National service package ka matlab yeh nahi hai ki har facility mein service hamesha available hai.
 
-**C. Incorrect:** Prism light ki direction change kar sakta hai aur selected double vision cases mein specialist prescribe kar sakta hai. Iska purpose printed lines cover karna nahi hai.
+**C. Incorrect:** CHC mein dedicated geriatric services aur rehabilitation ka role bhi hota hai. Lekin is specific weekly PHC clinic ko CHC ke service package se confuse mat karo. Patient ki needs ke hisaab se CHC referral appropriate ho sakta hai.
 
-**D. Incorrect:** Opaque patch ek eye ki vision block karta hai. Yeh low-vision reading guide ki tarah page ki ek line select nahi karta.
+**D. Incorrect:** Regional Geriatric Centre tertiary level par specialized care aur training se related hai. Routine weekly primary-care geriatric clinic ka specific programme provision PHC ke liye hai.
 
-**Exam clue:** Typoscope ko line-isolating reading guide ke roop mein yaad rakho.
+**Exam clue:** NPHCE service package: weekly trained MO geriatric clinic = PHC. Actual local service availability alag se confirm karo.
 
-**Clinical reference:** https://www.aao.org/eyenet/article/vision-rehabilitation-in-glaucoma-patients
+**Clinical reference:** https://dghs.mohfw.gov.in/national-programme-for-the-health-care-of-the-elderly.php ; https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2244485&lang=2&reg=48
 
-**Video evidence:** Specific question-level video pending.
+**Video evidence:** Specific question-level video and timestamp pending; no placement credited.
 
 </details>
 
