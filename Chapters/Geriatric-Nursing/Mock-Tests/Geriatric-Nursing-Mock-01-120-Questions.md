@@ -2628,34 +2628,35 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q091. An older adult with blindness uses raised markers to distinguish two medicine containers. After a refill, one container arrives without its usual marker. What is the safest action before the next dose?
+### Q091. During a home medication review, a 78-year-old taking prescribed paracetamol for joint pain shows the nurse a newly purchased cold remedy. Its ingredient list also includes paracetamol. The resident has not yet started the cold remedy. Which action best prevents an unintentional medication-related injury?
 
 **Candidate ID:** GER-M01-091 | **Difficulty:** Medium | **Priority:** High | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** Attach the old marker to the new container based on its shape
-- **B.** Identify the medicine by comparing tablet texture with the previous supply
-- **C.** Ask the patient to remember which container was placed first on the shelf
-- **D.** Confirm the new container and directions with the pharmacist, then restore the agreed tactile identifier
+- **A.** Review the prescribed pain medicine and record the cold remedy separately as a nonprescription product
+- **B.** Verify the cold remedy's expiry and recommend following the directions on each package independently
+- **C.** Review the interval between the two products and separate their administration times
+- **D.** Check all sources of paracetamol and arrange pharmacist or prescriber review before combined use
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Confirm the new container and directions with the pharmacist, then restore the agreed tactile identifier**
+**Correct answer: D. Check all sources of paracetamol and arrange pharmacist or prescriber review before combined use**
 
-**A. Incorrect:** Bottle shape manufacturer ya dispensing pharmacy ke saath badal sakti hai. Purana marker bina identity verify kiye lagane se wrong medicine choose ho sakti hai.
+**A. Incorrect:** Nonprescription product ka matlab hai aisi dawa jo bina prescription ke milti hai. Lekin ismein bhi wahi active ingredient ho sakta hai jo prescribed dawa mein hai. Dono medicines ko ek saath review karna zaroori hai kyunki total paracetamol exposure badh sakta hai.
 
-**B. Incorrect:** Tablet ka texture reliable drug identifier nahi hai. Alag medicines similar feel ho sakti hain aur ek hi medicine ka formulation bhi badal sakta hai.
+**B. Incorrect:** Expiry aur package instructions check karna zaroori hai, lekin har product ko alag se sahi dose mein lena combined dose ki safety guarantee nahi karta. Dono mein same ingredient hone ki wajah se patient ko anjaane mein extra paracetamol mil sakta hai.
 
-**C. Incorrect:** Shelf par bottle ki position badal sakti hai. Memory aur placement alone par depend karna verified identification ka substitute nahi hai.
+**C. Incorrect:** Doses ke beech time gap dene se dono products ka total daily paracetamol kam nahi hota. Nurse ko ingredient, strength, actual doses aur patient ki clinical condition ke hisaab se safety review karwana chahiye.
 
-**D. Correct:** Pharmacist se exact medicine, strength aur directions confirm karne ke baad agreed raised marker dobara lagaya ja sakta hai. Marker original label ko cover nahi karna chahiye. Agar dose due hai aur identity unclear hai, toh guessing ke bajay timely professional guidance lena zaroori hai.
+**D. Correct:** Paracetamol ko acetaminophen bhi kehte hain. Yeh pain relief ke alawa kai combination cold medicines mein hota hai. Dono products ka paracetamol body mein judta hai aur excess amount liver ko damage kar sakti hai. Nurse prescribed aur nonprescription medicines ki complete list banati hai, ingredients aur strengths verify karti hai aur pharmacist ya prescriber se combined use se pehle safe plan confirm karwati hai. Agar patient pehle hi possible excess dose le chuka ho, toh symptoms ka wait kiye bina urgent clinical advice leni chahiye.
 
-**Exam clue:** Tactile marker ek accessibility aid hai, drug identity ki independent proof nahi.
+**Exam clue:** Brand names alag ho sakte hain, lekin active ingredient same ho sakta hai. Medication reconciliation mein sabhi sources ko saath check karo.
 
-**Clinical reference:** https://aphconnectcenter.org/visionaware/new-to-vision-loss/medication-management/
+**Clinical reference:** https://www.nice.org.uk/guidance/ng5/chapter/Recommendations and https://www.fda.gov/consumers/consumer-updates/dont-overuse-acetaminophen
 
-**Video evidence:** Specific question-level video pending.
+**Video evidence:** Specific question-level video and timestamp pending. Indexed topic searches for all five required providers on 4 December 2026 did not yield a verified matching lesson.
 
 </details>
+
 
 ### Q092. An older adult with painful hand arthritis leaves a prescription bottle uncapped because the child-resistant closure is difficult to open. A preschool grandchild visits daily. The patient understands the dosing schedule. Which plan best balances access and safety?
 
@@ -2719,34 +2720,35 @@ Custom practice format: 135 minutes, six blocks of 20, +1 correct, −1/3 incorr
 
 </details>
 
-### Q094. An older adult can read ordinary print and wishes to speak directly during telephone calls, but frequently misses the caller's words despite amplification. Which feature most directly provides a readable backup of the incoming speech?
+### Q094. An older long-term care resident has a usual oral temperature of 35.9°C. Today the same measurement method records 37.1°C and the resident has new reduced appetite and activity. Using the IDSA long-term care fever criterion of a rise greater than 1.1°C above baseline, how should the nurse interpret the findings?
 
 **Candidate ID:** GER-M01-094 | **Difficulty:** Medium | **Priority:** Moderate | **Provenance:** Original mock candidate, HP Staff Nurse / HPRCA / NORCET / PGIMER-oriented
 
-- **A.** A louder ringtone
-- **B.** A speed-dial memory
-- **C.** A vibrating call alert
-- **D.** Real-time call captions
+- **A.** The temperature does not meet the stated fever criterion because it is below 38°C
+- **B.** The temperature rise confirms bacterial infection and establishes the need for antibiotics
+- **C.** The temperature rise represents normal aging and does not require an illness assessment
+- **D.** The temperature meets the baseline-rise criterion and warrants clinical assessment for possible infection
 
 <details><summary>Answer aur detailed explanation dekho</summary>
 
-**Correct answer: D. Real-time call captions**
+**Correct answer: D. The temperature meets the baseline-rise criterion and warrants clinical assessment for possible infection**
 
-**A. Incorrect:** Louder ringtone phone bajne ki information de sakti hai. Jab patient call receive kar chuka hai, toh caller ki speech samajhne mein ringtone help nahi karti.
+**A. Incorrect:** Is question mein older long-term care residents ke liye specific baseline criterion diya gaya hai. Aaj ke temperature mein se usual temperature subtract karne par 1.2°C ka rise milta hai. Yeh 1.1°C se zyada hai, isliye sirf 38°C ki fixed limit dekhne se important change miss ho sakta hai.
 
-**B. Incorrect:** Speed dial frequently used numbers ko jaldi dial karne mein help karta hai. Isse caller ke words ko samajhne ya padhne ki problem directly solve nahi hoti.
+**B. Incorrect:** Temperature rise infection ki possibility batata hai, lekin isse bacterial infection prove nahi hota. Nurse symptoms, vital signs aur clinical findings assess karke team ko report karti hai. Antibiotics ka decision clinical evaluation aur possible cause par depend karta hai.
 
-**C. Incorrect:** Vibrating alert patient ko incoming call notice karne mein help karta hai. Yeh call ke andar boli gayi baat ko text mein convert nahi karta.
+**C. Incorrect:** Kuch older adults ka usual body temperature younger adults se kam ho sakta hai. Lekin baseline se naya rise aur appetite ya activity mein change ko normal aging bolkar ignore nahi karna chahiye. Yeh acute illness ka signal bhi ho sakta hai.
 
-**D. Correct:** Call captions incoming speech ko screen par text ke roop mein dikhate hain. Patient apni awaaz se baat jaari rakh sakta hai aur jo words sunne mein miss ho jayein unko padh sakta hai. Nurse ko availability, language, caption accuracy aur patient ki preference check karni chahiye.
+**D. Correct:** Aging ke saath kuch older adults mein fever response kam prominent ho sakta hai. Yahan 37.1 minus 35.9 ka result 1.2°C hai, jo question mein diye gaye long-term care criterion ko meet karta hai. Nurse complete vital signs, hydration, new symptoms aur functional change assess karti hai aur clinical team ko timely report karti hai. Agar acute deterioration ho, toh urgent escalation chahiye. Yeh criterion infection ka suspicion assess karne mein help karta hai, lekin diagnosis ya infection ka source confirm nahi karta.
 
-**Exam clue:** Alert aane wali call ki khabar deta hai, jabki captions conversation ka readable support dete hain.
+**Exam clue:** Older long-term care resident ka temperature interpret karte waqt uska usual baseline bhi dekho. Is specific guideline threshold ko har clinical setting par automatically apply mat karo.
 
-**Clinical reference:** https://www.nidcd.nih.gov/health/assistive-devices-people-hearing-voice-speech-or-language-disorders
+**Clinical reference:** https://academic.oup.com/cid/article/48/2/149/304388 and https://www.idsociety.org/practice-guideline/new-fever-in-critically-ill-patients
 
-**Video evidence:** Specific question-solving video and timestamp pending.
+**Video evidence:** Specific question-level video and timestamp pending. Indexed topic searches for all five required providers on 4 December 2026 did not yield a verified matching lesson.
 
 </details>
+
 
 ### Q095. An older resident taking a prescribed opioid has passed no usual formed stool for five days. Small amounts of watery stool now leak into the pad. The abdomen is mildly uncomfortable but there is no vomiting or acute instability. Which nursing action best guides the initial clinical review?
 
