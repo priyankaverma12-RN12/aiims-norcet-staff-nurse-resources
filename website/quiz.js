@@ -138,7 +138,7 @@ function mountQuiz(md,path,content,render,route){
   if(icon)b.dataset.uiIcon=icon;return b};
  const root=el('section',undefined,'quiz-panel');root.id='practice';content.before(root);
  const intro=el('div',undefined,'practice-intro');intro.append(el('h2','Interactive practice'));
- const info=el('p',bank.items.length+' questions'+(bank.rejected.length?' · Some questions are read-only.':''),'muted');intro.append(el('p',typeof knownTitle==='function'?knownTitle(path):'', 'practice-topic'),info);root.append(intro);
+ const info=el('p',bank.items.length+' questions available for practice.'+(bank.rejected.length?' Some questions are read-only.':''),'muted');intro.append(el('p',typeof knownTitle==='function'?knownTitle(path):'', 'practice-topic'),info);root.append(intro);
  if(!bank.items.length)return;
  root.dataset.scoreable='true';root.dataset.view='setup';
  const tips=el('p','Learning and quick practice show answers as you go; timed practice hides answers until submission.','study-mode-guide muted');intro.append(tips);

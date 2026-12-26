@@ -609,3 +609,19 @@ html[data-theme=dark]{
 @media(max-width:700px){
  .studio-react .studio-find{width:44px;min-width:44px;padding:0}
 }
+
+/* Wide directory rows present metadata and progress side by side; narrow layouts stack. */
+@media(min-width:1200px){
+ .studio-react #reader #content:has(>.folder-summary) .tracked-resource-card:has(>.file-card){
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.7fr);align-items:center;
+ }
+ .studio-react #reader #content:has(>.folder-summary) .tracked-resource-card>.file-card{min-width:0;margin:0}
+ .studio-react #reader #content:has(>.folder-summary) .tracked-resource-card>.tracked-resource-status{
+  grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto auto;align-self:stretch;
+  border:0;border-inline-start:1px solid var(--line);border-radius:0 var(--ds-radius) var(--ds-radius) 0;
+ }
+ .studio-react #reader #content:has(>.folder-summary) .tracked-resource-status>.study-tag{grid-column:1;grid-row:1;justify-self:start}
+ .studio-react #reader #content:has(>.folder-summary) .tracked-resource-line{grid-column:1;grid-row:2}
+ .studio-react #reader #content:has(>.folder-summary) .tracked-resource-status>.completion-meter{grid-column:1;grid-row:3}
+ .studio-react #reader #content:has(>.folder-summary) .tracked-resource-status>.completion-control{grid-column:2;grid-row:1/4;max-width:10rem}
+}
