@@ -17,19 +17,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Anemia
 
-Iron hemoglobin banane ke liye chahiye. Iron stores kam ho toh ferritin gir sakta hai aur RBC chhoti ho jaati hain. Is pattern mein iron deficiency suspect hoti hai.
+Iron is needed to produce hemoglobin. When iron stores are low, ferritin may fall and red blood cells may become smaller. This pattern suggests iron deficiency.
 
 ### Transfusion reaction
 
-Blood reaction mein patient ki condition jaldi kharab ho sakti hai. Nurse transfusion turant rok kar emergency assessment aur blood bank notification ka protocol follow karti hai.
+A transfusion reaction can rapidly worsen a patient's condition. Stop the transfusion immediately, assess urgently and follow the blood bank notification protocol.
 
 ### Thrombocytopenia
 
-Platelets bleeding rokne mein help karti hain. Count bahut kam ho toh chhoti injury se bhi bleeding ho sakti hai. Nurse gentle care aur bleeding surveillance karti hai.
+Platelets help stop bleeding. When the platelet count is very low, even small injuries may cause bleeding. Provide gentle care and monitor for bleeding.
 
 ### Sickle cell disease
 
-Sickle cells blood vessels ko block kar sakti hain. Chest pain aur fever acute chest syndrome ya infection ka clue ho sakte hain. Nurse oxygenation aur breathing jaldi assess karti hai.
+Sickle cells can block blood vessels. Chest pain and fever may indicate acute chest syndrome or infection. Promptly assess oxygenation and breathing.
 
 ## Sources
 

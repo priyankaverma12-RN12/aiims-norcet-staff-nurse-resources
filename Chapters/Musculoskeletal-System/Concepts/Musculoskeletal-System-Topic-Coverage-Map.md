@@ -18,19 +18,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Fracture care
 
-Muscle ke aas-paas ki closed space mein pressure badh sakta hai. Isse nerves aur blood vessels dab sakti hain. Severe pain aur passive stretch par pain early clues hain, isliye urgent surgical assessment chahiye.
+Pressure can increase in a closed space around a muscle, compressing nerves and blood vessels. Severe pain and pain on passive stretch can be early warning signs. Seek urgent surgical assessment.
 
 ### Traction
 
-Traction ka pull tabhi continuous rahega jab weights freely hang karein. Nurse prescribed alignment maintain karti hai aur weight ka amount apne aap nahi badalti.
+Traction provides continuous pull only when the weights hang freely. Maintain the prescribed alignment and do not independently change the weight.
 
 ### Orthopedic surgery
 
-Artificial hip joint apni jagah se nikal sakta hai. Sudden pain aur leg ki position badalna warning signs hain. Nurse limb ko force se move nahi karti aur urgent review leti hai.
+An artificial hip joint can move out of position. Sudden pain and a change in leg position are warning signs. Do not force the limb to move; obtain urgent review.
 
 ### Arthritis
 
-Rheumatoid arthritis mein body ki defense system joints ki lining ko inflame karti hai. Dono haathon mein similar swelling aur lambi morning stiffness iske clues ho sakte hain.
+In rheumatoid arthritis, the immune system causes inflammation in the lining of joints. Similar swelling in both hands and prolonged morning stiffness may be signs.
 
 ## Sources
 

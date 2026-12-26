@@ -1,6 +1,6 @@
 # 📚 Peripheral IV access and maintenance — Group 08A
 
-**Study-ready, not yet studied.** Ye guide nursing exam preparation ke liye hai. Patient par cannulation sirf trained clinician, supervision, authorized order aur local policy ke according karni chahiye.
+**Study-ready, not yet studied.** This guide is for nursing exam preparation. Only a trained clinician should perform cannulation on a patient, with appropriate supervision, an authorized order and local policy.
 
 [Chapter](../README.md) · [22 new MCQs](../MCQs/08A-Peripheral-IV-Access-and-Maintenance-22-MCQs.md) · [Reported evidence](../Previous-Year-Questions/08A-Peripheral-IV-Reported-Evidence.md) · [Coverage map](Nursing-Foundations-Topic-Coverage-Map.md)
 
@@ -10,25 +10,25 @@
 
 **🟠 HIGH YIELD**
 
-Peripheral intravenous catheter ya PIVC ek flexible chhoti tube hai jo peripheral vein mein rehti hai. Insertion ke liye metal introducer needle use hoti hai, lekin successful insertion ke baad needle remove kar di jaati hai. Flexible catheter vein ke andar rehta hai. Is route se prescribed compatible fluid aur medicine blood tak pahunch sakti hai.
+A peripheral intravenous catheter, or PIVC, is a small flexible tube that remains in a peripheral vein. A metal introducer needle is used during insertion, but it is removed after successful insertion. The flexible catheter remains within the vein. Prescribed compatible fluids and medicines can enter the bloodstream through this route.
 
-Sabse pehle ye decide karna zaroori hai ki patient ko IV access sach mein chahiye ya nahi. Agar authorized treatment oral route se safely diya ja sakta hai, toh unnecessary puncture se bachna chahiye. Site selection mein therapy, duration, patient ki preference, vein health aur limb restrictions ko assess karo.
+First decide whether the patient actually needs IV access. Avoid unnecessary puncture if authorized treatment can safely be given orally. Assess the therapy, duration, patient preference, vein health and limb restrictions when selecting a site.
 
 | Situation | Reasoning |
 |---|---|
-| Suitable straight forearm vein | Joint movement kam hone se catheter ko stable rakhna easier ho sakta hai. |
+| Suitable straight forearm vein | Less joint movement may help keep the catheter stable. |
 | Adult with suitable upper-limb veins | Lower limb ki routine first choice se bachna chahiye. |
-| Existing dialysis AV fistula | Is access ko routine IV puncture ya compression se protect karo. Suitable alternative limb use karo. |
-| Advanced kidney disease | Future dialysis ke liye vessel-preservation plan specialist se verify karo. |
-| Difficult access history | Repeated attempts ke bajay early trained help aur ultrasound option consider karo. |
+| Existing dialysis AV fistula | Protect this access from routine IV puncture or compression. Use a suitable alternative limb. |
+| Advanced kidney disease | Verify the vessel-preservation plan with a specialist to protect future dialysis access. |
+| Difficult access history | Consider early help from trained staff and ultrasound rather than repeated attempts. |
 
-Agar patient ka nondominant arm equally suitable hai toh daily activities mein comfort mil sakta hai. Lekin clinical safety aur future access preservation pehle aati hai. [Clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [Safe vascular access 2025](https://onlinelibrary.wiley.com/doi/10.1111/anae.16727).
+If the nondominant arm is equally suitable, it may be more comfortable during daily activities. Clinical safety and preservation of future access take priority. [Clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [Safe vascular access 2025](https://onlinelibrary.wiley.com/doi/10.1111/anae.16727).
 
 ## Device selection
 
 **🟠 HIGH YIELD**
 
-Gauge catheter diameter ka size designation hai. Common peripheral catheter sizes mein smaller gauge number ka matlab larger diameter hota hai. 18G ka diameter 22G se bada hota hai. Lekin har patient ke liye bada catheter best nahi hota. Therapy ke required flow, vein size, device length aur compatibility ke hisaab se suitable catheter choose karna hota hai.
+Gauge describes the catheter diameter. For common peripheral catheter sizes, a smaller gauge number means a larger diameter. An 18G catheter has a larger diameter than a 22G catheter. A larger catheter is not best for every patient. Choose a suitable catheter for the required therapy flow, vein size, device length and compatibility.
 
 | Common gauge | Conventional colour |
 |---|---|
@@ -40,17 +40,17 @@ Gauge catheter diameter ka size designation hai. Common peripheral catheter size
 | 24G | Yellow |
 | 26G | Violet |
 
-Ye conventional exam colour scheme hai. Actual device par gauge aur manufacturer label verify karo. Fixed flow rates ya particular age ke liye ek universal gauge assume mat karo. Rapid emergency infusion aur routine low-flow treatment ke requirements alag hote hain. Same internal diameter aur pressure par longer catheter ka flow resistance generally zyada hota hai. Deeper vein mein catheter length ka sufficient portion vein ke andar rehna stability ke liye important hai. Trained access clinician device choose karta hai.
+This is the conventional exam color scheme. Verify the gauge and manufacturer's label on the actual device. Do not assume fixed flow rates or a universal gauge for a particular age. Rapid emergency infusion and routine low-flow treatment have different requirements. With the same internal diameter and pressure, a longer catheter generally has higher flow resistance. A sufficient length must remain inside a deep vein to help keep the catheter stable. A trained vascular access clinician chooses the device.
 
 ## Insertion safety
 
 **🔴 MOST IMPORTANT**
 
-Insertion se pehle patient ko procedure explain karo. Allergy, required therapy aur vein assess karo. Hand hygiene aur approved aseptic technique follow karo. Sterile key parts aur prepared insertion site ko contamination se protect karo. Antiseptic ko product instructions ke according contact time aur drying ka time do. Severe chlorhexidine allergy mein approved alternative verify karo.
+Before insertion, explain the procedure to the patient. Assess allergies, required therapy and the vein. Perform hand hygiene and follow approved aseptic technique. Protect sterile key parts and the prepared site from contamination. Follow the antiseptic product instructions for contact time and drying time. Verify an approved alternative if the patient has a severe chlorhexidine allergy.
 
-Difficult access mein baar-baar blind attempts karne se pain, bruising aur therapy delay ho sakta hai. Child ke liye age-appropriate explanation, caregiver support aur suitable pain relief helpful hote hain. Agar procedure clinician ki competence se bahar ho toh local escalation pathway use karo.
+Repeated blind attempts at difficult access can cause pain, bruising and treatment delays. For children, age-appropriate explanations, caregiver support and suitable pain relief may help. Follow the local escalation pathway when the procedure is beyond the clinician's competence.
 
-**Dhyan de:** Partly withdrawn introducer needle ko same plastic catheter mein dobara insert nahi karna chahiye. Isse catheter damage ho sakta hai. Electric shock jaisi radiating pain nerve contact ka warning sign ho sakti hai. Procedure stop karo aur assessment karao. Unusually pulsatile return se arterial placement suspect ho sakti hai. Uncertain position mein device se fluid ya medicine mat do. Trained clinician se assessment karao.
+**Safety note:** Do not reinsert a partly withdrawn introducer needle into the same plastic catheter because it may damage the catheter. Radiating pain like an electric shock may warn of nerve contact. Stop and arrange assessment. Unusually pulsating blood return may suggest arterial placement. Do not give fluid or medicine through a device with uncertain placement. Have a trained clinician assess it.
 
 [RCH peripheral access guideline](https://www.rch.org.au/clinicalguide/guideline_index/intravenous_access_peripheral/) · [Merck peripheral catheter insertion](https://www.merckmanuals.com/professional/critical-care-medicine/how-to-do-peripheral-vascular-procedures/how-to-insert-a-peripheral-intravenous-catheter) · [Open RN IV therapy](https://www.ncbi.nlm.nih.gov/books/NBK594499/).
 
@@ -58,21 +58,21 @@ Difficult access mein baar-baar blind attempts karne se pain, bruising aur thera
 
 **🔴 MOST IMPORTANT**
 
-Catheter ko stable rakhna securement kehlata hai. Securement ka purpose tubing ke pull aur accidental movement se vein ko protect karna hai. Dressing clean, dry, intact aur suitable honi chahiye. Transparent dressing site inspection ko easy banati hai, jab clinically appropriate ho. Agar splint ki zaroorat ho toh joint support karo, lekin tight pressure ya hidden site se bacho.
+Securement means keeping the catheter stable. It protects the vein from pulling and accidental movement of the tubing. The dressing must be clean, dry, intact and suitable. A transparent dressing allows easy site inspection when clinically appropriate. If a splint is needed, support the joint while avoiding tight pressure or obscuring the site.
 
-Extension set ko appropriate compatible solution se prime karo before connection. Iska matlab tubing se air remove karke solution se fill karna hai. Connector access ke time approved disinfection aur drying follow karo. Flush ka solution, volume, technique aur frequency device, prescribed therapy, patient ke fluid allowance aur policy se decide hote hain. Resistance ko force nahi karna chahiye.
+Prime the extension set with an appropriate compatible solution before connection. Priming means removing air from the tubing and filling it with solution. Follow approved connector disinfection and drying procedures before access. The flush solution, volume, technique and frequency depend on the device, prescribed therapy, patient's fluid allowance and policy. Do not force a flush against resistance.
 
-Saline lock intermittent access provide kar sakta hai. Har patient ko continuous keep-vein-open infusion dena zaroori nahi hai. Unnecessary carrier fluid fluid restriction ko affect kar sakta hai. Actual flush aur carrier volume intake mein document karo.
+A saline lock can provide intermittent access. Not every patient needs a continuous keep-vein-open infusion. Unnecessary carrier fluid can affect fluid restrictions. Include the actual flush and carrier volumes in the intake record.
 
-Patient ko batao ki pain, swelling, leakage, wet dressing ya new discomfort ho toh nurse ko turant inform kare. Normal pump display har local complication ko rule out nahi karta. Assessment frequency patient ki age, infusion type, clinical condition aur local policy par depend karti hai. WHO peripheral guideline at least daily inspection ka principle deti hai. Many patients need more frequent checks. Emergency insertion mein asepsis ensure nahi hui ho toh stability ke baad prompt reassessment aur replacement plan follow karo. CDC guideline is situation mein as soon as possible within 48 hours replacement recommend karti hai. Local policy aur clinical circumstances verify karo.
+Tell the patient to report pain, swelling, leakage, a wet dressing or new discomfort immediately. A normal pump display does not rule out every local complication. Assessment frequency depends on age, infusion type, clinical condition and local policy. The WHO peripheral guideline recommends at least daily inspection; many patients need more frequent checks. If asepsis could not be assured during emergency insertion, follow a prompt reassessment and replacement plan after stabilization. The CDC guideline recommends replacement as soon as possible within 48 hours in this situation. Verify local policy and clinical circumstances.
 
 ## Removal
 
 **🟠 HIGH YIELD**
 
-Har day continuing need review karo. Therapy complete ho aur device ki need na ho toh unnecessary catheter remove karo. Site complication ya malfunction mein earlier assessment aur action chahiye. Replacement schedules guideline aur local policy ke hisaab se differ kar sakti hain. Clinically indicated replacement policy mein regular site assessment mandatory hai. Fixed 72-hour rule ko universal current law mat samjho.
+Review continuing need each day. Remove an unnecessary catheter when therapy is complete and access is no longer needed. Site complications or malfunction require earlier assessment and action. Replacement schedules may differ according to guidelines and local policy. Regular site assessment is essential under a clinically indicated replacement policy. Do not treat a fixed 72-hour rule as universal current guidance.
 
-Removal ke baad puncture site bleeding aur patient response assess karo. Anticoagulated patient mein adequate pressure aur reassessment zaroori ho sakti hai. Removed catheter ko intact check karo. Suspected retained fragment mein blind probing mat karo. Device preserve karo aur urgent clinical escalation follow karo. Date, time, reason, site condition aur device integrity document karo as per policy.
+After removal, assess puncture-site bleeding and the patient's response. A patient taking anticoagulants may need adequate pressure and reassessment. Check that the removed catheter is intact. Do not blindly probe for a suspected retained fragment. Preserve the device and follow urgent clinical escalation. Document date, time, reason, site condition and device integrity according to policy.
 
 ## Quick revision
 

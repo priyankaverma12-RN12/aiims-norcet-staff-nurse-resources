@@ -1,6 +1,6 @@
 # 📚 Central venous access — Group 08C
 
-**Study-ready, not yet studied.** Is guide mein hum central line ka basic meaning samjhenge aur phir dekhenge ki nurse ko device choose karne, use karne aur complication identify karne ke time kin baaton ka dhyan rakhna chahiye. Actual insertion, removal aur specialized interventions trained clinicians aur approved local protocol ke according hoti hain.
+**Study-ready, not yet studied.** This guide explains central lines and what nurses need to consider when choosing and using a device and identifying complications. Insertion, removal and specialized interventions are performed by trained clinicians following approved local protocols.
 
 [Chapter](../README.md) · [28 new MCQs](../MCQs/08C-Central-Venous-Access-28-MCQs.md) · [Previous Year Questions](../Previous-Year-Questions/08C-Central-Access-Reported-Evidence.md) · [Peripheral access](08A-Peripheral-IV-Access-and-Maintenance.md)
 
@@ -8,91 +8,91 @@
 
 **🟠 HIGH YIELD**
 
-Dekho, peripheral IV cannula mein ek chhoti flexible tube peripheral vein mein rehti hai. Central venous access device (CVAD) mein catheter ki tip ek suitable badi central vein tak pahunchti hai. Hamare upper body ka venous blood superior vena cava (SVC) se heart ke right atrium tak aata hai. Central catheter ki tip high blood flow wale area mein hone se suitable prescribed concentrated infusate blood ke saath jaldi mix ho sakta hai.
+A peripheral IV cannula has a small flexible tube that stays in a peripheral vein. In a central venous access device (CVAD), the catheter tip reaches a suitable large central vein. Venous blood from the upper body reaches the heart's right atrium through the superior vena cava (SVC). When the central catheter tip lies in an area of high blood flow, suitable prescribed concentrated solutions can mix quickly with blood.
 
-Iska matlab ye nahi hai ki har medicine central line se di ja sakti hai. Nurse ko drug ki route requirement, concentration, compatibility, device instructions aur prescribed treatment verify karna hota hai.
+This does not mean every medicine can be given through a central line. Verify the required route, drug concentration, compatibility, device instructions and prescribed treatment.
 
 ![Original schematic comparing PICC, midline, tunneled catheter and implanted port](../Assets/08C-Central-Access-Devices.svg)
 
 | Device | Simple explanation |
 |---|---|
-| Non-tunneled CVC | Ye catheter directly venous entry se central location tak jaata hai. Isko commonly acute hospital care mein use kiya jaata hai. |
-| PICC | Peripherally inserted central catheter arm ki vein se insert hota hai, lekin tip suitable central location mein hoti hai. |
-| Midline | Ye peripheral catheter short cannula se lamba ho sakta hai, lekin tip central vein tak nahi jaati. |
-| Tunneled catheter | Is catheter ka ek portion skin ke neeche se travel karta hai. Isliye skin exit aur vein entry alag ho sakte hain. |
-| Implanted port | Skin ke neeche ek reservoir hota hai jo catheter se connected hai. Jab port access nahi hota, toh external tubing nahi rehti. |
+| Non-tunneled CVC | The catheter travels directly from the venous entry site to a central location. It is commonly used in acute hospital care. |
+| PICC | A peripherally inserted central catheter enters through an arm vein, but its tip lies in a suitable central location. |
+| Midline | This peripheral catheter may be longer than a short cannula, but its tip does not reach a central vein. |
+| Tunneled catheter | Part of the catheter travels under the skin, so the skin exit site and vein entry site may differ. |
+| Implanted port | A reservoir under the skin connects to a catheter. There is no external tubing when the port is not accessed. |
 
-PICC aur midline ka confusion exam mein common hai. Dono arm se insert ho sakte hain, lekin PICC ki tip central hoti hai aur midline ki tip peripheral hoti hai. Agar kisi medicine ke liye central access mandatory hai, toh midline ko PICC samajhkar use nahi karna chahiye.
+Exams commonly test the difference between a PICC and a midline. Both can be inserted through the arm, but a PICC has a central tip and a midline has a peripheral tip. Do not mistake a midline for a PICC when a medicine requires central access.
 
-Port ka reservoir ek chhote chamber jaisa hai. Uske upar self-sealing septum hota hai. Trained nurse specified non-coring needle se access karti hai, kyunki ordinary cutting needle septum ko damage kar sakti hai. Contrast ke liye high-pressure injector use karne se pehle exact device aur needle ki power-injection rating verify karna zaroori hai.
+A port reservoir is like a small chamber with a self-sealing septum on top. A trained nurse uses the specified non-coring needle because an ordinary cutting needle may damage the septum. Verify the exact device and needle power-injection ratings before using a high-pressure contrast injector.
 
-Multilumen catheter mein separate internal channels hote hain. Ek lumen functional hone se dusre lumen ka function prove nahi hota. Agar parenteral nutrition (vein se nutrition) ke liye designated lumen hai, toh usko local policy ke according preserve karo aur doosri medicines ke liye compatible access plan banao.
+A multilumen catheter has separate internal channels. One working lumen does not prove that another lumen works. When a lumen is designated for parenteral nutrition (nutrition delivered through a vein), preserve it according to local policy and arrange compatible access for other medicines.
 
 ## Position
 
 **🔴 MOST IMPORTANT**
 
-Upper-body CVAD ki tip commonly lower SVC ya cavoatrial junction ke paas intended hoti hai, lekin exact acceptable location device aur patient ke hisaab se vary kar sakti hai. Nurse ko routine central-only infusion se pehle documented verification aur permission check karni chahiye. Approved tip verification methods mein chest imaging ya suitable intracavitary ECG technique ho sakti hai. Emergency exceptions trained team aur protocol ke under hi hoti hain.
+An upper-body CVAD tip is commonly intended to lie in the lower SVC or near the cavoatrial junction, but the exact acceptable location may vary by device and patient. Check documented verification and clearance before routine central-only infusion. Approved tip verification methods may include chest imaging or a suitable intracavitary ECG technique. Emergency exceptions require trained team guidance and an approved protocol.
 
-Migration ka matlab catheter apni original position se move ho gaya hai. PICC ka external length 3 cm se 6 cm ho jaaye, toh nurse ko sochna chahiye ki catheter bahar move hua ho sakta hai. Patient ko pain na ho, tab bhi internal tip position uncertain ho sakti hai. Exposed catheter ko blindly andar advance nahi karna chahiye. Use hold karke appropriate team se position verify karao.
+Migration means a catheter has moved from its original position. If a PICC's external length changes from 3 cm to 6 cm, the catheter may have moved outward. The internal tip position may be uncertain even without pain. Do not blindly push the exposed catheter back inside. Hold use and arrange position verification by the appropriate team.
 
-Agar insertion ke baad heart rhythm mein new ectopic beats aati hain, toh possible tip irritation ke saath other clinical causes assess karo. Nurse ko patient ki condition monitor karni chahiye aur urgent review arrange karna chahiye.
+If new ectopic heartbeats occur after insertion, consider possible catheter-tip irritation and assess other clinical causes. Monitor the patient's condition and obtain urgent review.
 
-Transfer ke time device type, insertion date, external length, confirmed tip, lumen function, dressing condition, restrictions aur prescribed therapy ka record verify karo. Sirf hospital se transfer hone se catheter safe use ke liye automatically cleared nahi hota.
+During transfer, verify records of device type, insertion date, external length, confirmed tip location, lumen function, dressing condition, restrictions and prescribed treatment. A hospital transfer does not automatically clear a catheter for safe use.
 
 ## Patency
 
 **🟠 HIGH YIELD**
 
-Patency ka matlab catheter ka pathway khula aur suitable function mein hona hai. Kabhi fluid andar easily jaata hai, lekin blood wapas aspirate nahi hota. Is situation ko withdrawal dysfunction kehte hain. Catheter tip vein ki wall ke paas ho sakti hai ya fibrin sheath ban sakti hai. Fibrin sheath clot-related protein ki layer hoti hai jo catheter ke around ban sakti hai. Ye blood aspiration ko block kar sakti hai jabki injection possible rahta hai.
+Patency means the catheter pathway is open and functioning suitably. Sometimes fluid enters easily but blood cannot be drawn back. This is called withdrawal dysfunction. The catheter tip may lie against the vein wall, or a fibrin sheath may have formed. A fibrin sheath is a layer of clot-related protein around a catheter that can prevent blood aspiration while still allowing injection.
 
-Isliye sirf easy flush ko complete patency ka proof mat samjho. Therapy-specific blood return requirement aur approved patency assessment follow karo. External clamp, kink, valve mechanism, catheter position, clot aur medicine precipitate alag causes ho sakte hain. Nurse ko forceful flushing nahi karni chahiye. Cause identify karne ke baad trained team suitable management decide karti hai. Clot ke liye prescribed thrombolytic aur chemical blockage ke liye compatibility-based plan alag ho sakte hain.
+An easy flush alone does not prove complete patency. Follow therapy-specific blood return requirements and approved patency assessment. External clamps, kinks, valve mechanisms, catheter position, clots and drug precipitates may be different causes. Do not force a flush. Once the cause is identified, the trained team decides appropriate management. A prescribed thrombolytic for a clot and a compatibility-based plan for chemical blockage are different approaches.
 
-Lock ka matlab approved solution ko catheter ke internal space mein specified time ke liye chhodna hai. Har catheter mein heparin lock mandatory nahi hai. Lock drug, volume aur handling manufacturer instructions, prescription aur policy se decide hoti hai. Kuch medicated locks aspirate karne pad sakte hain. Har solution ko patient mein flush karna safe nahi hota. Connector aur valve design ke hisaab se clamping sequence bhi alag ho sakti hai.
+A lock means leaving an approved solution inside a catheter for a specified time. Not every catheter requires a heparin lock. The lock drug, volume and handling depend on manufacturer instructions, prescription and policy. Some medicated locks must be aspirated. Not every lock solution is safe to flush into the patient. Clamping order may also vary by connector and valve design.
 
 ## Complications
 
 **🔴 MOST IMPORTANT**
 
-Central catheter ke saath infection, mechanical malfunction, venous thrombosis, air entry aur insertion-related injury ka risk hota hai. Infection prevention ka detailed practice already [IPC Group 28](../../Infection-Control-and-Microbiology/MCQs/28-CLABSI-and-Vascular-Device-Infection-Prevention-40-MCQs.md) mein hai. Us bank ke questions ko yahan dobara count nahi kiya gaya hai.
+Central catheters carry risks of infection, mechanical malfunction, venous thrombosis, air entry and insertion-related injury. Detailed infection prevention practice is available in [IPC Group 28](../../Infection-Control-and-Microbiology/MCQs/28-CLABSI-and-Vascular-Device-Infection-Prevention-40-MCQs.md). Questions from that bank are not counted again here.
 
-Pneumothorax ka matlab lung aur chest wall ke beech pleural space mein air aa jaana hai. Neck ya chest access ke dauran lung ke paas injury ho sakti hai. Agar insertion ke baad patient ki breathing suddenly kharab ho aur ek side breath sounds kam ho jaayein, toh nurse urgent assessment aur escalation karti hai. Ye routine catheter adjustment nahi hai.
+Pneumothorax means air enters the pleural space between the lung and chest wall. Injury near the lung may occur during neck or chest access. If breathing suddenly worsens and breath sounds become reduced on one side after insertion, arrange urgent assessment and escalation. This is not a routine catheter adjustment.
 
-Agar large-bore catheter ya dilator galti se artery mein chala gaya ho, toh blind removal se uncontrolled bleeding ho sakti hai. Operator aur appropriate specialist ko urgently inform karo. Device ko independently remove ya use mat karo.
+If a large-bore catheter or dilator accidentally enters an artery, blind removal can cause uncontrolled bleeding. Inform the operator and appropriate specialist urgently. Do not independently remove or use the device.
 
-Venous thrombosis ka matlab vein mein blood clot ban jaana hai. PICC ke around clot venous drainage block kar sakta hai. Isliye arm, shoulder ya neck mein new swelling aur discomfort ko ignore nahi karna chahiye. Clean insertion site clot ko rule out nahi karti. Nurse ko prompt clinical assessment aur indicated imaging arrange karni chahiye. Massage ya independent catheter removal treatment nahi hai.
+Venous thrombosis means a blood clot forms in a vein. A clot around a PICC can block venous drainage. Do not ignore new arm, shoulder or neck swelling and discomfort. A clean insertion site does not rule out a clot. Arrange prompt clinical assessment and indicated imaging. Massage or independent catheter removal is not treatment.
 
-Air embolism mein air bloodstream mein enter kar sakti hai. Open connection ya removal ke baad catheter tract se air entry possible ho sakti hai. Sudden breathing difficulty, hypotension ya collapse par emergency response activate karo, further air entry prevent karo, oxygen aur resuscitation support authorized protocol ke according do. Patient positioning clinical condition aur team guidance ke hisaab se decide hoti hai. Removal ke baad appropriate occlusive dressing aur observation important hain.
+An air embolism can occur when air enters the bloodstream. Air may enter through an open connection or through the catheter tract after removal. If sudden breathing difficulty, low blood pressure or collapse occurs, activate emergency response, prevent further air entry, and provide oxygen and resuscitation support according to authorized protocol. Patient positioning depends on clinical condition and team guidance. An appropriate occlusive dressing and observation are important after removal.
 
-Implanted port ke upar infusion ke dauran new swelling aaye toh access needle displacement ya leak consider karo. Affected infusion stop karke drug-specific extravasation assessment karao. Port rotation suspect ho aur septum confidently locate na ho, toh repeated blind puncture nahi karna chahiye.
+New swelling over an implanted port during infusion may indicate access needle displacement or leakage. Stop infusion through the affected device and arrange drug-specific extravasation assessment. If port rotation is suspected and the septum cannot be confidently located, avoid repeated blind punctures.
 
 ## Monitoring
 
 **🟠 HIGH YIELD**
 
-Central venous pressure (CVP) central veins aur right atrium ke paas ka pressure reflect karta hai. Ye left ventricular ejection fraction ka direct measurement nahi hai. Nurse pressure tubing aur transducer se monitor par reading dekh sakti hai. Transducer pressure ko electrical signal mein convert karta hai.
+Central venous pressure (CVP) reflects pressure in the central veins near the right atrium. It is not a direct measurement of left ventricular ejection fraction. The nurse can view the measurement on a monitor using pressure tubing and a transducer. The transducer converts pressure into an electrical signal.
 
-Accurate measurement ke liye transducer ko atmospheric pressure par zero aur appropriate right-atrial reference par level kiya jaata hai. Agar transducer reference se neeche hoga, toh fluid column ka pressure reading mein add ho sakta hai. Isliye reading falsely high ho sakti hai. Agar transducer upar hoga, toh reading falsely low ho sakti hai. Patient position change karne ke baad level dobara verify karna important hai.
+To measure accurately, zero the transducer to atmospheric pressure and level it at the appropriate right-atrial reference. If the transducer is below the reference, the fluid column may add pressure, making the reading falsely high. If the transducer is above the reference, the reading may be falsely low. Recheck the level after changing the patient's position.
 
-PEEP ka matlab ventilator se expiration ke end par maintained positive pressure hai. Ye chest pressure ko affect kar sakta hai. Isliye PEEP badhne ke baad CVP badhna automatically fluid overload prove nahi karta. Heart function, venous tone, respiration aur measurement technique bhi CVP ko influence karte hain.
+PEEP means positive pressure maintained by a ventilator at the end of expiration. It can affect chest pressure. Therefore, an increase in CVP after increasing PEEP does not automatically prove fluid overload. Heart function, venous tone, respiration and measurement technique also influence CVP.
 
-Fluid responsiveness ka matlab fluid dene par cardiac output ya stroke volume mein meaningful improvement hona hai. Indian Society of Critical Care Medicine ki hemodynamic monitoring guidance CVP alone se fluid responsiveness predict karne ke against recommend karti hai. Isliye ek low CVP number dekhkar unrestricted fluid nahi dena chahiye. Patient ki perfusion, clinical findings, authorized dynamic assessment aur prescribed plan saath mein consider karo.
+Fluid responsiveness means a meaningful improvement in cardiac output or stroke volume after giving fluid. The Indian Society of Critical Care Medicine's hemodynamic monitoring guidance recommends against predicting fluid responsiveness using CVP alone. Do not give unrestricted fluid just because of a low CVP. Consider patient perfusion, clinical findings, authorized dynamic assessment and the prescribed plan together.
 
 ## Video resources
 
 | Topic | Teaching video | Dedicated MCQ practice |
 |---|---|---|
-| CVC, PICC and device types | [ICU Advantage — Basics of Central Lines](https://www.youtube.com/watch?v=bYa4tDKRjdA) aur [Central Venous Pressure, PICC Line & PCWP Simplified](https://www.youtube.com/watch?v=4ngvErUP9a0) ke indexed descriptions relevant hain. Playback confirm nahi hua hai. | Device-specific practice mapping pending hai. |
-| Ports and tunneled lines | [Central Lines: Ports & Types](https://www.youtube.com/watch?v=idIcAmDnx8w) ka indexed description relevant hai. Channel aur playback confirmation pending hai. | Specific question practice pending hai. |
-| CVP measurement and interpretation | [CVP, PICC and PCWP Simplified](https://www.youtube.com/watch?v=4ngvErUP9a0) teaching lead hai. | [NORCET 10 cardiovascular MCQ series](https://www.youtube.com/watch?v=TKqG10U7Pco&t=9637s) ke published description mein 2:40:37 par CVP topic hai. Q22–25 se related topic-level lead hai, exact item, channel aur playback pending hain. |
+| CVC, PICC and device types | Indexed descriptions of [ICU Advantage — Basics of Central Lines](https://www.youtube.com/watch?v=bYa4tDKRjdA) and [Central Venous Pressure, PICC Line & PCWP Simplified](https://www.youtube.com/watch?v=4ngvErUP9a0) are relevant. Playback is not confirmed. | Device-specific practice mapping is pending. |
+| Ports and tunneled lines | The indexed description of [Central Lines: Ports & Types](https://www.youtube.com/watch?v=idIcAmDnx8w) is relevant. Channel and playback confirmation are pending. | Specific question practice is pending. |
+| CVP measurement and interpretation | [CVP, PICC and PCWP Simplified](https://www.youtube.com/watch?v=4ngvErUP9a0) is a teaching lead. | The published description of [NORCET 10 cardiovascular MCQ series](https://www.youtube.com/watch?v=TKqG10U7Pco&t=9637s) lists CVP at 2:40:37. This is a topic-level lead related to Q22–25; exact item, channel and playback are pending. |
 
-Baaki 24 originals ke liye specific question-solving video confirm nahi hua hai. All 28 exact playback mappings pending hain. Teaching-only videos ko MCQ practice nahi gina gaya hai.
+Specific question-solving videos have not been confirmed for the other 24 original questions. All 28 exact playback mappings are pending. Teaching-only videos are not counted as MCQ practice.
 
 ## References
 
 - [Association of Anaesthetists safe vascular access 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12519924/). Indexed guideline text reviewed, direct PMC CAPTCHA and publisher 403.
 - [Open RN Manage Central Lines](https://www.ncbi.nlm.nih.gov/books/NBK594495/?report=classic). Indexed chapter excerpts reviewed, direct retrieval cache miss.
 - [CNSA occlusion assessment and management](https://www.cnsa.org.au/implement/vascular-access-devices/section-1-patency-occlusion-prevention/occlusion-assessment-management.html). Directly retrieved on 28 November 2026.
-- [ISCCM Guidelines for Hemodynamic Monitoring in the Critically Ill](https://pmc.ncbi.nlm.nih.gov/articles/PMC9989872/), [CVP narrative review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12351226/) aur [LHSC central venous monitoring standard](https://www.lhsc.on.ca/critical-care-trauma-centre/standard-of-care-central-venous-monitoring). Indexed text supports CVP limitations and leveling. Full independent source audit pending.
+- [ISCCM Guidelines for Hemodynamic Monitoring in the Critically Ill](https://pmc.ncbi.nlm.nih.gov/articles/PMC9989872/), [CVP narrative review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12351226/) and [LHSC central venous monitoring standard](https://www.lhsc.on.ca/critical-care-trauma-centre/standard-of-care-central-venous-monitoring). Indexed text supports CVP limitations and leveling. Full independent source audit pending.
 
 [Chapter](../README.md) · [MCQs](../MCQs/08C-Central-Venous-Access-28-MCQs.md) · [Previous Year Questions](../Previous-Year-Questions/08C-Central-Access-Reported-Evidence.md)

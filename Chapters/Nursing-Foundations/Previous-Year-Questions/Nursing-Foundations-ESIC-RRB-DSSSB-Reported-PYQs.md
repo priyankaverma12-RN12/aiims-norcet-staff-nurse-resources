@@ -15,11 +15,11 @@
 - **C.** Surgical asepsis permits routine contamination of sterile tissue
 - **D.** Both eliminate the need for hand hygiene
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Medical asepsis reduces microorganisms and their spread, whereas surgical asepsis maintains a sterile field**
 
-Medical asepsis clean technique se organisms aur spread reduce karti hai. Surgical asepsis sterile field maintain karne par focus karti hai. Hand hygiene dono mein important hai.
+Medical asepsis reduces the number and spread of microorganisms using clean technique. Surgical asepsis focuses on maintaining a sterile field. Hand hygiene matters in both.
 
 </details>
 
@@ -34,11 +34,11 @@ Medical asepsis clean technique se organisms aur spread reduce karti hai. Surgic
 - **C.** Peak flow meter
 - **D.** Glucometer
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Glucometer**
 
-Glucometer capillary blood sample ka glucose estimate karta hai. Sphygmomanometer BP, pulse oximeter oxygen saturation aur peak flow meter expiratory airflow assess karta hai.
+A glucometer estimates glucose in capillary blood. A sphygmomanometer measures BP, a pulse oximeter estimates oxygen saturation, and a peak flow meter assesses expiratory airflow.
 
 </details>
 
@@ -53,19 +53,19 @@ Glucometer capillary blood sample ka glucose estimate karta hai. Sphygmomanomete
 - **C.** 20 G
 - **D.** 18 G
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. 20 G**
 
 <!-- job5-rationale -->
-Common peripheral IV cannula color convention mein pink 20 G hai. Gauge number increase hone par usual outer diameter decrease hota hai. Same gauge ke devices ki length aur internal diameter different ho sakti hai, isliye actual flow rate manufacturer label se verify karo.
+In the common peripheral IV cannula color convention, pink indicates 20 G. A higher gauge number generally indicates a smaller outer diameter. Devices of the same gauge may differ in length and inner diameter, so verify actual flow rate on the manufacturer's label.
 
 **Option-by-option reasoning**
 
-- **A:** 22 G commonly blue hai, pink nahi.
-- **B:** 24 G commonly yellow hai aur comparatively smaller access hai.
-- **C:** 20 G commonly pink hai, isliye stated convention mein correct hai. Printed size confirm karo.
-- **D:** 18 G commonly green hai aur larger access ho sakta hai.
+- **A:** 22 G is commonly blue, not pink.
+- **B:** 24 G is commonly yellow and provides relatively smaller access.
+- **C:** 20 G is commonly pink and is correct under the stated convention. Verify the printed size.
+- **D:** 18 G is commonly green and may provide larger access.
 
 **Exam clue:** Pink = 20 G, verify printed device size rather than color alone.
 
@@ -89,11 +89,11 @@ Common peripheral IV cannula color convention mein pink 20 G hai. Gauge number i
 - **C.** Apgar score
 - **D.** Braden Scale
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Maslow's hierarchy of needs**
 
-Maslow framework physiological aur safety needs ko foundational level par rakhti hai. Acute clinical emergencies mein ABC aur actual patient stability bhi priority guide karte hain. Other scales different clinical assessments ke liye hain.
+Maslow's framework places physiological and safety needs at foundational levels. In acute clinical emergencies, ABC and the patient's actual stability also guide priorities. Other scales serve different assessments.
 
 </details>
 
@@ -108,11 +108,11 @@ Maslow framework physiological aur safety needs ko foundational level par rakhti
 - **C.** The nurse measures BP as 110/70 mmHg
 - **D.** A laboratory reports serum sodium
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. A family member reports that the patient complained of nausea overnight**
 
-Secondary subjective information doosre informant se reported experience hoti hai. BP aur lab values objective hain. Patient ka direct pain report primary subjective data hai.
+Secondary subjective information is a reported experience obtained from another informant. BP and laboratory values are objective data; a patient's direct pain report is primary subjective data.
 
 </details>
 

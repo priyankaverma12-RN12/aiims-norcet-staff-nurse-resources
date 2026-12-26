@@ -17,27 +17,27 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Contraception
 
-IUCD uterus ke andar pregnancy prevent karne mein help karta hai. Lekin STI exposure ko block nahi karta. Condoms aur testing ke baare mein patient ko counseling deni chahiye.
+An intrauterine contraceptive device (IUCD) helps prevent pregnancy from inside the uterus, but does not prevent sexually transmitted infection (STI) exposure. Counsel the patient about condoms and testing.
 
 ### Ectopic pregnancy
 
-Ectopic pregnancy mein pregnancy uterus ke bahar grow karti hai. Tube rupture ho toh internal bleeding aur shoulder-tip pain ho sakta hai. Dizziness shock ka clue hai, isliye emergency review chahiye.
+In an ectopic pregnancy, the pregnancy grows outside the uterus. If a tube ruptures, internal bleeding and shoulder-tip pain may occur. Dizziness can be a sign of shock, requiring emergency review.
 
 ### Cervical screening
 
-Screening cervix mein early cell changes ka risk identify karti hai. Abnormal result ka matlab further assessment chahiye, lekin har abnormal result cancer nahi hota.
+Screening helps identify the risk of early abnormal cells in the cervix. An abnormal result needs further assessment, but does not always mean cancer.
 
 ### Endometriosis
 
-Endometriosis mein uterus ki lining jaisa tissue uterus ke bahar mil sakta hai. Hormonal cycle ke saath inflammation aur pain ho sakta hai. Clinical evaluation diagnosis guide karti hai.
+In endometriosis, tissue similar to the uterine lining may be found outside the uterus. Hormonal cycles can cause inflammation and pain. Clinical evaluation guides diagnosis.
 
-### PCOS / PMOS — hormonal aur metabolic health
+### PCOS / PMOS — hormonal and metabolic health
 
-PCOS (Polycystic Ovary Syndrome) ko international guideline mein 12 May 2026 se PMOS (Polyendocrine Metabolic Ovarian Syndrome) naam diya gaya hai. Purane exam papers aur existing question banks mein PCOS naam mil sakta hai. Dono naam isi condition ko refer karte hain. Yeh naam ka update hai, koi alag disease nahi hai.
+The international guideline renamed PCOS (Polycystic Ovary Syndrome) to PMOS (Polyendocrine Metabolic Ovarian Syndrome) from 12 May 2026. Older exam papers and current question banks may use PCOS. Both names refer to the same condition, not different diseases.
 
-Is condition mein hormones ka balance aur metabolism, yani body energy ko kaise use karti hai, affect ho sakte hain. Ovulation irregular ho sakta hai, yani ovary se egg regularly release nahi hota. Is wajah se periods irregular ho sakte hain aur pregnancy conceive karne mein difficulty ho sakti hai. Har patient mein ovarian cysts hona zaroori nahi hai. Sirf ultrasound par follicles dikhne se diagnosis confirm nahi hota. Clinical assessment aur dusre possible causes ko exclude karna important hai.
+The condition may affect hormone balance and metabolism, which is how the body uses energy. Ovulation, or release of an egg from the ovary, can be irregular. Menstrual periods may therefore be irregular and pregnancy may be difficult to achieve. Not every patient has ovarian cysts. Follicles on ultrasound alone do not confirm the diagnosis. Clinical assessment and ruling out other possible causes are important.
 
-Nurse ko menstrual history, patient ki fertility preferences, metabolic risk aur emotional health par dhyan dena chahiye. Healthy lifestyle aur appropriate follow-up ke baare mein bina stigma ke counseling deni chahiye. Adolescent aur adult diagnostic assessment mein differences hote hain, isliye ek hi rule sab age groups par apply nahi karna chahiye.
+Pay attention to menstrual history, the patient's fertility preferences, metabolic risk and emotional health. Provide counseling on healthy lifestyle and appropriate follow-up without stigma. Diagnostic assessment differs for adolescents and adults, so do not apply one rule to all age groups.
 
 **Concept references:** [Monash international evidence-based guideline and current terminology](https://www.monash.edu/medicine/mchri/pcos/guideline) · [Endocrine Society name-change announcement, 12 May 2026](https://www.endocrine.org/news-and-advocacy/news-room/2026/pcos-name-change) · [WHO clinical overview, January 2026, older terminology](https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome).
 

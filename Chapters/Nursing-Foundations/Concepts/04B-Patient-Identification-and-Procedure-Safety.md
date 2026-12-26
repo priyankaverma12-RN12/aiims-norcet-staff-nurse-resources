@@ -14,11 +14,11 @@
 **YouTube MCQ practice: verification pending** — dedicated identity-question coverage not confirmed. [Reported NORCET 6 adaptation](../Previous-Year-Questions/04B-Identification-Procedure-Reported-Evidence.md#q1-before-administering-a-scheduled-medicine-to-a-patient-who-can-communicate-which-identification-workflow-is-most-appropriate) retains earlier inspected source, current direct recheck failed.
 <!-- /job4-metadata -->
 
-🟠 HIGH YIELD. Patient identification ka matlab hai care dene se pehle confirm karna ki saamne wahi patient hai jiske liye care plan ki gayi hai. Nurse do approved patient-specific identifiers match karti hai, jaise registered name aur date of birth (DOB), ya unique hospital number. Room ya bed number patient ki identity nahi hai, kyunki patient ka bed badal sakta hai. Agar patient jawab de sakta hai, toh nurse usse apna naam aur doosra identifier khud batane ko kehti hai. Sirf haan ya na wala leading question poochne se galat confirmation mil sakta hai. Nurse wristband, current record aur jo care deni hai, un sabko match karti hai. Barcode scanner is verification mein madad karta hai, lekin nurse ki apni clinical safety judgment ki jagah nahi leta.
+🟠 HIGH YIELD. Patient identification confirms that the person receiving care is the intended patient. Match two approved patient-specific identifiers, such as registered name and date of birth (DOB), or a unique hospital number. Room or bed number does not identify the patient because the patient may move. If the patient can respond, ask them to state their name and another identifier rather than using a leading yes-or-no question. Match the wristband, current record and planned care. Barcode scanning supports verification but does not replace clinical safety judgment.
 
-Example: maan lo ek ward mein do patients ka naam same hai. Agar nurse sirf naam dekhegi, toh galat patient ko care mil sakti hai. Isliye woh doosra approved identifier bhi match karti hai. Agar wristband galat hai, padhne mein nahi aa raha, naam mein difference hai ya record match nahi kar raha, toh nurse discrepancy ko resolve karne tak planned care rok deti hai.
+For example, two patients in a ward may share the same name. Checking the name alone risks giving care to the wrong person, so match a second approved identifier. If a wristband is incorrect or unreadable, a name differs, or the record does not match, pause planned care until the discrepancy is resolved.
 
-Agar patient bol nahi pa raha ya communication mein dikkat hai, toh nurse written communication, appropriate interpreter ya facility ka approved alternative identification method use karti hai. Newborn twins ke liye alag assigned identities zaruri hain, kyunki dono ki pehchan mix ho sakti hai. Agar emergency patient ki identity pata nahi hai, toh unique temporary ID aur traceable record banaya jaata hai. Is wajah se urgent life-saving care delay nahi honi chahiye. Baad mein jab identity verify ho jaaye, toh authorized process se dono records link kiye jaate hain. Purane treatment records delete nahi kiye jaate.
+If the patient cannot speak or has communication difficulties, use written communication, an appropriate interpreter or the facility's approved alternative identification method. Newborn twins need separate assigned identities to prevent mix-ups. For an emergency patient whose identity is unknown, establish a unique temporary ID and traceable record without delaying urgent lifesaving care. Once identity is verified, link the records using the authorized process. Do not delete earlier treatment records.
 
 [MCQ Q1–8](../MCQs/04B-Patient-Identification-and-Procedure-Safety-28-MCQs.md).
 
@@ -30,7 +30,7 @@ Agar patient bol nahi pa raha ya communication mein dikkat hai, toh nurse writte
 **🎬 Teaching:** The identity-verification video above also describes specimen labeling and record traceability. **YouTube MCQ practice: verification pending** — specific specimen scenarios not established.
 <!-- /job4-metadata -->
 
-🟠 HIGH YIELD. Sample collect karne se pehle nurse patient ki identity verify karti hai. Sample lene ke turant baad collection ki jagah par patient ki presence mein appropriate label lagaya jaata hai. Kai patients ke samples jama karke baad mein ek saath label lagane se mix-up ka risk badhta hai, isliye batch labeling avoid ki jaati hai. Agar routine sample par label nahi hai, toh laboratory ka rejection aur recollection protocol follow kiya jaata hai. Agar sample dobara milna possible nahi hai, toh discrepancy ko authorized team documented process se resolve karti hai. Nurse guess karke ya chupchaap label badalkar problem solve nahi karti. Surgical specimen ke liye anatomical site aur body ki side bhi clinically important hoti hai. Agar galat patient ki report milti hai, toh nurse use ya copy nahi karti. Woh responsible team ko inform karti hai aur patient ki confidentiality maintain karti hai.
+🟠 HIGH YIELD. Verify the patient's identity before collecting a sample. Label the sample immediately after collection at the collection site in the patient's presence. Avoid collecting samples from several patients and labeling them together later, because this increases mix-up risk. Follow the laboratory's rejection and recollection protocol for an unlabeled routine sample. If a sample cannot be collected again, the authorized team must resolve the discrepancy through a documented process. Never guess or quietly replace labels. Anatomical site and side are also clinically important for surgical specimens. If the wrong patient's report is received, do not use or copy it; inform the responsible team and protect confidentiality.
 
 [MCQ Q9–12](../MCQs/04B-Patient-Identification-and-Procedure-Safety-28-MCQs.md).
 
@@ -42,13 +42,13 @@ Agar patient bol nahi pa raha ya communication mein dikkat hai, toh nurse writte
 **▶️ YouTube MCQ practice:** [Surgical checklist questions and answers in resources below](#sources-and-practice-resources). Indexed description confirms Sign In, Time Out and Sign Out Q&A. Exact question, channel and playback pending. [Reported adaptations](../Previous-Year-Questions/04B-Identification-Procedure-Reported-Evidence.md).
 <!-- /job4-metadata -->
 
-🔴 MOST IMPORTANT. Pre-procedure verification mein nurse aur authorized team confirm karte hain ki patient ki identity, planned procedure, consent, relevant imaging aur body ki site aur side aapas mein match karte hain. Jab local policy site marking require karti hai, toh mark clearly visible hona chahiye aur uska meaning confusing nahi hona chahiye. Agar consent aur imaging mein mismatch ho, toh planned procedure ko pause karke patient aur authorized team se clarification li jaati hai. Consent ek ongoing process hai, isliye pehle sign liya gaya hona akela kaafi nahi hai.
+🔴 MOST IMPORTANT. During pre-procedure verification, the nurse and authorized team confirm agreement between patient identity, planned procedure, consent, relevant imaging, anatomical site and side. When local policy requires site marking, it must be clearly visible and unambiguous. If consent and imaging do not match, pause the planned procedure and clarify with the patient and authorized team. Consent is an ongoing process; an earlier signature alone is not sufficient.
 
 | WHO checklist phase | Timing | Key purpose |
 |---|---|---|
-| Sign In | Before anesthesia induction | Team patient ki identity, procedure, site aur anesthesia se jude relevant risks verify karti hai. |
-| Time Out | Before surgical incision | Team milkar confirm karti hai ki patient, site aur planned operation sahi hain aur relevant concerns discuss karti hai. |
-| Sign Out | Before leaving operating room | Team completed procedure, counts, specimen labels, equipment issues aur recovery concerns confirm karti hai. |
+| Sign In | Before anesthesia induction | The team verifies patient identity, procedure, site and relevant anesthesia risks. |
+| Time Out | Before surgical incision | The team confirms together that the patient, site and planned procedure are correct and discusses relevant concerns. |
+| Sign Out | Before leaving operating room | The team confirms the completed procedure, counts, specimen labels, equipment concerns and recovery needs. |
 
 ```mermaid
 flowchart TD
@@ -63,7 +63,7 @@ flowchart TD
  G --> H[Sign Out and communicate recovery priorities]
 ```
 
-Checklist par tick lagana actual safety discussion ki jagah nahi le sakta. Har team member ko actively verification mein participate karna chahiye. Agar multiple procedures ya teams involved hain, toh local policy ke hisaab se dobara verification aur time-out kiya jaata hai. Bedside par invasive procedure karne se pehle bhi applicable identity checks aur time-out ki zarurat ho sakti hai. Emergency mein urgent care ko bina zarurat delay nahi karna chahiye. Team applicable emergency protocol follow karti hai.
+A tick on a checklist cannot replace an actual safety discussion. Every team member should actively participate in verification. Repeat verification and time-out according to local policy when multiple procedures or teams are involved. Applicable identification checks and time-outs may also be needed before invasive bedside procedures. Avoid unnecessary delay of urgent emergency care and follow the relevant emergency protocol.
 
 [MCQ Q13–24](../MCQs/04B-Patient-Identification-and-Procedure-Safety-28-MCQs.md).
 
@@ -75,7 +75,7 @@ Checklist par tick lagana actual safety discussion ki jagah nahi le sakta. Har t
 **YouTube MCQ practice: verification pending** — specific audit and discrepancy-resolution scenarios not established. [Related question bank](../MCQs/04B-Patient-Identification-and-Procedure-Safety-28-MCQs.md).
 <!-- /job4-metadata -->
 
-🟠 HIGH YIELD. Nurse patient ko samjhati hai ki baar-baar identity check karna ek safety barrier hai, patient par doubt karna nahi hai. Senior ka pressure, time ki kami ya patient se pehle ki jaan-pehchan safety check skip karne ka valid reason nahi hai. Agar staff ko mismatch dikhe, toh woh awaaz uthata hai aur discrepancy resolve karwata hai. Audit mein team dekhti hai ki identity verification ka sahi process asal mein follow hua ya nahi, kya verification document hui aur kaun si rukawatein thi. Sirf scanner use hua tha, is baat se poori compliance prove nahi hoti.
+🟠 HIGH YIELD. Explain to the patient that repeated identity checks are safety measures, not signs of distrust. Pressure from a senior colleague, lack of time or prior familiarity with the patient are not valid reasons to skip them. Speak up when a mismatch is identified and have the discrepancy resolved. During audit, review whether the correct verification process was actually followed and documented, and identify barriers. Scanner use alone does not establish full compliance.
 
 [MCQ Q25–28](../MCQs/04B-Patient-Identification-and-Procedure-Safety-28-MCQs.md).
 

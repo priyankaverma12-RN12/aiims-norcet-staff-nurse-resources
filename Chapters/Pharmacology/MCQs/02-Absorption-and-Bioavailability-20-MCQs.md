@@ -1,6 +1,6 @@
 # Pharmacology — 02 Absorption and bioavailability
 
-**20 new original practice questions. Unattempted.** Ye foundational bank ke baad dedicated topic practice hai. Ye actual Previous Year Questions nahi hain.
+**20 new original practice questions. Unattempted.** This is dedicated topic practice following the foundational bank, not actual previous-year questions.
 
 [Chapter](../README.md) · [Concepts](../Concepts/02-Absorption-and-Bioavailability.md) · [Historical and video evidence](../Previous-Year-Questions/02-Absorption-and-Bioavailability-Evidence.md)
 
@@ -13,17 +13,17 @@
 - **C.** All weak acids become permanently ionized in the intestine
 - **D.** The intestine eliminates drugs directly into urine
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. The small intestine has a much larger absorptive surface**
 
-- **A. Kyun sahi hai:** Chhoti aant ki folds aur villi milkar bahut bada surface area banati hain. Isliye pH ke effect ke bawajood kai weak acids ka major absorption yahin ho sakta hai.
+- **A. Why correct:** Folds and villi give the small intestine a very large surface area. For many weak acids, it may therefore be the main absorption site despite the effect of pH.
 
-- **B. Kyun galat hai:** Stomach mein bhi blood supply hoti hai. Absorption ka difference sirf blood supply ki absence se explain nahi hota.
+- **B. Why incorrect:** The stomach also has a blood supply. The difference in absorption cannot be explained by the absence of blood supply.
 
-- **C. Kyun galat hai:** Ionized aur un-ionized forms ke beech equilibrium rehta hai. Aant mein weak acid ka permanently ionized rehna zaroori nahi hai.
+- **C. Why incorrect:** Ionized and un-ionized forms exist in equilibrium. A weak acid does not necessarily remain permanently ionized in the intestine.
 
-- **D. Kyun galat hai:** Urine kidney banati hai. Intestine ka absorption drug ko blood ki taraf pahunchane ka process hai.
+- **D. Why incorrect:** The kidneys produce urine. Intestinal absorption moves the drug toward the blood.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -38,17 +38,17 @@
 - **C.** Receptor antagonism
 - **D.** Glomerular filtration
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Passive diffusion**
 
-- **A. Kyun galat hai:** Primary active transport mein carrier energy use karke substance ko gradient ke against bhi move kar sakta hai. Question mein energy ki zaroorat nahi hai.
+- **A. Why incorrect:** Primary active transport uses a carrier and energy and can move a substance against its concentration gradient. The process described does not require energy.
 
-- **B. Kyun sahi hai:** Passive diffusion mein molecules high concentration se low concentration ki taraf move karte hain. Membrane permeability bhi matter karti hai aur carrier ya direct energy ki zaroorat nahi hoti.
+- **B. Why correct:** In passive diffusion, molecules move from an area of higher concentration to one of lower concentration. Membrane permeability matters, but no carrier or direct energy is required.
 
-- **C. Kyun galat hai:** Receptor antagonism mein drug receptor ka response block karti hai. Yeh membrane cross karne ka mechanism nahi batata.
+- **C. Why incorrect:** Receptor antagonism blocks a receptor response. It does not describe a mechanism for crossing the membrane.
 
-- **D. Kyun galat hai:** Glomerular filtration kidney mein blood se filtrate banne ka process hai. Yeh intestinal epithelial diffusion ki definition nahi hai.
+- **D. Why incorrect:** Glomerular filtration produces filtrate from blood in the kidney. It is not diffusion across the intestinal lining.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -63,17 +63,17 @@
 - **C.** Reduced net intestinal uptake of that drug
 - **D.** An immediate increase in the drug's renal filtration fraction
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Reduced net intestinal uptake of that drug**
 
-- **A. Kyun galat hai:** Agar transporter drug ko wapas lumen mein bhejta hai, toh systemic uptake kam ho sakta hai. Oral availability badhna compulsory nahi hai.
+- **A. Why incorrect:** If a transporter returns drug to the gut lumen, systemic uptake may fall. An increase in oral availability is not guaranteed.
 
-- **B. Kyun galat hai:** Receptor affinity target receptor ke saath binding ko describe karti hai. Intestinal efflux se receptor affinity automatically change nahi hoti.
+- **B. Why incorrect:** Receptor affinity describes binding to a target receptor. Intestinal efflux does not automatically change that affinity.
 
-- **C. Kyun sahi hai:** Efflux transporter drug ko gut lumen ki taraf wapas bhej sakta hai. Is wajah se net absorption kam ho sakti hai, although actual exposure doosre pathways par bhi depend karti hai.
+- **C. Why correct:** An efflux transporter can return drug to the gut lumen, reducing net absorption. Actual drug exposure also depends on other pathways.
 
-- **D. Kyun galat hai:** Renal filtration kidney ka process hai. Intestinal transporter ki activity badhne se filtration fraction ka immediate change establish nahi hota.
+- **D. Why incorrect:** Renal filtration occurs in the kidney. Increased activity of an intestinal transporter does not establish an immediate change in filtration fraction.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -88,17 +88,17 @@
 - **C.** The drug's total absorption must become zero
 - **D.** The time to peak concentration may increase
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. The time to peak concentration may increase**
 
-- **A. Kyun galat hai:** Gastric emptying slow hone par drug ko proximal intestine tak pahunchne mein zyada time lag sakta hai. Earlier arrival ka conclusion ulta hai.
+- **A. Why incorrect:** Slower stomach emptying can delay the arrival of a drug in the proximal intestine. Earlier arrival would be the opposite.
 
-- **B. Kyun galat hai:** Kidney clearance drug ke removal se related hai. Gastric emptying slow hone se clearance double hona zaroori nahi hai.
+- **B. Why incorrect:** Kidney clearance concerns drug removal. Slower stomach emptying does not necessarily double clearance.
 
-- **C. Kyun galat hai:** Question mein total absorbed amount unchanged diya hai. Isliye absorption zero nahi hui, sirf absorption ki timing change ho sakti hai.
+- **C. Why incorrect:** The question states that the total amount absorbed is unchanged. Absorption has not stopped, but its timing may change.
 
-- **D. Kyun sahi hai:** Jab medicine ko primary absorption site tak pahunchne mein der lagti hai, toh peak concentration tak pahunchne ka time badh sakta hai. Total absorbed amount phir bhi same reh sakta hai.
+- **D. Why correct:** If medicine reaches its main absorption site later, it may take longer to reach the peak concentration even if the total amount absorbed remains the same.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -113,17 +113,17 @@
 - **C.** All fruit juice increases fexofenadine exposure
 - **D.** Replace water with grapefruit juice to improve absorption
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Take the medicine with water as directed rather than fruit juice**
 
-- **A. Kyun sahi hai:** Fexofenadine ke saath kuch fruit juices intestinal uptake ko kam kar sakti hain. Isliye product instructions ke hisaab se medicine paani ke saath lena chahiye.
+- **A. Why correct:** Some fruit juices can reduce intestinal uptake of fexofenadine. Take it with water as directed by the product instructions.
 
-- **B. Kyun galat hai:** Juice ke saath exposure kam ho sakta hai, lekin patient ko apne aap extra dose nahi leni chahiye. Dose change ke liye clinical team ka plan chahiye.
+- **B. Why incorrect:** Juice may reduce exposure, but the patient should not independently take an extra dose. Dose adjustments require a plan from the clinical team.
 
-- **C. Kyun galat hai:** Fruit juice ka effect har drug par same nahi hota. Fexofenadine ke case mein exposure kam ho sakta hai, badhna zaroori nahi hai.
+- **C. Why incorrect:** Fruit juice does not affect every medicine in the same way. It may reduce fexofenadine exposure rather than increase it.
 
-- **D. Kyun galat hai:** Grapefruit juice bhi fexofenadine ki uptake kam kar sakta hai. Isliye yeh absorption improve karne ke liye suitable replacement nahi hai.
+- **D. Why incorrect:** Grapefruit juice can also reduce fexofenadine uptake. It is not a suitable replacement to improve absorption.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -138,17 +138,17 @@
 - **C.** Stop calcium permanently without review
 - **D.** Take a double levothyroxine dose the next day
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Separate levothyroxine and calcium by at least four hours**
 
-- **A. Kyun galat hai:** Calcium levothyroxine ki absorption mein interfere kar sakta hai. Dono ek saath lene se desired hormone exposure kam ho sakta hai.
+- **A. Why incorrect:** Calcium can interfere with levothyroxine absorption. Taking them together can reduce the intended hormone exposure.
 
-- **B. Kyun sahi hai:** Tablet labeling mein calcium jaise interfering agents se kam se kam chaar ghante ka gap recommend kiya gaya hai. Patient ko prescribed routine aur thyroid monitoring follow karne mein help karni chahiye.
+- **B. Why correct:** The tablet labeling advises at least four hours between levothyroxine and interfering products such as calcium. Help the patient follow the prescribed routine and thyroid monitoring.
 
-- **C. Kyun galat hai:** Calcium kisi valid clinical reason se prescribed ho sakta hai. Timing adjust karna aur clinician se plan confirm karna permanent discontinuation se alag hai.
+- **C. Why incorrect:** Calcium may have a valid reason for being prescribed. Adjusting the timing and confirming the plan with a clinician are different from stopping it permanently.
 
-- **D. Kyun galat hai:** Extra levothyroxine dose dene se overreplacement ka risk ho sakta hai. Nurse prescribed schedule clarify karti hai, independent dose doubling nahi karwati.
+- **D. Why incorrect:** Extra levothyroxine may lead to excessive hormone replacement. Clarify the prescribed schedule instead of independently doubling the dose.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -163,17 +163,17 @@
 - **C.** 40%
 - **D.** 125%
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. 40%**
 
-- **A. Kyun galat hai:** 40 ko 50 se divide karne par 80 percent milta hai, lekin yeh unequal doses ko ignore karta hai. Dose normalization karna zaroori hai.
+- **A. Why incorrect:** Dividing 40 by 50 gives 80 percent, but this ignores the unequal doses. Adjust the AUC values for the doses.
 
-- **B. Kyun galat hai:** 20 percent ke liye correct dose-normalized ratio ka aadha lena padega. Diye gaye numbers mein aisa extra factor nahi hai.
+- **B. Why incorrect:** To get 20 percent, the correct dose-normalized ratio would need to be divided by two again. The given values provide no such extra factor.
 
-- **C. Kyun sahi hai:** Oral AUC per mg 40/200 yani 0.2 hai. IV AUC per mg 50/100 yani 0.5 hai. 0.2 ko 0.5 se divide karke 100 se multiply karne par 40 percent aata hai.
+- **C. Why correct:** Oral AUC per mg is 40/200 = 0.2. IV AUC per mg is 50/100 = 0.5. Dividing 0.2 by 0.5 and multiplying by 100 gives 40 percent.
 
-- **D. Kyun galat hai:** 125 percent IV aur oral raw AUC ka reverse ratio hai. Oral bioavailability calculate karte waqt oral dose-normalized AUC numerator mein honi chahiye.
+- **D. Why incorrect:** 125 percent is the reverse ratio of the unadjusted IV and oral AUC values. For oral bioavailability, put the dose-normalized oral AUC in the numerator.
 
 **▶️ Topic-level MCQ practice lead:** [Bioavailability and Bioequivalence MCQs](https://www.youtube.com/watch?v=jJR1WLxXOAA). Indexed title only. Pharmacy-level resource, channel and exact nursing question coverage pending.
 
@@ -188,17 +188,17 @@
 - **C.** The two formulations have identical absorption profiles
 - **D.** The overall exposure is similar, but the concentration-time profiles differ
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. The overall exposure is similar, but the concentration-time profiles differ**
 
-- **A. Kyun galat hai:** AUC overall systemic exposure ko represent karta hai. Equal AUC ke given condition mein B ka total exposure kam kehna support nahi hota.
+- **A. Why incorrect:** AUC represents overall systemic drug exposure. The equal AUC values given do not support lower total exposure for B.
 
-- **B. Kyun galat hai:** Peak aur time formulation ke release behavior se change ho sakte hain. Sirf in values se wrong drug amount ka conclusion nahi nikalta.
+- **B. Why incorrect:** The peak and timing can change because of the formulation's release behavior. These values alone do not establish that the amount of drug is wrong.
 
-- **C. Kyun galat hai:** Peak aur peak tak pahunchne ka time different diya hai. Isliye dono profiles identical nahi hain.
+- **C. Why incorrect:** The peak and the time to reach it differ, so the profiles are not identical.
 
-- **D. Kyun sahi hai:** AUC same hai, lekin peak aur timing alag hain. Nurse ko samajhna chahiye ki total exposure aur exposure ki speed alag concepts hain.
+- **D. Why correct:** The AUC is the same, but the peak and timing differ. Total exposure and the rate of exposure are different concepts.
 
 **▶️ Topic-level MCQ practice lead:** [Bioavailability and Bioequivalence MCQs](https://www.youtube.com/watch?v=jJR1WLxXOAA). Indexed title only. Pharmacy-level resource, channel and exact nursing question coverage pending.
 
@@ -213,17 +213,17 @@
 - **C.** It necessarily releases the entire dose immediately in the stomach
 - **D.** It prevents all drug interactions after swallowing
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Its coating resists gastric conditions and is designed to release drug later in the GI tract**
 
-- **A. Kyun sahi hai:** Enteric coating stomach ke environment mein drug release ko delay karne ke liye banayi jaati hai. Formulation suitable intestinal conditions mein release karti hai, isliye product instructions preserve karna important hai.
+- **A. Why correct:** Enteric coating is designed to delay drug release in the stomach. The formulation releases the drug in suitable intestinal conditions, so follow the product instructions.
 
-- **B. Kyun galat hai:** Oral mucosal delivery sublingual ya buccal products mein ho sakti hai. Swallowed enteric-coated tablet ka designed route alag hai.
+- **B. Why incorrect:** Sublingual or buccal products may deliver a drug through the lining of the mouth. A swallowed enteric-coated tablet has a different intended route.
 
-- **C. Kyun galat hai:** Enteric coating ka purpose gastric release ko resist karna hota hai. Immediate stomach release us design ke opposite hai.
+- **C. Why incorrect:** Enteric coating resists release in the stomach. Immediate release in the stomach would be the opposite of its design.
 
-- **D. Kyun galat hai:** Coating har food ya drug interaction ko prevent nahi karti. Patient ki medication list aur product instructions phir bhi check karni hoti hain.
+- **D. Why incorrect:** Coating does not prevent all food or drug interactions. Review the medication list and product instructions.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -238,17 +238,17 @@
 - **C.** Conclude that the drug receptor has disappeared
 - **D.** Automatically replace every oral medicine with an injection
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Reduced absorptive surface or altered transit may affect drug exposure**
 
-- **A. Kyun galat hai:** Bowel resection ke baad absorption ka pattern drug aur remaining bowel par depend karta hai. Exposure hamesha increased assume nahi kar sakte.
+- **A. Why incorrect:** After bowel resection, absorption depends on the medicine and the remaining bowel. Increased exposure cannot always be assumed.
 
-- **B. Kyun sahi hai:** Chhoti aant ka surface kam ho jaaye ya transit change ho, toh kuch drugs ki uptake kam ya unpredictable ho sakti hai. Nurse symptoms aur formulation review karwati hai.
+- **B. Why correct:** Reduced surface area or changes in transit after small-bowel resection can make uptake of some drugs lower or unpredictable. Assess symptoms and arrange a formulation review.
 
-- **C. Kyun galat hai:** Reduced clinical effect ke kai reasons ho sakte hain. Bowel surgery se drug receptor disappear hone ka evidence nahi milta.
+- **C. Why incorrect:** A reduced clinical effect can have several explanations. Bowel surgery is not evidence that the drug's receptors have disappeared.
 
-- **D. Kyun galat hai:** Har oral medicine ka behavior alag hota hai. Route change individualized clinical decision hai aur sab medicines ko automatic injection mein convert karna safe nahi hai.
+- **D. Why incorrect:** Oral medicines behave differently from one another. Changing the route is an individual clinical decision, and automatically converting all medicines to injections is unsafe.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -263,17 +263,17 @@
 - **C.** Avoid direct external heat because it can increase fentanyl exposure and overdose risk
 - **D.** Heat affects only the adhesive and never the medication
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Avoid direct external heat because it can increase fentanyl exposure and overdose risk**
 
-- **A. Kyun galat hai:** Transdermal medicine ke liye external heat routine requirement nahi hoti. Drug-specific instructions follow karni chahiye.
+- **A. Why incorrect:** External heat is not routinely required for transdermal medicines. Follow drug-specific instructions.
 
-- **B. Kyun galat hai:** Fentanyl patch ke case mein heat absorption ko increase kar sakti hai. Isliye heat systemic exposure ko prevent nahi karti.
+- **B. Why incorrect:** Heat can increase fentanyl patch absorption rather than prevent systemic exposure.
 
-- **C. Kyun sahi hai:** External heat fentanyl ki uptake badha sakti hai aur serious toxicity ka risk create kar sakti hai. Nurse heat avoid karne ki teaching deti hai aur suspected toxicity par urgent clinical help arrange karti hai.
+- **C. Why correct:** External heat can increase fentanyl uptake and create a risk of serious toxicity. Teach the patient to avoid heat and arrange urgent clinical help if toxicity is suspected.
 
-- **D. Kyun galat hai:** Heat ka effect adhesive tak limited nahi hai. Product labeling systemic fentanyl exposure ke risk ke baare mein warn karti hai.
+- **D. Why incorrect:** The effect of heat is not limited to the patch adhesive. The label warns about systemic fentanyl exposure.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -288,17 +288,17 @@
 - **C.** Skin condition and application area are irrelevant
 - **D.** Some systemic absorption is possible and depends on the drug, formulation and skin conditions
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Some systemic absorption is possible and depends on the drug, formulation and skin conditions**
 
-- **A. Kyun galat hai:** Topical application ka purpose aksar local action hota hai, lekin kuch drug blood tak pahunch sakti hai. Never kehna safe assumption nahi hai.
+- **A. Why incorrect:** Topical application often aims for local action, but some drug may reach the blood. Assuming this never happens is unsafe.
 
-- **B. Kyun galat hai:** IV dose direct blood mein jaati hai. Topical product ko skin barrier cross karna padta hai, isliye same systemic dose assume nahi karte.
+- **B. Why incorrect:** An IV dose goes directly into blood. A topical product must cross the skin barrier, so the same systemic dose cannot be assumed.
 
-- **C. Kyun galat hai:** Damaged skin, large application area aur formulation uptake ko change kar sakte hain. Product-specific instructions isi wajah se important hain.
+- **C. Why incorrect:** Damaged skin, a large application area and formulation can affect uptake. This is why product-specific instructions matter.
 
-- **D. Kyun sahi hai:** Skin barrier aur drug ki properties determine karti hain ki kitni drug systemic circulation tak pahunch sakti hai. Nurse prescribed area aur quantity follow karti hai.
+- **D. Why correct:** The skin barrier and drug properties determine how much drug can reach systemic circulation. Follow the prescribed area and amount.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -313,17 +313,17 @@
 - **C.** The lungs have no vascular supply
 - **D.** Inhaled administration guarantees zero blood concentration
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Some drug may be absorbed from the lungs or swallowed fraction**
 
-- **A. Kyun sahi hai:** Inhaled medicine ka kuch hissa lung tissue se systemic circulation tak ja sakta hai. Swallowed portion bhi drug ke hisaab se GI route se absorb ho sakta hai.
+- **A. Why correct:** Some inhaled medicine can pass from lung tissue into systemic blood. Depending on the drug, any swallowed portion may also be absorbed through the gastrointestinal tract.
 
-- **B. Kyun galat hai:** Device drug ko deliver karta hai, lekin poori dose device mein hi nahi rehti. Clinical response delivery aur deposition par depend karta hai.
+- **B. Why incorrect:** The device delivers the drug; the entire dose does not remain in it. Clinical response depends on delivery and where the drug is deposited.
 
-- **C. Kyun galat hai:** Lungs mein rich vascular network hota hai. Isi wajah se kuch inhaled drugs systemic uptake bhi dikha sakti hain.
+- **C. Why incorrect:** The lungs have a rich network of blood vessels, which allows some inhaled drugs to enter systemic circulation.
 
-- **D. Kyun galat hai:** Inhalation se local effect target ho sakta hai, par systemic blood concentration zero hone ki guarantee nahi hoti.
+- **D. Why incorrect:** Inhalation may target a local effect, but this does not guarantee a zero systemic blood concentration.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -338,17 +338,17 @@
 - **C.** Insulin becomes a mineral when swallowed
 - **D.** Oral administration always produces an immediate equivalent insulin dose
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Insulin is a peptide that is susceptible to GI degradation and has poor oral uptake in conventional formulations**
 
-- **A. Kyun galat hai:** Insulin systemic glucose regulation mein kaam karti hai. Yeh sirf intestine ke andar action karne wali medicine nahi hai.
+- **A. Why incorrect:** Insulin regulates systemic blood glucose. It does not act only inside the intestine.
 
-- **B. Kyun sahi hai:** Insulin protein nature ki peptide medicine hai. Conventional swallowed preparation digestive enzymes aur poor epithelial uptake ki wajah se reliable systemic delivery nahi deti.
+- **B. Why correct:** Insulin is a peptide, a protein-like medicine. A conventional swallowed formulation does not provide reliable systemic delivery because of digestive enzymes and limited uptake through the intestinal lining.
 
-- **C. Kyun galat hai:** Digestion protein ko smaller components mein break kar sakti hai. Insulin mineral mein convert nahi hoti.
+- **C. Why incorrect:** Digestion can break proteins into smaller components, but insulin does not turn into a mineral.
 
-- **D. Kyun galat hai:** Conventional oral insulin ki systemic delivery injection ke barabar assume nahi kar sakte. Patient ko prescribed formulation aur route follow karna chahiye.
+- **D. Why incorrect:** Systemic delivery of conventional swallowed insulin cannot be assumed to match injection. Follow the prescribed formulation and route.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -363,17 +363,17 @@
 - **C.** Confirm drug formulation, tube compatibility and feed timing with pharmacy or the local protocol
 - **D.** Assume enteral administration bypasses the gastrointestinal tract
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Confirm drug formulation, tube compatibility and feed timing with pharmacy or the local protocol**
 
-- **A. Kyun galat hai:** Sab medicines ek feeding bag mein mix karne se interaction, incompatibility aur incomplete delivery ka risk ho sakta hai. Har medicine ka plan separately verify karna chahiye.
+- **A. Why incorrect:** Mixing all medicines in one feeding bag may cause interactions, incompatibility and incomplete delivery. Check the plan for each medicine separately.
 
-- **B. Kyun galat hai:** Tube stomach ya intestine mein end ho sakti hai aur formulation ki release properties matter karti hain. Isliye location aur compatibility check important hain.
+- **B. Why incorrect:** A tube may end in the stomach or the intestine, and the release properties of the formulation matter. Check the tube location and compatibility.
 
-- **C. Kyun sahi hai:** Nurse pharmacist aur local protocol se suitable formulation, feed interaction aur administration method confirm karti hai. Isse prescribed dose ki reliable delivery mein help milti hai.
+- **C. Why correct:** Confirm the suitable formulation, feed interaction and administration method with the pharmacist and local protocol. This helps deliver the prescribed dose reliably.
 
-- **D. Kyun galat hai:** Enteral tube medicine ko GI tract ke andar pahunchati hai. Yeh IV route ki tarah gastrointestinal absorption ko bypass nahi karti.
+- **D. Why incorrect:** An enteral tube delivers medicine into the gastrointestinal tract. Unlike IV delivery, it does not bypass gastrointestinal absorption.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -388,17 +388,17 @@
 - **C.** Double the dose to offset any possible formulation difference
 - **D.** Verify the substitution and follow drug-specific monitoring recommendations
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Verify the substitution and follow drug-specific monitoring recommendations**
 
-- **A. Kyun galat hai:** Same strength important hai, lekin release profile aur approved interchangeability bhi matter karti hai. Har possible formulation ko identical assume nahi karna chahiye.
+- **A. Why incorrect:** The same drug strength is important, but the release profile and approved interchangeability also matter. Not every formulation is identical.
 
-- **B. Kyun galat hai:** Brand change ke reason se treatment permanently stop karna patient ko harm kar sakta hai. Nurse suitability confirm karwati hai.
+- **B. Why incorrect:** Permanently stopping treatment because of a brand change could harm the patient. Arrange confirmation that the formulation is suitable.
 
-- **C. Kyun galat hai:** Possible exposure difference ko independent doubling se correct nahi karna chahiye. Narrow therapeutic margin mein extra dose toxicity ka risk badha sakti hai.
+- **C. Why incorrect:** A possible exposure difference should not be corrected by independently doubling the dose. For a drug with a narrow therapeutic margin, an extra dose may increase toxicity risk.
 
-- **D. Kyun sahi hai:** Nurse prescribed formulation aur approved substitution verify karti hai. Drug-specific clinical ya laboratory monitoring follow karne se efficacy aur safety assess ho sakti hai.
+- **D. Why correct:** Verify the prescribed formulation and whether the substitution is approved. Follow drug-specific clinical or laboratory monitoring to assess effectiveness and safety.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -413,17 +413,17 @@
 - **C.** Excretion through sweat after systemic distribution
 - **D.** Production of red blood cells in bone marrow
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Dissolution of the solid drug into GI fluid**
 
-- **A. Kyun sahi hai:** Solid drug ko absorb hone se pehle available dissolved form mein aana pad sakta hai. Agar dissolution slow hai, toh uptake ka rate bhi slow ho sakta hai.
+- **A. Why correct:** A solid drug may need to dissolve before it can be absorbed. Slow dissolution may slow uptake.
 
-- **B. Kyun galat hai:** Receptor binding drug ke effect ka process hai. Question systemic absorption se pehle drug ke solid form ki problem describe karta hai.
+- **B. Why incorrect:** Receptor binding is part of a drug's effect. The question describes a problem with the solid drug before systemic absorption.
 
-- **C. Kyun galat hai:** Sweat ke through elimination systemic distribution ke baad ka process hai. Yeh intestinal dissolution ko explain nahi karta.
+- **C. Why incorrect:** Elimination through sweat occurs after systemic distribution. It does not explain intestinal dissolution.
 
-- **D. Kyun galat hai:** Bone marrow red blood cells banata hai. Yeh solid tablet ke GI fluid mein dissolve hone ka mechanism nahi hai.
+- **D. Why incorrect:** Bone marrow produces red blood cells. It does not dissolve solid tablets in gastrointestinal fluid.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -438,17 +438,17 @@
 - **C.** It turns every molecule into a weak acid
 - **D.** It proves that complete intestinal absorption will occur
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. It tends to increase the un-ionized fraction**
 
-- **A. Kyun galat hai:** pH change se proton binding aur ionization balance change ho sakta hai. Iska matlab chemical destruction hona zaroori nahi hai.
+- **A. Why incorrect:** A change in pH can change proton binding and the ionization balance. It does not necessarily destroy the drug chemically.
 
-- **B. Kyun sahi hai:** Weak base acidic medium mein proton accept karke zyada ionized ho sakti hai. pH badhne par un-ionized fraction badhne ki tendency hoti hai, although actual absorption aur factors par depend karti hai.
+- **B. Why correct:** A weak base can accept protons and become more ionized in an acidic environment. A higher pH tends to increase the un-ionized fraction, but absorption also depends on other factors.
 
-- **C. Kyun galat hai:** Weak base ka protonation state change ho sakta hai. Isse uski intrinsic chemical identity weak acid nahi ban jaati.
+- **C. Why incorrect:** The protonation state of a weak base may change, but this does not turn the substance into a weak acid.
 
-- **D. Kyun galat hai:** Un-ionized fraction membrane crossing mein help kar sakta hai, lekin solubility, surface area, transporters aur transit bhi important hain. Complete absorption conclude nahi kar sakte.
+- **D. Why incorrect:** An un-ionized fraction may help a drug cross membranes, but solubility, surface area, transporters and transit also matter. Complete absorption cannot be concluded.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -463,17 +463,17 @@
 - **C.** The meal increased measured exposure for this drug under the study conditions
 - **D.** Food has abolished all renal elimination
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. The meal increased measured exposure for this drug under the study conditions**
 
-- **A. Kyun galat hai:** Food ka effect drug-specific hota hai. Kuch medicines food ke saath aur kuch empty stomach par better behave karti hain, isliye general rule nahi banana chahiye.
+- **A. Why incorrect:** Food has drug-specific effects. Some medicines behave better with food, others on an empty stomach, so avoid making a universal rule.
 
-- **B. Kyun galat hai:** AUC exposure ka measure hai, receptor affinity ka direct measure nahi hai. Is study se receptor binding change establish nahi hoti.
+- **B. Why incorrect:** AUC measures exposure, not receptor affinity directly. The study does not establish a change in receptor binding.
 
-- **C. Kyun sahi hai:** Same dose par higher AUC batata hai ki is study condition mein systemic exposure zyada tha. Mechanism absorption ya presystemic handling se related ho sakta hai, lekin prescribed product instructions hi follow karni chahiye.
+- **C. Why correct:** Higher AUC for the same dose shows that systemic exposure was greater under the study conditions. Absorption or presystemic handling could play a role, but follow the prescribed product instructions.
 
-- **D. Kyun galat hai:** Food effect on AUC se renal elimination complete band hone ka evidence nahi milta. Clearance ka direct assessment alag chahiye.
+- **D. Why incorrect:** A food-related AUC change does not show that renal elimination has stopped. Clearance needs a separate assessment.
 
 **▶️ Topic-level MCQ practice lead:** [Bioavailability and Bioequivalence MCQs](https://www.youtube.com/watch?v=jJR1WLxXOAA). Indexed title only. Pharmacy-level resource, channel and exact nursing question coverage pending.
 
@@ -488,17 +488,17 @@
 - **C.** The peak time measures renal failure severity
 - **D.** Onset depends on reaching an effective concentration and is not necessarily the time of peak concentration
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Onset depends on reaching an effective concentration and is not necessarily the time of peak concentration**
 
-- **A. Kyun galat hai:** Clinical effect peak se pehle bhi start ho sakta hai agar effective concentration reach ho jaaye. Peak time onset ke barabar hona compulsory nahi hai.
+- **A. Why incorrect:** Clinical effect can start before the peak once an effective concentration is reached. Peak time does not have to equal the onset of effect.
 
-- **B. Kyun galat hai:** Similar AUC total exposure ke baare mein batata hai, onset ki exact timing nahi. Concentration-time profile aur patient response bhi matter karte hain.
+- **B. Why incorrect:** A similar AUC describes total exposure, not the exact time of onset. The concentration-time pattern and patient response also matter.
 
-- **C. Kyun galat hai:** Peak tak pahunchne ka time absorption aur elimination dono se influenced hota hai. Yeh renal failure severity ka standalone test nahi hai.
+- **C. Why incorrect:** The time to peak is influenced by absorption and elimination. It is not an independent test of kidney failure severity.
 
-- **D. Kyun sahi hai:** Drug ka clinical action effective concentration aur target response par depend karta hai. Peak maximum measured concentration ka time hai, first effect ka exact time nahi.
+- **D. Why correct:** The clinical effect depends on effective drug concentration and the target response. The peak is the time of maximum measured concentration, not necessarily the time at which the first effect occurs.
 
 **▶️ Topic-level MCQ practice lead:** [Bioavailability and Bioequivalence MCQs](https://www.youtube.com/watch?v=jJR1WLxXOAA). Indexed title only. Pharmacy-level resource, channel and exact nursing question coverage pending.
 

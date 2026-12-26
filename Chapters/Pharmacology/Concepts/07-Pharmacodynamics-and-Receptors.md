@@ -1,44 +1,46 @@
 # Pharmacology — Pharmacodynamics and receptors
 
-**Study-ready candidate, not studied.** Aaj hum dekhenge ki drug body ke andar jaakar effect kaise produce karti hai. Jab hum receptor, agonist aur antagonist ko samajh lete hain, toh medicine ki therapeutic action, adverse effects aur interactions samajhna aasaan ho jaata hai.
+**Study-ready candidate, not studied.** This guide explains how a medicine produces its effect in the body. Understanding receptors, agonists and antagonists makes therapeutic actions, side effects and interactions easier to understand.
 
 [Chapter](../README.md) · [20 original MCQs](../MCQs/07-Pharmacodynamics-and-Receptors-20-MCQs.md) · [Evidence](../Previous-Year-Questions/07-Pharmacodynamics-and-Receptors-Evidence.md)
 
-## Pharmacokinetics aur pharmacodynamics
+<a name="pharmacokinetics-aur-pharmacodynamics"></a>
 
-Pharmacokinetics batati hai ki body drug ke saath kya karti hai, jaise absorption, distribution, metabolism aur excretion. Pharmacodynamics batati hai ki drug body ke functions ko kaise change karti hai. Drug ka blood level aur body ka response ek hi baat nahi hain. Kabhi similar concentration par alag patients ka response different ho sakta hai kyunki receptor sensitivity, organ condition ya other medicines change ho sakti hain.
+## Pharmacokinetics and pharmacodynamics
 
-Receptor ek biological target hota hai jo ligand ko recognize kar sakta hai. Ligand natural chemical, hormone, neurotransmitter ya medicine ho sakta hai. Affinity binding ki tendency hai. Efficacy binding ke baad functional response generate karne ki capacity se related hai. Drug receptor se strongly bind kar sakti hai, lekin activation necessarily strong nahi hogi. Enzyme inhibition aur direct chemical interaction jaise nonreceptor mechanisms bhi medicines ke effect mein important hote hain.
+Pharmacokinetics describes what the body does to a medicine, including absorption, distribution, metabolism and excretion. Pharmacodynamics explains how a medicine changes body functions. Blood drug level and response are not the same thing. Patients may respond differently to similar concentrations because of receptor sensitivity, organ condition or other medicines.
+
+A receptor is a biological target that recognizes a ligand. A ligand can be a natural chemical, hormone, neurotransmitter or medicine. Affinity means the tendency to bind. Efficacy relates to the ability to produce a functional response after binding. A drug can bind strongly without strongly activating a receptor. Non-receptor mechanisms such as enzyme inhibition and direct chemical interactions are also important.
 
 ![Original receptor-response diagram](../Assets/pharmacodynamics-receptors.svg)
 
 ## Full agonist, partial agonist, antagonist and inverse agonist
 
-Full agonist reference tissue system ka maximum response achieve kar sakta hai. Partial agonist receptor activate karta hai, lekin same system mein full agonist ke comparison mein lower maximum produce kar sakta hai. Agar partial agonist full agonist ko same receptors se replace kare, toh overall effect kam ho sakta hai, despite partial agonist ka apna positive effect.
+A full agonist can achieve the maximum response in the reference tissue system. A partial agonist activates the receptor but may produce a lower maximum response than a full agonist in the same system. If a partial agonist replaces a full agonist at the same receptors, the overall effect may fall even though the partial agonist produces its own positive effect.
 
-Neutral antagonist receptor bind karke agonist activation block kar sakta hai, lekin ideal model mein basal receptor activity khud change nahi karta. Kuch receptors ligand ke bina bhi activity show karte hain, jise constitutive activity kehte hain. Inverse agonist is basal activity ko reduce karta hai. Isliye neutral antagonist aur inverse agonist technically identical nahi hain.
+A neutral antagonist can bind to a receptor and block agonist activation without changing basal receptor activity in an ideal model. Some receptors show activity even without a ligand; this is called constitutive activity. An inverse agonist reduces this basal activity. Neutral antagonists and inverse agonists are therefore not technically identical.
 
-Reversible competitive antagonist agonist ke same binding site par compete karta hai. Ideal equilibrium experiment mein same response ke liye higher agonist concentration chahiye aur concentration-response curve right shift karti hai. Sufficient agonist se original maximum achieve ho sakta hai. Irreversible inactivation functional receptors reduce kar sakti hai. Agar receptor reserve sufficient nahi hai, toh higher agonist se original maximum restore nahi hoga. Yeh laboratory model hai, patient ko dose badhane ki instruction nahi hai.
+A reversible competitive antagonist competes with an agonist at the same binding site. In an ideal equilibrium experiment, a higher agonist concentration is needed for the same response, shifting the concentration-response curve to the right. Enough agonist can restore the original maximum. Irreversible inactivation can reduce functional receptors. Without enough receptor reserve, additional agonist will not restore the original maximum. This is a laboratory model, not an instruction to increase a patient's dose.
 
-Spare receptors ka concept batata hai ki signal amplification ke kaaran maximum tissue response sab receptors occupy hone se pehle mil sakta hai. Allosteric modulation mein medicine usual ligand binding site se alag site par bind karke response change karti hai. Positive allosteric modulator agonist response enhance kar sakta hai. Negative modulator response reduce kar sakta hai.
+The concept of spare receptors explains why signal amplification can produce the maximum tissue response before every receptor is occupied. With allosteric modulation, a medicine binds at a different site from the usual ligand-binding site and changes the response. A positive allosteric modulator may increase an agonist response; a negative modulator may reduce it.
 
 ## Receptor families and signaling
 
-Ligand-gated ion channel receptor mein ligand bind hote hi channel conductance change ho sakti hai. Neuromuscular junction ka nicotinic acetylcholine receptor example hai. Is action se membrane potential rapidly change ho sakta hai. Muscarinic acetylcholine receptor iske opposite GPCR family mein aata hai.
+In a ligand-gated ion channel receptor, ligand binding can change channel conductance. The nicotinic acetylcholine receptor at the neuromuscular junction is one example. This can rapidly change membrane potential. Muscarinic acetylcholine receptors, by contrast, belong to the GPCR family.
 
-G-protein-coupled receptor ya GPCR membrane par located signaling receptor hai. Gs commonly adenylyl cyclase activate karke cAMP increase karta hai. Beta-2 receptor is pathway ka classic example hai aur airway smooth muscle relaxation mein role play karta hai. Gi commonly adenylyl cyclase activity reduce karta hai, jaise alpha-2 receptor ke classical coupling mein. Gq phospholipase C pathway activate kar sakta hai. Alpha-1 receptor mein IP3 aur DAG signaling intracellular calcium mobilization aur vascular smooth muscle contraction mein contribute kar sakti hai. Actual tissue signaling mein multiple pathways involved ho sakte hain.
+A G-protein-coupled receptor (GPCR) is a signaling receptor located on a membrane. Gs commonly activates adenylyl cyclase to increase cAMP. The beta-2 receptor is a classic example and contributes to airway smooth muscle relaxation. Gi commonly decreases adenylyl cyclase activity, such as in classical alpha-2 receptor coupling. Gq can activate the phospholipase C pathway. In the alpha-1 receptor pathway, IP3 and DAG signaling can contribute to calcium movement inside cells and contraction of vascular smooth muscle. Actual tissue signaling may involve multiple pathways.
 
-Enzyme-linked receptors intracellular phosphorylation pathways activate kar sakte hain. Insulin receptor intrinsic tyrosine kinase activity rakhta hai. Binding ke baad downstream signals glucose uptake aur metabolism regulate karte hain. Intracellular receptors, jaise glucocorticoid receptor, gene transcription influence kar sakte hain. Isliye kuch genomic effects ke liye time lag sakta hai.
+Enzyme-linked receptors can activate intracellular phosphorylation pathways. The insulin receptor has its own tyrosine kinase activity. After binding, downstream signals regulate glucose uptake and metabolism. Intracellular receptors such as the glucocorticoid receptor can influence gene transcription, so some effects that involve genes may take time.
 
 ## Regulation, antagonism and clinical application
 
-Repeated receptor stimulation ke baad signaling response kam ho sakta hai. Desensitization mein coupling efficiency reduce ho sakti hai even if receptor number same ho. Downregulation mein receptor availability ya number reduce ho sakte hain. Chronic antagonism ke baad receptor sensitivity ya number change bhi ho sakte hain. Isliye long-term beta-blocker ko abruptly stop karne se kuch patients mein rebound symptoms ka risk hota hai. Nurse patient ko prescribed discontinuation plan clarify karne mein help karti hai.
+After repeated receptor stimulation, the signaling response may decrease. In desensitization, signaling efficiency may fall even when receptor number stays the same. Downregulation can reduce receptor availability or number. Long-term receptor blockade may also change receptor number or sensitivity. Abruptly stopping a long-term beta-blocker can cause rebound symptoms in some patients. Help the patient clarify the prescribed discontinuation plan.
 
-Har antagonism same receptor par nahi hota. Chemical antagonism mein two substances directly interact kar sakte hain, jaise protamine unfractionated heparin ko neutralize karne mein use hota hai. Physiological antagonism mein different receptor pathways opposite tissue effects produce karte hain. Histamine contraction aur beta-2-mediated relaxation ek conceptual example hai. Yeh anaphylaxis treatment protocol ka replacement nahi hai.
+Not every form of antagonism occurs at the same receptor. In chemical antagonism, two substances can interact directly, as when protamine is used to neutralize unfractionated heparin. In physiological antagonism, different receptor pathways produce opposite tissue effects. Histamine-related contraction and beta-2-mediated relaxation are a conceptual example, not a replacement for an anaphylaxis treatment protocol.
 
-Pharmacodynamic interaction mein drug levels necessarily change nahi hote, lekin combined effect badh ya kam ho sakta hai. Sedative aur opioid ek saath diye jaane par respiratory depression ka risk increase ho sakta hai. Agar patient excessively drowsy ya breathing depressed ho, toh nurse immediate clinical assessment aur applicable urgent response protocol follow karti hai.
+In a pharmacodynamic interaction, drug levels do not necessarily change, but the combined effect may increase or decrease. Giving a sedative and an opioid together can increase the risk of breathing depression. Excessive drowsiness or depressed breathing requires immediate clinical assessment and the applicable urgent response protocol.
 
-Potency ka matlab specified effect produce karne ke liye required dose ya concentration se related hai, jabki efficacy achievable maximum response describe karti hai. Detailed graded aur quantal response curves, therapeutic index, synergism aur tolerance ko next dedicated topics mein aur practice karenge.
+Potency relates to the dose or concentration required to produce a specified effect. Efficacy describes the maximum response that can be achieved. Later dedicated topics will provide more practice on graded and quantal response curves, therapeutic index, synergism and tolerance.
 
 ## Video resources
 

@@ -17,19 +17,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Dehydration
 
-Diarrhea se child ka paani aur salts nikal sakte hain. Lethargy, sunken eyes aur poor drinking severe dehydration ke important signs hain. Nurse urgent protocol-based care arrange karti hai.
+A child with diarrhea can lose water and salts. Lethargy, sunken eyes and poor drinking are important signs of severe dehydration. Arrange urgent care according to protocol.
 
 ### Pediatric dosing
 
-Har kilogram ke liye 15 mg prescribed hai. 16 ko 15 se multiply karne par 240 mg milta hai. Nurse maximum dose, medicine concentration aur order bhi check karti hai.
+The prescribed dose is 15 mg for each kilogram. Multiplying 16 kg by 15 mg/kg gives 240 mg. Also check the maximum dose, medicine concentration and actual order.
 
 ### Respiratory distress
 
-Infant ki breathing muscles jaldi thak sakti hain. Chest retractions ka matlab saans lene mein zyada mehnat ho rahi hai. Poor feeding dehydration ka risk bhi badhati hai.
+An infant's breathing muscles may tire quickly. Chest retractions show increased effort to breathe. Poor feeding can also raise the risk of dehydration.
 
 ### Development
 
-Child development mein naye skills aate hain. Agar pehle se aayi skill gayab hone lage, toh regression kehte hain. Iski timely developmental aur medical assessment important hai.
+Children develop new skills as they grow. Losing a skill that was previously acquired is called regression. Timely developmental and medical assessment is important.
 
 ## Sources
 

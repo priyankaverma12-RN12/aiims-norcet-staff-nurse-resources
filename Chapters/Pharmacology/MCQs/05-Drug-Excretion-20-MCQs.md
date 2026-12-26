@@ -1,6 +1,6 @@
 # Pharmacology — 05 Drug excretion
 
-**20 new original questions, unattempted.** Yeh study-ready candidate hai, actual historical questions nahi hain. Is bank mein renal handling, clearance calculations, nonrenal routes aur drug-specific safety decisions practice karenge. Foundation aur distribution ke earlier questions preserved hain.
+**20 new original questions, unattempted.** These are study-ready candidates, not actual historical questions. This bank provides practice on renal handling, clearance calculations, nonrenal routes and drug-specific safety decisions. Earlier foundation and distribution questions are preserved.
 
 [Chapter](../README.md) · [Concepts](../Concepts/05-Drug-Excretion.md) · [Evidence](../Previous-Year-Questions/05-Drug-Excretion-Evidence.md)
 
@@ -13,17 +13,17 @@
 - **C.** All drug regardless of binding
 - **D.** Only drug already in the urine
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Unbound drug**
 
-- **A. Kyun galat hai:** Albumin normally glomerular barrier se freely filter nahi hota. Protein ke saath bound fraction ko direct filtration ke liye available maan lena sahi nahi hai.
+- **A. Why incorrect:** Albumin normally does not pass freely through the glomerular filter. Drug attached to it is not directly available for filtration.
 
-- **B. Kyun sahi hai:** Free small molecules glomerular barrier cross kar sakte hain. Bound drug dissociate hokar free fraction replenish kar sakti hai, lekin directly filter hone wali drug free form mein hoti hai.
+- **B. Why correct:** Small free molecules can cross the glomerular filter. Bound drug may separate from the protein to replenish the free fraction, but only free drug is directly filtered.
 
-- **C. Kyun galat hai:** Total concentration mein bound aur free forms dono include hote hain. Inki filtration equal assume karne se filtered amount overestimate ho sakti hai.
+- **C. Why incorrect:** Total concentration includes bound and free drug. Assuming equal filtration of both can overestimate the quantity filtered.
 
-- **D. Kyun galat hai:** Urine mein present drug filtration ya secretion ke baad lumen tak pahunch chuki hai. Question initial movement from blood ke baare mein hai.
+- **D. Why incorrect:** Drug present in urine has already reached the tubular lumen by filtration or secretion. The question concerns the initial movement from blood.
 
 **▶️ Broad topic-level MCQ lead:** [Nursing Learning Hub — Foundations of Pharmacology MCQs](https://www.youtube.com/watch?v=wwytgeHKVAQ). Description explicitly includes drug excretion. Exact subtopic, question and playback pending.
 
@@ -38,17 +38,17 @@
 - **C.** Hepatic conjugation
 - **D.** Tubular secretion
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Tubular secretion**
 
-- **A. Kyun galat hai:** Reabsorption mein drug lumen se blood ki taraf return hoti hai. Question ne opposite direction describe ki hai.
+- **A. Why incorrect:** Reabsorption returns drug from the tubular lumen to blood. The question describes the opposite direction.
 
-- **B. Kyun galat hai:** Filtration glomerular capillaries se Bowman's space mein hoti hai. Proximal tubular transport ko filtration nahi kehte.
+- **B. Why incorrect:** Filtration occurs from glomerular capillaries into Bowman's space. Proximal tubular transport is not called filtration.
 
-- **C. Kyun galat hai:** Conjugation chemical transformation hai. Yeh tubular membrane ke across transport se alag process hai.
+- **C. Why incorrect:** Conjugation is a chemical transformation, not transport across a tubular membrane.
 
-- **D. Kyun sahi hai:** Secretion mein transport proteins drug ko peritubular blood se tubular fluid mein pahunchate hain. Isse urinary removal ke liye available amount badh sakti hai.
+- **D. Why correct:** During secretion, transport proteins move drug from the blood surrounding the tubule into tubular fluid. This can increase the amount available for urinary removal.
 
 **▶️ Broad topic-level MCQ lead:** [Nursing Learning Hub — Foundations of Pharmacology MCQs](https://www.youtube.com/watch?v=wwytgeHKVAQ). Description explicitly includes drug excretion. Exact subtopic, question and playback pending.
 
@@ -63,17 +63,17 @@
 - **C.** Filtration must stop entirely
 - **D.** Hepatic metabolism becomes impossible
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. It decreases**
 
-- **A. Kyun sahi hai:** Lumen se drug blood mein return hone par urine mein remaining amount kam ho jaati hai. Is process ko reabsorption kehte hain.
+- **A. Why correct:** When drug moves from the lumen back into blood, less remains in urine. This is reabsorption.
 
-- **B. Kyun galat hai:** Drug urine pathway se wapas blood mein ja rahi hai. Isliye net urinary removal double hone ka conclusion direction ke opposite hai.
+- **B. Why incorrect:** The drug leaves the urinary pathway and returns to blood. Doubling net urinary removal would be the opposite effect.
 
-- **C. Kyun galat hai:** Tubular reabsorption downstream process hai. Iske hone se glomerular filtration automatically stop nahi hoti.
+- **C. Why incorrect:** Tubular reabsorption happens after filtration and does not automatically stop glomerular filtration.
 
-- **D. Kyun galat hai:** Wapas circulation mein aayi drug liver tak pahunch sakti hai. Renal reabsorption hepatic metabolism ko prohibit nahi karti.
+- **D. Why incorrect:** Drug returning to the circulation may reach the liver. Renal reabsorption does not prevent hepatic metabolism.
 
 **▶️ Broad topic-level MCQ lead:** [Nursing Learning Hub — Foundations of Pharmacology MCQs](https://www.youtube.com/watch?v=wwytgeHKVAQ). Description explicitly includes drug excretion. Exact subtopic, question and playback pending.
 
@@ -88,17 +88,17 @@
 - **C.** 40 mg
 - **D.** 50 mg
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. 40 mg**
 
-- **A. Kyun galat hai:** 60 mg tab aata hai jab reabsorbed amount bhi add kar dete hain. Blood mein return hui drug ko net urinary excretion mein subtract karna hota hai.
+- **A. Why incorrect:** 60 mg results from incorrectly adding the reabsorbed amount. Drug returned to blood must be subtracted from net urinary excretion.
 
-- **B. Kyun galat hai:** Yeh sirf secreted amount hai. Filtered amount aur reabsorption ko bhi calculation mein include karna hai.
+- **B. Why incorrect:** 20 mg is the secreted amount alone. Include the filtered amount and reabsorption.
 
-- **C. Kyun sahi hai:** Filtration aur secretion se total 50 mg lumen mein aati hai. 10 mg blood mein wapas jaati hai, isliye urine mein 40 mg bachegi.
+- **C. Why correct:** Filtration and secretion deliver 50 mg into the lumen. Of this, 10 mg returns to blood, leaving 40 mg for urinary excretion.
 
-- **D. Kyun galat hai:** 50 mg total lumen entry hai. Reabsorption ke 10 mg ko subtract kiye bina final urinary amount nahi milti.
+- **D. Why incorrect:** 50 mg is the total entering the lumen, before subtracting the reabsorbed 10 mg. It is not the final amount in urine.
 
 **▶️ Broad topic-level MCQ lead:** [Nursing Learning Hub — Foundations of Pharmacology MCQs](https://www.youtube.com/watch?v=wwytgeHKVAQ). Description explicitly includes drug excretion. Exact subtopic, question and playback pending.
 
@@ -113,17 +113,17 @@
 - **C.** 200 mL/min
 - **D.** 5 mL/min
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. 50 mL/min**
 
-- **A. Kyun galat hai:** Yeh tab fit hota jab poori drug free aur freely filterable hoti. Given binding ki wajah se predicted clearance lower hai.
+- **A. Why incorrect:** This value would fit if all the drug were free and freely filterable. With the given protein binding, predicted clearance is lower.
 
-- **B. Kyun sahi hai:** Filtration-only model mein clearance free fraction times GFR hoti hai. 0.5 times 100 se 50 mL/min milta hai. Yeh model tubular transport ko exclude karta hai.
+- **B. Why correct:** In the filtration-only model, clearance equals the free fraction multiplied by GFR. 0.5 × 100 = 50 mL/min. The model excludes tubular transport.
 
-- **C. Kyun galat hai:** Free fraction se divide karne par yeh value aati hai. Filtration-only model mein total plasma concentration ke relative clearance calculate karne ke liye multiplication chahiye.
+- **C. Why incorrect:** Dividing by the free fraction gives this value. To calculate filtration-only clearance relative to total plasma concentration, multiply instead.
 
-- **D. Kyun galat hai:** Is answer ke liye free fraction 0.05 chahiye hota. Given 0.5 ka meaning 50 percent hai.
+- **D. Why incorrect:** This result would require a free fraction of 0.05. The given fraction of 0.5 means 50 percent.
 
 **▶️ Broad topic-level MCQ lead:** [Nursing Learning Hub — Foundations of Pharmacology MCQs](https://www.youtube.com/watch?v=wwytgeHKVAQ). Description explicitly includes drug excretion. Exact subtopic, question and playback pending.
 
@@ -138,17 +138,17 @@
 - **C.** Pulmonary exhalation alone
 - **D.** Absence of access to tubular fluid
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Net tubular secretion**
 
-- **A. Kyun sahi hai:** Freely filtered drug ka clearance GFR se upar ho toh tubular lumen mein additional drug entry possible hai. Net secretion is difference ko explain karti hai, provided measurements reliable hain.
+- **A. Why correct:** If clearance of a freely filtered drug exceeds GFR, additional drug may be entering the tubular lumen. Net secretion explains the difference if measurements are reliable.
 
-- **B. Kyun galat hai:** Complete reabsorption se urine mein drug ki amount bahut kam ya zero ho sakti hai. High renal clearance us mechanism se explain nahi hoti.
+- **B. Why incorrect:** Complete reabsorption would leave little or no drug in urine. It does not explain high renal clearance.
 
-- **C. Kyun galat hai:** Lung se elimination nonrenal route hai. Measured urinary drug clearance GFR se upar hone ka reason lung exhalation nahi hai.
+- **C. Why incorrect:** Elimination through the lungs is a nonrenal route. Lung exhalation does not explain urinary clearance greater than GFR.
 
-- **D. Kyun galat hai:** Agar drug lumen tak pahunch hi nahi sakti toh urinary clearance high nahi hogi. Question measurable renal removal describe karta hai.
+- **D. Why incorrect:** If drug cannot enter the lumen, urinary clearance cannot be high. The question describes measurable renal removal.
 
 **▶️ Broad topic-level MCQ lead:** [Nursing Learning Hub — Foundations of Pharmacology MCQs](https://www.youtube.com/watch?v=wwytgeHKVAQ). Description explicitly includes drug excretion. Exact subtopic, question and playback pending.
 
@@ -163,17 +163,17 @@
 - **C.** Tubular reabsorption
 - **D.** Complete absence of renal blood flow
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Tubular reabsorption**
 
-- **A. Kyun galat hai:** Secretion lumen mein additional drug add karti hai. Isse renal clearance increase ho sakti hai aur question ne secretion exclude bhi ki hai.
+- **A. Why incorrect:** Secretion adds more drug to the tubular lumen and may increase clearance. The question also excludes secretion.
 
-- **B. Kyun galat hai:** Given freely filterable drug aur negligible binding mein filtered clearance GFR se linked hai. Lower net clearance ko increased filtration explain nahi karti.
+- **B. Why incorrect:** For a freely filterable drug with negligible binding, filtered clearance is linked to GFR. Increased filtration does not explain lower net clearance.
 
-- **C. Kyun sahi hai:** Filtration ke baad kuch drug tubular lumen se blood mein wapas aa sakti hai. Given assumptions ke under net clearance GFR se lower ho sakti hai.
+- **C. Why correct:** After filtration, some drug may return from the tubular lumen to blood. Under the given assumptions, this can make net clearance lower than GFR.
 
-- **D. Kyun galat hai:** Blood flow completely absent ho toh functioning GFR maintain nahi hoti. Question measurable filtration aur clearance describe karta hai.
+- **D. Why incorrect:** Without blood flow, a functioning GFR cannot be maintained. The question describes measurable filtration and clearance.
 
 **▶️ Broad topic-level MCQ lead:** [Nursing Learning Hub — Foundations of Pharmacology MCQs](https://www.youtube.com/watch?v=wwytgeHKVAQ). Description explicitly includes drug excretion. Exact subtopic, question and playback pending.
 
@@ -188,17 +188,17 @@
 - **C.** Conversion of penicillin into an opioid
 - **D.** Inhibition of renal tubular secretion of penicillin
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Inhibition of renal tubular secretion of penicillin**
 
-- **A. Kyun galat hai:** Interaction renal transport se related hai aur different administration routes mein bhi ho sakti hai. Oral absorption block karna primary mechanism nahi hai.
+- **A. Why incorrect:** The interaction concerns renal transport and can occur with different administration routes. Blocking oral absorption is not the main mechanism.
 
-- **B. Kyun galat hai:** Penicillin ka plasma exposure prolong hone ko exhalation increase se explain nahi karte. Documented interaction kidney secretion ki hai.
+- **B. Why incorrect:** Increased lung exhalation does not explain prolonged penicillin plasma exposure. The documented interaction concerns renal secretion.
 
-- **C. Kyun galat hai:** Penicillin antibacterial medicine hai. Probenecid transport inhibit kar sakti hai, lekin drug ko opioid class mein chemically convert nahi karti.
+- **C. Why incorrect:** Penicillin is an antibacterial medicine. Probenecid can inhibit transport, but does not convert it into an opioid.
 
-- **D. Kyun sahi hai:** Probenecid some renal transport pathways inhibit karti hai. Penicillin secretion kam hone se plasma exposure prolong ho sakti hai. Nurse actual prescription aur renal suitability verify karti hai.
+- **D. Why correct:** Probenecid inhibits some renal transport pathways. Reduced penicillin secretion can prolong its plasma exposure. Verify the prescription and suitability for the patient's kidney function.
 
 **YouTube MCQ practice: verification pending.** Specific clinical or drug-related question coverage has not been established.
 
@@ -213,17 +213,17 @@
 - **C.** Guaranteed complete elimination of every drug
 - **D.** Permanent injury to all glomeruli
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Reduced passive reabsorption**
 
-- **A. Kyun sahi hai:** Charged form generally lipid membrane se passive diffusion kam readily karti hai. Lumen mein ionized fraction badhne se reabsorption reduce ho sakti hai. Yeh theoretical model hai, urine pH independently change karne ki advice nahi hai.
+- **A. Why correct:** Charged drug usually passes less readily through lipid membranes by passive diffusion. Increasing ionized drug in the lumen may reduce reabsorption. This is a theoretical model, not advice to independently change urine pH.
 
-- **B. Kyun galat hai:** Un-ionized form often membrane cross karne ke liye more permeable hoti hai. Ionized fraction badhne par reverse direction assume karna fit nahi hai.
+- **B. Why incorrect:** The un-ionized form is often more permeable across membranes. Assuming the reverse effect when the ionized fraction increases is incorrect.
 
-- **C. Kyun galat hai:** Drug clearance solubility, transport, renal function aur nonrenal pathways par bhi depend karti hai. Is principle se complete elimination guarantee nahi hoti.
+- **C. Why incorrect:** Clearance also depends on solubility, transport, renal function and nonrenal pathways. This principle does not guarantee complete elimination.
 
-- **D. Kyun galat hai:** Question chemical charge aur membrane transport ke model par based hai. Is model se structural kidney injury prove nahi hoti.
+- **D. Why incorrect:** The model concerns chemical charge and movement across membranes. It does not prove structural kidney injury.
 
 **▶️ Broad topic-level MCQ lead:** [Nursing Learning Hub — Foundations of Pharmacology MCQs](https://www.youtube.com/watch?v=wwytgeHKVAQ). Description explicitly includes drug excretion. Exact subtopic, question and playback pending.
 
@@ -238,17 +238,17 @@
 - **C.** Pulmonary diffusion
 - **D.** Enterohepatic recirculation
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Enterohepatic recirculation**
 
-- **A. Kyun galat hai:** Hyperfiltration kidney ki filtration rate describe karti hai. Biliary-intestinal cycle kidney pathway nahi hai.
+- **A. Why incorrect:** Hyperfiltration describes a high kidney filtration rate. Cycling between bile and intestine is not a kidney pathway.
 
-- **B. Kyun galat hai:** Receptor blockade medicine ke target effect se related hai. Question drug movement aur removal pathway ke baare mein hai.
+- **B. Why incorrect:** Receptor blockade concerns the medicine's action at its target. The question concerns drug movement and removal.
 
-- **C. Kyun galat hai:** Pulmonary diffusion lung barrier ke across movement hai. Intestinal reabsorption into portal blood usse different hai.
+- **C. Why incorrect:** Pulmonary diffusion occurs across the lung barrier. Reabsorption from the intestine into portal blood is different.
 
-- **D. Kyun sahi hai:** Bile ke through intestine mein aayi drug ka kuch hissa wapas absorb hokar liver aur circulation tak pahunch sakta hai. Is repeated movement ko enterohepatic recirculation kehte hain.
+- **D. Why correct:** Drug that enters the intestine through bile may be reabsorbed and reach the liver and circulation again. This repeated movement is enterohepatic recirculation.
 
 **▶️ Broad topic-level MCQ lead:** [Nursing Learning Hub — Foundations of Pharmacology MCQs](https://www.youtube.com/watch?v=wwytgeHKVAQ). Description explicitly includes drug excretion. Exact subtopic, question and playback pending.
 
@@ -263,17 +263,17 @@
 - **C.** Lungs
 - **D.** Skin sebaceous glands
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Lungs**
 
-- **A. Kyun galat hai:** Spleen blood cells aur immunity mein role play karti hai. Volatile anesthetic gas removal ka major organ spleen nahi hai.
+- **A. Why incorrect:** The spleen contributes to blood cell functions and immunity. It is not a main organ for removing volatile anesthetic gases.
 
-- **B. Kyun galat hai:** Pancreas digestive secretions aur hormones produce karta hai. Anesthetic exhalation ka organ lungs hai.
+- **B. Why incorrect:** The pancreas produces digestive secretions and hormones. The lungs exhale volatile anesthetics.
 
-- **C. Kyun sahi hai:** Many volatile anesthetics blood se alveoli tak transfer hokar exhaled gas mein remove hoti hain. Isliye recovery mein ventilation aur clinical observation important hai.
+- **C. Why correct:** Many volatile anesthetics pass from blood into the alveoli and are removed in exhaled gas. Ventilation and clinical observation matter during recovery.
 
-- **D. Kyun galat hai:** Skin secretion kuch compounds ka minor route ho sakta hai. Volatile anesthetic ke typical major removal mechanism ke liye yeh suitable answer nahi hai.
+- **D. Why incorrect:** Skin secretions may remove small amounts of some compounds, but are not the usual main route for volatile anesthetics.
 
 **▶️ Broad topic-level MCQ lead:** [Nursing Learning Hub — Foundations of Pharmacology MCQs](https://www.youtube.com/watch?v=wwytgeHKVAQ). Description explicitly includes drug excretion. Exact subtopic, question and playback pending.
 
@@ -288,17 +288,17 @@
 - **C.** Every medicine has an identical milk-to-plasma concentration ratio
 - **D.** All prescribed treatment must stop during breastfeeding
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Milk transfer varies by drug, so review infant exposure using medicine-specific lactation guidance**
 
-- **A. Kyun galat hai:** Kuch medicines milk mein transfer ho sakti hain. Zero exposure assume karne ke bajay drug-specific evidence check karna chahiye.
+- **A. Why incorrect:** Some medicines can pass into breast milk. Check drug-specific evidence rather than assuming zero exposure.
 
-- **B. Kyun sahi hai:** Drug ki properties aur maternal factors infant exposure influence karte hain. Nurse infant age, health aur reliable lactation guidance ke basis par treatment review karwati hai.
+- **B. Why correct:** Drug properties and maternal factors affect infant exposure. Review treatment using the infant's age and health and reliable lactation guidance.
 
-- **C. Kyun galat hai:** Binding, lipid solubility aur milk characteristics drugs mein different hote hain. Har medicine ke liye identical ratio assume nahi karte.
+- **C. Why incorrect:** Protein binding, lipid solubility and milk-related factors vary across medicines. A single identical ratio should not be assumed.
 
-- **D. Kyun galat hai:** Many medicines breastfeeding ke saath compatible ho sakti hain. Maternal treatment aur infant safety ko individualized review se balance karna chahiye.
+- **D. Why incorrect:** Many medicines can be compatible with breastfeeding. Balance maternal treatment and infant safety through individual review.
 
 **▶️ Broad topic-level MCQ lead:** [Nursing Learning Hub — Foundations of Pharmacology MCQs](https://www.youtube.com/watch?v=wwytgeHKVAQ). Description explicitly includes drug excretion. Exact subtopic, question and playback pending.
 
@@ -313,17 +313,17 @@
 - **C.** Low muscle mass guarantees unusually high GFR
 - **D.** Chronological age alone determines every dose
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Low creatinine production can mask reduced kidney function, so verify an appropriate kidney-function estimate**
 
-- **A. Kyun galat hai:** Creatinine level production aur elimination dono se influenced hota hai. Ek normal numeric value se drug clearance normal certify nahi kar sakte.
+- **A. Why incorrect:** Creatinine depends on both its production and removal. One normal numerical value cannot establish normal drug clearance.
 
-- **B. Kyun sahi hai:** Muscle mass kam hone par creatinine production kam ho sakti hai. Normal-looking result reduced filtration ko hide kar sakta hai, isliye specific drug ka dosing plan aur clinical assessment review karna chahiye.
+- **B. Why correct:** Low muscle mass may reduce creatinine production. A normal-looking value can hide reduced filtration, so review the drug-specific dosing plan and clinical condition.
 
-- **C. Kyun galat hai:** Muscle mass aur filtration separate factors hain. Low creatinine production se actual kidney filtration high hona prove nahi hota.
+- **C. Why incorrect:** Muscle mass and filtration are separate factors. Low creatinine production does not prove high kidney filtration.
 
-- **D. Kyun galat hai:** Age relevant hai, lekin kidney function, weight, clinical condition aur drug-specific pharmacology bhi important hain. Age-only dosing unsafe ho sakti hai.
+- **D. Why incorrect:** Age matters, but kidney function, weight, clinical condition and drug-specific pharmacology also matter. Dosing based only on age may be unsafe.
 
 **YouTube MCQ practice: verification pending.** Specific clinical or drug-related question coverage has not been established.
 
@@ -338,17 +338,17 @@
 - **C.** Acute kidney injury increases clearance of every drug
 - **D.** Creatinine may not be at steady state, so the estimate may be unreliable
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Creatinine may not be at steady state, so the estimate may be unreliable**
 
-- **A. Kyun galat hai:** eGFR filtration estimate hai, drug concentration measurement nahi. Drug level ke liye separate validated testing chahiye.
+- **A. Why incorrect:** eGFR estimates filtration and does not measure drug concentration. Drug levels require separate validated testing.
 
-- **B. Kyun galat hai:** Standard estimating equations generally stable conditions assume karti hain. Rapid change mein estimate actual kidney function se lag kar sakta hai.
+- **B. Why incorrect:** Standard estimating equations generally assume stable conditions. During rapid change, the estimate may lag behind actual kidney function.
 
-- **C. Kyun galat hai:** AKI mein renal removal kam ho sakti hai. All drugs ki clearance increase hone ka rule nahi hai.
+- **C. Why incorrect:** Renal removal may decrease during acute kidney injury. There is no rule that clearance of all drugs increases.
 
-- **D. Kyun sahi hai:** Acute change mein creatinine production aur removal stable balance mein nahi ho sakte. Nurse trend, urine output, clinical state aur drug-specific instructions share karke dose review karwati hai.
+- **D. Why correct:** With acute changes, creatinine production and removal may not be in stable balance. Share trends, urine output, clinical condition and drug-specific instructions for dose review.
 
 **YouTube MCQ practice: verification pending.** Specific clinical or drug-related question coverage has not been established.
 
@@ -363,17 +363,17 @@
 - **C.** 120 mL/min
 - **D.** 60 mL/min/1.73 m²
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. 69 mL/min**
 
-- **A. Kyun sahi hai:** Indexed value ko actual BSA se multiply aur 1.73 se divide karte hain. 60 times 2.00 divided by 1.73 approximately 69 mL/min hai. Yeh educational calculation hai, dose recommendation nahi.
+- **A. Why correct:** Multiply the indexed value by actual BSA and divide by 1.73. 60 × 2.00 ÷ 1.73 is approximately 69 mL/min. This is an educational calculation, not a dose recommendation.
 
-- **B. Kyun galat hai:** 52 reverse BSA ratio use karne se aata hai. Absolute value nikalte waqt actual BSA numerator mein hona chahiye.
+- **B. Why incorrect:** 52 results from using the reverse BSA ratio. Actual BSA belongs in the numerator to obtain the absolute value.
 
-- **C. Kyun galat hai:** Is answer mein 60 ko 2 se multiply kiya hai lekin reference BSA 1.73 se divide nahi kiya. Conversion incomplete hai.
+- **C. Why incorrect:** This answer multiplies 60 by 2 but does not divide by the reference BSA of 1.73. The conversion is incomplete.
 
-- **D. Kyun galat hai:** Yeh indexed result hi hai. Protocol absolute mL/min maangta hai, isliye appropriate de-indexing chahiye.
+- **D. Why incorrect:** This is the original indexed value. The protocol requires an absolute value in mL/min, so appropriate adjustment is needed.
 
 **YouTube MCQ practice: verification pending.** Specific clinical or drug-related question coverage has not been established.
 
@@ -388,17 +388,17 @@
 - **C.** Tubular creatinine secretion may be inhibited, but true kidney injury and electrolyte abnormalities still require assessment
 - **D.** Trimethoprim guarantees a fall in potassium
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Tubular creatinine secretion may be inhibited, but true kidney injury and electrolyte abnormalities still require assessment**
 
-- **A. Kyun galat hai:** Creatinine rise multiple causes se ho sakti hai. Ek result se permanent damage establish nahi hota.
+- **A. Why incorrect:** A creatinine rise may have several causes. One result does not establish permanent kidney damage.
 
-- **B. Kyun galat hai:** Medicine-related change samajhna important hai, lekin renal trends aur other labs ko ignore karna unsafe hai.
+- **B. Why incorrect:** Recognizing a medication-related change is important, but ignoring kidney trends and other laboratory findings is unsafe.
 
-- **C. Kyun sahi hai:** Trimethoprim creatinine secretion reduce karke serum creatinine badha sakti hai even without actual GFR change. Lekin real AKI aur potassium abnormality bhi possible hain, isliye nurse clinical review arrange karti hai.
+- **C. Why correct:** Trimethoprim can reduce tubular creatinine secretion and raise serum creatinine even without a real GFR change. However, true acute kidney injury and potassium abnormalities are also possible. Arrange clinical review.
 
-- **D. Kyun galat hai:** Trimethoprim hyperkalemia risk increase kar sakti hai. Potassium fall ki guarantee dena galat hai.
+- **D. Why incorrect:** Trimethoprim can increase the risk of hyperkalemia. A fall in potassium cannot be guaranteed.
 
 **YouTube MCQ practice: verification pending.** Specific clinical or drug-related question coverage has not been established.
 
@@ -413,17 +413,17 @@
 - **C.** Gabapentin is removed primarily by exhalation
 - **D.** Kidney impairment prevents all gabapentin absorption
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Reduced renal removal of unchanged gabapentin may contribute to accumulation**
 
-- **A. Kyun sahi hai:** Gabapentin mainly unchanged renal excretion se remove hoti hai. Reduced clearance exposure increase kar sakti hai. Nurse drowsiness, breathing aur other sedating drugs assess karke prompt review arrange karti hai.
+- **A. Why correct:** Gabapentin is mainly excreted unchanged through the kidneys. Reduced clearance can increase exposure. Assess drowsiness, breathing and other sedating medicines, and arrange prompt review.
 
-- **B. Kyun galat hai:** Gabapentin ke removal mein renal excretion important hai. Sole hepatic oxidation ka explanation label ke mechanism se match nahi karta.
+- **B. Why incorrect:** Renal excretion is important for gabapentin. Liver oxidation alone does not match the labeled removal mechanism.
 
-- **C. Kyun galat hai:** Lung route volatile medicines ke liye relevant ho sakta hai. Gabapentin ka main removal urine se hota hai.
+- **C. Why incorrect:** The lungs are relevant for volatile medicines. Gabapentin is mainly removed through urine.
 
-- **D. Kyun galat hai:** Renal impairment ka effect primarily elimination par ho sakta hai. Absorption necessarily band nahi hoti.
+- **D. Why incorrect:** Kidney impairment mainly affects elimination, and does not necessarily stop absorption.
 
 **YouTube MCQ practice: verification pending.** Specific clinical or drug-related question coverage has not been established.
 
@@ -438,17 +438,17 @@
 - **C.** Permanent blockade of every renal transporter
 - **D.** Augmented renal clearance
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Augmented renal clearance**
 
-- **A. Kyun galat hai:** Clearance absent ho toh accumulation more likely hai. Low concentration ko absent removal se explain karna fit nahi hai.
+- **A. Why incorrect:** If clearance were absent, accumulation would be more likely. Low concentration is not explained by absent removal.
 
-- **B. Kyun galat hai:** Administration documented hai. Clinical condition aur sampling time jaise factors review kiye bina nonadherence conclude nahi karte.
+- **B. Why incorrect:** Administration is documented. Do not conclude missed treatment without reviewing factors such as clinical condition and sample timing.
 
-- **C. Kyun galat hai:** Transporter inhibition secretion reduce kar sakti hai. Har transporter blocked hone ka evidence given nahi hai aur low exposure ka automatic explanation bhi nahi hai.
+- **C. Why incorrect:** Inhibiting transporters may reduce secretion. There is no evidence that all transporters are blocked, and this does not automatically explain low exposure.
 
-- **D. Kyun sahi hai:** Kuch critically ill patients mein filtration aur renal removal unusually high ho sakte hain. Isse renally cleared antimicrobial ki concentration low ho sakti hai. Nurse dose history, sample timing aur condition team se review karwati hai.
+- **D. Why correct:** Some critically ill patients have unusually high filtration and renal removal. This can lower concentrations of a drug eliminated by the kidneys. Review dose history, sample timing and clinical condition with the team.
 
 **YouTube MCQ practice: verification pending.** Specific clinical or drug-related question coverage has not been established.
 
@@ -463,17 +463,17 @@
 - **C.** Repeat all maintenance doses automatically
 - **D.** Permanently discontinue every dialysis-related prescription
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Clarify the medication schedule with the clinical team**
 
-- **A. Kyun galat hai:** Extra dose without the anticipated dialysis removal accumulation cause kar sakti hai. Drug-specific schedule verify karna important hai.
+- **A. Why incorrect:** Giving an extra dose without the anticipated dialysis removal may cause accumulation. Check the medicine-specific schedule.
 
-- **B. Kyun sahi hai:** Supplemental dose kuch drugs mein dialysis se removed amount compensate karne ke liye hoti hai. Dialysis cancel ho toh anticipated removal bhi nahi hui ho sakti, isliye order clarify karna chahiye.
+- **B. Why correct:** For some drugs, the supplemental dose replaces drug removed during dialysis. If dialysis is canceled, that anticipated removal may not occur either; clarify the order.
 
-- **C. Kyun galat hai:** Maintenance doses ka interval aur amount specific prescription par depend karta hai. Sab doses repeat karna overdose risk create kar sakta hai.
+- **C. Why incorrect:** Maintenance dose interval and amount depend on the specific prescription. Repeating every dose may cause overdose.
 
-- **D. Kyun galat hai:** Session cancellation temporary change ho sakti hai. Isse permanent treatment discontinuation ka decision automatically authorize nahi hota.
+- **D. Why incorrect:** A canceled dialysis session may be temporary. It does not automatically authorize permanently stopping treatment.
 
 **YouTube MCQ practice: verification pending.** Specific clinical or drug-related question coverage has not been established.
 
@@ -488,17 +488,17 @@
 - **C.** 3 L/h
 - **D.** 12 L/h
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. 3 L/h**
 
-- **A. Kyun galat hai:** 36 mg divided by 6 mg/L se 6 L milta hai jo poore collection interval ka apparent cleared volume hai. Hourly clearance ke liye two hours se divide karna baaki hai.
+- **A. Why incorrect:** 36 mg divided by 6 mg/L gives 6 L, the apparent volume cleared during the whole collection period. Divide by two hours to find hourly clearance.
 
-- **B. Kyun galat hai:** Amount aur concentration multiply karne se correct clearance units nahi milte. Pehle urinary excretion rate aur phir plasma concentration se division chahiye.
+- **B. Why incorrect:** Multiplying amount and concentration does not give the correct clearance units. First calculate urinary excretion rate, then divide by plasma concentration.
 
-- **C. Kyun sahi hai:** 36 mg ko two hours se divide karne par 18 mg/h excretion rate milta hai. Is rate ko 6 mg/L se divide karne par 3 L/h clearance aati hai.
+- **C. Why correct:** 36 mg divided by two hours gives an excretion rate of 18 mg/h. Divide 18 mg/h by 6 mg/L to obtain clearance of 3 L/h.
 
-- **D. Kyun galat hai:** Yeh time adjustment wrong direction mein use karta hai. Total urinary amount ko interval se divide karke rate nikalna hota hai.
+- **D. Why incorrect:** The time adjustment is in the wrong direction. Divide total urinary amount by collection time to find the excretion rate.
 
 **▶️ Broad topic-level MCQ lead:** [Nursing Learning Hub — Foundations of Pharmacology MCQs](https://www.youtube.com/watch?v=wwytgeHKVAQ). Description explicitly includes drug excretion. Exact subtopic, question and playback pending.
 

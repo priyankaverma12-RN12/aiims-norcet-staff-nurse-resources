@@ -14,16 +14,16 @@
 **▶️ YouTube MCQ practice:** [Physical examination MCQ resource](#sources-and-videos) below; description confirms IPPA techniques. Exact item and playback pending.
 <!-- /job4-metadata -->
 
-Physical examination ka matlab hai ki nurse patient ki body ko systematically observe aur examine karke relevant objective findings collect karti hai. Patient ki khud batayi hui history bhi important hai, kyunki examination aur history milkar care needs samajhne mein help karte hain. Nurse pehle hand hygiene karti hai, patient ki identity verify karti hai, procedure explain karti hai aur ongoing consent aur privacy maintain karti hai. Required equipment aur lighting check karti hai. Examination ke liye sirf zaroori body part expose karna chahiye. Agar patient unstable hai, toh detailed routine examination se pehle immediate safety assessment zaroori hai.
+Physical examination means systematically observing and examining the patient's body to collect relevant objective findings. The patient's own history also matters because the examination and history help identify care needs together. Perform hand hygiene, verify the patient's identity, explain the procedure, and maintain ongoing consent and privacy. Check necessary equipment and lighting. Expose only the body area needed for the examination. If the patient is unstable, prioritize immediate safety assessment before a detailed routine examination.
 
 | Method | Meaning | Example |
 |---|---|---|
-| Inspection | Nurse body ki appearance aur movement observe karti hai. | Jaise nurse dono shoulders ki symmetry compare karti hai. |
-| Palpation | Nurse suitable pressure se touch karke relevant finding assess karti hai. | Jaise superficial lump ki texture gently assess ki ja sakti hai. |
-| Percussion | Nurse body surface par tap karke resulting sound interpret karti hai. | Jaise aerated lung area mein resonance assess ki ja sakti hai. |
-| Auscultation | Nurse internal body sounds ko sunti hai, usually stethoscope ki help se. | Jaise heart sounds aur bowel sounds sune ja sakte hain. |
+| Inspection | Observe the body's appearance and movements. | Compare the symmetry of both shoulders. |
+| Palpation | Use touch and suitable pressure to assess a finding. | Gently assess the texture of a superficial lump. |
+| Percussion | Tap the body surface and interpret the sound produced. | Assess resonance over an air-filled lung area. |
+| Auscultation | Listen to internal body sounds, usually with a stethoscope. | Listen to heart sounds and bowel sounds. |
 
-General physical examination ka commonly taught order IPPA hai, yaani Inspection, Palpation, Percussion aur Auscultation. Lekin abdomen assess karte waqt usual order inspection, auscultation, percussion aur palpation hota hai. Iska reason hai ki abdomen ko touch ya tap karne se bowel activity change ho sakti hai. Isliye bowel sounds pehle sune jaate hain. Tender area ko last mein gently assess karna chahiye. Agar naya pulsatile abdominal mass mile, toh repeated deep palpation avoid karke promptly report karo.
+The commonly taught general examination order is IPPA: Inspection, Palpation, Percussion and Auscultation. However, abdominal examination usually follows inspection, auscultation, percussion and palpation. Touching or tapping the abdomen can change bowel activity, so listen to bowel sounds first. Assess tender areas gently and last. If a new pulsating abdominal mass is found, avoid repeated deep palpation and report it promptly.
 
 ```mermaid
 flowchart TD
@@ -37,9 +37,9 @@ flowchart TD
  G --> H
 ```
 
-Stethoscope ko comfortable temperature par rakhna patient ke comfort ke liye helpful ho sakta hai. Nurse appropriate bare skin sites par sounds sunti hai aur corresponding sides compare karti hai. Traditional stethoscope ka bell light contact par low-frequency sounds sunne mein useful hai aur diaphragm higher-frequency sounds ke liye useful hota hai. Specific device ki instructions follow karna chahiye.
+Keeping the stethoscope at a comfortable temperature helps patient comfort. Listen at suitable bare-skin sites and compare corresponding sides. On a traditional stethoscope, the bell applied lightly is useful for low-frequency sounds and the diaphragm for higher-frequency sounds. Follow the specific device instructions.
 
-Percussion mein different tissue aur underlying air ya fluid ki wajah se different sounds aa sakti hain. Aerated lung par resonance, solid tissue ya fluid par dullness, gas-filled stomach par tympany aur very dense tissue par flatness mil sakti hai. Ek finding se disease confirm nahi hoti. Agar kuch der sunne par bowel sounds na milen, toh sirf isi finding se ileus confirm nahi hota. Worsening abdominal distension, pain ya nausea ko promptly report karna chahiye.
+Percussion sounds vary with tissues and underlying air or fluid. Resonance may be heard over an air-filled lung, dullness over solid tissue or fluid, tympany over a gas-filled stomach and flatness over very dense tissue. A single finding does not confirm a disease. If bowel sounds are not heard after listening for a while, this alone does not confirm ileus. Promptly report worsening abdominal swelling, pain or nausea.
 
 [MCQ Q1–11](../MCQs/03E-Physical-Examination-27-MCQs.md) · [Reported technique question](../Previous-Year-Questions/03E-Physical-Examination-Reported-Evidence.md).
 
@@ -51,13 +51,13 @@ Percussion mein different tissue aur underlying air ya fluid ki wajah se differe
 **▶️ YouTube MCQ practice:** [Physical examination MCQ resource](#sources-and-videos) below, with indexed heart, lung and abdominal assessment topics. Specific neurological and vascular scenarios remain unverified.
 <!-- /job4-metadata -->
 
-🟠 HIGH YIELD. General survey mein nurse patient ko overall dekhti hai aur uski appearance, awareness, mobility aur distress assess karti hai. Skin assess karte waqt colour, moisture, warmth, skin intact hai ya nahi, aur edema check kiya jaata hai. Different skin tones mein colour change samajhne ke liye mucosa aur sclera bhi useful assessment sites ho sakti hain.
+🟠 HIGH YIELD. During a general survey, assess the patient's overall appearance, awareness, mobility and distress. Examine the skin for color, moisture, warmth, integrity and swelling. When assessing color changes across different skin tones, the mucous membranes and whites of the eyes may also be useful.
 
-Pitting edema mein gentle pressure release karne ke baad skin mein indentation reh jaati hai. Nurse affected site, extent aur agreed grading method record karti hai. Older adults mein skin elasticity naturally kam ho sakti hai, isliye sirf skin turgor se hydration ka conclusion nahi nikalna chahiye. Intake-output, mucosa, vital signs aur doosri relevant findings ko saath mein assess karo. Cold temperature capillary refill ko affect kar sakta hai. Sirf delayed capillary refill se shock ka definitive diagnosis confirm nahi hota.
+In pitting edema, an indentation remains in the skin after gentle pressure is released. Record the affected site, extent and agreed grading method. Older adults may naturally have less elastic skin, so skin turgor alone cannot determine hydration. Assess intake and output, mucous membranes, vital signs and other relevant findings together. Cold temperature can affect capillary refill, and delayed refill alone does not definitively diagnose shock.
 
-Basic neurological screening mein nurse patient ki speech, facial symmetry, pupils aur dono sides ke limb movements assess karti hai. Jab ek pupil par light padti hai aur wahi pupil constrict karti hai, toh ise direct light response kehte hain. Doosri pupil bhi constrict kare, toh ise consensual response kehte hain. Muscle strength compare karte waqt dono sides par same safe movement aur comparable resistance use karo. Sensation assess karte waqt corresponding sites par similar safe light-touch stimulus use karo. Nayi facial droop ya slurred speech stroke jaisi urgent condition ka sign ho sakti hai. Aisi finding mein prompt escalation aur urgent assessment delay nahi karna chahiye.
+Basic neurological screening includes speech, facial symmetry, pupils and movement of limbs on both sides. When light shines into one pupil and that pupil constricts, this is the direct light response. Constriction of the other pupil is the consensual response. Compare muscle strength using the same safe movement and comparable resistance on both sides. For sensation, use a similar safe light-touch stimulus at corresponding sites. New facial droop or slurred speech may signal an urgent condition such as stroke. Do not delay escalation or urgent assessment.
 
-Gait assessment mein nurse patient ke chalne ka pattern dekhti hai. Patient ko chalne ke liye kehne se pehle dizziness, balance aur fall risk assess karo. Agar patient unstable hai, toh unsupported walking avoid karo aur appropriate assistance arrange karo. Ek calf mein nayi swelling aur tenderness ho toh promptly report karo. Provocative Homan sign reliable diagnostic test nahi hai. Posterior chest examine karna ho aur patient independently position maintain na kar sake, toh safe supported position use karo aur examination ki actual limitations document karo.
+Gait assessment observes the patient's walking pattern. Before asking the patient to walk, assess dizziness, balance and fall risk. Avoid unsupported walking if the patient is unstable and arrange appropriate assistance. Promptly report new swelling and tenderness in one calf. Provoking Homan's sign is not a reliable diagnostic test. If a posterior chest examination is needed and the patient cannot maintain position independently, use a safe supported position and document the actual limitations.
 
 [MCQ Q12–24](../MCQs/03E-Physical-Examination-27-MCQs.md).
 
@@ -69,9 +69,9 @@ Gait assessment mein nurse patient ke chalne ka pattern dekhti hai. Patient ko c
 **YouTube MCQ practice: verification pending** — specific documentation and escalation scenario coverage not established. [Original practice bank](../MCQs/03E-Physical-Examination-27-MCQs.md).
 <!-- /job4-metadata -->
 
-🔴 MOST IMPORTANT. Nurse objective observations ko aise record karti hai ki next healthcare professional actual finding samajh sake. Maan lo left ankle right ankle se visibly zyada swollen hai aur skin intact hai. Nurse ye observed details record karti hai, na ki bina relevant evidence ke koi disease label confirm kar deti hai. Serial comparison ke liye consistent assessment method, site, timing aur measurement approach use karna helpful hai.
+🔴 MOST IMPORTANT. Record objective observations so the next healthcare professional can understand what was found. For example, if the left ankle is visibly more swollen than the right and skin is intact, document those observations rather than confirming a disease label without supporting evidence. Consistent assessment method, site, timing and measurement technique help comparison over time.
 
-Agar patient suddenly unresponsive ho jaaye, toh routine head-to-toe examination rokna chahiye. Nurse responsiveness aur breathing assess karti hai, emergency response activate karti hai aur apni training aur applicable local emergency protocol ke according zaroori action leti hai. Patient ko diya gaya care aur uska actual response record karna bhi important hai.
+If a patient suddenly becomes unresponsive, stop the routine head-to-toe examination. Assess responsiveness and breathing, activate emergency response and take appropriate action according to training and local emergency protocol. Record the care provided and the patient's actual response.
 
 [MCQ Q25–27](../MCQs/03E-Physical-Examination-27-MCQs.md).
 

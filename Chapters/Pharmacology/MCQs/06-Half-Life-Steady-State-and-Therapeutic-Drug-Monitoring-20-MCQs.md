@@ -1,6 +1,6 @@
 # Pharmacology — 06 Half-life, steady state and therapeutic drug monitoring
 
-**20 new original practice questions, unattempted.** Yeh study-ready candidate hai. Foundation bank ke basic half-life, loading dose aur trough questions ko preserve karke yahan reverse calculation, infusion changes, drug-specific sampling aur clinical safety practice karenge.
+**20 new original practice questions, unattempted.** These are study-ready candidates. The basic half-life, loading dose and trough questions in the foundational bank are preserved; this set covers reverse calculations, infusion changes, drug-specific sampling and clinical safety.
 
 [Chapter](../README.md) · [Concepts](../Concepts/06-Half-Life-Steady-State-and-Therapeutic-Drug-Monitoring.md) · [Evidence](../Previous-Year-Questions/06-Half-Life-Steady-State-and-Therapeutic-Drug-Monitoring-Evidence.md)
 
@@ -13,17 +13,17 @@
 - **C.** 50%
 - **D.** 100%
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. 75%**
 
-- **A. Kyun galat hai:** 25 percent woh amount hai jo body mein abhi bachi hai. Agar exam mein eliminated fraction poochha hai toh remaining fraction ko 100 se subtract karna hota hai.
+- **A. Why incorrect:** 25 percent is the amount remaining in the body. The question asks for elimination, so subtract the remaining fraction from 100 percent.
 
-- **B. Kyun sahi hai:** Pehli half-life ke baad 50 percent drug bachi hai. Doosri ke baad 25 percent bachi hai. Question eliminated amount poochta hai, isliye 100 minus 25 se 75 percent aata hai.
+- **B. Why correct:** After one half-life 50 percent remains, and after two half-lives 25 percent remains. The amount eliminated is 100 minus 25, or 75 percent.
 
-- **C. Kyun galat hai:** 50 percent removal ek half-life ke baad hoti hai. Do half-lives mein bachi hui drug phir se half hoti hai.
+- **C. Why incorrect:** 50 percent is removed after one half-life. In the second half-life the remaining drug is halved again.
 
-- **D. Kyun galat hai:** First-order elimination mein har half-life remaining amount ka aadha remove karti hai. Do half-lives ke baad poori drug eliminate nahi hoti.
+- **D. Why incorrect:** In first-order elimination, each half-life removes half the amount remaining. All the drug is not eliminated after two half-lives.
 
 **▶️ Related calculation practice:** [Oleksii Hliebov — Half Life, Drug Calculations Practice Problems](https://www.youtube.com/watch?v=q2Wkqh39EYs). Description includes half-life inference and remaining fraction tasks at 00:00, 01:40 and 07:00. Different questions, medical exam level, playback pending.
 
@@ -38,17 +38,17 @@
 - **C.** 15 hours
 - **D.** 5 hours
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. 5 hours**
 
-- **A. Kyun galat hai:** 10 hours mein concentration one-quarter hui hai, half nahi. Yeh do half-lives ka combined time hai.
+- **A. Why incorrect:** Over 10 hours the concentration falls to one-quarter, not one-half. This is the combined time for two half-lives.
 
-- **B. Kyun galat hai:** Agar half-life 2.5 hours hoti toh 10 hours mein chaar halvings hoti aur concentration 1.5 mg/L hoti. Given result 6 mg/L hai.
+- **B. Why incorrect:** A half-life of 2.5 hours would give four halvings in 10 hours and a concentration of 1.5 mg/L. The given result is 6 mg/L.
 
-- **C. Kyun galat hai:** 15 hours observed interval se bhi zyada hai. Given concentration do half-lives mein gir chuki hai, isliye yeh value fit nahi hoti.
+- **C. Why incorrect:** 15 hours is longer than the entire observation. The concentration has already fallen through two half-lives, so this does not fit.
 
-- **D. Kyun sahi hai:** 24 se 12 aur phir 12 se 6 tak do halvings hui hain. In dono half-lives mein total 10 hours lage, isliye ek half-life 5 hours hai.
+- **D. Why correct:** 24 to 12 and 12 to 6 are two halvings. Their combined duration is 10 hours, so one half-life is five hours.
 
 **▶️ Related calculation practice:** [Oleksii Hliebov — Half Life, Drug Calculations Practice Problems](https://www.youtube.com/watch?v=q2Wkqh39EYs). Description includes half-life inference and remaining fraction tasks at 00:00, 01:40 and 07:00. Different questions, medical exam level, playback pending.
 
@@ -63,17 +63,17 @@
 - **C.** 25% of the difference
 - **D.** No change until five half-lives have elapsed
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. 50% of the difference between the old and new steady states**
 
-- **A. Kyun sahi hai:** Linear one-compartment model mein purane level se naye equilibrium ki taraf jo difference hai, har half-life mein uska aadha close hota hai. Isliye ek half-life mein 50 percent change hota hai.
+- **A. Why correct:** In a linear one-compartment model, the gap between the old and new steady-state concentration decreases by half each half-life. About 50 percent of the change is completed after one half-life.
 
-- **B. Kyun galat hai:** Infusion rate change hote hi concentration instantly naye equilibrium par nahi pahunchti. Drug ko accumulate hone mein time lagta hai.
+- **B. Why incorrect:** Changing infusion rate does not instantly move concentration to the new equilibrium. It takes time for drug to accumulate.
 
-- **C. Kyun galat hai:** Ek half-life mein remaining gap half hota hai. 25 percent first half-life ke completed change ko represent nahi karta.
+- **C. Why incorrect:** After one half-life the remaining gap is halved. 25 percent does not represent the completed change in the first half-life.
 
-- **D. Kyun galat hai:** Naya infusion rate immediately net input ko change karta hai. Concentration gradually change hoti hai, five half-lives ka wait karke achanak jump nahi karti.
+- **D. Why incorrect:** A new infusion rate immediately changes the net input, but concentration changes gradually rather than jumping suddenly after five half-lives.
 
 **▶️ Related calculation practice:** [Oleksii Hliebov — Half Life](https://www.youtube.com/watch?v=q2Wkqh39EYs). Description includes first-order concentration change at 06:30. Not the same infusion-step question, playback pending.
 
@@ -88,17 +88,17 @@
 - **C.** Steady state can be a repeating concentration pattern rather than a constant concentration
 - **D.** Steady state requires identical concentrations at every sampling time
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Steady state can be a repeating concentration pattern rather than a constant concentration**
 
-- **A. Kyun galat hai:** Drug administration aur absorption continue ho sakti hai. Steady state ka meaning drug input stop hona nahi hai.
+- **A. Why incorrect:** Drug administration and absorption can continue at steady state. This does not mean drug input stops.
 
-- **B. Kyun galat hai:** Dose ke beech concentration decline hona elimination ke compatible hai. Clearance stop hone par stable repeating pattern assume nahi kar sakte.
+- **B. Why incorrect:** A fall in concentration between doses is consistent with elimination. Stopping clearance would not establish a stable repeating pattern.
 
-- **C. Kyun sahi hai:** Intermittent dose ke baad concentration badhti hai aur interval mein decline hoti hai. Steady state par har interval ka pattern repeat ho sakta hai, jab average input aur removal balance mein hon.
+- **C. Why correct:** Concentration rises after an intermittent dose and falls during the interval. At steady state, the pattern can repeat when average input and removal are balanced.
 
-- **D. Kyun galat hai:** Constant infusion ke ideal plateau aur intermittent dosing ke repeating peaks aur troughs ko alag samajhna chahiye. Identical sample values universal requirement nahi hain.
+- **D. Why incorrect:** The ideal plateau of continuous infusion differs from intermittent dosing peaks and troughs. Identical sample values are not a universal requirement.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -113,17 +113,17 @@
 - **C.** Elimination half-life must become shorter
 - **D.** Peak-to-trough fluctuations must increase
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Smaller peak-to-trough fluctuations with similar average concentration**
 
-- **A. Kyun galat hai:** Total daily input unchanged hai. Linear model mein sirf interval divide karne se average concentration double hona expected nahi hai.
+- **A. Why incorrect:** The total daily input is unchanged. In a linear model, dividing the dose intervals alone is not expected to double average concentration.
 
-- **B. Kyun sahi hai:** Same daily dose rate aur clearance average exposure ko similar rakhte hain. Smaller doses zyada frequently milne se concentration ke jumps aur gaps generally kam hote hain.
+- **B. Why correct:** The same daily dose rate and clearance maintain a similar average exposure. Smaller, more frequent doses generally reduce concentration peaks and gaps.
 
-- **C. Kyun galat hai:** Half-life drug ke distribution aur clearance se related hai. Given conditions unchanged hain, dosing frequency change se intrinsic half-life necessarily change nahi hoti.
+- **C. Why incorrect:** Half-life depends on distribution and clearance. These are unchanged, so changing dosing frequency does not necessarily alter intrinsic half-life.
 
-- **D. Kyun galat hai:** Smaller individual doses aur shorter gaps generally fluctuations ko reduce karte hain. Exact clinical regimen medicine-specific review se hi decide hota hai.
+- **D. Why incorrect:** Smaller individual doses and shorter intervals generally reduce fluctuations. The actual clinical regimen requires medicine-specific review.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -138,17 +138,17 @@
 - **C.** Take several doses together until the original schedule is restored
 - **D.** Check the medicine-specific missed-dose instructions and seek clinical advice if uncertain
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Check the medicine-specific missed-dose instructions and seek clinical advice if uncertain**
 
-- **A. Kyun galat hai:** Automatic double dosing se excessive exposure ho sakti hai. Har drug ke liye same missed-dose rule safe nahi hota.
+- **A. Why incorrect:** Automatically doubling a dose can produce excessive exposure. The same missed-dose rule is not safe for all drugs.
 
-- **B. Kyun galat hai:** Ek missed dose treatment permanently discontinue karne ka reason nahi hai. Interruption se disease control bhi affect ho sakta hai.
+- **B. Why incorrect:** One missed dose is not a reason to permanently stop treatment. Interruption may worsen disease control.
 
-- **C. Kyun galat hai:** Multiple doses ek saath lene se peak concentration unexpectedly high ho sakti hai. Schedule restore karne ka safe plan drug-specific hota hai.
+- **C. Why incorrect:** Taking several doses together can produce an unexpectedly high peak concentration. Restoring the schedule safely depends on the drug.
 
-- **D. Kyun sahi hai:** Long half-life ki wajah se kuch drug body mein abhi present ho sakti hai. Missed-dose management formulation aur timing par depend karti hai. Patient ko specific instructions follow karni chahiye.
+- **D. Why correct:** Some medicine may still be present because of the long half-life. Missed-dose management depends on formulation and timing. Follow drug-specific instructions.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -163,17 +163,17 @@
 - **C.** 100 mg
 - **D.** 400 mg
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. 100 mg**
 
-- **A. Kyun galat hai:** 25 divided by 4 se numeric value 6.25 milti hai, lekin units dose ke nahi bante. Target concentration aur distribution volume multiply karne chahiye.
+- **A. Why incorrect:** 25 divided by 4 gives 6.25 but not the correct units for a dose. Multiply target concentration by distribution volume.
 
-- **B. Kyun galat hai:** 25 L distribution volume hai, drug ki mass nahi. Concentration ko include kiye bina dose calculate nahi hoti.
+- **B. Why incorrect:** 25 L is a distribution volume, not a mass of drug. Dose calculation requires concentration too.
 
-- **C. Kyun sahi hai:** Loading amount target concentration times Vd divided by bioavailability hoti hai. 4 mg/L times 25 L divided by 1 se 100 mg aata hai. Yeh theoretical calculation hai, real prescription nahi.
+- **C. Why correct:** Loading amount = target concentration × Vd ÷ bioavailability. 4 mg/L × 25 L ÷ 1 = 100 mg. This is a theoretical example, not a clinical prescription.
 
-- **D. Kyun galat hai:** Given target aur Vd ka product 100 mg hai. IV bioavailability 1 hone par extra correction factor ki zaroorat nahi hai.
+- **D. Why incorrect:** The target concentration multiplied by Vd gives 100 mg. IV bioavailability of 1 does not require an extra correction factor.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -188,17 +188,17 @@
 - **C.** 36 mg
 - **D.** 6 mg
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. 144 mg**
 
-- **A. Kyun sahi hai:** Maintenance dose target concentration times clearance times interval divided by bioavailability hoti hai. 2 times 3 times 12 se 72 mg systemic requirement aati hai. 0.5 se divide karne par oral amount 144 mg hai.
+- **A. Why correct:** Maintenance amount = target concentration × clearance × interval ÷ bioavailability. 2 × 3 × 12 = 72 mg needed systemically. Dividing by 0.5 gives an oral amount of 144 mg.
 
-- **B. Kyun galat hai:** 72 mg systemic replacement amount hai. Oral bioavailability sirf aadhi hai, isliye administered amount calculate karne mein 0.5 se divide karna hoga.
+- **B. Why incorrect:** 72 mg is the systemic replacement amount. Oral bioavailability is half, so divide by 0.5 to calculate the administered amount.
 
-- **C. Kyun galat hai:** 36 mg tab milta hai jab systemic requirement ko bioavailability se multiply karte hain. Incomplete oral availability compensate karne ke liye division chahiye.
+- **C. Why incorrect:** 36 mg comes from multiplying the systemic requirement by bioavailability. Divide instead to account for incomplete oral bioavailability.
 
-- **D. Kyun galat hai:** 2 times 3 se 6 mg/h systemic replacement rate milti hai. Isko 12-hour interval aur oral availability ke liye adjust karna baaki hai.
+- **D. Why incorrect:** 2 × 3 gives the systemic replacement rate of 6 mg/h. It must still be adjusted for the 12-hour interval and oral bioavailability.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -213,17 +213,17 @@
 - **C.** 20 mg/h
 - **D.** 10 mg/h
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. 10 mg/h**
 
-- **A. Kyun galat hai:** 5 ko 2 se divide karna correct mass per time units nahi deta. Clearance aur target concentration multiply karni hoti hai.
+- **A. Why incorrect:** Dividing 5 by 2 does not produce the correct units of mass per time. Multiply clearance by target concentration.
 
-- **B. Kyun galat hai:** Question mass rate maangta hai. Solution concentration ke bina mg/h ko mL/h mein convert nahi kar sakte.
+- **B. Why incorrect:** The question asks for mass per time. Without solution concentration, mg/h cannot be converted into mL/h.
 
-- **C. Kyun galat hai:** Given values ka product 10 hai. Additional factor ke liye question mein koi indication nahi hai.
+- **C. Why incorrect:** The given values multiply to 10. No extra factor is indicated.
 
-- **D. Kyun sahi hai:** Steady state par drug input rate elimination rate ke barabar hoti hai. Target concentration 5 mg/L times clearance 2 L/h se 10 mg/h milta hai. Pump volume rate ke liye solution concentration separately chahiye.
+- **D. Why correct:** At steady state, drug input equals elimination. 5 mg/L × 2 L/h = 10 mg/h. To calculate pump volume rate, the solution concentration is also needed.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -238,17 +238,17 @@
 - **C.** It remains unchanged because the dose rate is unchanged
 - **D.** It instantly becomes zero
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. It becomes approximately twice the previous concentration**
 
-- **A. Kyun galat hai:** Lower clearance se drug removal kam hoti hai. Same input par steady concentration girne ke bajay badhne ki tendency hoti hai.
+- **A. Why incorrect:** Lower clearance means less drug removal. With unchanged input, steady concentration tends to rise rather than fall.
 
-- **B. Kyun sahi hai:** Constant infusion mein steady concentration rate divided by clearance hoti hai. Rate same aur clearance half hone par naya equilibrium concentration double ho sakta hai. Yeh change instant nahi hota.
+- **B. Why correct:** At constant infusion, steady concentration equals infusion rate divided by clearance. If the rate stays the same and clearance halves, the new equilibrium concentration may double. This change is not instantaneous.
 
-- **C. Kyun galat hai:** Steady concentration input aur removal dono se depend karti hai. Clearance change ko ignore karna accumulation risk miss kar sakta hai.
+- **C. Why incorrect:** Steady concentration depends on both input and removal. Ignoring clearance changes may overlook the accumulation risk.
 
-- **D. Kyun galat hai:** Drug input continue hai aur clearance reduced hai. Concentration zero hona expected nahi hai. Naye equilibrium tak gradual transition hoti hai.
+- **D. Why incorrect:** Drug input continues and clearance decreases. Concentration is not expected to fall to zero. It changes gradually toward the new equilibrium.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -263,17 +263,17 @@
 - **C.** Reconcile the administered dose and clarify the order before repeating it
 - **D.** Change all doses to a standard amount without reviewing the record
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Reconcile the administered dose and clarify the order before repeating it**
 
-- **A. Kyun galat hai:** Ward change se previous drug body se disappear nahi hoti. Administered dose ko account karna medication safety ka part hai.
+- **A. Why incorrect:** A ward transfer does not make previously administered medicine disappear from the body. Account for all doses already given.
 
-- **B. Kyun galat hai:** Maintenance dosing ka purpose ongoing elimination replace karna hai. Loading regimen ko indefinitely continue karna unsafe ho sakta hai.
+- **B. Why incorrect:** Maintenance dosing replaces ongoing elimination. Continuing a loading regimen indefinitely may be unsafe.
 
-- **C. Kyun sahi hai:** Loading dose ka purpose initial target reach karna hai. Agar woh already administered hai toh repeat karne se excessive exposure ho sakti hai. Nurse transfer record aur maintenance order verify karwati hai.
+- **C. Why correct:** A loading dose is intended to reach the initial target. Repeating an already administered dose may cause excessive exposure. Verify the transfer record and maintenance order.
 
-- **D. Kyun galat hai:** Individualized dose aur actual administration history important hain. Nurse generic regimen independently prescribe nahi karti.
+- **D. Why incorrect:** Individual dosing and actual administration history are important. The nurse does not independently prescribe a generic regimen.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -288,17 +288,17 @@
 - **C.** Every early high result confirms toxicity irrespective of assessment
 - **D.** Replace the blood test with urine digoxin monitoring
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. It is too early for standard interpretation, so document timing and clarify repeat sampling**
 
-- **A. Kyun sahi hai:** Digoxin ko tissue distribution ke liye time chahiye. Routine sample generally last dose ke kam se kam six hours baad liya jaata hai, preferably protocol ke according. Early result par isolated dose change nahi karna chahiye.
+- **A. Why correct:** Digoxin needs time to distribute into tissues. A routine sample is generally collected at least six hours after the last dose, following the protocol. Do not change a dose based only on an early result.
 
-- **B. Kyun galat hai:** One hour par distribution incomplete ho sakti hai. Sample ko standard timed result kehna exposure interpretation ko mislead kar sakta hai.
+- **B. Why incorrect:** Distribution may be incomplete after one hour. Treating this as a standardized result may mislead interpretation.
 
-- **C. Kyun galat hai:** Digoxin toxicity clinical findings, ECG, renal function aur electrolytes ke saath assess hoti hai. Incorrect timing alone diagnosis confirm nahi karti.
+- **C. Why incorrect:** Assess digoxin toxicity alongside clinical findings, ECG, kidney function and electrolytes. Incorrect sample timing does not confirm toxicity.
 
-- **D. Kyun galat hai:** Standard serum digoxin measurement ko urine specimen automatically replace nahi karta. Ordered sampling method aur timing verify karni chahiye.
+- **D. Why incorrect:** A urine specimen does not automatically replace standard serum digoxin measurement. Verify the ordered sampling method and time.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -313,17 +313,17 @@
 - **C.** Give an extra dose to improve the slow pulse
 - **D.** Treat the potassium result as unrelated to digoxin safety
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Assess urgently for possible digoxin toxicity and escalate before the next dose**
 
-- **A. Kyun galat hai:** Therapeutic range individual response ki absolute guarantee nahi hai. Electrolyte disturbance aur clinical symptoms ko ignore karna unsafe hai.
+- **A. Why incorrect:** A therapeutic range is not an absolute guarantee of an individual's response. Ignoring electrolyte abnormalities and clinical symptoms is unsafe.
 
-- **B. Kyun sahi hai:** Low potassium digoxin ke adverse cardiac effects ka risk badha sakta hai. Normal-looking concentration toxicity exclude nahi karti. Nurse symptoms, pulse, ECG, renal function aur electrolytes ke saath urgent review arrange karti hai.
+- **B. Why correct:** Low potassium may raise the risk of adverse cardiac effects from digoxin. A normal-looking concentration does not rule out toxicity. Arrange urgent review of symptoms, pulse, ECG, kidney function and electrolytes.
 
-- **C. Kyun galat hai:** Digoxin further bradycardia ya conduction disturbance contribute kar sakti hai. Extra dose suspected toxicity mein appropriate independent action nahi hai.
+- **C. Why incorrect:** Digoxin may contribute to further bradycardia or conduction problems. An extra dose is not an appropriate independent action when toxicity is suspected.
 
-- **D. Kyun galat hai:** Potassium balance digoxin sensitivity ko influence kar sakta hai. Low potassium relevant clinical risk factor hai aur timely review chahiye.
+- **D. Why incorrect:** Potassium balance can affect sensitivity to digoxin. Low potassium is a relevant clinical risk that needs timely review.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -338,17 +338,17 @@
 - **C.** Any time without documenting the last dose
 - **D.** 08:00 the next morning
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. 08:00 the next morning**
 
-- **A. Kyun galat hai:** Dose ke sirf two hours baad collection absorption phase ke closer ho sakti hai. Yeh requested 12-hour sample nahi hai.
+- **A. Why incorrect:** Two hours after dosing may be closer to the absorption phase. It is not the requested 12-hour sample.
 
-- **B. Kyun galat hai:** 20:00 se next day 14:00 tak 18 hours hote hain. Different sampling time se result standard 12-hour target ke saath directly comparable nahi ho sakta.
+- **B. Why incorrect:** 20:00 to 14:00 the next day is 18 hours. This timing may not be directly comparable with a standardized 12-hour target.
 
-- **C. Kyun galat hai:** Lithium level dose timing se influenced hota hai. Standard monitoring mein actual times document karna zaroori hai.
+- **C. Why incorrect:** Lithium concentration is affected by dose timing. Record actual times as part of standard monitoring.
 
-- **D. Kyun sahi hai:** 20:00 se next morning 08:00 tak 12 hours hote hain. Standardized sample timing se serial results ko comparable rakhne mein help milti hai. Actual dose aur draw time record karna chahiye.
+- **D. Why correct:** 20:00 to 08:00 the next morning is 12 hours. Standard sampling time helps make serial results comparable. Record the actual dose and collection times.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -363,17 +363,17 @@
 - **C.** Withhold lithium under the suspected-toxicity protocol and seek urgent clinical assessment with lithium level and renal/electrolyte tests
 - **D.** Assume the symptoms are unrelated because earlier lithium levels were stable
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Withhold lithium under the suspected-toxicity protocol and seek urgent clinical assessment with lithium level and renal/electrolyte tests**
 
-- **A. Kyun galat hai:** New toxicity symptoms ke saath routine schedule ka wait dangerous ho sakta hai. Urgent assessment mein dose history aur clinical findings include karni hoti hain.
+- **A. Why incorrect:** Waiting for routine monitoring when new toxicity symptoms develop may be dangerous. Urgent assessment must include dose history and clinical findings.
 
-- **B. Kyun galat hai:** Tremor toxicity ka sign ho sakta hai. Extra dose exposure aur badha sakti hai aur patient ko harm kar sakti hai.
+- **B. Why incorrect:** Tremor may be a sign of toxicity. An extra dose could increase exposure and harm the patient.
 
-- **C. Kyun sahi hai:** Fluid loss aur NSAID interaction lithium clearance reduce kar sakte hain. Coarse tremor aur diarrhea possible toxicity ke signs hain. Nurse urgent assessment aur appropriate withholding instructions follow karti hai.
+- **C. Why correct:** Fluid loss and NSAID interactions may reduce lithium clearance. Coarse tremor and diarrhea may be signs of toxicity. Arrange urgent assessment and follow appropriate medication-withholding instructions.
 
-- **D. Kyun galat hai:** New illness aur interacting medicine ke baad lithium handling change ho sakti hai. Previous stable level current safety guarantee nahi karta.
+- **D. Why incorrect:** Acute illness and an interacting medicine can change lithium handling. A previous stable result does not guarantee current safety.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -388,17 +388,17 @@
 - **C.** A peak of exactly 100 mg/L for every patient
 - **D.** No monitoring regardless of renal function
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. A 24-hour AUC of approximately 400–600 mg·h/L**
 
-- **A. Kyun sahi hai:** Guideline serious MRSA mein efficacy aur nephrotoxicity balance karne ke liye AUC-based monitoring recommend karti hai. MIC 1 mg/L assume hone par numeric AUC target 400 se 600 mg·h/L hai. Local protocol aur patient factors matter karte hain.
+- **A. Why correct:** To balance effectiveness and kidney toxicity in serious MRSA infection, the cited guideline recommends AUC monitoring. Assuming MIC 1 mg/L, the numerical AUC target is 400–600 mg·h/L. Local protocol and individual patient factors also matter.
 
-- **B. Kyun galat hai:** Older approach trough ko surrogate use karti thi. Serious MRSA ke current cited consensus mein trough-only target ko preferred universal method nahi maana jaata, kyunki nephrotoxicity risk badh sakta hai.
+- **B. Why incorrect:** Older approaches used trough levels as a substitute. The cited consensus does not prefer universal trough-only targeting in serious MRSA infection because kidney toxicity risk may increase.
 
-- **C. Kyun galat hai:** Ek universal peak target cited guideline ka approach nahi hai. Exposure monitoring mein validated AUC estimation aur patient-specific regimen important hai.
+- **C. Why incorrect:** A universal peak target is not the approach in the cited guideline. Validated AUC estimation and an individual dosing regimen are important.
 
-- **D. Kyun galat hai:** Vancomycin exposure aur renal function monitoring serious infection mein important ho sakti hai. Monitoring ko universally unnecessary kehna unsafe hai.
+- **D. Why incorrect:** Vancomycin exposure and kidney function monitoring may be important in serious infection. Calling monitoring universally unnecessary is unsafe.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -413,17 +413,17 @@
 - **C.** Only the patient's room number
 - **D.** Change the documented times so the schedule appears correct
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Actual infusion start and end times and actual sample time**
 
-- **A. Kyun galat hai:** Scheduled time actual drug delivery represent nahi karta. Model incorrect assumptions ke basis par dose recommend kar sakta hai.
+- **A. Why incorrect:** The scheduled time does not represent actual medicine delivery. The calculation could recommend a dose using incorrect assumptions.
 
-- **B. Kyun sahi hai:** AUC estimate actual concentration-time data aur drug input history se related hoti hai. Delay ke baad scheduled times use karne se calculated exposure inaccurate ho sakti hai. Real times document karna zaroori hai.
+- **B. Why correct:** AUC estimates depend on actual concentration-time data and administration history. Using scheduled rather than actual times after a delay may produce an inaccurate exposure estimate. Record the real times.
 
-- **C. Kyun galat hai:** Room number identification mein help kar sakta hai lekin drug exposure estimation ke liye administration aur collection times chahiye.
+- **C. Why incorrect:** The room number may help identify the patient, but exposure estimation needs administration and collection times.
 
-- **D. Kyun galat hai:** Incorrect documentation clinical decision ko mislead karti hai. Actual delay communicate karna safety aur traceability ka part hai.
+- **D. Why incorrect:** Inaccurate documentation may mislead clinical decisions. Report the actual delay to support safety and traceability.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -438,17 +438,17 @@
 - **C.** 06:00 the next day
 - **D.** 15:00 the same day
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. 15:00 the same day**
 
-- **A. Kyun galat hai:** Yeh infusion start ke one hour baad hai, jo specified window se pehle hai. Conventional peak sampling ko extended-interval nomogram ke saath mix nahi karna chahiye.
+- **A. Why incorrect:** This sample is one hour after infusion starts and earlier than the specified window. Do not confuse conventional peak sampling with the extended-interval nomogram.
 
-- **B. Kyun galat hai:** 06:00 se 22:00 tak sixteen hours hote hain. Yeh stated window ke bahar hai, isliye result ki suitability clarify karni hogi.
+- **B. Why incorrect:** 06:00 to 22:00 is 16 hours, outside the specified window. Clarify whether such a result is suitable.
 
-- **C. Kyun galat hai:** Yeh 24 hours baad hai. Given protocol first timed level six to fourteen hours mein maangta hai, na ki routine next-day trough.
+- **C. Why incorrect:** This is 24 hours later. The specified protocol requests a first timed level at 6–14 hours, not a routine next-day trough.
 
-- **D. Kyun sahi hai:** 06:00 se 15:00 tak nine hours hote hain. Yeh protocol ki six to fourteen hour window mein hai. Actual timing aur prescribed nomogram ko document karna chahiye.
+- **D. Why correct:** 06:00 to 15:00 is nine hours, which falls within the 6–14-hour protocol window. Document the actual timing and prescribed nomogram.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -463,17 +463,17 @@
 - **C.** Ignore the result because all line samples are invalid
 - **D.** Independently increase the next drug dose to compensate for contamination
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Assess the patient, promptly communicate possible sample contamination and arrange a valid repeat sample as directed**
 
-- **A. Kyun sahi hai:** Residual drug line mein rehne se sample falsely high ho sakta hai. Nurse toxicity possibility ko dismiss nahi karti, actual draw method report karti hai aur safe sampling protocol se repeat arrange karwati hai.
+- **A. Why correct:** Residual medicine in the line may cause a falsely high result. Do not dismiss possible toxicity. Report the actual sampling method and arrange a repeat using the safe sampling protocol.
 
-- **B. Kyun galat hai:** Line contamination ek plausible preanalytical error hai. Clinical assessment aur correct collection history ke bina result ko certain systemic level maan lena unsafe hai.
+- **B. Why incorrect:** Line contamination is a plausible error before laboratory testing. Without clinical assessment and accurate collection information, it is unsafe to assume the result represents a certain systemic level.
 
-- **C. Kyun galat hai:** Some vascular access samples protocol ke under valid ho sakte hain. Unexpected high value ko ignore karne ke bajay promptly investigate karna chahiye.
+- **C. Why incorrect:** Some vascular access samples can be valid under protocol. Promptly investigate an unexpected high result rather than ignoring it.
 
-- **D. Kyun galat hai:** Result validity unclear hai aur actual toxicity possible hai. Extra dose dene se harm ho sakta hai. Dose plan clinical team se clarify karna chahiye.
+- **D. Why incorrect:** The result may be invalid, but actual toxicity remains possible. An extra dose could cause harm; clarify the dosing plan with the clinical team.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 
@@ -488,17 +488,17 @@
 - **C.** 1 microgram/mL equals 1 mg/L
 - **D.** The units are unrelated and cannot be converted
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. 1 microgram/mL equals 1 mg/L**
 
-- **A. Kyun galat hai:** Yeh conversion numerator aur denominator ke unit changes ko correctly combine nahi karti. Numeric value 1000 times badhana dangerous interpretation de sakta hai.
+- **A. Why incorrect:** This conversion does not combine changes in the mass and volume units correctly. Increasing the numerical value 1,000 times may lead to a dangerous interpretation.
 
-- **B. Kyun galat hai:** Is answer mein mass convert hui hai lekin volume mL se L conversion miss hua hai. Dono conversions include karne par value 1 mg/L hoti hai.
+- **B. Why incorrect:** This answer converts mass but omits converting mL to L. Including both conversions gives 1 mg/L.
 
-- **C. Kyun sahi hai:** Ek microgram 0.001 mg hai aur ek mL 0.001 L hai. Dono factors cancel hone par numeric value same rehti hai. Phir bhi drug, specimen aur units verify karne chahiye.
+- **C. Why correct:** One microgram is 0.001 mg, and one mL is 0.001 L. The factors cancel and the numerical value remains unchanged. Still verify the medicine, specimen and units.
 
-- **D. Kyun galat hai:** Dono mass per volume concentration units hain. Correct dimensional conversion se values compare ho sakti hain.
+- **D. Why incorrect:** Both units describe mass per volume. A correct conversion allows values to be compared.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage has not been established.
 

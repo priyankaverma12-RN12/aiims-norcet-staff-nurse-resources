@@ -4,7 +4,7 @@
 
 **Topic priority:** 🟠 HIGH YIELD · **Study-ready, not studied.** Earlier group 02 Q6–7, 9, 12–13, 16, 20 (7) + [23 new MCQs](../MCQs/02B-Nursing-Documentation-and-Records-23-MCQs.md) = 30 allocated.
 
-Nursing documentation ka matlab hai patient ki care ka reliable written ya electronic record banana. Maan lo next shift ki nurse patient ko pehli baar dekh rahi hai. Record padhkar use pata chalna chahiye ki patient ki current condition kya hai, kaunsa treatment diya gaya, patient ka response kya tha aur kaunsa kaam abhi baaki hai. Documentation se continuity of care, legal accountability aur quality improvement mein madad milti hai. Nurse ko facts accurately, relevant details ke saath, poore aur concise tareeke se, time par record karne chahiye. Entry se pata chalna chahiye ki record kisne banaya. Facility ke approved terms aur abbreviations hi use karne chahiye.
+Nursing documentation is a reliable written or electronic record of patient care. A nurse on the next shift who is seeing the patient for the first time should be able to read the record and understand the current condition, treatment given, response and remaining tasks. Documentation supports continuity of care, legal accountability and quality improvement. Record facts accurately, with relevant details, complete and concise wording, and on time. Each entry should identify the person who made it. Use only approved facility terms and abbreviations.
 
 <a name="practical-recording"></a>
 
@@ -24,12 +24,12 @@ Nursing documentation ka matlab hai patient ki care ka reliable written ya elect
 **▶️ [YouTube MCQ practice — Documentation and reporting](https://www.youtube.com/watch?v=nSbm7v2OiZE)** · Medical Knowledge Online; indexed description confirms dedicated MCQ practice. Exact question/subsection coverage and playback pending; no historical exam claim.
 <!-- /job4-metadata -->
 
-- Nurse jo facts khud observe karti hai aur jo baat patient khud batata hai, unhe alag tarah se record karti hai. Judgmental label lagane ki jagah actual relevant behavior aur context likhna chahiye.
-- Nurse event ka actual time, assessment, diya gaya intervention, patient ka response, communication aur next plan record karti hai. Jo care abhi sirf planned hai, use completed nahi likhna chahiye. Agar medicine omit hui ya patient ne refuse ki, toh relevant reason aur liya gaya action document karna chahiye.
-- Agar kisi event ki entry baad mein karni padti hai, toh nurse actual event time aur entry karne ka current time honestly identify karti hai. Backdating, yaani entry ko purane time par ki gayi dikhana, misleading hai.
-- Paper record mein correction facility policy ke hisaab se aisi honi chahiye ki original entry readable rahe aur pata chale ki correction kisne ki. Electronic health record, yaani EHR, mein approved correction method aur audit trail preserve karna chahiye. Purani history ko deceptively erase ya overwrite nahi karna chahiye.
-- Purani entry se copy-forward ki gayi information ko current assessment ke saath verify karna chahiye. Agar galat patient ka record khul gaya hai, toh nurse rukkar approved identifiers se correct patient verify karti hai.
-- Agar electronic system temporarily kaam nahi kar raha hai, toh nurse approved backup paper ya electronic record use karti hai. System restore hone par records reconcile karti hai, taaki information miss na ho aur medicine galti se dobara administer na ho.
+- Separate facts directly observed by the nurse from what the patient reports. Describe relevant behavior and context instead of using judgmental labels.
+- Record the actual time of the event, assessment, care delivered, response, communication and next plan. Do not record planned care as completed. If a medicine is omitted or refused, record the relevant reason and action taken.
+- When making a late entry, honestly identify both the actual event time and the current entry time. Backdating, or making an entry appear to have been recorded earlier, is misleading.
+- Correct paper records according to facility policy so the original entry remains readable and the person making the correction can be identified. In the electronic health record (EHR), use the approved correction method and preserve the audit trail. Do not deceptively erase or overwrite earlier history.
+- Verify copied-forward information against current assessment. If the wrong patient's record is opened, stop and verify the correct patient using approved identifiers.
+- If the electronic system is temporarily unavailable, use the approved backup paper or electronic record. When the system is restored, reconcile records to prevent missing information or accidentally administering medicines again.
 
 ```mermaid
 flowchart TD
@@ -60,19 +60,19 @@ flowchart TD
 
 | Format | Meaning |
 |---|---|
-| SOAP | Is format mein nurse Subjective data, Objective findings, Assessment aur Plan ko alag record karti hai. |
-| SOAPIE | SOAP ke saath Intervention aur Evaluation record kiye jaate hain. Terminology system ke hisaab se badal sakti hai. |
-| SOAPIER | Is expanded format mein Revision bhi add hoti hai, jisse zaroorat par care plan mein change record kiya ja sakta hai. |
-| PIE | Nurse Problem, Intervention aur Evaluation ko organize karke record karti hai. |
-| DAR focus charting | Nurse specific focus ke liye Data, Action aur Response record karti hai. |
-| Source-oriented | Entries ko information dene wale professional source ke according organize kiya jaata hai. |
-| Flow sheet | Nurse repeated observations ko aise record karti hai ki time ke saath trend compare kiya ja sake. |
-| Charting by exception | Nurse defined standards se deviations document karti hai aur routine documentation facility policy ke according karti hai. |
-| Kardex | Jahan Kardex use hota hai, wahan ye care ka concise summary deta hai. Ye required permanent clinical record ka substitute nahi hai. |
+| SOAP | Record Subjective data, Objective findings, Assessment and Plan separately. |
+| SOAPIE | Add Intervention and Evaluation to SOAP. Terminology may vary by system. |
+| SOAPIER | Adds Revision to the expanded format so changes to the care plan can be recorded as needed. |
+| PIE | Organize and document Problem, Intervention and Evaluation. |
+| DAR focus charting | Record Data, Action and Response for a specific care focus. |
+| Source-oriented | Organize entries according to the professional source providing the information. |
+| Flow sheet | Record repeated observations in a way that allows trends to be compared over time. |
+| Charting by exception | Document departures from defined standards and follow facility policy for routine documentation. |
+| Kardex | Where used, a Kardex provides a concise care summary. It does not replace the required permanent clinical record. |
 
-SOAP ko ek simple example se samjho. S mein nurse record karti hai ki patient ne poor sleep report ki hai. O mein woh actual observed awakenings aur unka time record karti hai. A mein available findings ke basis par sleep-related concern likhti hai. P mein agreed review aur appropriate comfort strategies ka plan record karti hai. Nurse ko unsupported diagnosis nahi likhna chahiye. Evaluation mein actual response record hota hai.
+For a simple SOAP example, record the patient's report of poor sleep under S. Under O, record observed awakenings and their times. Under A, document the concern about sleep based on available findings. Under P, record the agreed review and suitable comfort strategies. Do not write an unsupported diagnosis. Evaluation records the actual response.
 
-Agar fall ya koi incident hota hai, toh clinical chart mein relevant facts, assessment, diya gaya care aur notification record karni chahiye. Facility ke rules ke hisaab se separate incident report bhi complete ki jaati hai. Bina evidence kisi ko blame nahi karna chahiye.
+If a fall or other incident occurs, document relevant facts, assessment, care provided and notification in the clinical chart. Complete a separate incident report according to facility rules. Do not assign blame without evidence.
 
 <a name="privacy-and-accountability"></a>
 
@@ -92,9 +92,9 @@ Agar fall ya koi incident hota hai, toh clinical chart mein relevant facts, asse
 **▶️ [YouTube MCQ practice — Documentation and reporting](https://www.youtube.com/watch?v=nSbm7v2OiZE)** · Medical Knowledge Online; indexed description confirms dedicated MCQ practice. Exact question/subsection coverage and playback pending; no historical exam claim.
 <!-- /job4-metadata -->
 
-Nurse patient record ki sirf wahi information access karti hai jo authorized clinical purpose ke liye relevant hai. Apna individual login kisi doosre person ke saath share nahi karna chahiye. Audit trail se pata chalta hai ki record mein kisne, kya aur kab change kiya. Lekin audit trail se ye automatically prove nahi hota ki saari clinical information correct hai.
+Access only information in the patient record relevant to an authorized clinical purpose. Do not share individual login credentials. An audit trail identifies who changed the record, what was changed and when. It does not automatically prove that every piece of clinical information is accurate.
 
-Agar patient apna record access karna chahta hai, toh applicable law aur facility ke approved identity-verified process ke according request facilitate karni chahiye. Confidential information unapproved apps ya personal accounts par share nahi karni chahiye. Nurse patient education ka content, return demonstration, remaining learning gaps aur next plan document karti hai. Urgent notification ka time, recipient, concern aur response record karna zaroori hai. Lekin sirf chart mein likhna actual escalation ka substitute nahi hai. Agar audit mein response entries missing milti hain, toh workflow, technology aur staff competency se judi problems identify karke improve karni chahiye.
+If a patient wants to access their own record, help with the request according to applicable law and the facility's approved identity-verified procedure. Do not share confidential information through unapproved apps or personal accounts. Document patient education content, return demonstration, remaining learning gaps and the next plan. Record the time, recipient, concern and response for urgent notifications, but charting alone does not replace actual escalation. If an audit finds missing response entries, identify and improve problems involving workflow, technology and staff competency.
 
 <a name="sources-and-practice"></a>
 

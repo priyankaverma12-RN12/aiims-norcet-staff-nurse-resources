@@ -1,6 +1,6 @@
 # 📚 IV complications and compatibility — Group 08B
 
-**Study-ready, not yet studied.** Ye notes nursing exam aur supervised clinical learning ke liye hain. Actual intervention drug-specific instructions, patient condition aur authorized local protocol par depend karti hai.
+**Study-ready, not yet studied.** These notes are for nursing exams and supervised clinical learning. Actual treatment depends on drug-specific instructions, the patient's condition and authorized local protocols.
 
 [Chapter](../README.md) · [25 new MCQs](../MCQs/08B-IV-Complications-and-Compatibility-25-MCQs.md) · [Reported exam evidence](../Previous-Year-Questions/08B-IV-Complications-Reported-Evidence.md) · [Peripheral IV access](08A-Peripheral-IV-Access-and-Maintenance.md)
 
@@ -10,85 +10,85 @@
 
 **🔴 MOST IMPORTANT**
 
-IV fluid ko vein ke andar jaana chahiye. Jab catheter ki position change hoti hai ya vessel damage hota hai, fluid surrounding tissue mein pahunch sakta hai. Nurse patient ka pain, site colour, temperature, swelling, leakage, distal sensation aur circulation assess karti hai. Pump ka silent rehna local leakage ko exclude nahi karta.
+IV fluid should enter the vein. If the catheter moves or the vessel is damaged, fluid may leak into the surrounding tissue. Assess the patient's pain, site color, temperature, swelling, leakage, sensation and circulation beyond the site. A silent pump does not rule out local leakage.
 
-| Problem | Kya hota hai | Common clues |
+| Problem | What happens | Common clues |
 |---|---|---|
-| Infiltration | Nonvesicant fluid tissue mein leak hota hai. | Swelling, coolness, pallor, tightness, reduced flow. |
-| Extravasation | Potentially tissue-damaging infusate tissue mein leak hota hai. | Burning, pain, swelling, blanching, blistering ya delayed injury. |
-| Phlebitis | Vein ki wall inflame ho jaati hai. | Warmth, redness, tenderness, kabhi palpable venous cord. |
-| Occlusion | Catheter se fluid delivery block ho jaati hai. | Resistance, reduced flow, pressure alarm. |
-| Dislodgement | Catheter partly ya completely vein se bahar hota hai. | Changed external length, leakage, bleeding, malfunction. |
+| Infiltration | Nonvesicant fluid leaks into tissue. | Swelling, coolness, pallor, tightness, reduced flow. |
+| Extravasation | Fluid that may damage tissue leaks into it. | Burning, pain, swelling, blanching, blistering or delayed injury. |
+| Phlebitis | The vein wall becomes inflamed. | Warmth, redness, tenderness, sometimes a palpable venous cord. |
+| Occlusion | Fluid delivery through the catheter becomes blocked. | Resistance, reduced flow, pressure alarm. |
+| Dislodgement | The catheter moves partly or completely out of the vein. | Changed external length, leakage, bleeding, malfunction. |
 
-Terminology guideline ke hisaab se vary karti hai. Kuch pediatric protocols extravasation word broadly use karte hain. Exam mein nonvesicant infiltration aur vesicant extravasation ka difference useful hai. Nonvesicant leak bhi large volume ya vulnerable site mein serious injury cause kar sakta hai.
+Terminology varies by guideline. Some pediatric protocols use the term extravasation broadly. For exams, distinguishing nonvesicant infiltration from vesicant extravasation is useful. A large nonvesicant leak or a leak at a vulnerable site can also cause serious injury.
 
-Infant, sedated patient ya reduced sensation wale patient ko pain communicate karne mein difficulty ho sakti hai. Dono limbs compare karo. Normal distal refill ek time-point finding hai, future deterioration exclude nahi karta. Suspected leak mein affected delivery stop karo aur repeated assessment ka plan banao.
+An infant, sedated patient or patient with reduced sensation may struggle to report pain. Compare both limbs. Normal distal refill is a finding at one point in time and does not rule out later deterioration. Stop delivery through the affected site if leakage is suspected and arrange repeated assessments.
 
 ## Extravasation
 
 **🔴 MOST IMPORTANT**
 
-Vesicant ek aisa agent hai jo tissue mein leak hone par severe damage cause kar sakta hai. Irritant bhi pain aur inflammation cause kar sakta hai. Injury drug, concentration, amount, anatomical site aur time par depend karti hai. Isliye har leak ka treatment same nahi hota.
+A vesicant is a substance that can cause severe damage when it leaks into tissue. An irritant may also cause pain and inflammation. Injury depends on the drug, concentration, amount, anatomical site and duration. Therefore, not every leak has the same treatment.
 
-1. Suspected damaging drug leak par infusion ya injection turant stop karo aur appropriate help bulao.
-2. Tubing disconnect karne aur device ko initially retain karne ka drug-specific protocol follow karo. Catheter residual medicine aspirate karne ke kaam aa sakta hai.
-3. **Do not flush.** Flush se remaining drug tissue mein push ho sakti hai.
-4. Exact drug, concentration, estimated volume, timing, local injury aur distal neurovascular status assess karo. Trained team protocol ke according aspiration aur indicated antidote plan kare.
-5. Device removal, limb elevation, thermal application aur specialist review agent aur severity ke hisaab se decide hote hain. Blind massage ya universal warm/cold application mat karo.
+1. If damaging medication leakage is suspected, stop the infusion or injection immediately and call for appropriate help.
+2. Follow the drug-specific protocol for disconnecting tubing and initially retaining the device. The catheter may allow aspiration of residual medicine.
+3. **Do not flush.** Flushing may push the remaining drug into the tissue.
+4. Assess the exact drug, concentration, estimated volume, timing, local injury and distal neurovascular status. The trained team should plan aspiration and any indicated antidote according to the protocol.
+5. Device removal, limb elevation, heat or cold application, and specialist review depend on the agent and severity. Do not massage blindly or apply warm or cold treatment universally.
 
-Cold compress kuch drugs ke spread ko limit karne ke liye use hota hai. Warm compress kuch agents ke dispersal mein helpful ho sakta hai. Vasoactive vasoconstrictor leakage mein ice se aur vasoconstriction ho sakti hai. Exact drug-specific guidance check karo. Antineoplastic drugs ke liye eviQ jaise protocols dekho. Antidote selection aur administration trained team ka kaam hai.
+Cold compresses can limit the spread of some drugs. Warm compresses can help disperse other agents. Ice can worsen vasoconstriction after leakage of a vasoactive vasoconstrictor. Check the exact drug-specific guidance. For antineoplastic drugs, consult protocols such as eviQ. Antidote selection and administration are the responsibility of the trained team.
 
-Severe escalating pain, tense swelling, passive movement par disproportionate pain, numbness ya perfusion change compartment syndrome ya neurovascular compromise ka concern raise karte hain. Emergency escalation karo. Blistering aur tissue injury hours baad develop ho sakti hai. Patient education, follow-up aur safety-netting important hain.
+Severe worsening pain, tense swelling, disproportionate pain during passive movement, numbness or changes in circulation raise concern about compartment syndrome or neurovascular compromise. Escalate as an emergency. Blistering and tissue injury may develop hours later. Patient education, follow-up and instructions about when to seek further help are important.
 
-Documentation mein drug, concentration, estimated leaked amount with uncertainty, time, site findings, circulation, sensation, interventions, response aur follow-up record karo. Clinical photographs only approved consent and policy ke according. Guess kiya hua exact volume record mat karo.
+Document the drug, concentration, estimated leaked amount and uncertainty, time, site findings, circulation, sensation, interventions, response and follow-up. Take clinical photographs only according to approved consent and policy. Do not record a guessed exact volume.
 
 ## Phlebitis
 
 **🟠 HIGH YIELD**
 
-Phlebitis ka matlab vein ki wall mein inflammation hai. Mechanical irritation catheter movement ya vessel contact se ho sakti hai. Chemical irritation medicine ki properties, concentration ya rate se ho sakti hai. Infection-related inflammation mein microbes involved ho sakte hain. Sirf redness se bloodstream infection ya thrombosis confirm nahi kar sakte.
+Phlebitis means inflammation of the vein wall. Mechanical irritation may arise from catheter movement or contact with the vessel. Chemical irritation may result from drug properties, concentration or rate. Microbes may be involved in infection-related inflammation. Redness alone does not confirm bloodstream infection or thrombosis.
 
-Tender linear vein aur palpable cord inflammation ka clue de sakte hain. Thrombophlebitis mein thrombus ke saath inflammation hoti hai. Clot ki presence aur extent clinical assessment aur indicated investigation se decide hoti hai. Deep vein thrombosis aur superficial inflammation ko same diagnosis mat samjho.
+A tender vein with a palpable linear cord may suggest inflammation. Thrombophlebitis involves both a thrombus and inflammation. Clinical assessment and indicated investigations determine whether a clot is present and its extent. Deep vein thrombosis and superficial inflammation are not the same diagnosis.
 
-Established peripheral phlebitis mein affected catheter use stop karke removal aur alternative access ka clinical plan follow karo. Mild irritation ke assessment aur removal threshold local guideline par depend karte hain. Repeated chemical irritation mein pharmacy se approved diluent, concentration, rate aur access suitability review karo. Independently dilution ya rate modify mat karo.
+For established peripheral phlebitis, stop using the affected catheter and follow the clinical plan for removal and alternative access. Assessment and removal thresholds for mild irritation depend on local guidance. With repeated chemical irritation, ask pharmacy to review the approved diluent, concentration, rate and access suitability. Do not independently change the dilution or rate.
 
-Purulent drainage ke saath rigors, hypotension, confusion ya systemic deterioration se serious infection concern badhta hai. Urgent escalation, patient assessment aur authorized sepsis pathway follow karo.
+Pus-like drainage together with chills, low blood pressure, confusion or general deterioration raises concern about serious infection. Escalate urgently, assess the patient and follow the authorized sepsis pathway.
 
 ## Occlusion
 
 **🟠 HIGH YIELD**
 
-Occlusion catheter ke through fluid delivery block hone ko kehte hain. External clamp ya kink, position-dependent mechanical obstruction, internal blockage ya tissue leakage iske causes ho sakte hain. Pehle site assess karo aur tubing mein visible mechanical problem dekho. Safe positioning correction ke baad function reassess karo. Pressure alarm bypass ya forceful flush mat karo. Persistent nonfunctional peripheral device ko replace karne ki need ongoing therapy ke hisaab se evaluate karo. Blind wire insertion ya unauthorized thrombolytic use inappropriate hai.
+Occlusion means that fluid delivery through the catheter is blocked. Possible causes include an external clamp or kink, position-dependent mechanical obstruction, internal blockage or tissue leakage. First assess the site and check tubing for visible mechanical problems. Reassess function after correcting a position safely. Do not bypass pressure alarms or force a flush. Evaluate whether ongoing treatment requires replacement of a persistently nonfunctional peripheral device. Blind wire insertion or unauthorized thrombolytic use is inappropriate.
 
 ## Dislodgement
 
 **🟠 HIGH YIELD**
 
-Catheter ka external portion badalna ya tubing traction ke baad leakage position compromise ka clue hai. Infusion stop karo aur site assess karo. Exposed segment ko blindly vein mein advance mat karo. Completely removed catheter reinsert nahi karna hai. Bleeding mein appropriate sterile gauze pressure, hemostasis assessment aur device integrity check karo. New access ki need evaluate karo. Suspected retained fragment ka approach [Group 08A](08A-Peripheral-IV-Access-and-Maintenance.md#removal) mein hai.
+A change in the external portion of the catheter or leakage after tubing is pulled suggests compromised position. Stop the infusion and assess the site. Do not blindly push an exposed segment back into the vein or reinsert a completely removed catheter. If bleeding occurs, apply appropriate sterile gauze pressure, assess bleeding control and check the catheter's integrity. Evaluate the need for new access. See [Group 08A](08A-Peripheral-IV-Access-and-Maintenance.md#removal) for suspected retained fragments.
 
 ## Compatibility
 
 **🔴 MOST IMPORTANT**
 
-Y-site tubing ka junction hota hai jahan do solutions short time ke liye contact kar sakte hain. Compatibility ka matlab particular conditions mein solutions saath contact kar sakte hain bina clinically significant physical ya chemical incompatibility ke. Ye universal property nahi hai. Concentration, diluent, route, contact duration aur preparation matter karte hain.
+A Y-site is a tubing junction where two solutions may briefly come into contact. Compatibility means that under particular conditions, the solutions may contact each other without clinically significant physical or chemical incompatibility. It is not a universal property. Concentration, diluent, route, contact duration and preparation matter.
 
 | Observation | Safe interpretation |
 |---|---|
 | New precipitate, haze or colour change | Suspect incompatibility. Stop affected delivery. Do not flush particles into the patient. |
-| Both solutions clear | Chemical stability prove nahi hoti. Reference verify karo. |
-| Y-site compatible at specific concentrations | Different diluent ya concentration automatically covered nahi hai. |
-| Short Y-site contact compatible | Same bag mein hours tak mixing ki stability prove nahi hoti. |
-| Time-critical infusion cannot be paused | Separate suitable access ya authorized alternative plan arrange karo. |
+| Both solutions clear | This does not prove chemical stability. Verify the reference. |
+| Y-site compatible at specific concentrations | A different diluent or concentration is not automatically covered. |
+| Short Y-site contact compatible | This does not prove stability after hours of mixing in the same bag. |
+| Time-critical infusion cannot be paused | Arrange separate suitable access or an authorized alternative plan. |
 
-Approved compatibility database, manufacturer information aur pharmacist se exact conditions verify karo. Sequential medicines ko same line se dena kabhi suitable ho sakta hai, agar compatible flush solution, volume, timing, rate aur authorized treatment plan confirm ho. Time-critical infusion independently interrupt mat karo. Extension tubing ke internal volume mein drug remain kar sakti hai. Subsequent flush residual medication deliver karti hai. Drug-specific flush rate aur policy follow karo, unintended rapid bolus se bacho.
+Verify exact conditions using an approved compatibility database, manufacturer information and pharmacist advice. Giving medicines in sequence through the same line may be suitable if the compatible flush solution, volume, timing, rate and authorized treatment plan are confirmed. Do not independently interrupt a time-critical infusion. Medicine can remain in the internal extension tubing volume. A later flush delivers this residual medicine. Follow drug-specific flush rates and policy to avoid an unintended rapid bolus.
 
 ## Quick revision
 
-- Normal pump display local tissue leak ko rule out nahi karta.
+- A normal pump display does not rule out local tissue leakage.
 - Suspected damaging drug leakage mein immediate stop, no flush, urgent agent-specific plan.
-- Tender venous cord phlebitis suggest karta hai, clot ya sepsis independently prove nahi karta.
-- Occlusion mein forceful flushing nahi. Dislodged catheter blindly advance nahi.
-- Compatibility exact conditions par depend karti hai.
+- A tender venous cord suggests phlebitis but does not independently prove a clot or sepsis.
+- Do not force a flush during occlusion or blindly advance a dislodged catheter.
+- Compatibility depends on the exact conditions.
 - Severe pain, impaired perfusion, sensory change ya systemic deterioration mein urgent escalation.
 
 ## Video resources

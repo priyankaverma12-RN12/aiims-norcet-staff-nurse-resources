@@ -4,9 +4,9 @@
 
 **Topic priority:** 🟠 HIGH YIELD · **Study-ready, not studied.** [27 new questions](../MCQs/03B-Pulse-Assessment-27-MCQs.md) + earlier group 03 Q4,5,16 = 30 allocated. No reused questions counted as new.
 
-Jab heart contract karke blood arteries mein pump karta hai, toh arterial wall mein pressure wave travel karti hai. Isi wave ko hum suitable artery par fingers se feel kar sakte hain aur ise pulse kehte hain. Pulse assess karte waqt nurse sirf number count nahi karti. Woh rate, yaani ek minute mein beats ki sankhya, rhythm, yaani beats kitni regular hain, amplitude, yaani pulse kitni strong feel hoti hai, aur symmetry, yaani dono sides par pulse comparable hai ya nahi, check karti hai.
+When the heart contracts and pumps blood into the arteries, a pressure wave travels along the arterial walls. This wave can be felt with the fingers over a suitable artery and is called the pulse. Pulse assessment includes more than counting: assess rate (beats per minute), rhythm (regularity of beats), amplitude (strength of the pulse) and symmetry (whether pulses on both sides are comparable).
 
-Resting adult mein 60–100 beats per minute commonly used reference range hai. Lekin age, fitness, medicines, fever, illness, pain aur activity se pulse rate change ho sakti hai. Maan lo trained athlete ki resting pulse slow hai aur use koi symptom nahi hai. Sirf slow rate se disease confirm nahi hoti. Lekin slow pulse ke saath dizziness, low BP ya altered alertness ho, toh urgent clinical review zaroori hai. Patient ke usual baseline aur current symptoms ko saath mein samjho.
+For a resting adult, 60–100 beats per minute is a common reference range. Age, fitness, medicines, fever, illness, pain and activity can change the rate. A trained athlete may have a slow resting pulse without symptoms. A slow pulse alone does not establish disease. However, a slow pulse with dizziness, low BP or reduced alertness requires urgent clinical review. Consider the patient's usual baseline together with current symptoms.
 
 <a name="sites-and-methods"></a>
 
@@ -20,16 +20,16 @@ Resting adult mein 60–100 beats per minute commonly used reference range hai. 
 
 | Site | Landmark |
 |---|---|
-| Radial | Wrist ke thumb wali side par radial artery palpate ki jaati hai. |
-| Brachial | Upper arm ke medial side par, elbow ke antecubital region ke paas, brachial pulse locate ki ja sakti hai. |
-| Carotid | Neck ke side par carotid pulse feel ki jaati hai. Jab indicated ho, tab gently ek time par sirf ek side assess karni chahiye. |
-| Femoral | Groin region mein femoral artery ki pulse assess ki ja sakti hai. |
-| Popliteal | Knee ke peeche popliteal artery locate ki jaati hai. |
-| Posterior tibial | Ankle ke medial malleolus ke peeche aur thoda neeche posterior tibial pulse feel ki ja sakti hai. |
-| Dorsalis pedis | Foot ki upper surface, yaani dorsum, par dorsalis pedis pulse locate ki jaati hai. |
-| Apical | Adult mein apical heart rate usually left fifth intercostal space mein midclavicular line ke paas stethoscope se assess ki jaati hai. |
+| Radial | Feel the radial artery on the thumb side of the wrist. |
+| Brachial | Locate the brachial pulse on the inner side of the upper arm, near the front of the elbow (antecubital region). |
+| Carotid | Feel the carotid pulse on the side of the neck. When indicated, assess it gently, one side at a time. |
+| Femoral | Assess the femoral pulse in the groin. |
+| Popliteal | Locate the popliteal artery behind the knee. |
+| Posterior tibial | Feel the posterior tibial pulse behind and slightly below the inner ankle bone (medial malleolus). |
+| Dorsalis pedis | Locate the dorsalis pedis pulse on the upper surface of the foot (dorsum). |
+| Apical | In an adult, the apical heart rate is usually assessed with a stethoscope near the left fifth intercostal space at the midclavicular line. |
 
-Peripheral pulse palpate karne ke liye nurse index aur middle fingers use karti hai. Thumb use karne se apni khud ki pulse feel ho sakti hai aur confusion ho sakta hai. Stable patient mein regular pulse ko facility policy permit kare toh 30 seconds count karke do se multiply kar sakte hain. Agar rhythm irregular ho, toh full minute count karo aur indicated apical rate ya rhythm evaluation arrange karo. Infant ka routine heart rate generally apical auscultation se full minute count kiya jaata hai. Heart sounds mein S1 aur S2 ka ek pair ek heartbeat represent karta hai. Apical impulse ko palpate karna aur apical heart rate ko stethoscope se sunna related lekin alag assessments hain. Patient ki anatomy mein variation ho sakti hai.
+Use the index and middle fingers to feel a peripheral pulse. Using the thumb can cause confusion because it has its own palpable pulse. If facility policy permits, count a regular pulse in a stable patient for 30 seconds and multiply by two. If the rhythm is irregular, count for a full minute and arrange apical rate or rhythm assessment when indicated. An infant's routine heart rate is generally counted for a full minute using apical auscultation. The pair of heart sounds S1 and S2 represents one heartbeat. Feeling the apical impulse and listening to the apical heart rate are related but different assessments. The patient's anatomy may vary.
 
 ```mermaid
 flowchart TD
@@ -40,11 +40,11 @@ flowchart TD
  D --> F[If abnormal verify and escalate as indicated]
 ```
 
-Pulse deficit ka matlab simultaneously measured apical heart rate aur radial pulse rate ke beech difference hai. Kabhi heart contract karta hai lekin contraction se itni effective arterial wave generate nahi hoti ki wrist par pulse feel ho sake. Ideally do observers ek hi samay full minute ke liye apical aur radial rate count karte hain. Phir apical rate mein se radial rate subtract karte hain. Maan lo apical rate 90 hai aur radial rate 82 hai. Pulse deficit 8 beats per minute hoga.
+A pulse deficit is the difference between apical heart rate and radial pulse rate when measured at the same time. Sometimes the heart contracts without producing an effective arterial wave that can be felt at the wrist. Ideally, two observers count the apical and radial rates at the same time for a full minute. Subtract the radial rate from the apical rate. For example, an apical rate of 90 and a radial rate of 82 give a pulse deficit of 8 beats per minute.
 
-Pulse amplitude ke liye commonly 0 ka matlab absent, 1+ weak, 2+ expected, 3+ increased aur 4+ bounding hota hai. Local grading scale alag ho sakti hai. Regular rhythm hone se pulse ki strength automatically normal nahi ho jaati. Thready ya weak pulse poor perfusion ka clue ho sakti hai, lekin sirf isi finding se diagnosis confirm nahi hota. Nurse dono limbs compare karti hai aur skin colour, warmth, sensation, movement aur doosre clinical findings assess karti hai. Procedure ke baad nayi asymmetric ya absent pulse milne par prompt review zaroori hai. Agar Doppler se signal detect hota hai, toh method clearly document karo. Doppler signal aur palpable pulse alag findings hain aur detected signal se adequate tissue perfusion automatically prove nahi hoti.
+A common pulse amplitude scale is 0 for absent, 1+ for weak, 2+ for expected, 3+ for increased and 4+ for bounding. Local grading systems may differ. A regular rhythm does not guarantee normal pulse strength. A weak or thready pulse may suggest poor perfusion, but this alone does not confirm a diagnosis. Compare both limbs and assess skin color, warmth, sensation, movement and other clinical findings. A new unequal or absent pulse after a procedure needs prompt review. If a Doppler signal is detected, record the method clearly. A Doppler signal and a palpable pulse are different findings, and a detected signal does not automatically prove adequate tissue perfusion.
 
-Pulsus alternans mein rhythm regular ho sakti hai, lekin ek pulse strong aur next pulse weak feel hoti hai. Pulsus paradoxus mein inspiration, yaani saans andar lene ke dauran, systolic BP ki fall unusually zyada hoti hai. Conventionally ye fall 10 mmHg se zyada hoti hai. Iska matlab arterial blood flow reverse hona nahi hai. Dono terms ko appropriate measurement aur clinical context ke saath interpret karna chahiye. Ye examination vocabulary ke liye important hain. Inke advanced causes aur differential diagnosis cardiovascular chapter mein detail se padhe jaayenge.
+In pulsus alternans, the rhythm may be regular but strong and weak pulses alternate. In pulsus paradoxus, systolic BP falls unusually far during inspiration (breathing in), traditionally by more than 10 mmHg. This does not mean arterial blood flow reverses. Interpret both findings using suitable measurements and clinical context. These are important examination terms; advanced causes and differential diagnoses are covered in the cardiovascular chapter.
 
 <a name="nursing-judgment"></a>
 
@@ -54,9 +54,9 @@ Pulsus alternans mein rhythm regular ho sakti hai, lekin ek pulse strong aur nex
 **▶️ YouTube MCQ practice:** [Vital-signs practice resources](#sources-and-video-practice) cover pulse abnormalities and influencing factors at topic level. Dedicated vascular and emergency escalation scenarios remain unverified. [Related practice bank](../MCQs/03B-Pulse-Assessment-27-MCQs.md).
 <!-- /job4-metadata -->
 
-Pulse document karte waqt nurse batati hai ki patient kis activity ya position mein tha, reading kis time aur kis site par li gayi, rate kya thi, rhythm aur amplitude kaisi thi aur relevant symptoms kya the. Usual baseline aur previous readings se compare karne par change ki direction samajh aati hai. Medicines aur fever bhi rate affect kar sakte hain.
+When documenting a pulse, include the patient's activity or position, the time and site of measurement, rate, rhythm, amplitude and relevant symptoms. Comparing with the usual baseline and earlier readings helps identify the direction of change. Medicines and fever can also affect the rate.
 
-Agar patient mein nayi symptomatic rate change, weak pulse ke saath clammy skin ya altered alertness, ya ek limb mein sudden neurovascular change milta hai, toh prompt assessment aur escalation chahiye. Monitor par electrical heart rate aur actually perfusing mechanical beats ki sankhya alag ho sakti hai. Isliye nurse patient ko directly assess karti hai, device signal check karti hai aur indicated ECG evaluation arrange karti hai.
+A new symptomatic change in pulse rate, a weak pulse with clammy skin or altered alertness, or a sudden change in one limb's blood flow or nerve function requires prompt assessment and escalation. A monitor's electrical heart rate may differ from the number of mechanical beats actually supplying blood. Assess the patient directly, check the device signal and arrange ECG assessment when indicated.
 
 <a name="sources-and-video-practice"></a>
 

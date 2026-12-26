@@ -1,6 +1,6 @@
 # Pharmacology — 07 Pharmacodynamics and receptors
 
-**20 new original practice questions, unattempted.** Yeh study-ready candidate hai. Pehle receptor binding aur signaling samjhenge, phir receptor interactions ke clinical applications dekhenge. Detailed dose-response aur medication safety ke separate banks abhi pending hain.
+**20 new original practice questions, unattempted.** These are study-ready candidates. First practice receptor binding and signaling, then apply receptor interactions to clinical situations. Separate detailed dose-response and medication safety banks are still pending.
 
 [Chapter](../README.md) · [Concepts](../Concepts/07-Pharmacodynamics-and-Receptors.md) · [Evidence](../Previous-Year-Questions/07-Pharmacodynamics-and-Receptors-Evidence.md)
 
@@ -13,19 +13,19 @@
 - **C.** Bioavailability
 - **D.** Systemic clearance
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Affinity**
 
-- **A. Kyun galat hai:** Efficacy receptor activate karke response produce karne ki ability se related hai. Sirf binding tendency ke baare mein poochha jaaye toh affinity relevant term hai.
+- **A. Why incorrect:** Efficacy relates to the ability to activate a receptor and produce a response. Affinity is the relevant term when asking about the tendency to bind.
 
-- **B. Kyun sahi hai:** Affinity drug aur receptor ke beech binding ki tendency ko describe karti hai. Binding strong hone ka matlab maximum response bhi strong hoga, yeh zaroori nahi hai.
+- **B. Why correct:** Affinity describes the tendency of a drug to bind to a receptor. Strong binding does not necessarily mean a strong maximum response.
 
-- **C. Kyun galat hai:** Bioavailability administered dose ka systemic circulation tak unchanged pahunchne wala fraction hai. Receptor binding strength ka yeh measure nahi hai.
+- **C. Why incorrect:** Bioavailability describes the fraction of the administered dose reaching systemic circulation unchanged, not receptor binding strength.
 
-- **D. Kyun galat hai:** Clearance apparent plasma volume cleared per unit time hai. Ligand aur receptor binding ko describe karne ke liye clearance appropriate term nahi hai.
+- **D. Why incorrect:** Clearance is the apparent plasma volume cleared of drug per unit time. It does not describe ligand-receptor binding.
 
-**Exam clue:** Binding aur activation ko alag-alag samjho.
+**Exam clue:** Binding and activation are different processes.
 
 **▶️ Related topic MCQ/lecture lead:** [Pharmacy India — Drug Inspector Cracker Series, Part 2](https://www.youtube.com/watch?v=TcWjnGwIU6M). Description explicitly lists receptor types, agonists, antagonists, partial/inverse agonists, spare receptors, signaling and MCQs. Pharmacy exam level, mixed lecture/practice, not nursing-specific dedicated item verification. Playback and exact coverage pending.
 
@@ -40,19 +40,19 @@
 - **C.** Partial agonist with lower maximal response
 - **D.** Full agonist
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Full agonist**
 
-- **A. Kyun galat hai:** Neutral antagonist receptor occupy karke agonist ka access block kar sakta hai, lekin khud receptor activation produce nahi karta. Given ligand maximum activation karta hai.
+- **A. Why incorrect:** A neutral antagonist may occupy a receptor and block access by an agonist without activating the receptor itself. The described ligand produces maximum activation.
 
-- **B. Kyun galat hai:** Inverse agonist constitutively active receptor ki basal activity reduce karta hai. Reference maximum positive response is definition se match nahi karta.
+- **B. Why incorrect:** An inverse agonist lowers basal activity in a receptor that is active without a ligand. The reference maximum positive response does not fit this definition.
 
-- **C. Kyun galat hai:** Partial agonist same system mein full agonist se lower maximum response produce karta hai. Question explicitly reference maximum achieve hone ki baat karta hai.
+- **C. Why incorrect:** A partial agonist produces a lower maximum than the full agonist in the same system. The question states that the reference maximum is achieved.
 
-- **D. Kyun sahi hai:** Full agonist receptor activate karke us measured system ka reference maximum response achieve kar sakta hai. Classification tissue aur response ke context mein samajhna chahiye.
+- **D. Why correct:** A full agonist activates receptors to produce the reference maximum response in the measured system. Interpret the classification in the context of the tissue and response.
 
-**Exam clue:** Maximum response ko same tissue system ke context mein compare karo.
+**Exam clue:** Compare maximum responses within the same tissue system.
 
 **▶️ Related topic MCQ/lecture lead:** [Pharmacy India — Drug Inspector Cracker Series, Part 2](https://www.youtube.com/watch?v=TcWjnGwIU6M). Description explicitly lists receptor types, agonists, antagonists, partial/inverse agonists, spare receptors, signaling and MCQs. Pharmacy exam level, mixed lecture/practice, not nursing-specific dedicated item verification. Playback and exact coverage pending.
 
@@ -67,19 +67,19 @@
 - **C.** Complete absence of receptor binding
 - **D.** Reduced oral absorption
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Lower intrinsic efficacy in that system**
 
-- **A. Kyun sahi hai:** Partial agonist receptor bind kar sakta hai, lekin activation ki ability full agonist ke comparison mein lower ho sakti hai. High occupancy ke bawajood response lower rehna efficacy ka difference dikhata hai.
+- **A. Why correct:** A partial agonist can bind the receptor but activate it less effectively than a full agonist. A lower maximum despite high occupancy shows a difference in efficacy.
 
-- **B. Kyun galat hai:** Occupancy already nearly complete hai. Affinity lower ho sakti hai, lekin high occupancy par lower maximum response ko sirf binding weakness se explain nahi kar sakte.
+- **B. Why incorrect:** Occupancy is already nearly complete. Affinity can differ, but weaker binding alone does not explain the lower maximum response at high occupancy.
 
-- **C. Kyun galat hai:** Experiment nearly complete occupancy report karta hai. Isliye binding absent hone ka option direct finding ke against hai.
+- **C. Why incorrect:** Nearly complete occupancy is reported, so absent binding contradicts the finding.
 
-- **D. Kyun galat hai:** Yeh receptor experiment hai, oral administration nahi. Absorption ka difference measured maximal receptor response ka appropriate explanation nahi hai.
+- **D. Why incorrect:** This is a receptor experiment rather than oral administration. Absorption differences do not explain the measured maximum receptor response.
 
-**Exam clue:** High occupancy ka matlab high efficacy zaroori nahi hai.
+**Exam clue:** High receptor occupancy does not necessarily mean high efficacy.
 
 **▶️ Related topic MCQ/lecture lead:** [Pharmacy India — Drug Inspector Cracker Series, Part 2](https://www.youtube.com/watch?v=TcWjnGwIU6M). Description explicitly lists receptor types, agonists, antagonists, partial/inverse agonists, spare receptors, signaling and MCQs. Pharmacy exam level, mixed lecture/practice, not nursing-specific dedicated item verification. Playback and exact coverage pending.
 
@@ -94,19 +94,19 @@
 - **C.** It may decrease because the partial agonist activates occupied receptors less effectively
 - **D.** It must remain identical because receptor occupancy remains high
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. It may decrease because the partial agonist activates occupied receptors less effectively**
 
-- **A. Kyun galat hai:** Dono ligands receptor activate kar sakte hain, lekin same binding sites ke liye competition hai. Effects ko simply add karke increase guarantee nahi kar sakte.
+- **A. Why incorrect:** Both ligands may activate receptors, but they compete for the same sites. Simply adding their effects does not guarantee an increase.
 
-- **B. Kyun galat hai:** Partial agonist ki efficacy zero nahi hoti. Woh lower positive response produce kar sakta hai, isliye complete suppression necessarily nahi hogi.
+- **B. Why incorrect:** A partial agonist has more than zero efficacy and may produce a lower positive response. Complete suppression is not required.
 
-- **C. Kyun sahi hai:** Partial agonist khud kuch response deta hai, lekin full agonist ko replace karne par overall activation kam ho sakti hai. Isi wajah se context ke hisaab se partial agonist functional antagonist jaisa behave kar sakta hai.
+- **C. Why correct:** A partial agonist produces some response, but replacing a full agonist can lower overall activation. Depending on context, it can behave like a functional antagonist.
 
-- **D. Kyun galat hai:** Same occupancy par response ligand ki efficacy ke hisaab se different ho sakta hai. Sirf occupied receptors count karke response predict nahi karte.
+- **D. Why incorrect:** At the same occupancy, response can differ with ligand efficacy. Counting occupied receptors alone cannot predict the response.
 
-**Exam clue:** Partial agonist full agonist ko replace kare toh response kam ho sakta hai.
+**Exam clue:** Replacing a full agonist with a partial agonist may reduce the response.
 
 **▶️ Related topic MCQ/lecture lead:** [Pharmacy India — Drug Inspector Cracker Series, Part 2](https://www.youtube.com/watch?v=TcWjnGwIU6M). Description explicitly lists receptor types, agonists, antagonists, partial/inverse agonists, spare receptors, signaling and MCQs. Pharmacy exam level, mixed lecture/practice, not nursing-specific dedicated item verification. Playback and exact coverage pending.
 
@@ -121,19 +121,19 @@
 - **C.** Inverse agonist
 - **D.** Partial agonist with positive efficacy
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Inverse agonist**
 
-- **A. Kyun galat hai:** Neutral antagonist agonist ko block kar sakta hai, lekin ideal model mein basal constitutive activity ko khud change nahi karta. Yahan basal signal actively reduce hua hai.
+- **A. Why incorrect:** A neutral antagonist can block an agonist but in an ideal model does not itself alter basal constitutive activity. Here the basal signal decreased.
 
-- **B. Kyun galat hai:** Full agonist receptor signaling ko positive direction mein activate karta hai. Baseline se neeche activity le jana inverse agonist ka feature hai.
+- **B. Why incorrect:** A full agonist activates receptor signaling in the positive direction. Lowering activity below baseline is associated with an inverse agonist.
 
-- **C. Kyun sahi hai:** Kuch receptors ligand ke bina bhi basal activity show karte hain. Inverse agonist inactive receptor state ko favor karke is activity ko kam karta hai, jo neutral blockade se alag hai.
+- **C. Why correct:** Some receptors show basal activity without a ligand. An inverse agonist favors an inactive receptor state and reduces this activity, unlike neutral blockade.
 
-- **D. Kyun galat hai:** Positive partial agonist full agonist se kam activation de sakta hai. Basal signal reduce karne wala finding positive partial agonism se distinct hai.
+- **D. Why incorrect:** A positive partial agonist can cause less activation than a full agonist. Reducing basal signaling is distinct from positive partial agonism.
 
-**Exam clue:** Basal activity se neeche response inverse agonism ka clue hai.
+**Exam clue:** A response below basal activity suggests inverse agonism.
 
 **▶️ Related topic MCQ/lecture lead:** [Pharmacy India — Drug Inspector Cracker Series, Part 2](https://www.youtube.com/watch?v=TcWjnGwIU6M). Description explicitly lists receptor types, agonists, antagonists, partial/inverse agonists, spare receptors, signaling and MCQs. Pharmacy exam level, mixed lecture/practice, not nursing-specific dedicated item verification. Playback and exact coverage pending.
 
@@ -148,19 +148,19 @@
 - **C.** A reduced maximum that can never be restored at any agonist concentration
 - **D.** An unchanged curve despite substantial antagonist occupancy
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. A rightward shift with a preserved achievable maximum**
 
-- **A. Kyun galat hai:** Competition ki wajah se same response ke liye usually zyada agonist chahiye. Leftward shift increased apparent potency dikhati, jo expected direction ke opposite hai.
+- **A. Why incorrect:** Competition usually means more agonist is needed for the same response. A left shift would indicate greater apparent potency, the opposite of the expected direction.
 
-- **B. Kyun sahi hai:** Competitive antagonist same binding site par competition karta hai. Sufficient agonist concentration antagonist ko outcompete kar sakti hai, isliye ideal model mein higher concentration chahiye lekin maximum preserved reh sakta hai.
+- **B. Why correct:** A competitive antagonist competes for the same binding site. Enough agonist may outcompete it, so a greater concentration is required while the maximum may be preserved under ideal conditions.
 
-- **C. Kyun galat hai:** Insurmountable blockade mein maximum reduce ho sakta hai. Question reversible equilibrium competition specify karta hai, jisme sufficient agonist ideal conditions mein response restore kar sakti hai.
+- **C. Why incorrect:** Insurmountable blockade may lower the maximum. The question specifies reversible competition at equilibrium, where enough agonist can restore the response in ideal conditions.
 
-- **D. Kyun galat hai:** Agar antagonist meaningful competition kar raha hai toh same agonist concentration par response change ho sakta hai. Ideal curve right shift hoti hai.
+- **D. Why incorrect:** Meaningful competition can change the response at the same agonist concentration. The ideal curve shifts to the right.
 
-**Exam clue:** Ideal reversible competition mein right shift aur preserved maximum yaad rakho.
+**Exam clue:** Ideal reversible competitive antagonism shifts the curve right while preserving the maximum.
 
 **▶️ Related topic MCQ/lecture lead:** [Pharmacy India — Drug Inspector Cracker Series, Part 2](https://www.youtube.com/watch?v=TcWjnGwIU6M). Description explicitly lists receptor types, agonists, antagonists, partial/inverse agonists, spare receptors, signaling and MCQs. Pharmacy exam level, mixed lecture/practice, not nursing-specific dedicated item verification. Playback and exact coverage pending.
 
@@ -175,19 +175,19 @@
 - **C.** The agonist must become orally more bioavailable
 - **D.** The original maximum cannot be fully restored while those receptors remain inactivated
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. The original maximum cannot be fully restored while those receptors remain inactivated**
 
-- **A. Kyun galat hai:** Reversible competitive blockade ko high agonist concentration overcome kar sakti hai. Irreversibly inactivated receptors mein same strategy necessarily work nahi karti.
+- **A. Why incorrect:** More agonist can overcome reversible competitive blockade. This strategy does not necessarily work for irreversibly inactivated receptors.
 
-- **B. Kyun galat hai:** Agonist concentration badhane se antagonist ki intrinsic chemical identity change nahi hoti. Receptor availability ka problem remain karta hai.
+- **B. Why incorrect:** Increasing agonist concentration does not change the antagonist's chemical identity. Receptor availability remains the problem.
 
-- **C. Kyun galat hai:** Experimental response receptor inactivation se limited hai. Oral absorption ka fraction is finding ka explanation nahi hai.
+- **C. Why incorrect:** The experimental response is limited by receptor inactivation. Oral absorption does not explain this finding.
 
-- **D. Kyun sahi hai:** Irreversible receptor inactivation se functional receptor population kam ho jaati hai. Receptor reserve absent ho toh extra agonist remaining receptors activate kar sakti hai, lekin unavailable receptors restore nahi kar sakti.
+- **D. Why correct:** Irreversible inactivation reduces the number of functional receptors. With no receptor reserve, additional agonist can activate the remaining receptors but cannot restore unavailable ones.
 
-**Exam clue:** Receptor reserve absent hone par inactivated receptors extra agonist se restore nahi hote.
+**Exam clue:** Without receptor reserve, adding agonist does not restore irreversibly inactivated receptors.
 
 **▶️ Related topic MCQ/lecture lead:** [Pharmacy India — Drug Inspector Cracker Series, Part 2](https://www.youtube.com/watch?v=TcWjnGwIU6M). Description explicitly lists receptor types, agonists, antagonists, partial/inverse agonists, spare receptors, signaling and MCQs. Pharmacy exam level, mixed lecture/practice, not nursing-specific dedicated item verification. Playback and exact coverage pending.
 
@@ -202,19 +202,19 @@
 - **C.** Absence of receptor-mediated action
 - **D.** A universal therapeutic index of 30
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Receptor reserve or spare receptors**
 
-- **A. Kyun sahi hai:** Signal amplification ki wajah se kuch tissues mein maximum response sab receptors occupy hone se pehle hi mil sakta hai. Remaining unoccupied receptors ko functional receptor reserve ke context mein samajhte hain.
+- **A. Why correct:** Signal amplification allows some tissues to reach maximum response before all receptors are occupied. The remaining unoccupied receptors illustrate functional receptor reserve.
 
-- **B. Kyun galat hai:** Desensitization repeated stimulation ke baad reduced response hai. Question low occupancy par strong maximum response describe karta hai, na ki responsiveness ka loss.
+- **B. Why incorrect:** Desensitization is a reduced response after repeated stimulation. The question describes a strong maximal response at low occupancy, not loss of responsiveness.
 
-- **C. Kyun galat hai:** Receptor occupancy aur response dono measured hain. Maximum response ke liye complete occupancy zaroori nahi, lekin receptor involvement absent nahi hai.
+- **C. Why incorrect:** Both receptor occupancy and response were measured. Full occupancy is not essential for maximum response, but receptor involvement is not absent.
 
-- **D. Kyun galat hai:** Therapeutic index population toxic aur effective dose estimates ka ratio hai. Receptor occupancy percentage directly therapeutic index nahi ban jaati.
+- **D. Why incorrect:** Therapeutic index compares estimates of toxic and effective doses in a population. The receptor occupancy percentage is not directly a therapeutic index.
 
-**Exam clue:** Maximum response ke liye har receptor occupy hona zaroori nahi hai.
+**Exam clue:** Maximum response does not always require every receptor to be occupied.
 
 **▶️ Related topic MCQ/lecture lead:** [Pharmacy India — Drug Inspector Cracker Series, Part 2](https://www.youtube.com/watch?v=TcWjnGwIU6M). Description explicitly lists receptor types, agonists, antagonists, partial/inverse agonists, spare receptors, signaling and MCQs. Pharmacy exam level, mixed lecture/practice, not nursing-specific dedicated item verification. Playback and exact coverage pending.
 
@@ -229,19 +229,19 @@
 - **C.** Irreversible receptor inactivator
 - **D.** Neutralizing chemical antidote
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Positive allosteric modulator**
 
-- **A. Kyun sahi hai:** Allosteric modulator receptor ke different site par bind karke receptor response change karta hai. Positive modulator agonist ka effect enhance karta hai, zaroori nahi ki alone strong activation de.
+- **A. Why correct:** An allosteric modulator binds at a different site on the receptor and changes its response. A positive modulator enhances an agonist's effect without necessarily strongly activating the receptor alone.
 
-- **B. Kyun galat hai:** Competitive orthosteric antagonist usual agonist binding site par compete karke agonist response kam karta hai. Yahan distinct site aur enhanced response diya hai.
+- **B. Why incorrect:** A competitive orthosteric antagonist competes at the usual agonist site and reduces its response. The question describes a different site and enhanced response.
 
-- **C. Kyun galat hai:** Irreversible inactivation functional receptors reduce kar sakti hai. Question agonist response enhance hone ki baat karta hai.
+- **C. Why incorrect:** Irreversible inactivation can reduce functional receptor numbers. The question describes an increase in the agonist response.
 
-- **D. Kyun galat hai:** Chemical neutralization mein drug ya toxin ke saath direct chemical interaction ho sakti hai. Yahan receptor ke separate site par modulation describe ho raha hai.
+- **D. Why incorrect:** Chemical neutralization may involve direct interaction with a drug or toxin. Here modulation occurs at a separate receptor site.
 
-**Exam clue:** Different binding site se response enhancement allosteric modulation ka clue hai.
+**Exam clue:** Response enhancement from a different binding site suggests allosteric modulation.
 
 **▶️ Related topic MCQ/lecture lead:** [Pharmacy India — Drug Inspector Cracker Series, Part 2](https://www.youtube.com/watch?v=TcWjnGwIU6M). Description explicitly lists receptor types, agonists, antagonists, partial/inverse agonists, spare receptors, signaling and MCQs. Pharmacy exam level, mixed lecture/practice, not nursing-specific dedicated item verification. Playback and exact coverage pending.
 
@@ -256,19 +256,19 @@
 - **C.** Gs-mediated stimulation of adenylyl cyclase and increased cAMP
 - **D.** Direct opening of a nicotinic acetylcholine receptor channel
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Gs-mediated stimulation of adenylyl cyclase and increased cAMP**
 
-- **A. Kyun galat hai:** Gi pathway adenylyl cyclase inhibit kar sakta hai. Beta-2 receptor ka classical coupling Gs hai, isliye yeh opposite signaling pattern hai.
+- **A. Why incorrect:** Gi signaling can inhibit adenylyl cyclase. The classical beta-2 coupling is Gs, so this would describe the opposite signaling pattern.
 
-- **B. Kyun galat hai:** Insulin receptor enzyme-linked receptor hai. Beta-2 adrenergic receptor G-protein-coupled family ka member hai.
+- **B. Why incorrect:** The insulin receptor is an enzyme-linked receptor, whereas beta-2 receptors belong to the G-protein-coupled receptor family.
 
-- **C. Kyun sahi hai:** Beta-2 receptor commonly Gs pathway se coupled hota hai. Adenylyl cyclase activate hone par cAMP increase hota hai, jo airway smooth muscle relaxation mein contribute karta hai.
+- **C. Why correct:** The beta-2 receptor is commonly coupled to Gs. Activating adenylyl cyclase raises cAMP, which contributes to airway smooth muscle relaxation.
 
-- **D. Kyun galat hai:** Nicotinic receptor ligand-gated ion channel hai. Beta-2 adrenergic signaling directly nicotinic channel opening se define nahi hoti.
+- **D. Why incorrect:** A nicotinic receptor is a ligand-gated ion channel. Beta-2 adrenergic signaling is not defined by direct opening of nicotinic channels.
 
-**Exam clue:** Beta-2 ka classic association Gs aur cAMP hai.
+**Exam clue:** Beta-2 receptors are classically associated with Gs and cAMP.
 
 **▶️ Related topic MCQ/lecture lead:** [Pharmacy India — Drug Inspector Cracker Series, Part 2](https://www.youtube.com/watch?v=TcWjnGwIU6M). Description explicitly lists receptor types, agonists, antagonists, partial/inverse agonists, spare receptors, signaling and MCQs. Pharmacy exam level, mixed lecture/practice, not nursing-specific dedicated item verification. Playback and exact coverage pending.
 
@@ -283,19 +283,19 @@
 - **C.** Direct binding of the agonist to nuclear DNA
 - **D.** Reduced adenylyl cyclase activity through Gi
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Reduced adenylyl cyclase activity through Gi**
 
-- **A. Kyun galat hai:** Gs adenylyl cyclase stimulate karta hai. Alpha-2 receptor ka usual exam association Gi hai, na ki beta-type Gs coupling.
+- **A. Why incorrect:** Gs stimulates adenylyl cyclase. The usual exam association for alpha-2 is Gi rather than beta-type Gs coupling.
 
-- **B. Kyun galat hai:** Insulin receptor tyrosine kinase pathway use karta hai. Alpha-2 receptor G-protein-coupled receptor hai.
+- **B. Why incorrect:** The insulin receptor uses tyrosine kinase signaling. Alpha-2 is a G-protein-coupled receptor.
 
-- **C. Kyun galat hai:** Alpha-2 receptor cell-surface signaling receptor hai. Nuclear transcription effects indirectly ho sakte hain, lekin direct DNA binding classical initial mechanism nahi hai.
+- **C. Why incorrect:** Alpha-2 is a cell-surface signaling receptor. Nuclear transcription effects may occur indirectly, but direct DNA binding is not the classical initial mechanism.
 
-- **D. Kyun sahi hai:** Alpha-2 receptor commonly Gi/o proteins se couple hota hai. Gi adenylyl cyclase inhibit kar sakta hai aur cAMP signaling reduce ho sakti hai. Tissue-specific effects mein other pathways bhi contribute karte hain.
+- **D. Why correct:** Alpha-2 receptors commonly couple to Gi/o proteins. Gi may inhibit adenylyl cyclase and reduce cAMP signaling. Other pathways may contribute to tissue-specific effects.
 
-**Exam clue:** Alpha-2 ka classic association Gi hai.
+**Exam clue:** Alpha-2 receptors are classically associated with Gi.
 
 **▶️ Related topic MCQ/lecture lead:** [Pharmacy India — Drug Inspector Cracker Series, Part 2](https://www.youtube.com/watch?v=TcWjnGwIU6M). Description explicitly lists receptor types, agonists, antagonists, partial/inverse agonists, spare receptors, signaling and MCQs. Pharmacy exam level, mixed lecture/practice, not nursing-specific dedicated item verification. Playback and exact coverage pending.
 
@@ -310,19 +310,19 @@
 - **C.** Gs acting only through increased cAMP
 - **D.** A ligand-gated chloride channel without any G protein
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Gq with IP3 and DAG signaling**
 
-- **A. Kyun galat hai:** Gi signaling ka classic association adenylyl cyclase inhibition hai. Alpha-1-mediated PLC activation ko Gq pathway explain karta hai, aur calcium completely disappear nahi hota.
+- **A. Why incorrect:** Gi is classically associated with adenylyl cyclase inhibition. Gq explains alpha-1-mediated phospholipase C activation, and calcium does not simply disappear.
 
-- **B. Kyun sahi hai:** Alpha-1 receptor commonly Gq/11 pathway se coupled hota hai. Phospholipase C membrane lipid se IP3 aur DAG generate karta hai. IP3 intracellular calcium mobilization mein help karta hai, jo contraction contribute kar sakta hai.
+- **B. Why correct:** Alpha-1 commonly couples to Gq/11. Phospholipase C produces IP3 and DAG from membrane lipids. IP3 helps mobilize intracellular calcium, which can contribute to contraction.
 
-- **C. Kyun galat hai:** Gs ka classic downstream target adenylyl cyclase hai. Question specifically phospholipase C aur alpha-1 receptor specify karta hai.
+- **C. Why incorrect:** The classical downstream target of Gs is adenylyl cyclase. The question specifically describes phospholipase C and alpha-1.
 
-- **D. Kyun galat hai:** Alpha-1 receptor GPCR hai. Direct ligand-gated chloride channel classification is receptor se match nahi karti.
+- **D. Why incorrect:** Alpha-1 is a GPCR, not a direct ligand-gated chloride channel.
 
-**Exam clue:** Alpha-1 ka classic association Gq, IP3 aur DAG hai.
+**Exam clue:** Alpha-1 receptors are classically associated with Gq, IP3 and DAG.
 
 **▶️ Related topic MCQ/lecture lead:** [Pharmacy India — Drug Inspector Cracker Series, Part 2](https://www.youtube.com/watch?v=TcWjnGwIU6M). Description explicitly lists receptor types, agonists, antagonists, partial/inverse agonists, spare receptors, signaling and MCQs. Pharmacy exam level, mixed lecture/practice, not nursing-specific dedicated item verification. Playback and exact coverage pending.
 
@@ -337,19 +337,19 @@
 - **C.** Receptor tyrosine kinase
 - **D.** G-protein-coupled muscarinic receptor
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Ligand-gated ion channel**
 
-- **A. Kyun sahi hai:** Nicotinic receptor ligand binding ke baad ion channel open karta hai. Cations membrane ke across move karte hain aur depolarization occur ho sakti hai, isliye response rapid hota hai.
+- **A. Why correct:** Binding of a ligand opens the nicotinic receptor's ion channel. Positively charged ions cross the membrane and can cause depolarization, allowing a rapid response.
 
-- **B. Kyun galat hai:** Steroid receptors gene transcription regulate kar sakte hain aur usually slower genomic response dete hain. Direct rapid ion conductance change is family ka typical mechanism nahi hai.
+- **B. Why incorrect:** Steroid receptors can regulate gene transcription and often produce slower genomic effects. Rapid changes in ion conductance are not their typical direct mechanism.
 
-- **C. Kyun galat hai:** Tyrosine kinase receptors phosphorylation cascades initiate karte hain. Neuromuscular nicotinic receptor directly channel gate karta hai.
+- **C. Why incorrect:** Tyrosine kinase receptors start phosphorylation pathways. The neuromuscular nicotinic receptor directly gates an ion channel.
 
-- **D. Kyun galat hai:** Muscarinic acetylcholine receptors GPCR hote hain. Neuromuscular junction ka specified nicotinic receptor ionotropic hai, isliye dono acetylcholine receptors ko confuse nahi karna chahiye.
+- **D. Why incorrect:** Muscarinic acetylcholine receptors are GPCRs. The specified nicotinic receptor at the neuromuscular junction is an ion-channel receptor; do not confuse the two.
 
-**Exam clue:** Nicotinic aur muscarinic acetylcholine receptors alag families hain.
+**Exam clue:** Nicotinic and muscarinic acetylcholine receptors belong to different families.
 
 **▶️ Related topic MCQ/lecture lead:** [Pharmacy India — Drug Inspector Cracker Series, Part 2](https://www.youtube.com/watch?v=TcWjnGwIU6M). Description explicitly lists receptor types, agonists, antagonists, partial/inverse agonists, spare receptors, signaling and MCQs. Pharmacy exam level, mixed lecture/practice, not nursing-specific dedicated item verification. Playback and exact coverage pending.
 
@@ -364,19 +364,19 @@
 - **C.** A receptor without any intracellular signaling capacity
 - **D.** Receptor tyrosine kinase
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Receptor tyrosine kinase**
 
-- **A. Kyun galat hai:** Direct ligand-gated channel membrane ion movement control karta hai. Insulin signaling ka primary receptor mechanism phosphorylation cascade hai.
+- **A. Why incorrect:** A direct ligand-gated channel controls movement of ions across a membrane. Insulin's primary receptor mechanism is a phosphorylation pathway.
 
-- **B. Kyun galat hai:** Insulin peptide hormone hai aur membrane receptor ke through act karta hai. Classical steroid receptor ki tarah cell ke andar directly receptor bind karna is mechanism ka first step nahi hai.
+- **B. Why incorrect:** Insulin is a peptide hormone acting through a membrane receptor. Direct binding to an intracellular receptor, as with classical steroid receptors, is not its initial step.
 
-- **C. Kyun galat hai:** Insulin receptor ke intracellular signaling pathways hi downstream metabolic response generate karte hain. Signaling absent ho toh described phosphorylation explain nahi hogi.
+- **C. Why incorrect:** Intracellular signaling from the insulin receptor generates downstream metabolic responses. Without signaling, the described phosphorylation would not occur.
 
-- **D. Kyun sahi hai:** Insulin receptor intrinsic tyrosine kinase activity rakhta hai. Ligand binding signaling proteins ki phosphorylation activate karti hai, jo glucose handling aur other metabolic effects regulate karti hai.
+- **D. Why correct:** The insulin receptor has intrinsic tyrosine kinase activity. Ligand binding activates phosphorylation of signaling proteins, regulating glucose handling and other metabolic effects.
 
-**Exam clue:** Insulin receptor ki intrinsic tyrosine kinase activity yaad rakho.
+**Exam clue:** The insulin receptor has intrinsic tyrosine kinase activity.
 
 **▶️ Related topic MCQ/lecture lead:** [Pharmacy India — Drug Inspector Cracker Series, Part 2](https://www.youtube.com/watch?v=TcWjnGwIU6M). Description explicitly lists receptor types, agonists, antagonists, partial/inverse agonists, spare receptors, signaling and MCQs. Pharmacy exam level, mixed lecture/practice, not nursing-specific dedicated item verification. Playback and exact coverage pending.
 
@@ -391,19 +391,19 @@
 - **C.** Physical dilution of inflammatory proteins in plasma
 - **D.** Direct competitive blockade of all adrenergic receptors
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Binding an intracellular receptor that regulates gene transcription**
 
-- **A. Kyun galat hai:** Ion channel opening rapid electrical effects de sakti hai. Gene expression change through glucocorticoid receptor ka mechanism usse different hai.
+- **A. Why incorrect:** Opening ion channels can cause rapid electrical effects. Gene expression changes through glucocorticoid receptors involve a different mechanism.
 
-- **B. Kyun sahi hai:** Glucocorticoid cell membrane cross karke intracellular receptor se bind kar sakta hai. Activated complex gene transcription ko regulate karta hai, isliye downstream protein changes mein time lag sakta hai.
+- **B. Why correct:** A glucocorticoid can cross the cell membrane and bind to an intracellular receptor. The activated complex regulates gene transcription, so downstream protein changes can take time.
 
-- **C. Kyun galat hai:** Dilution inflammatory protein concentration change kar sakti hai, lekin glucocorticoid ke receptor-mediated transcription effects ko explain nahi karti.
+- **C. Why incorrect:** Dilution can alter the concentration of inflammatory proteins but does not explain receptor-mediated transcription effects of glucocorticoids.
 
-- **D. Kyun galat hai:** Glucocorticoid ka described genomic action adrenergic blockade nahi hai. Nuclear receptor-mediated regulation relevant hai.
+- **D. Why incorrect:** The described genomic effect is not adrenergic blockade. Nuclear receptor-mediated regulation is relevant.
 
-**Exam clue:** Glucocorticoid ka genomic effect transcription regulation se related hai.
+**Exam clue:** Glucocorticoid genomic effects involve regulation of gene transcription.
 
 **▶️ Related topic MCQ/lecture lead:** [Pharmacy India — Drug Inspector Cracker Series, Part 2](https://www.youtube.com/watch?v=TcWjnGwIU6M). Description explicitly lists receptor types, agonists, antagonists, partial/inverse agonists, spare receptors, signaling and MCQs. Pharmacy exam level, mixed lecture/practice, not nursing-specific dedicated item verification. Playback and exact coverage pending.
 
@@ -418,19 +418,19 @@
 - **C.** Receptor desensitization or reduced coupling efficiency may be present
 - **D.** The agonist necessarily changed into a different drug
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Receptor desensitization or reduced coupling efficiency may be present**
 
-- **A. Kyun galat hai:** Downregulation commonly receptor number reduce hone ko describe karti hai. Given count unchanged hai, isliye specific numerical downregulation establish nahi hui.
+- **A. Why incorrect:** Downregulation commonly describes a reduction in receptor number. The given number is unchanged, so that form of downregulation is not established.
 
-- **B. Kyun galat hai:** Similar concentration par reduced response receptor signaling sensitivity se related ho sakta hai. Systemic availability increase is finding ka sole explanation nahi hai.
+- **B. Why incorrect:** Reduced response at a similar concentration may be due to changed receptor signaling sensitivity. Increased systemic availability does not explain the finding by itself.
 
-- **C. Kyun sahi hai:** Repeated exposure ke baad receptor phosphorylation ya signaling uncoupling se response reduce ho sakta hai even if receptor count unchanged hai. Isko functional desensitization ke context mein samajhte hain.
+- **C. Why correct:** Repeated exposure can reduce the response through receptor phosphorylation or separation from its usual signaling pathway even without changing receptor number. This is functional desensitization.
 
-- **D. Kyun galat hai:** Reduced response cellular adaptation ki wajah se ho sakta hai. Ligand ki chemical identity change hone ka evidence question mein nahi hai.
+- **D. Why incorrect:** Cellular adaptation can reduce response. The question gives no evidence of a chemical change in the ligand itself.
 
-**Exam clue:** Reduced coupling aur reduced receptor number ko ek hi cheez mat samjho.
+**Exam clue:** Reduced signaling efficiency and reduced receptor number are not the same.
 
 **▶️ Related topic MCQ/lecture lead:** [Pharmacy India — Drug Inspector Cracker Series, Part 2](https://www.youtube.com/watch?v=TcWjnGwIU6M). Description explicitly lists receptor types, agonists, antagonists, partial/inverse agonists, spare receptors, signaling and MCQs. Pharmacy exam level, mixed lecture/practice, not nursing-specific dedicated item verification. Playback and exact coverage pending.
 
@@ -445,19 +445,19 @@
 - **C.** Double the next dose before stopping in all patients
 - **D.** Abrupt withdrawal may cause rebound effects, so the discontinuation plan must be reviewed by the prescriber
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Abrupt withdrawal may cause rebound effects, so the discontinuation plan must be reviewed by the prescriber**
 
-- **A. Kyun galat hai:** Normal pulse medicine ka desired effect bhi ho sakta hai. Is finding se underlying disease resolved hona confirm nahi hota.
+- **A. Why incorrect:** A normal pulse may be the intended effect of the medicine. It does not establish that the underlying disease has resolved.
 
-- **B. Kyun galat hai:** Drug effect permanent hona necessary nahi hai. Medicine discontinue hone par blockade reduce ho sakti hai, aur rebound risk patient-specific hota hai.
+- **B. Why incorrect:** The effect need not be permanent. Blockade may lessen when the medicine is stopped, and rebound risk depends on the patient.
 
-- **C. Kyun galat hai:** Dose doubling withdrawal ko safely prevent karne ka universal method nahi hai. Excessive beta-blockade bradycardia aur hypotension cause kar sakti hai.
+- **C. Why incorrect:** Doubling the dose is not a universally safe way to prevent withdrawal. Excessive beta-blockade can cause slow heart rate and low blood pressure.
 
-- **D. Kyun sahi hai:** Chronic beta-blockade ke baad receptor sensitivity aur regulation change ho sakti hai. Abrupt cessation kuch patients mein tachycardia, angina ya other rebound effects trigger kar sakti hai. Nurse prescribed tapering ya alternative plan verify karwati hai.
+- **D. Why correct:** Chronic beta-blockade can change receptor sensitivity and regulation. Abrupt stopping can trigger tachycardia, angina or other rebound effects in some patients. Verify the prescribed tapering or alternative plan.
 
-**Exam clue:** Normal pulse dekhkar medicine apne aap stop nahi karni chahiye.
+**Exam clue:** A normal pulse is not a reason to independently stop medication.
 
 **YouTube MCQ practice: verification pending.** Clinical question-specific practice has not been verified.
 
@@ -472,19 +472,19 @@
 - **C.** Chemical antagonism
 - **D.** Pharmacokinetic induction of CYP enzymes as the immediate reversal mechanism
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Chemical antagonism**
 
-- **A. Kyun galat hai:** Protamine aur heparin ka neutralization beta receptor occupancy competition se explain nahi hota. Yeh chemically interacting molecules hain.
+- **A. Why incorrect:** Neutralizing heparin with protamine is not explained by competition at beta receptors. The molecules interact chemically.
 
-- **B. Kyun galat hai:** Insulin receptor glucose signaling se related hai. Heparin neutralization basal insulin signaling reduce karne ka mechanism nahi hai.
+- **B. Why incorrect:** The insulin receptor is involved in glucose signaling, not the neutralization of heparin through lowered basal insulin signaling.
 
-- **C. Kyun sahi hai:** Positively charged protamine negatively charged heparin se complex bana sakta hai aur anticoagulant activity neutralize karne mein help karta hai. Yeh direct chemical interaction hai, shared receptor competition nahi. Actual reversal dose aur monitoring protocol-specific hote hain.
+- **C. Why correct:** Positively charged protamine can form a complex with negatively charged heparin and help neutralize anticoagulant activity. This is direct chemical interaction, not competition for a shared receptor. Dose and monitoring depend on the reversal protocol.
 
-- **D. Kyun galat hai:** Enzyme induction metabolic activity change karti hai aur onset time lag sakta hai. Protamine ka primary immediate reversal direct heparin binding hai.
+- **D. Why incorrect:** Enzyme induction changes metabolic activity and can take time. Protamine's main immediate reversal mechanism is direct heparin binding.
 
-**Exam clue:** Protamine aur heparin ka direct complex chemical antagonism ka example hai.
+**Exam clue:** The direct complex of protamine and heparin is an example of chemical antagonism.
 
 **YouTube MCQ practice: verification pending.** Clinical question-specific practice has not been verified.
 
@@ -499,19 +499,19 @@
 - **C.** Chemical neutralization of histamine in plasma
 - **D.** Irreversible destruction of histamine receptors
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Physiological or functional antagonism**
 
-- **A. Kyun sahi hai:** Dono agents different receptors aur signaling pathways use karke opposing tissue responses produce karte hain. Isliye yeh functional antagonism hai, same receptor par direct competition nahi.
+- **A. Why correct:** The two agents use different receptors and signaling pathways to produce opposing tissue responses. This is functional antagonism, not direct competition at the same receptor.
 
-- **B. Kyun galat hai:** Histamine aur beta-2 agonist different receptor systems par act karte hain. Shared orthosteric site competition is example ki defining feature nahi hai.
+- **B. Why incorrect:** Histamine and a beta-2 agonist act at different receptors. Competing for a shared usual binding site is not the key feature here.
 
-- **C. Kyun galat hai:** Beta-2 agonist histamine ko directly bind karke neutralize karna zaroori nahi hai. Opposing smooth muscle responses tissue-level mechanism se explain hoti hain.
+- **C. Why incorrect:** A beta-2 agonist does not need to bind and neutralize histamine directly. Opposing smooth muscle effects explain the interaction at the tissue level.
 
-- **D. Kyun galat hai:** Relaxation ke liye histamine receptors permanently destroy karna required nahi hai. Separate beta-2 signaling opposing effect produce kar sakti hai.
+- **D. Why incorrect:** Relaxation does not require permanent destruction of histamine receptors. Separate beta-2 signaling can produce an opposing effect.
 
-**Exam clue:** Different receptors aur opposing tissue effects functional antagonism ka clue hai.
+**Exam clue:** Different receptors with opposing tissue effects illustrate functional antagonism.
 
 **▶️ Related topic MCQ/lecture lead:** [Pharmacy India — Drug Inspector Cracker Series, Part 2](https://www.youtube.com/watch?v=TcWjnGwIU6M). Description explicitly lists receptor types, agonists, antagonists, partial/inverse agonists, spare receptors, signaling and MCQs. Pharmacy exam level, mixed lecture/practice, not nursing-specific dedicated item verification. Playback and exact coverage pending.
 
@@ -526,19 +526,19 @@
 - **C.** A renal secretion interaction established by increased clearance
 - **D.** Proof that one drug completely prevents the other's receptor action
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Pharmacodynamic interaction with overlapping CNS and respiratory depressant effects**
 
-- **A. Kyun galat hai:** Question drug concentrations unchanged batata hai aur effects increased hain. Reduced absorption is observed interaction ka demonstrated explanation nahi hai.
+- **A. Why incorrect:** The question describes unchanged concentrations and increased effects. Reduced absorption does not explain the demonstrated interaction.
 
-- **B. Kyun sahi hai:** Dono medicines different mechanisms se CNS aur respiratory function depress kar sakti hain. Concentrations unchanged hone par bhi combined effect dangerous ho sakta hai. Nurse breathing, consciousness aur oxygenation assess karke urgent clinical response initiate karti hai.
+- **B. Why correct:** Both medicines can depress the central nervous system and breathing through different mechanisms. Their combined effect may be dangerous even with unchanged concentrations. Assess breathing, consciousness and oxygenation and start the urgent clinical response.
 
-- **C. Kyun galat hai:** Increased renal clearance usually exposure reduce kar sakti hai. Given unchanged concentrations aur overlapping depressant effects pharmacodynamic mechanism support karte hain.
+- **C. Why incorrect:** Increased kidney clearance would usually reduce exposure. Unchanged concentrations with overlapping depressant effects support a pharmacodynamic mechanism.
 
-- **D. Kyun galat hai:** Clinical effects enhance hue hain, cancel nahi. Complete receptor blockade ka evidence nahi hai aur combined respiratory depression ko urgently assess karna chahiye.
+- **D. Why incorrect:** The clinical effects increased rather than canceling. There is no evidence of complete receptor blockade. The combined breathing depression needs urgent assessment.
 
-**Exam clue:** Unchanged drug level ke bawajood combined effects dangerous ho sakte hain.
+**Exam clue:** Combined effects may be dangerous even if drug levels are unchanged.
 
 **YouTube MCQ practice: verification pending.** Clinical question-specific practice has not been verified.
 
