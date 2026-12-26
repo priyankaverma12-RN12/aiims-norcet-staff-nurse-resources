@@ -12,3 +12,7 @@ assert.equal(rows.length,1);assert.equal(rows[0].attempted,5);assert.equal(rows[
 assert.equal(x.timingLabel(null),'Not recorded');assert.equal(x.timingLabel(62000),'1m 2s');assert.equal(x.timingLabel(0),'0s');
 assert.equal(x.chapterRows(metrics,routine,outcomes,[],'2026-12-25')[0].averageMs,null);
 console.log('Learning insights tests passed');
+
+const concept='Chapters/Nursing-Foundations/Concepts/01-Clinical-Judgment.md', practice='Chapters/Nursing-Foundations/MCQs/01-Clinical-Judgment-20-MCQs.md';const res={resources:{[concept]:{type:'Theory',title:'Clinical judgment'},[practice]:{title:'Clinical judgment practice questions'}}};assert.equal(x.conceptForTopic(res,practice),concept);assert.equal(x.conceptForTopic({...res,resources:{...res.resources,[concept]:{type:'Study guide',title:'Clinical judgment'}}},practice),null);
+const gk='Chapters/General-Knowledge-and-Aptitude/MCQs/General.md';assert.equal(x.chooseChallenge({chapters:[{records:[{path:gk,category:'mcq',scoreable:6,questionKeys:keys}]}]},routine,'2026-12-25',null),null);
+const paper={path:'Mock-Tests/A.md',profile:'norcet-mains-practice',slots:160,scoreable:160,signature:'new'};const st={getItem:()=>JSON.stringify([{signature:'old',finishedAt:4,subjects:[{chapter:'A',correct:99,wrong:0,skipped:0}]},{signature:'new',finishedAt:3,subjects:[{chapter:'A',correct:3,wrong:1,skipped:1,activeMs:6000,activeMsPartial:true}]}])};assert.deepEqual(x.masterSubjects({masterSeries:{records:[paper]}},st),[{chapter:'A',correct:3,wrong:1,skipped:1,activeMs:6000,partial:true}]);
