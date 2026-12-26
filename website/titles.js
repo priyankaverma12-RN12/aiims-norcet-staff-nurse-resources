@@ -17,7 +17,8 @@ const historicalBankVersions=Object.freeze({
  "Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-01-120.md":"Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-01-120-v2.md",
  "Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-02-120.md":"Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-02-120-v2.md",
  "Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-03-120.md":"Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-03-120-v2.md",
- "Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-04-120.md":"Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-04-120-v2.md"
+ "Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-04-120.md":"Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-04-120-v2.md",
+ "Chapters/Endocrine-System/Mock-Tests/Endocrine-System-Mock-01-120.md":"Chapters/Endocrine-System/Mock-Tests/Endocrine-System-Mock-01-120-v2.md"
 });
 // Explicit preserved-objective count for each history-safe successor. Zero means wholly original replacement.
 const historicalBankExpectedOverlap=Object.freeze({
@@ -36,7 +37,8 @@ const historicalBankExpectedOverlap=Object.freeze({
  "Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-01-120.md":0,
  "Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-02-120.md":0,
  "Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-03-120.md":0,
- "Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-04-120.md":0
+ "Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-04-120.md":0,
+ "Chapters/Endocrine-System/Mock-Tests/Endocrine-System-Mock-01-120.md":0
 });
 function successorBankPath(p){return Object.hasOwn(historicalBankVersions,p)?historicalBankVersions[p]:null}
 function previousBankPath(p){return Object.keys(historicalBankVersions).find(k=>historicalBankVersions[k]===p)||null}

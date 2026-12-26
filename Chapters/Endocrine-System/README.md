@@ -1,30 +1,30 @@
-# 🧠 Endocrine System — Hamara Illustrated Complete Chapter
+# 🧠 Endocrine System — Complete Illustrated Chapter
 
-**Verified published inventory (29 November 2026 IST): 850 topic MCQs · 140 mock slots · 26 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46196214840) · [Browse all MCQ banks](MCQs/).
+**Historical verified published inventory (29 November 2026 IST): 850 topic MCQs · 140 mock slots · 26 reported PYQ slots.** [Production verification](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/actions/runs/46196214840) · [Browse all MCQ banks](MCQs/).
 
 The totals include all catalogued banks; earlier named practice packages and progress notes below are retained as historical records, not the overall inventory. Availability does not imply learner completion or independent clinical certification.
 
 ## 🎯 New NORCET-level practice — 52 original questions
 
-Pehle concept padho, phir topic-wise questions solve karo. Mock mein pehle saare 20 questions attempt karo. Answers baad mein kholo. Ye naye questions hain aur abhi attempt nahi hue hain.
+Read the concepts, then solve topic-wise questions. Attempt all 20 mock questions before opening the answers. These were new questions when that practice set was published.
 
 | Practice | Questions | Open file |
 |---|---:|---|
 | Topic-wise clinical and numerical MCQs | 32 | [Advanced topic-wise bank](MCQs/Endocrine-Advanced-Topic-Wise-32.md) |
 | Mixed clinical mock | 20 | [20-question clinical mock](MCQs/Endocrine-Clinical-Mock-20.md) |
 
-**Dhyan de:** English questions aur options, Medium/Difficult level, hidden answers, simple Hinglish mein correct aur har wrong option ka reason. Ye original practice hai, official Previous Year Questions nahi. Purane questions preserve kiye gaye hain. Similar important concepts alag case mein revise ho sakte hain.
+**Note:** English questions and options, medium/difficult level and hidden explanations for the correct and incorrect options. This older set is original practice, not official previous-year questions. Earlier questions are preserved; similar important concepts may be covered in distinct clinical scenarios.
 
 
 ![Endocrine glands overview](Assets/gland-map.svg)
 
 **AIIMS NORCET 12 · PGIMER · HP Staff Nurse / HPRCA · CHO / Community Nursing**  
-**Study-ready, not yet marked studied or attempted.** Easy Roman Hinglish concepts, English MCQs, hidden answers.
+**Study-ready.** Concepts, English MCQs and hidden answers. Older teaching content is being converted to plain English; current new mock explanations use plain English.
 
 🔴 **VERY HIGH** — diabetes, DKA/HHS, insulin, thyroid emergencies, DI/SIADH, calcium and adrenal crisis.  
 🟠 **HIGH** — pituitary, thyroid, parathyroid, adrenal physiology, investigations and surgery.  
 🟡 **IMPORTANT** — bone/mineral disorders, reproductive crossovers, other hormones, MEN and community programmes.  
-🟢 **FOUNDATION** — gland location, hormones, feedback. Priority labels study estimates hain, official weightage nahi.
+🟢 **FOUNDATION** — gland location, hormones, feedback. Priority labels are study estimates, not official exam weightings.
 
 ## 📖 Start here
 | Study part | Open |
@@ -53,7 +53,7 @@ Pehle concept padho, phir topic-wise questions solve karo. Mock mein pehle saare
 | 7 | [Hypoglycemia, DKA and HHS](Concepts/07-Hypoglycemia-DKA-HHS.md) | 🔴 Very High | Clinical signs, emergency sequence, criteria, osmolality, potassium safety, monitoring |
 | 8 | [Diabetes complications, community and other hormones](Concepts/08-Diabetes-Complications-Community-Other-Hormones.md) | 🟠 High | Foot/eye/kidney care, NP-NCD, NIDDCP, GDM, PCOS, MEN and other endocrine organs |
 
-**Dhyan de:** 3–4 related topic groups per file; Part 1–8 are a recommended study order, not completed days. Original diagrams and clinical examples are embedded in relevant files.
+**Note:** 3–4 related topic groups per file; Part 1–8 are a recommended study order, not completed days. Original diagrams and clinical examples are embedded in relevant files.
 
 ## 🎯 Topic coverage and priority
 | Topic | Study focus |
@@ -114,4 +114,4 @@ More topic resources in [Master Guide](Concepts/Endocrine-System-Master-Guide.md
 
 
 ## Chapter-only long mock tests
-[Mock-Tests directory and practice plan](Mock-Tests/Endocrine-System-Mock-Test-Plan.md). Existing short mocks remain available in MCQs.
+[Mock 1 — Version 2: 120 original-exclusive nursing questions](Mock-Tests/Endocrine-System-Mock-01-120-v2.md) · [All chapter mock tests](Mock-Tests/Endocrine-System-Mock-Test-Plan.md) · [63 retained revision MCQs](MCQs/Endocrine-Retained-63-MCQs.md). The previous version remains available for historical attempts. Existing short mocks remain available in MCQs.

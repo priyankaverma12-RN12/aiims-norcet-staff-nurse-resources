@@ -153,6 +153,19 @@ for(const [legacy,current] of Object.entries(historicalBankVersions)){
  assert(!chapters.some(c=>c.records.some(x=>x.path===legacy)),'Historical bank must not inflate current inventory');
 }
 for(const [stem,count] of exclusiveVersionedStemCounts)assert.equal(count,1,'Fully exclusive successor stem repeats in active inventory: '+stem);
+
+// Endocrine Mock 01 uniquely retained 63 legacy questions; preserve every historic objective and exact retained option/key order.
+const endocrineLegacy=parseBank(fs.readFileSync(path.join(root,'Chapters/Endocrine-System/Mock-Tests/Endocrine-System-Mock-01-120.md'),'utf8')).items;
+const endocrineRetained=parseBank(fs.readFileSync(path.join(root,'Chapters/Endocrine-System/MCQs/Endocrine-Retained-63-MCQs.md'),'utf8')).items;
+const endocrineExact=(q)=>JSON.stringify([normalizeMissionStem(q.stem),q.options,q.key]);
+const endocrineLegacyKeys=new Set(endocrineLegacy.map(endocrineExact));
+assert.equal(bankSignature(endocrineLegacy),'bbd03a0f-120','Historical Endocrine bank signature');
+assert.equal(bankSignature(endocrineRetained),'591ab661-63','Retained Endocrine practice signature');
+assert.equal(endocrineRetained.length,63);
+assert.equal(new Set(endocrineRetained.map(endocrineExact)).size,63);
+assert(endocrineRetained.every(q=>endocrineLegacyKeys.has(endocrineExact(q))),'Retained items must have matching historical stems/options/keys');
+assert(endocrineLegacy.every(q=>missionStems.has(normalizeMissionStem(q.stem))),'Every historical Endocrine objective must remain active elsewhere');
+
 const curatedVideos=[["Nursing-Foundations","td6n7bkBW1I","theory","Fundamentals of Nursing — complete lecture (Pari Ma'am)","Fundamentals of Nursing","Chapters/Nursing-Foundations/Concepts/Nursing-Foundations-Video-and-Research-Guide.md","Public title and description reviewed; full playback not reviewed"],["Anatomy-and-Physiology","XRu9B06VJgY","mcq","Important anatomy and physiology questions for NORCET — Sneha E Medical Classes","Anatomy and physiology revision","Chapters/Anatomy-and-Physiology/README.md","Public title and description reviewed; full playback not reviewed"],["Anatomy-and-Physiology","XRu9B06VJgY","pyq","Anatomy and physiology — reported NORCET previous-year questions","Anatomy and physiology revision","Chapters/Anatomy-and-Physiology/README.md","Publisher description advertises previous-year questions; exact original questions unverified"]];
 for(const [chapter,id,kind,title,topic,source,evidence] of curatedVideos){assert(resources[source],'Video source chapter missing: '+source);const list=videoCatalog[chapter]||=[];if(!list.some(v=>v.id===id&&v.kind===kind&&v.source===source))list.push({id,kind,title,topic,source,url:'https://www.youtube.com/watch?v='+id,evidence});}
 // A video explicitly classified as question practice anywhere must not be filed as theory.

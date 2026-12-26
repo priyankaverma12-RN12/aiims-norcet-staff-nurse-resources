@@ -52,3 +52,7 @@ assert.equal(resourceMeta('Chapters/Respiratory-System/External-Practice-MCQs/')
 assert.equal(resourceMeta('Chapters/Respiratory-System/External-Practice-MCQs/README.md').type,'Resource index');
 assert.equal(resourceMeta('Chapters/Respiratory-System/External-Practice-MCQs/Respiratory-High-Yield-External-Test-03-30.md','Respiratory high-yield practice',30).type,'Imported practice');
 assert.equal(resourceMeta('Chapters/Respiratory-System/External-Practice-MCQs/New-Heights-Academy-External-Test-02-50-Answer-Companion.md','Answer companion',0).type,'Study guide');
+
+m=resourceMeta('Chapters/Endocrine-System/Mock-Tests/Endocrine-System-Mock-01-120.md','Endocrine System — Mock Test 1 (120 questions)',120);assert.equal(m.title,'Endocrine System — Mock Test 1 (Historical version)');assert.equal(m.type,'Historical practice bank');assert.equal(m.slots,0);
+m=resourceMeta('Chapters/Endocrine-System/Mock-Tests/Endocrine-System-Mock-01-120-v2.md','Endocrine System — Mock Test 1 (120 questions)',120);assert.equal(m.title,'Endocrine System — Mock Test 1 (Version 2)');assert.equal(m.type,'Mock test');assert.equal(m.slots,120);
+m=resourceMeta('Chapters/Endocrine-System/MCQs/Endocrine-Retained-63-MCQs.md','Endocrine System — 63 retained revision practice questions',63);assert.equal(m.type,'Topic MCQs');assert.equal(m.slots,63);
