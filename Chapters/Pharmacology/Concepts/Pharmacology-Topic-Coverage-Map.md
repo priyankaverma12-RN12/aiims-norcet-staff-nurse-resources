@@ -20,19 +20,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Dosage calculation
 
-5 mL mein 250 mg hai, toh 1 mL mein 50 mg hai. 375 mg ko 50 se divide karne par 7.5 mL milta hai. Nurse concentration aur dose dobara check karti hai.
+If 250 mg is contained in 5 mL, then each mL contains 50 mg. Dividing 375 mg by 50 mg/mL gives 7.5 mL. The nurse double-checks the concentration and dose.
 
 ### Adverse drug reaction
 
-Aminoglycoside antibiotics kuch patients mein ear aur kidney ko damage kar sakti hain. Tinnitus aur creatinine badhna warning signs hain. Nurse drug level aur renal review ke liye team ko batati hai.
+Aminoglycoside antibiotics can damage the ears and kidneys in some patients. Ringing in the ears and rising creatinine are warning signs. Inform the clinical team so drug levels and kidney function can be reviewed.
 
 ### Antidotes
 
-Opioid brain mein breathing ko slow kar sakta hai. Naloxone opioid receptors par drug ka effect reverse karne mein madad karta hai. Saans ka support aur repeat assessment bhi zaroori hai.
+Opioids can slow breathing through their actions in the brain. Naloxone helps reverse opioid effects at the receptors. Breathing support and repeated assessment are also important.
 
 ### Drug interaction
 
-Warfarin clot banne ki ability kam karta hai. Kuch antibiotics iska effect badha sakti hain. INR high ho toh bleeding risk badh sakta hai. Nurse bleeding signs check karke prescribed plan review karwati hai.
+Warfarin reduces the blood's ability to clot. Some antibiotics can increase its effect. A high INR can increase the risk of bleeding. Check for bleeding and arrange a review of the prescribed plan.
 
 ## Sources
 

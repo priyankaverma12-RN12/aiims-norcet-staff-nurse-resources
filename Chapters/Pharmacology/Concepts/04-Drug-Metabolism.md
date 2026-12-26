@@ -1,44 +1,50 @@
 # Pharmacology — Drug metabolism
 
-**Study-ready candidate, not studied.** Aaj hum dekhenge ki body medicine ko chemically kaise change karti hai aur nurse ko interactions aur toxicity ko samajhne mein is knowledge ki kyun zaroorat hoti hai.
+**Study-ready candidate, not studied.** This guide explains how the body changes a medicine chemically and why nurses need this knowledge to understand interactions and toxicity.
 
 [Chapter](../README.md) · [20 original MCQs](../MCQs/04-Drug-Metabolism-20-MCQs.md) · [Reported examination practice](../Previous-Year-Questions/04-Drug-Metabolism-Reported-Evidence.md)
 
-## Metabolism kya hota hai?
+<a name="metabolism-kya-hota-hai"></a>
 
-Drug metabolism ya biotransformation ka matlab hai enzymes medicine ke chemical structure ko change karte hain. Liver major site hai, lekin intestine aur other tissues bhi contribute kar sakte hain. Metabolism ka result inactive, active ya kabhi reactive metabolite ho sakta hai. Metabolite woh naya compound hai jo original drug ke chemical change se banta hai. Isliye metabolism ko sirf drug ka effect band karne wala process samajhna galat hai.
+## What is metabolism?
+
+Drug metabolism, or biotransformation, occurs when enzymes change the chemical structure of a medicine. The liver is the main site, but the intestine and other tissues can also contribute. Metabolism may produce an inactive, active or sometimes reactive metabolite. A metabolite is a new compound formed by a chemical change in the original drug. Metabolism does not simply mean turning off a drug's effect.
 
 ![Original drug metabolism pathways](../Assets/drug-metabolism-pathways.svg)
 
-## Phase I aur Phase II
+<a name="phase-i-aur-phase-ii"></a>
 
-Phase I mein oxidation, reduction aur hydrolysis jaise reactions hoti hain. Oxidation mein molecule ka oxidation state change hota hai, reduction mein opposite type ka change hota hai aur hydrolysis mein water ki help se chemical bond break ho sakta hai. Kai oxidation reactions CYP enzymes se hoti hain, lekin har Phase I reaction CYP-dependent nahi hoti.
+## Phase I and Phase II
 
-Phase II mein conjugation hoti hai. Iska matlab hai enzyme drug ya uske metabolite ke saath ek chemical group attach karta hai. Glucuronidation, sulfation, acetylation aur methylation is category ke examples hain. Conjugation aksar elimination ko facilitate karti hai, lekin har reaction ka effect identical nahi hota. Phase I pehle aur Phase II baad mein hona compulsory nahi hai. Suitable group pehle se available ho toh direct conjugation possible hai.
+Phase I includes reactions such as oxidation, reduction and hydrolysis. Oxidation changes a molecule's oxidation state, reduction involves the opposite type of change, and hydrolysis can break a chemical bond with the help of water. Many oxidation reactions involve CYP enzymes, but not all Phase I reactions depend on CYP.
 
-## CYP enzymes, induction aur inhibition
+Phase II involves conjugation, in which an enzyme attaches a chemical group to a drug or its metabolite. Glucuronidation, sulfation, acetylation and methylation are examples. Conjugation often helps elimination, but different reactions can have different effects. Phase I does not always need to occur before Phase II. If a suitable chemical group is already available, direct conjugation can occur.
 
-Cytochrome P450 enzymes ka ek family group hai. Kai microsomal CYP enzymes liver cells ke smooth endoplasmic reticulum mein present hote hain. Substrate woh molecule hai jise enzyme transform karta hai. Inducer enzyme expression ya activity badha sakta hai. Inhibitor enzyme activity reduce kar sakta hai.
+<a name="cyp-enzymes-induction-aur-inhibition"></a>
 
-Maan lo active drug A ek main enzyme se inactive form mein convert hoti hai. Agar koi second medicine us enzyme ko induce kare, toh same dose par drug A ka exposure kam ho sakta hai. Agar enzyme inhibit ho, toh exposure badh sakta hai. Lekin agar original drug ko active metabolite banane ke liye wahi enzyme chahiye, toh result different ho sakta hai. Isliye interaction ka direction drug-specific hai. Induction ka effect start aur stop hone mein time lag sakta hai. Adjusted regimen ko inducer band hone ke baad bhi review karna important hai.
+## CYP enzymes, induction and inhibition
+
+Cytochrome P450 is a family of enzymes. Many microsomal CYP enzymes are present in the smooth endoplasmic reticulum of liver cells. A substrate is the molecule that an enzyme transforms. An inducer may increase enzyme expression or activity; an inhibitor may decrease enzyme activity.
+
+Suppose a main enzyme converts active drug A into an inactive form. If another medicine induces that enzyme, exposure to drug A may decrease at the same dose. If the enzyme is inhibited, exposure may increase. However, the effect can differ if that enzyme is needed to produce an active metabolite from the original medicine. The direction of an interaction depends on the particular drug. Induction can take time to start or stop, so review an adjusted regimen after the inducer is discontinued.
 
 ## Clinical examples
 
-Rifampicin enzyme induction ke through combined hormonal contraception ki effectiveness kam kar sakti hai. Nurse patient ko interaction samjhati hai aur suitable alternative ya additional contraceptive method ke liye clinical team se review karwati hai. TB treatment apne aap stop nahi karna chahiye.
+Rifampicin can reduce the effectiveness of combined hormonal contraception by inducing enzymes. Explain the interaction and arrange a review with the clinical team for a suitable alternative or additional contraceptive method. Do not independently stop tuberculosis treatment.
 
-Clopidogrel ka active metabolite formation CYP2C19 par partly depend karta hai. Omeprazole aur esomeprazole is activation ko reduce kar sakti hain. Nurse medication list mein combination notice kare toh product-specific advice verify karke prescriber ya pharmacist ko batati hai. Antiplatelet treatment bina plan stop karna unsafe ho sakta hai.
+Formation of clopidogrel's active metabolite partly depends on CYP2C19. Omeprazole and esomeprazole can reduce this activation. If this combination appears in the medication list, verify product-specific advice and inform the prescriber or pharmacist. Stopping antiplatelet treatment without a plan may be unsafe.
 
-Grapefruit kuch sensitive oral medicines ki intestinal CYP3A4 metabolism inhibit kar sakta hai. Har medicine ke saath effect same nahi hota. Codeine ke case mein CYP2D6 genetic variation active morphine exposure affect kar sakta hai. Ultrarapid metabolizers mein serious breathing depression ka risk hota hai. Prescribed drug aur genetic finding ka prompt clinical review chahiye.
+Grapefruit can inhibit intestinal CYP3A4 metabolism of some sensitive oral medicines. The effect varies by drug. For codeine, CYP2D6 genetic variation can affect exposure to active morphine. Very fast metabolizers have a risk of serious breathing depression. The prescribed medicine and genetic finding need prompt clinical review.
 
-Phenytoin metabolism saturation ke paas nonlinear ho sakta hai. Is wajah se chhoti dose increase bhi disproportionate concentration rise la sakti hai. Nurse prescribed monitoring aur neurological signs ko check karti hai aur dose change independently nahi karti.
+Phenytoin metabolism can become nonlinear near saturation. Even a small dose increase can then cause a disproportionately large rise in concentration. Follow prescribed monitoring and check neurological signs; do not independently change the dose.
 
 ## Metabolic safety and organ function
 
-Paracetamol ka major hissa usual conditions mein glucuronidation aur sulfation se handle hota hai. Chhota hissa reactive metabolite banata hai jise glutathione detoxify karne mein help karta hai. Agar patient multiple combination products use kar raha ho aur excess exposure possible ho, toh nurse product names, timing aur total dose history collect karti hai aur urgent poisoning assessment arrange karti hai. Patient ka initially theek feel karna liver injury ko exclude nahi karta.
+Under usual conditions, most paracetamol is handled through glucuronidation and sulfation. A small fraction forms a reactive metabolite that glutathione helps detoxify. When a patient uses multiple combination products and excess exposure is possible, record product names, timing and total dose history and arrange urgent poisoning assessment. Feeling well at first does not rule out liver injury.
 
-Newborn ke kuch metabolic pathways immature hote hain. Adult dosing rule ko directly apply nahi karte. High hepatic extraction drug ki systemic clearance liver blood flow se influence ho sakti hai. Severe perfusion change mein clinical team ko updated condition batani chahiye. Isoniazid ke dauraan persistent nausea, fatigue aur dark urine possible hepatitis ke warning signs hain. Nurse urgent clinical assessment aur applicable TB program instructions follow karti hai.
+Some metabolic pathways in newborns are immature, so adult dosing rules should not be applied directly. Liver blood flow can influence systemic clearance of a drug with high hepatic extraction. Report severe changes in blood flow to the clinical team. During isoniazid treatment, persistent nausea, fatigue and dark urine may be warning signs of hepatitis. Arrange urgent clinical assessment and follow the applicable tuberculosis program instructions.
 
-Herbal products bhi interactions kar sakte hain. St. John's wort jaise product ke saath prescribed drug list review karni chahiye. Drug monitoring mein parent aur active metabolite ke results ko appropriate ranges, sample timing aur clinical signs ke saath interpret karna chahiye.
+Herbal products can also interact with medicines. Review the patient's prescribed medicines when products such as St. John's wort are used. During drug monitoring, interpret levels of the original drug and active metabolites using the relevant ranges, sample timing and clinical signs.
 
 ## Video resources
 

@@ -18,19 +18,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Transmission precautions
 
-TB ke germs chhote particles ke through hawa mein travel kar sakte hain. Isliye staff ko suitable respirator aur airborne precautions follow karne hote hain.
+TB bacteria can travel through the air in small particles. Staff should use an appropriate respirator and follow airborne precautions.
 
 ### Sterilization
 
-Sterilization ka matlab microbial life aur spores ko bhi khatam karna hai. Heat-resistant instruments ke liye validated steam cycle useful hoti hai.
+Sterilization means destroying microorganisms, including spores. A validated steam cycle is useful for heat-resistant instruments.
 
 ### Needlestick exposure
 
-Used needle se blood-borne infection ka risk ho sakta hai. Nurse site wash karti hai aur jaldi report karti hai taaki HIV, HBV aur HCV exposure ka assessment ho sake.
+A used needle can transmit blood-borne infection. Wash the site and report the exposure promptly so HIV, HBV and HCV risks can be assessed.
 
 ### Biomedical waste
 
-Contaminated recyclable plastic ko Indian biomedical waste rules mein red category mein segregate kiya jaata hai. Isse treatment aur recycling ka safe process follow ho sakta hai.
+Under Indian biomedical waste rules, contaminated recyclable plastic is segregated in the red category. This allows appropriate treatment and safe recycling.
 
 ## Sources
 

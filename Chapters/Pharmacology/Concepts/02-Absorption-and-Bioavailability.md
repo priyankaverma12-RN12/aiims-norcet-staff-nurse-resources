@@ -1,38 +1,44 @@
 # Pharmacology — Absorption and bioavailability
 
-**Study-ready candidate, not studied.** Jab nurse medicine administer karti hai, toh uska effect sirf dose par depend nahi karta. Medicine ko body mein kis raaste se diya gaya, uski formulation kya hai aur patient ki condition kaisi hai, yeh sab matter karte hain.
+**Study-ready candidate, not studied.** A medicine's effect depends on more than the dose. The route, formulation and patient's condition all matter.
 
 [Chapter](../README.md) · [20 original MCQs](../MCQs/02-Absorption-and-Bioavailability-20-MCQs.md) · [Evidence](../Previous-Year-Questions/02-Absorption-and-Bioavailability-Evidence.md)
 
-## Absorption ka mechanism
+<a name="absorption-ka-mechanism"></a>
 
-Absorption ka matlab hai administration site se systemic blood ki taraf drug ka movement. Oral tablet ko pehle release aur dissolve hona pad sakta hai. Uske baad dissolved medicine intestine ki epithelial barrier ko cross karti hai. Passive diffusion mein molecules concentration gradient ke along move karte hain. Carrier-mediated transport mein proteins drug movement mein help kar sakte hain. Kuch efflux transporters drug ko cell se wapas gut lumen ki taraf bhejte hain.
+## How absorption works
+
+Absorption is the movement of a drug from the administration site toward the systemic circulation. An oral tablet may first need to release and dissolve the drug. The dissolved medicine then crosses the intestinal lining. In passive diffusion, molecules move along a concentration gradient. In carrier-mediated transport, proteins may help move the drug. Some efflux transporters send a drug from the cell back into the gut.
 
 ![Original schematic comparing drug absorption and systemic availability](../Assets/absorption-bioavailability.svg)
 
-Chhoti aant ka surface area bahut bada hota hai. Isi wajah se kai oral drugs ka major absorption yahin hota hai. Stomach ka pH weak acid aur weak base ki ionization ko influence karta hai, lekin pH se alone major absorption site decide nahi kar sakte. Drug solubility, formulation, mucosal surface, local perfusion, transit aur transporters bhi matter karte hain.
+The small intestine has a very large surface area, which is why many oral drugs are mainly absorbed there. Stomach pH affects the ionization of weak acids and weak bases, but pH alone cannot identify the main site of absorption. Drug solubility, formulation, surface area, local blood flow, transit and transporters also matter.
 
-Gastric emptying slow ho jaaye toh medicine ko intestine tak pahunchne mein der ho sakti hai. Peak concentration ka time badal sakta hai, par total absorbed amount necessarily change nahi hota. Bowel resection ke baad kuch medicines ki uptake unpredictable ho sakti hai. Nurse response assess karti hai aur formulation aur dose plan review karwati hai.
+Slow stomach emptying may delay the arrival of medicine in the intestine. The time of peak concentration may change, but the total amount absorbed does not necessarily change. After bowel resection, absorption of some medicines may be unpredictable. Assess the response and arrange a review of the formulation and dose plan.
 
-## Bioavailability aur concentration-time graph
+<a name="bioavailability-aur-concentration-time-graph"></a>
 
-Bioavailability dose ka woh fraction hai jo unchanged form mein systemic circulation tak pahunchta hai. Absorption aur bioavailability related hain, lekin identical nahi hain. Drug intestinal wall cross karne ke baad presystemic metabolism mein lose ho sakti hai. IV route initial systemic bioavailability ka reference hai.
+## Bioavailability and the concentration-time graph
 
-AUC yani area under the concentration-time curve, measured exposure ko represent karta hai. Cmax peak concentration hai aur Tmax peak tak pahunchne ka time hai. Clinical effect peak se pehle start ho sakta hai. Same AUC ka matlab identical peak ya onset nahi hota.
+Bioavailability is the fraction of a dose that reaches systemic circulation unchanged. Absorption and bioavailability are related but are not identical. After crossing the intestinal wall, part of the drug can be lost through presystemic metabolism. The IV route is the reference for initial systemic bioavailability.
 
-Absolute oral bioavailability ko comparable linear conditions mein dose-normalized oral AUC ko dose-normalized IV AUC se divide karke estimate kar sakte hain. Example mein oral 200 mg se AUC 40 mg·h/L aur IV 100 mg se AUC 50 mg·h/L milti hai. Oral ratio 0.2 aur IV ratio 0.5 hai. Inko divide karke 100 se multiply karne par 40 percent milta hai. Yeh educational example hai, kisi medicine ko prescribe karne ke liye nahi hai.
+AUC (area under the concentration-time curve) represents measured drug exposure. Cmax is the peak concentration, and Tmax is the time needed to reach it. The clinical effect may begin before the peak. The same AUC does not necessarily mean the same peak or onset.
 
-## Formulation aur route ki nursing safety
+Under comparable linear conditions, absolute oral bioavailability can be estimated by dividing the dose-normalized oral AUC by the dose-normalized IV AUC. For example, an oral dose of 200 mg gives an AUC of 40 mg·h/L, and an IV dose of 100 mg gives an AUC of 50 mg·h/L. The oral ratio is 0.2 and the IV ratio is 0.5. Dividing these and multiplying by 100 gives 40 percent. This is an educational example, not a prescription recommendation.
 
-Enteric coating drug release ko stomach se aage delay karne ke liye designed hoti hai. Modified-release products bhi release speed change karte hain, lekin dono terms ka meaning same nahi hai. Feeding tube mein medicine dene se pehle formulation, tube position, feed timing aur compatibility verify karni chahiye. Nurse pharmacist aur local protocol ki help leti hai.
+<a name="formulation-aur-route-ki-nursing-safety"></a>
 
-Topical aur inhaled products ka purpose local effect ho sakta hai, lekin systemic absorption possible hai. Skin condition, formulation aur application area affect kar sakte hain. Fentanyl patch ki application site par external heat avoid karna chahiye kyunki product label increased absorption aur serious overdose ke risk ke baare mein warn karta hai. Actual care prescribed instructions ke hisaab se hoti hai.
+## Formulation and route: nursing safety
 
-Conventional insulin preparation ko swallow karne se reliable systemic delivery nahi milti. Digestive degradation aur limited epithelial uptake iske important reasons hain. Route independently change nahi karna chahiye.
+Enteric coating is designed to delay drug release until beyond the stomach. Modified-release products also change the rate of release, but the two terms do not mean the same thing. Before administering medicine through a feeding tube, verify the formulation, tube position, feeding time and compatibility. Consult the pharmacist and local protocol.
+
+Topical and inhaled products may be intended for a local effect, but systemic absorption is possible. Skin condition, formulation and application area can affect absorption. Avoid external heat at the fentanyl patch application site because the product label warns that heat can increase absorption and the risk of serious overdose. Follow prescribed instructions for actual care.
+
+Swallowing conventional insulin does not provide reliable systemic delivery. Digestion of insulin and limited uptake through the intestinal lining are important reasons. Do not independently change the administration route.
 
 ## Food and medicine interaction
 
-Har drug par food ka same effect nahi hota. Kuch medicines food ke saath better absorb hoti hain aur kuch ki exposure kam ho sakti hai. Fexofenadine fruit juices ke saath lene par intestinal uptake kam ho sakti hai, isliye label paani ke saath lene ko kehta hai. Levothyroxine tablet aur calcium ya iron jaise interfering agents ke beech product labeling ke mutabik kam se kam chaar ghante ka gap rakha jaata hai. Patient ki complete medication list review karna helpful hai.
+Food does not affect every drug in the same way. Some medicines are better absorbed with food, while exposure to others may decrease. Fruit juice can reduce intestinal uptake of fexofenadine, so its label advises taking it with water. According to product labeling, separate levothyroxine tablets from interfering agents such as calcium or iron by at least four hours. Reviewing the patient's complete medication list is helpful.
 
 ## Videos
 

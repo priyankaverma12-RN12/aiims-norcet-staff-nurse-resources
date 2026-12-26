@@ -4,12 +4,12 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 - Reproductive anatomy and antenatal care
 - Pregnancy diagnosis
-- Physiological changes during pregnancy — [detailed concepts](03-Physiological-Changes-During-Pregnancy.md), [20 original MCQs](../MCQs/03-Physiological-Changes-During-Pregnancy-20-MCQs.md), [reported exam practice](../Previous-Year-Questions/03-Physiological-Changes-Reported-Exam-Practice.md). Combined overview publish ho chuka hai. Individual systems ki practice neeche allocate ki gayi hai.
-  - Cardiovascular, hematological aur respiratory adaptations: [expanded concepts](03B-Maternal-Cardiorespiratory-and-Hematological-Adaptations.md) · [30 prior original MCQs](../MCQs/03A-Maternal-Cardiovascular-and-Hematological-Changes-30-MCQs.md) · [19 additional MCQs and allocation table](../MCQs/03B-Maternal-Cardiorespiratory-and-Hematological-19-MCQs.md) · [respiratory reported evidence](../Previous-Year-Questions/03B-Maternal-Respiratory-Exam-Evidence.md). Har listed system ko 20 original questions allocate kiye gaye hain. Full clinical, video aur semantic audit pending hai.
-  - Renal adaptations: Overview Q12–Q14 aur [17 additional originals](../MCQs/03C-Maternal-Renal-Adaptations-17-MCQs.md) milkar 20 allocated slots hain. [Detailed concepts](03C-Maternal-Renal-and-Gastrointestinal-Adaptations.md#renal-adaptations) aur full evidence audit pending status dekhein.
-  - Gastrointestinal adaptations: Overview Q15–Q16 aur [18 additional originals](../MCQs/03D-Maternal-Gastrointestinal-Adaptations-18-MCQs.md) milkar 20 allocated slots hain. [Detailed concepts](03C-Maternal-Renal-and-Gastrointestinal-Adaptations.md#gastrointestinal-adaptations) aur [exam evidence gaps](../Previous-Year-Questions/03C-Maternal-Renal-GI-Exam-Evidence.md) dekhein.
-  - Endocrine adaptations: Overview Q17 aur [19 additional originals](../MCQs/03E-Maternal-Endocrine-Adaptations-19-MCQs.md) milkar 20 allocated slots hain. [Detailed concepts](03E-Maternal-Endocrine-Adaptations.md) aur [reported exam evidence](../Previous-Year-Questions/03E-Maternal-Endocrine-Exam-Evidence.md) dekhein.
-  - Breast adaptations: Overview Q18 aur [19 additional originals](../MCQs/03F-Maternal-Breast-Adaptations-19-MCQs.md) milkar 20 allocated slots hain. [Detailed concepts](03F-Maternal-Breast-Adaptations.md) aur [reported evidence](../Previous-Year-Questions/03F-Maternal-Breast-Exam-Evidence.md) dekhein.
+- Physiological changes during pregnancy — [detailed concepts](03-Physiological-Changes-During-Pregnancy.md), [20 original MCQs](../MCQs/03-Physiological-Changes-During-Pregnancy-20-MCQs.md), [reported exam practice](../Previous-Year-Questions/03-Physiological-Changes-Reported-Exam-Practice.md). The combined overview has been published. Practice questions for individual systems are allocated below.
+  - Cardiovascular, hematological and respiratory adaptations: [expanded concepts](03B-Maternal-Cardiorespiratory-and-Hematological-Adaptations.md) · [30 prior original MCQs](../MCQs/03A-Maternal-Cardiovascular-and-Hematological-Changes-30-MCQs.md) · [19 additional MCQs and allocation table](../MCQs/03B-Maternal-Cardiorespiratory-and-Hematological-19-MCQs.md) · [respiratory reported evidence](../Previous-Year-Questions/03B-Maternal-Respiratory-Exam-Evidence.md). Each listed system has 20 allocated original questions. Full clinical, video and semantic audit is pending.
+  - Renal adaptations: Overview Q12–Q14 and [17 additional originals](../MCQs/03C-Maternal-Renal-Adaptations-17-MCQs.md) make 20 allocated slots. See the [detailed concepts](03C-Maternal-Renal-and-Gastrointestinal-Adaptations.md#renal-adaptations) and the pending full evidence audit status.
+  - Gastrointestinal adaptations: Overview Q15–Q16 and [18 additional originals](../MCQs/03D-Maternal-Gastrointestinal-Adaptations-18-MCQs.md) make 20 allocated slots. See the [detailed concepts](03C-Maternal-Renal-and-Gastrointestinal-Adaptations.md#gastrointestinal-adaptations) and [exam evidence gaps](../Previous-Year-Questions/03C-Maternal-Renal-GI-Exam-Evidence.md).
+  - Endocrine adaptations: Overview Q17 and [19 additional originals](../MCQs/03E-Maternal-Endocrine-Adaptations-19-MCQs.md) make 20 allocated slots. See the [detailed concepts](03E-Maternal-Endocrine-Adaptations.md) and [reported exam evidence](../Previous-Year-Questions/03E-Maternal-Endocrine-Exam-Evidence.md).
+  - Breast adaptations: Overview Q18 and [19 additional originals](../MCQs/03F-Maternal-Breast-Adaptations-19-MCQs.md) make 20 allocated slots. See the [detailed concepts](03F-Maternal-Breast-Adaptations.md) and [reported evidence](../Previous-Year-Questions/03F-Maternal-Breast-Exam-Evidence.md).
   - Musculoskeletal adaptations: Overview Q19 plus [19 additional originals](../MCQs/03G-Maternal-Musculoskeletal-Adaptations-19-MCQs.md) = 20 allocated slots. [Detailed concepts](03G-Maternal-Musculoskeletal-and-Skin-Adaptations.md#1-musculoskeletal-adaptations--body-ka-changing-load).
   - Skin adaptations: Overview Q20 plus [19 additional originals](../MCQs/03H-Maternal-Skin-Adaptations-19-MCQs.md) = 20 allocated slots. [Detailed concepts](03G-Maternal-Musculoskeletal-and-Skin-Adaptations.md#2-skin-adaptations--pigment-blood-vessels-and-connective-tissue) · [reported evidence](../Previous-Year-Questions/03G-Maternal-Musculoskeletal-Skin-Exam-Evidence.md).
   - Nine systems: 180 allocated originals including overview Q01–Q20 once only. Current 20-question target achieved, not a completion of the larger independent audit or repository-wide 30–40 target. Next: fetal development, placenta and membranes.
@@ -62,19 +62,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Hypertensive disorders
 
-Magnesium sulfate seizures prevent karne mein help karta hai. Lekin level zyada ho toh reflexes aur saans kam ho sakti hain. Nurse infusion stop karke emergency assessment aur antidote protocol follow karti hai.
+Magnesium sulfate helps prevent seizures. Excessive levels can reduce reflexes and breathing. Stop the infusion and follow the emergency assessment and antidote protocol.
 
 ### Postpartum hemorrhage
 
-Delivery ke baad uterus contract hokar blood vessels ko press karta hai. Agar uterus soft aur relaxed rahe, toh bleeding ho sakti hai. Nurse PPH emergency response aur uterine assessment karti hai.
+After delivery, uterine contraction compresses blood vessels. If the uterus remains soft and relaxed, bleeding may occur. Assess the uterus and follow the postpartum hemorrhage emergency response.
 
 ### Fetal monitoring
 
-Late deceleration contraction ke baad fetal heart rate girne ka pattern hai. Placenta se baby ko oxygen kam milne ka doubt hota hai. Nurse maternal position, contraction pattern aur fetal status assess karke team ko batati hai.
+A late deceleration is a pattern in which the fetal heart rate falls after a contraction. It raises concern that the baby may receive less oxygen through the placenta. Assess maternal position, contraction pattern and fetal status and inform the team.
 
 ### Antepartum bleeding
 
-Placenta previa mein placenta cervix ke paas ho sakta hai. Digital examination se placenta disturb hokar severe bleeding badh sakti hai. Isliye placental location confirm hone tak exam avoid karte hain.
+With placenta previa, the placenta may be close to the cervix. A digital examination can disturb the placenta and increase severe bleeding. Avoid the examination until the placental location has been confirmed.
 
 ## Sources
 [Indian Nursing Council curriculum](https://thc.nic.in/Central%20Governmental%20Regulations/Indian%20Nursing%20Council%20%28Revised%20Regulations%20and%20Curriculum%20For%20B.Sc.%28Nursing%29%20%28Program%29%20Regulations%2C2020..pdf) · [AIIMS NORCET 10 official notice](https://www.aiimsraipur.edu.in/upload/vacancies/69a2c1a491171_Advertisement%20for%20NORCET%2010.pdf) · [NORCET 11 notice copy](https://dshelpingforever.co.in/wp-content/uploads/2026/07/AIIMS-NORCET-11-Recruitment-2026-Notification-PDF.pdf) · [OpenStax nursing textbooks](https://www2.openstax.org/nursing-2026)

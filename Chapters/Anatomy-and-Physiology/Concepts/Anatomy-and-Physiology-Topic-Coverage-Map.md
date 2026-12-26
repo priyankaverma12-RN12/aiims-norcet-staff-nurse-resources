@@ -17,19 +17,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Cell physiology
 
-Sodium channels khulne par positive sodium ions cell ke andar jaate hain. Andar ka electrical charge less negative ho jaata hai. Ise depolarization kehte hain.
+When sodium channels open, positively charged sodium ions enter the cell. The electrical charge inside becomes less negative. This is called depolarization.
 
 ### Renal physiology
 
-Kidney filter se nikle fluid ka bada hissa proximal tubule mein blood mein wapas jaata hai. Isse body zaroori paani aur sodium bachati hai.
+Much of the fluid filtered by the kidneys returns to the blood from the proximal tubule. This allows the body to retain needed water and sodium.
 
 ### Nervous system
 
-Cerebellum movement ko smooth aur balanced rakhne mein help karta hai. Damage ho toh patient ko coordination aur walking mein dikkat ho sakti hai.
+The cerebellum helps keep movement smooth and balanced. Damage can cause problems with coordination and walking.
 
 ### Physiology of circulation
 
-Heart mein zyada blood aata hai toh muscle fibers thode stretch hote hain. Normal limits mein contraction stronger ho sakta hai aur stroke volume badh sakta hai.
+When more blood enters the heart, the heart muscle fibers stretch slightly. Within normal limits, the contraction can become stronger and stroke volume can increase.
 
 ## Sources
 

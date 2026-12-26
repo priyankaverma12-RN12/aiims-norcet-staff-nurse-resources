@@ -15,19 +15,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Cirrhosis
 
-Liver waste substances ko process karta hai. Jab liver ka kaam bahut kam ho jaata hai, toh brain affect ho sakta hai. Confusion aur flapping tremor hepatic encephalopathy ke clues hain.
+The liver processes waste substances. When liver function is severely reduced, brain function may be affected. Confusion and a flapping tremor are signs of possible hepatic encephalopathy.
 
 ### Portal hypertension
 
-Portal pressure badhne se food pipe ki veins badi ho sakti hain. Agar ye veins phat jaayein toh severe bleeding ho sakti hai. Nurse saans aur circulation pehle assess karti hai.
+Increased portal pressure can enlarge veins in the food pipe (esophagus). Rupture of these veins may cause severe bleeding. Assess breathing and circulation first.
 
 ### Pancreatitis
 
-Pancreas mein swelling hone par upper abdomen ka severe pain back tak ja sakta hai. Lipase pancreas ka enzyme hai jo pancreatitis mein badh sakta hai. Clinical assessment aur tests se diagnosis confirm hota hai.
+Inflammation of the pancreas can cause severe upper abdominal pain radiating to the back. Lipase is a pancreatic enzyme that may rise in pancreatitis. Clinical assessment and tests help confirm the diagnosis.
 
 ### Biliary obstruction
 
-Bile intestine mein jaakar stool ko color dene mein help karti hai. Bile duct block ho toh stool pale ho sakta hai. Conjugated bilirubin urine mein jaakar urine dark kar sakta hai.
+Bile enters the intestine and helps give stool its color. A blocked bile duct may cause pale stool. Conjugated bilirubin can enter the urine and make it dark.
 
 ## Sources
 

@@ -1,6 +1,6 @@
 # Pharmacology — 03 Drug distribution and protein binding
 
-**20 new original questions. Unattempted.** Yeh study-ready candidate hai, actual historical questions nahi hain. Foundation Q5–7 ke general concepts ko preserve karke yahan distinct calculations, tissue delivery, clinical interpretation aur safety decisions par practice karenge. Independent semantic review abhi baaki hai.
+**20 new original questions. Unattempted.** These are study-ready candidates, not actual historical questions. Building on the general concepts in Foundation Q5–7, this set focuses on distinct calculations, tissue delivery, clinical interpretation and safety decisions. Independent semantic review is still pending.
 
 [Chapter](../README.md) · [Concepts](../Concepts/03-Drug-Distribution-and-Protein-Binding.md) · [Evidence](../Previous-Year-Questions/03-Drug-Distribution-and-Protein-Binding-Evidence.md)
 
@@ -13,17 +13,17 @@
 - **C.** Poorly perfused skeletal muscle
 - **D.** A scar with minimal vascular supply
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Brain with intact drug permeability**
 
-- **A. Kyun galat hai:** Fat tissue mein blood supply comparatively slow ho sakti hai. Drug lipid soluble ho tab bhi early delivery ke liye perfusion matter karti hai.
+- **A. Why incorrect:** Blood flow to fat tissue may be relatively slow. Even a lipid-soluble drug depends on blood flow for early delivery.
 
-- **B. Kyun sahi hai:** Agar drug brain barrier cross kar sakti hai, toh brain ki rich blood supply ki wajah se early delivery relatively fast ho sakti hai. Question ne permeability ki condition pehle se clear ki hai.
+- **B. Why correct:** If the drug can cross the brain barrier, the brain's rich blood supply allows relatively rapid initial delivery. The question specifies that the necessary permeability is present.
 
-- **C. Kyun galat hai:** Resting muscle mein blood supply brain ke comparison mein kam ho sakti hai. Isliye similar permeability par early tissue delivery slower ho sakti hai.
+- **C. Why incorrect:** Resting muscle can receive less blood flow than the brain. With similar permeability, early tissue delivery may therefore be slower.
 
-- **D. Kyun galat hai:** Scar mein blood supply kam ho toh circulating drug ko wahan pahunchne mein time lag sakta hai. Yeh richly perfused tissue jaisi early delivery nahi deta.
+- **D. Why incorrect:** If a scar has limited blood flow, circulating medicine may take longer to reach it. It does not receive the same early delivery as a well-supplied tissue.
 
 **▶️ Topic-level practice lead:** [Physics Wallah RRB Pharmacist distribution, protein binding and metabolism MCQ session](https://www.youtube.com/watch?v=AKpyMguaUAw). Indexed description supports the broad tested topic. Specific item coverage and playback pending, pharmacist-level rather than verified nursing examination practice.
 
@@ -38,17 +38,17 @@
 - **C.** 5 mg/L
 - **D.** 20 mg/L
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. 5 mg/L**
 
-- **A. Kyun galat hai:** 20 ka 75 percent 15 mg/L hota hai, jo bound concentration hai. Question mein free concentration poochhi gayi hai.
+- **A. Why incorrect:** 75 percent of 20 is 15 mg/L, the bound concentration. The question asks for the free concentration.
 
-- **B. Kyun galat hai:** 75 percent binding ka percentage hai, concentration nahi. Isko directly mg/L mein nahi likh sakte.
+- **B. Why incorrect:** 75 percent is a proportion of drug binding, not a concentration. It cannot be stated directly in mg/L.
 
-- **C. Kyun sahi hai:** 75 percent bound hai toh 25 percent free hai. 20 ko 0.25 se multiply karne par 5 mg/L milta hai. Yeh given sample ka calculation hai, future concentration ka prediction nahi hai.
+- **C. Why correct:** If 75 percent is bound, 25 percent is free. Multiplying 20 by 0.25 gives 5 mg/L. This calculation applies to the sample, not a prediction of a future concentration.
 
-- **D. Kyun galat hai:** 20 mg/L total concentration hai. Ismein bound aur unbound dono fractions include hain.
+- **D. Why incorrect:** The value of 20 mg/L is the total concentration, including bound and unbound drug.
 
 **▶️ Topic-level practice lead:** [Physics Wallah RRB Pharmacist distribution, protein binding and metabolism MCQ session](https://www.youtube.com/watch?v=AKpyMguaUAw). Indexed description supports the broad tested topic. Specific item coverage and playback pending, pharmacist-level rather than verified nursing examination practice.
 
@@ -63,17 +63,17 @@
 - **C.** Fibrin in a formed clot
 - **D.** Insulin
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Albumin**
 
-- **A. Kyun sahi hai:** Albumin plasma ka major protein hai aur kai acidic drugs ke reversible binding mein important role play karta hai. Binding ka actual degree medicine-specific hota hai.
+- **A. Why correct:** Albumin is a major plasma protein that reversibly binds many acidic drugs. The degree of binding depends on the specific medicine.
 
-- **B. Kyun galat hai:** Hemoglobin red blood cells ke andar oxygen transport karta hai. Yeh classic plasma protein binding answer nahi hai, although kuch drugs blood cells mein distribute ho sakti hain.
+- **B. Why incorrect:** Hemoglobin transports oxygen inside red blood cells. It is not the classic plasma protein binding answer, although some drugs may distribute into blood cells.
 
-- **C. Kyun galat hai:** Fibrin clot ka structural protein hai. Yeh circulating albumin ki tarah major soluble plasma drug carrier nahi hai.
+- **C. Why incorrect:** Fibrin forms the structure of a clot. It is not a major soluble drug carrier in the circulation like albumin.
 
-- **D. Kyun galat hai:** Insulin ek hormone hai jo glucose regulation mein help karta hai. Yeh acidic drugs ka major plasma transport protein nahi hai.
+- **D. Why incorrect:** Insulin is a hormone that helps regulate glucose. It is not a major plasma transport protein for acidic drugs.
 
 **▶️ Topic-level practice lead:** [Physics Wallah RRB Pharmacist distribution, protein binding and metabolism MCQ session](https://www.youtube.com/watch?v=AKpyMguaUAw). Indexed description supports the broad tested topic. Specific item coverage and playback pending, pharmacist-level rather than verified nursing examination practice.
 
@@ -88,17 +88,17 @@
 - **C.** Its unbound fraction necessarily reaches 100%
 - **D.** Its unbound fraction may decrease
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Its unbound fraction may decrease**
 
-- **A. Kyun galat hai:** Protein concentration increase hone se available binding sites badh sakti hain. Isliye binding disappear hona expected conclusion nahi hai.
+- **A. Why incorrect:** Increasing protein concentration may increase the available binding sites. Binding is not expected to disappear.
 
-- **B. Kyun galat hai:** Protein binding se drug ki inherent acidic ya basic chemical identity change nahi hoti. Question fraction ke baare mein hai.
+- **B. Why incorrect:** Protein binding does not change the drug's underlying acidic or basic chemical identity. The question concerns the fraction bound.
 
-- **C. Kyun galat hai:** Zyada binding sites available hon toh free fraction ka 100 percent hona zaroori nahi hai. Direction generally uske opposite ho sakti hai.
+- **C. Why incorrect:** More available binding sites do not mean that the free fraction reaches 100 percent. The expected direction may be the opposite.
 
-- **D. Kyun sahi hai:** Alpha-1 acid glycoprotein acute inflammation mein badh sakta hai aur kuch basic drugs ko bind karta hai. Same total concentration par zyada binding se unbound fraction kam ho sakta hai, lekin actual exposure clearance aur disease state par bhi depend karti hai.
+- **D. Why correct:** Alpha-1 acid glycoprotein can increase during acute inflammation and binds some basic drugs. At the same total concentration, increased binding may decrease the unbound fraction, although actual exposure also depends on clearance and the disease state.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage is not yet established.
 
@@ -113,17 +113,17 @@
 - **C.** It becomes zero once saturation begins
 - **D.** It must equal the drug's oral bioavailability
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. It may increase as binding sites become occupied**
 
-- **A. Kyun galat hai:** Jab binding sites limited hoti hain, toh drug concentration badhne par bound aur free proportions same rehna compulsory nahi hai. Saturation isi relation ko nonlinear bana sakti hai.
+- **A. Why incorrect:** When binding sites are limited, bound and free proportions need not remain constant as drug concentration rises. Saturation may make this relationship nonlinear.
 
-- **B. Kyun sahi hai:** Binding sites bharne ke baad extra drug ka proportion free form mein reh sakta hai. Isliye unbound fraction increase ho sakta hai.
+- **B. Why correct:** When binding sites fill up, a greater proportion of additional drug may remain free. The unbound fraction can therefore increase.
 
-- **C. Kyun galat hai:** Saturation ka matlab available binding capacity ke paas pahunchna hai. Extra molecules ke liye sites kam bachi hain, isliye free fraction zero nahi hota.
+- **C. Why incorrect:** Saturation means approaching the available binding capacity. Fewer sites for additional molecules do not mean that the free fraction is zero.
 
-- **D. Kyun galat hai:** Oral bioavailability batati hai dose ka kitna hissa systemic blood tak unchanged pahunchta hai. Plasma binding saturation ek alag distribution-related process hai.
+- **D. Why incorrect:** Oral bioavailability describes the fraction of a dose that reaches systemic blood unchanged. Plasma protein saturation is a separate distribution process.
 
 **▶️ Topic-level practice lead:** [Physics Wallah RRB Pharmacist distribution, protein binding and metabolism MCQ session](https://www.youtube.com/watch?v=AKpyMguaUAw). Indexed description supports the broad tested topic. Specific item coverage and playback pending, pharmacist-level rather than verified nursing examination practice.
 
@@ -138,17 +138,17 @@
 - **C.** Promptly assess and escalate possible toxicity, requesting review of unbound phenytoin concentration
 - **D.** Permanently discontinue anticonvulsant therapy without an order
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Promptly assess and escalate possible toxicity, requesting review of unbound phenytoin concentration**
 
-- **A. Kyun galat hai:** Total level mein bound aur free drug dono include hain. Renal impairment aur low albumin mein total result reassuring dikhne par bhi active fraction problematic ho sakta hai.
+- **A. Why incorrect:** The total level includes both bound and unbound drug. In kidney impairment and low albumin, the active free fraction may be problematic even if the total result seems reassuring.
 
-- **B. Kyun galat hai:** Unsteadiness drug toxicity ka possible sign hai. Additional dose symptoms ko worse kar sakti hai, isliye independent extra dose dena safe nahi hai.
+- **B. Why incorrect:** Unsteadiness may be a sign of toxicity. An additional dose could worsen symptoms, so do not independently give an extra dose.
 
-- **C. Kyun sahi hai:** Phenytoin ki binding renal disease aur low albumin mein change ho sakti hai. Nurse patient ki neurological condition assess karti hai, urgent clinical review arrange karti hai aur free drug level ki zaroorat discuss karti hai.
+- **C. Why correct:** Phenytoin binding can change with kidney disease and low albumin. Assess the patient's neurological condition, arrange urgent clinical review and discuss the need for a free drug level.
 
-- **D. Kyun galat hai:** Abrupt anticonvulsant withdrawal seizures ka risk badha sakta hai. Suspected toxicity ko urgently manage karna chahiye, lekin permanent discontinuation ka independent decision nahi lena chahiye.
+- **D. Why incorrect:** Abrupt withdrawal of an anticonvulsant may increase seizure risk. Promptly manage suspected toxicity, but do not independently make a permanent discontinuation decision.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage is not yet established.
 
@@ -163,17 +163,17 @@
 - **C.** 0.025 L
 - **D.** 6 L
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. 40 L**
 
-- **A. Kyun sahi hai:** Apparent volume ke liye body mein remaining amount ko plasma concentration se divide karte hain. 240 mg ko 6 mg/L se divide karne par 40 L milta hai.
+- **A. Why correct:** Divide the amount remaining in the body by the plasma concentration. 240 mg divided by 6 mg/L gives 40 L.
 
-- **B. Kyun galat hai:** 1,440 dono values ko multiply karne par milta hai. Is calculation mein mg cancel nahi hoga aur desired volume nahi milega.
+- **B. Why incorrect:** 1,440 is obtained by multiplying the two values. The units would not cancel to produce volume.
 
-- **C. Kyun galat hai:** 0.025 concentration ko amount se divide karne par milta hai. Yeh volume ka reciprocal hai, volume nahi.
+- **C. Why incorrect:** 0.025 results from dividing concentration by amount. This is the reciprocal of volume rather than volume.
 
-- **D. Kyun galat hai:** 6 plasma concentration ka numeric value hai aur unit mg/L hai. Isko directly liters nahi bana sakte.
+- **D. Why incorrect:** 6 is the numerical value of the plasma concentration, with units of mg/L. It cannot simply be converted to liters.
 
 **▶️ Topic-level practice lead:** [Physics Wallah RRB Pharmacist distribution, protein binding and metabolism MCQ session](https://www.youtube.com/watch?v=AKpyMguaUAw). Indexed description supports the broad tested topic. Specific item coverage and playback pending, pharmacist-level rather than verified nursing examination practice.
 
@@ -188,17 +188,17 @@
 - **C.** Complete loss of drug from the body
 - **D.** Lower concentration because its apparent distribution volume may increase
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Lower concentration because its apparent distribution volume may increase**
 
-- **A. Kyun galat hai:** Same amount agar larger available volume mein distribute ho toh concentration kam ho sakti hai. Higher concentration ka conclusion dilution ke opposite hai.
+- **A. Why incorrect:** Distributing the same amount of drug in a larger volume may lower its concentration. A higher concentration would be the opposite of dilution.
 
-- **B. Kyun galat hai:** Hydrophilic drugs ki distribution extracellular fluid changes se affect ho sakti hai. Water soluble hona fluid expansion ke effect se protection nahi deta.
+- **B. Why incorrect:** Extracellular fluid changes can affect hydrophilic drug distribution. Water solubility does not protect against the effect of fluid expansion.
 
-- **C. Kyun galat hai:** Drug ka plasma level lower hone ka matlab poori amount eliminate ho gayi nahi hai. Drug larger fluid space mein distribute ho sakti hai.
+- **C. Why incorrect:** A lower plasma level does not mean that the full amount has been eliminated. The drug may be distributed through a larger fluid space.
 
-- **D. Kyun sahi hai:** Fluid resuscitation aur capillary leak extracellular volume badha sakte hain. Same amount ka concentration lower ho sakta hai, isliye nurse prescribed dosing aur monitoring review ke liye team ko updated fluid status batati hai.
+- **D. Why correct:** Fluid resuscitation and capillary leak may expand the extracellular volume. The same drug amount may have a lower concentration, so report the updated fluid status to the team to review dosing and monitoring.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage is not yet established.
 
@@ -213,17 +213,17 @@
 - **C.** Permanent destruction of all drug receptors
 - **D.** Failure of the IV dose to enter the circulation
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Redistribution away from the brain to other tissues**
 
-- **A. Kyun galat hai:** Anesthetic effect ka early end poori drug ke kidney se bahar nikalne ka proof nahi hai. Thiopental body mein ab bhi reh sakti hai.
+- **A. Why incorrect:** The early end of anesthesia does not prove that all of the drug has left the body through the kidneys. Thiopental may still be present.
 
-- **B. Kyun sahi hai:** Thiopental brain mein jaldi pahunchti hai aur phir doosre tissues mein redistribute ho sakti hai. Brain concentration kam hone se initial anesthetic effect end ho sakta hai, although elimination abhi complete nahi hui.
+- **B. Why correct:** Thiopental reaches the brain quickly and may then redistribute to other tissues. A falling brain concentration can end the initial anesthetic effect before elimination is complete.
 
-- **C. Kyun galat hai:** Receptors permanently destroy hona anesthetic recovery ka usual mechanism nahi hai. Drug concentration target tissue mein change ho rahi hai.
+- **C. Why incorrect:** Permanent receptor destruction is not the usual mechanism of anesthetic recovery. The drug concentration in the target tissue is changing.
 
-- **D. Kyun galat hai:** Question mein drug IV di gayi hai aur effect hua hai. Isliye circulation entry fail hona early awakening ka explanation nahi hai.
+- **D. Why incorrect:** The drug was given intravenously and produced an effect. Failure to enter the circulation does not explain early awakening.
 
 **▶️ Topic-level practice lead:** [Physics Wallah RRB Pharmacist distribution, protein binding and metabolism MCQ session](https://www.youtube.com/watch?v=AKpyMguaUAw). Indexed description supports the broad tested topic. Specific item coverage and playback pending, pharmacist-level rather than verified nursing examination practice.
 
@@ -238,17 +238,17 @@
 - **C.** Release from tissue stores may prolong exposure after administration stops
 - **D.** The drug's effect must cease the instant the last dose ends
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Release from tissue stores may prolong exposure after administration stops**
 
-- **A. Kyun galat hai:** Fat tissue se drug ka return slow ho sakta hai. Tissue accumulation immediate clearance ki guarantee nahi deta.
+- **A. Why incorrect:** Drug may return slowly from fat tissue. Tissue accumulation does not guarantee immediate clearance.
 
-- **B. Kyun galat hai:** Drug plasma aur tissue ke beech redistribute ho sakti hai. Fat mein jana permanent trapping hona zaroori nahi hai.
+- **B. Why incorrect:** Drug can redistribute between plasma and tissues. Entering fat does not necessarily result in permanent trapping.
 
-- **C. Kyun sahi hai:** Jab plasma concentration kam hoti hai, toh stored drug dheere dheere blood mein return kar sakti hai. Is wajah se effect ya exposure prolong ho sakta hai aur monitoring medicine-specific hoti hai.
+- **C. Why correct:** When plasma concentration falls, stored drug may slowly return to blood. This may prolong exposure or effect, so monitoring depends on the specific medicine.
 
-- **D. Kyun galat hai:** Last dose ke end ke baad bhi drug body mein reh sakti hai. Clinical effect ka time distribution aur clearance dono se related hota hai.
+- **D. Why incorrect:** Drug can remain in the body after the last dose. The duration of its clinical effect relates to both distribution and clearance.
 
 **▶️ Topic-level practice lead:** [Physics Wallah RRB Pharmacist distribution, protein binding and metabolism MCQ session](https://www.youtube.com/watch?v=AKpyMguaUAw). Indexed description supports the broad tested topic. Specific item coverage and playback pending, pharmacist-level rather than verified nursing examination practice.
 
@@ -263,17 +263,17 @@
 - **C.** Protein-bound drugs always cross intact as protein complexes
 - **D.** No drug can cross the placenta before delivery
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Placental transfer varies with drug properties and transport mechanisms, so fetal exposure is possible**
 
-- **A. Kyun sahi hai:** Placenta maternal aur fetal circulation ke beech transfer ko regulate karta hai. Drug size, binding, lipid solubility aur transporters ki wajah se fetal exposure possible hai, isliye medicine review individualized hota hai.
+- **A. Why correct:** The placenta regulates transfer between maternal and fetal circulation. Drug size, binding, lipid solubility and transporters may allow fetal exposure, so medication review must be individualized.
 
-- **B. Kyun galat hai:** Har medicine ki chemical properties aur placental handling alag ho sakti hai. Maternal aur fetal concentration ka identical hona compulsory nahi hai.
+- **B. Why incorrect:** Medicines can differ in chemical properties and handling by the placenta. Maternal and fetal concentrations are not necessarily identical.
 
-- **C. Kyun galat hai:** Bound drug generally freely diffuse nahi karti. Protein se free hone aur other transfer mechanisms ka role medicine-specific hota hai.
+- **C. Why incorrect:** Bound drug generally cannot diffuse freely. The role of unbinding from protein and other transfer mechanisms depends on the medicine.
 
-- **D. Kyun galat hai:** Placenta pregnancy ke dauraan exchange mein involved hota hai. Kai drugs delivery se pehle bhi fetus tak pahunch sakti hain.
+- **D. Why incorrect:** The placenta is involved in exchange during pregnancy. Many medicines can reach the fetus before delivery.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage is not yet established.
 
@@ -288,17 +288,17 @@
 - **C.** Complete binding to large plasma proteins
 - **D.** Low protein binding and a relatively small volume of distribution
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Low protein binding and a relatively small volume of distribution**
 
-- **A. Kyun galat hai:** High protein binding se freely dialyzable fraction kam ho sakta hai. Extensive tissue storage se circulating compartment mein available drug bhi kam ho sakti hai.
+- **A. Why incorrect:** High protein binding may reduce the fraction freely available for dialysis. Extensive tissue storage can also reduce the amount of drug available in blood.
 
-- **B. Kyun galat hai:** Large apparent volume usually suggest karta hai ki kaafi drug circulating compartment ke bahar hai. Isliye dialysis se total body removal limited ho sakta hai.
+- **B. Why incorrect:** A large apparent volume suggests that much of the drug is outside the circulation. Dialysis may therefore remove a smaller amount of the total body drug.
 
-- **C. Kyun galat hai:** Large proteins conventional dialysis membrane ko readily cross nahi karti. Bound fraction drug-specific dissociation ke bina directly removable nahi maana jaata.
+- **C. Why incorrect:** Large proteins do not readily pass through conventional dialysis membranes. Bound drug is not assumed to be directly removable without release from its protein.
 
-- **D. Kyun sahi hai:** Low binding aur small distribution volume se comparatively zyada drug blood mein accessible ho sakti hai. Actual dialysis clearance membrane, drug properties aur dialysis prescription par depend karti hai.
+- **D. Why correct:** Low protein binding and a small distribution volume may make more drug accessible in the blood. Actual dialysis clearance depends on the membrane, drug properties and dialysis prescription.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage is not yet established.
 
@@ -313,17 +313,17 @@
 - **C.** Plasma protein binding necessarily becomes zero
 - **D.** The drug is immediately converted into a metabolite within every cell
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Drug delivery to that tissue may slow**
 
-- **A. Kyun galat hai:** Perfusion-limited distribution ka matlab blood flow delivery rate ko influence karta hai. Circulation se independent hona given mechanism ke opposite hai.
+- **A. Why incorrect:** Perfusion-limited distribution means blood flow affects the delivery rate. Being independent of circulation would be the opposite of the given mechanism.
 
-- **B. Kyun sahi hai:** Agar tissue tak blood flow kam ho, toh circulating medicine ki early delivery slow ho sakti hai. Local clinical response assess karte waqt perfusion ko consider karna helpful hai.
+- **B. Why correct:** Reduced local blood flow may slow early delivery of circulating medicine. Consider perfusion when assessing the local clinical response.
 
-- **C. Kyun galat hai:** Local vascular obstruction se plasma protein binding ka zero ho jaana necessary nahi hai. Binding aur delivery separate processes hain.
+- **C. Why incorrect:** A local vascular obstruction does not necessarily eliminate plasma protein binding. Binding and delivery are separate processes.
 
-- **D. Kyun galat hai:** Metabolism chemical conversion hai aur har cell mein immediate complete conversion nahi hoti. Blood flow ka change pehle delivery ko affect kar sakta hai.
+- **D. Why incorrect:** Metabolism is a chemical conversion and does not occur completely and immediately in every cell. A change in blood flow first affects delivery.
 
 **▶️ Topic-level practice lead:** [Physics Wallah RRB Pharmacist distribution, protein binding and metabolism MCQ session](https://www.youtube.com/watch?v=AKpyMguaUAw). Indexed description supports the broad tested topic. Specific item coverage and playback pending, pharmacist-level rather than verified nursing examination practice.
 
@@ -338,17 +338,17 @@
 - **C.** It tends to remain more in extracellular fluid than inside cells
 - **D.** It must enter fat cells regardless of permeability
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. It tends to remain more in extracellular fluid than inside cells**
 
-- **A. Kyun galat hai:** Cell nucleus tak pahunchne ke liye drug ko relevant cellular barriers cross karne padte hain. Poor membrane permeability par equal nuclear accumulation assume nahi kar sakte.
+- **A. Why incorrect:** A drug must cross the relevant cell barriers to reach a cell's nucleus. With poor membrane permeability, equal nuclear accumulation cannot be assumed.
 
-- **B. Kyun galat hai:** Question systemic distribution describe karta hai. Gastric contents administration aur absorption se related ho sakte hain, interstitial location ka explanation nahi hain.
+- **B. Why incorrect:** The question concerns systemic distribution. Stomach contents may be related to administration or absorption, not explain an interstitial location.
 
-- **C. Kyun sahi hai:** Interstitial fluid cells ke bahar hota hai. Agar drug cell membrane easily cross nahi karti, toh extracellular compartment mein relative distribution zyada ho sakti hai.
+- **C. Why correct:** Interstitial fluid is outside the cells. If the drug cannot readily cross cell membranes, its relative distribution in the extracellular space may be greater.
 
-- **D. Kyun galat hai:** Fat cells ke andar entry bhi drug properties aur membrane permeability par depend karti hai. Har drug ka fat mein accumulate hona zaroori nahi hai.
+- **D. Why incorrect:** Entry into fat cells also depends on drug properties and membrane permeability. Not every drug accumulates in fat.
 
 **▶️ Topic-level practice lead:** [Physics Wallah RRB Pharmacist distribution, protein binding and metabolism MCQ session](https://www.youtube.com/watch?v=AKpyMguaUAw). Indexed description supports the broad tested topic. Specific item coverage and playback pending, pharmacist-level rather than verified nursing examination practice.
 
@@ -363,17 +363,17 @@
 - **C.** The dose must immediately be doubled
 - **D.** The total result proves the patient is nonadherent
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. A reduction in total concentration alone does not prove reduced pharmacologically available drug**
 
-- **A. Kyun sahi hai:** Total level bound aur unbound drug ka sum hai. Free level unchanged hai, isliye sirf total result se effective free exposure kam hone ka conclusion nahi nikal sakte. Clinical response aur sampling conditions bhi review karni hoti hain.
+- **A. Why correct:** The total level is the sum of bound and unbound drug. With an unchanged free level, a lower effective free exposure cannot be concluded from the total alone. Review clinical response and sample conditions too.
 
-- **B. Kyun galat hai:** Question mein directly measured free level unchanged diya hai. Free decrease assume karna available result ko ignore karta hai.
+- **B. Why incorrect:** The question says the directly measured free level is unchanged. Assuming that it decreased ignores the available result.
 
-- **C. Kyun galat hai:** Total level ke basis par automatic dose doubling harmful ho sakti hai, especially jab free concentration same hai. Nurse prescriber se clinical interpretation clarify karti hai.
+- **C. Why incorrect:** Automatically doubling the dose based on total concentration may cause harm, particularly when free concentration is the same. Clarify the clinical interpretation with the prescriber.
 
-- **D. Kyun galat hai:** Total level binding, dose timing aur clearance ke changes se vary kar sakta hai. Nonadherence establish karne ke liye aur assessment chahiye.
+- **D. Why incorrect:** Total concentration may change with binding, dose timing and clearance. Further assessment is needed to establish whether the patient missed doses.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage is not yet established.
 
@@ -388,17 +388,17 @@
 - **C.** The total concentration must always double
 - **D.** The free fraction may rise initially, but sustained free concentration depends on redistribution and clearance
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. The free fraction may rise initially, but sustained free concentration depends on redistribution and clearance**
 
-- **A. Kyun galat hai:** Displacement se temporary free change ho sakta hai, lekin permanent toxicity har interaction mein nahi hoti. Drug clearance aur therapeutic margin bhi matter karte hain.
+- **A. Why incorrect:** Displacement can temporarily change free concentration, but not every interaction causes permanent toxicity. Clearance and the therapeutic margin also matter.
 
-- **B. Kyun galat hai:** Protein binding reversible hai. Competitive displacement initial free fraction ko change kar sakta hai, isliye no change ka absolute statement sahi nahi hai.
+- **B. Why incorrect:** Protein binding is reversible. Competitive displacement can change the initial free fraction, so claiming that it never changes is incorrect.
 
-- **C. Kyun galat hai:** Total concentration ka response distribution aur elimination par depend karta hai. Har interaction mein double hona established rule nahi hai.
+- **C. Why incorrect:** The response of total concentration depends on distribution and elimination. Doubling is not an established rule for every interaction.
 
-- **D. Kyun sahi hai:** Free fraction initially badh sakta hai aur drug tissues mein distribute ya eliminate ho sakti hai. Isliye sustained toxicity automatically assume karne ke bajay specific drug aur patient response monitor karna chahiye.
+- **D. Why correct:** The free fraction may initially rise and drug may then redistribute into tissues or be eliminated. Instead of automatically assuming sustained toxicity, monitor the specific drug and patient response.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage is not yet established.
 
@@ -413,17 +413,17 @@
 - **C.** Alter the recorded collection time to the intended time
 - **D.** Interpret the result as an exact measure of tissue stores
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Document the actual infusion and sampling times and clarify whether repeat sampling is needed**
 
-- **A. Kyun galat hai:** Infusion end par plasma level distribution equilibrium se pehle different ho sakta hai. Wrong timing ko valid post-distribution sample kehna misleading hoga.
+- **A. Why incorrect:** At the end of an infusion, the plasma level can differ from the level after distribution has reached equilibrium. Calling a wrongly timed sample a valid post-distribution sample would be misleading.
 
-- **B. Kyun sahi hai:** Nurse actual administration aur collection time accurately record karti hai. Drug-specific sampling protocol ke according clinical team se repeat sample ya interpretation clarify karna appropriate hai.
+- **B. Why correct:** Record actual administration and collection times accurately. Clarify repeat sampling or interpretation with the team according to the drug-specific protocol.
 
-- **C. Kyun galat hai:** Recorded time change karne se clinical team wrong assumption ke basis par dose adjust kar sakti hai. Accurate documentation patient safety ka important part hai.
+- **C. Why incorrect:** Changing the recorded time could lead the clinical team to adjust a dose based on a false assumption. Accurate records are important for patient safety.
 
-- **D. Kyun galat hai:** Plasma sample drug ki measured blood concentration batata hai. Isse tissue stores ka exact amount directly measure nahi hota.
+- **D. Why incorrect:** A plasma sample measures drug concentration in plasma. It does not directly measure the exact amount in tissue stores.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage is not yet established.
 
@@ -438,17 +438,17 @@
 - **C.** Use a urine specimen to estimate the whole-blood trough
 - **D.** Cancel laboratory monitoring because the drug binds to blood cells
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Use the prescribed whole-blood specimen and confirm collection instructions**
 
-- **A. Kyun galat hai:** Tacrolimus blood cells aur plasma ke beech unevenly distribute hoti hai. Plasma result par whole-blood target apply karne se interpretation galat ho sakti hai.
+- **A. Why incorrect:** Tacrolimus distributes unevenly between blood cells and plasma. Applying a whole-blood target to a plasma result may lead to incorrect interpretation.
 
-- **B. Kyun sahi hai:** Tacrolimus ka substantial hissa blood cells ke saath associate hota hai. Isliye prescribed whole-blood trough sample aur lab ka specific collection protocol follow karna important hai. Nurse dose time bhi accurately document karti hai.
+- **B. Why correct:** A substantial portion of tacrolimus is associated with blood cells. Follow the prescribed whole-blood trough collection and the laboratory protocol. Accurately record dose timing as well.
 
-- **C. Kyun galat hai:** Urine specimen blood concentration ka direct substitute nahi hai. Tacrolimus monitoring ke liye prescribed specimen type follow karni chahiye.
+- **C. Why incorrect:** Urine is not a direct substitute for a blood concentration. Follow the prescribed specimen type for tacrolimus monitoring.
 
-- **D. Kyun galat hai:** Blood-cell association monitoring cancel karne ka reason nahi hai. Drug ka narrow therapeutic margin aur clinical risk monitoring ko important banata hai.
+- **D. Why incorrect:** Blood-cell association is not a reason to cancel monitoring. A narrow therapeutic margin and clinical risks make monitoring important.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage is not yet established.
 
@@ -463,17 +463,17 @@
 - **C.** Water-soluble medicines do not enter any body fluid
 - **D.** Body composition has no relevance to pediatric medication review
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Distribution per kilogram can differ with age and body composition**
 
-- **A. Kyun sahi hai:** Age ke saath body water aur fat ka proportion change hota hai. Isliye water-soluble medicine ka apparent distribution per kilogram alag ho sakta hai aur pediatric regimen age aur drug-specific hota hai.
+- **A. Why correct:** The proportion of body water and fat changes with age. Apparent distribution per kilogram for a water-soluble drug may differ, and pediatric regimens depend on age and the medicine.
 
-- **B. Kyun galat hai:** Adult fixed dose infant ke liye directly use karna unsafe ho sakta hai. Pediatric dose ko validated orders aur relevant protocol ke according verify karna hota hai.
+- **B. Why incorrect:** Using an adult fixed dose directly for an infant may be unsafe. Verify pediatric doses using validated orders and the relevant protocol.
 
-- **C. Kyun galat hai:** Water-soluble drug body fluid compartments mein distribute ho sakti hai. Har fluid mein equal distribution zaroori nahi hai, lekin none kehna galat hai.
+- **C. Why incorrect:** Water-soluble drugs may distribute into body fluid compartments. Distribution does not have to be equal everywhere, but saying there is none is incorrect.
 
-- **D. Kyun galat hai:** Body composition distribution aur dosing ko influence kar sakti hai. Nurse pediatric weight aur prescribed dosing plan accurately verify karti hai.
+- **D. Why incorrect:** Body composition affects distribution and dosing. Verify the child's weight and prescribed dosing plan accurately.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage is not yet established.
 
@@ -488,17 +488,17 @@
 - **C.** Body weight should never be considered in medication dosing
 - **D.** Use the medication-specific dosing weight and monitoring plan rather than a universal rule
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Use the medication-specific dosing weight and monitoring plan rather than a universal rule**
 
-- **A. Kyun galat hai:** Har medicine ki tissue affinity aur solubility different hoti hai. Increased fat mass ka effect sab drugs par same proportional nahi hota.
+- **A. Why incorrect:** Medicines differ in tissue affinity and solubility. Increased fat mass does not affect every drug in the same proportion.
 
-- **B. Kyun galat hai:** Lean body weight kuch medications ke liye relevant ho sakta hai, lekin universal dosing rule nahi hai. Medicine-specific evidence follow karna zaroori hai.
+- **B. Why incorrect:** Lean body weight may be relevant for some medicines, but is not a universal dosing rule. Follow drug-specific evidence.
 
-- **C. Kyun galat hai:** Weight medication dosing mein important ho sakta hai, especially kuch weight-based orders mein. Weight ko completely ignore karna bhi unsafe ho sakta hai.
+- **C. Why incorrect:** Weight can matter, particularly for some weight-based orders. Ignoring it completely may also be unsafe.
 
-- **D. Kyun sahi hai:** Nurse actual weight aur relevant prescribed dosing scalar verify karti hai aur pharmacy ya prescriber se doubt clarify karti hai. Isse inappropriate extrapolation aur dose-related harm ka risk kam karne mein help milti hai.
+- **D. Why correct:** Verify actual weight and the appropriate prescribed dosing weight measure; clarify uncertainties with the pharmacist or prescriber. This helps reduce inappropriate assumptions and dose-related harm.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage is not yet established.
 

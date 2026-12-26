@@ -16,19 +16,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Refeeding syndrome
 
-Lambe starvation ke baad feeding shuru hoti hai toh insulin badhta hai. Phosphate cells ke andar shift ho sakta hai. Severe fall heart aur breathing muscles ko affect kar sakta hai, isliye cautious nutrition aur labs chahiye.
+After prolonged starvation, restarting nutrition increases insulin. Phosphate can shift into cells. A severe phosphate fall can affect the heart and breathing muscles, so careful nutrition and laboratory monitoring are important.
 
 ### Deficiency
 
-Vitamin C collagen banane mein help karta hai. Collagen tissues aur blood vessels ko strength deta hai. Kami se gums bleed aur wound healing slow ho sakti hai.
+Vitamin C helps the body make collagen. Collagen strengthens tissues and blood vessels. A deficiency may cause bleeding gums and slow wound healing.
 
 ### Therapeutic diet
 
-Dysphagia mein khana ya paani food pipe ki jagah lungs mein ja sakta hai. Nurse swallow assessment ke baad safe texture aur position follow karti hai.
+With dysphagia, food or liquid can enter the lungs instead of the food pipe. Follow a swallowing assessment and the recommended safe texture and position.
 
 ### Nutrition assessment
 
-Nutrition risk sirf current BMI se nahi pata chalta. Jaldi weight loss aur poor intake important warning hain. Nurse intake, weight trend aur clinical condition assess karti hai.
+Current BMI alone does not establish nutritional risk. Rapid weight loss and poor intake are important warning signs. Assess intake, weight trends and clinical condition.
 
 ## Sources
 

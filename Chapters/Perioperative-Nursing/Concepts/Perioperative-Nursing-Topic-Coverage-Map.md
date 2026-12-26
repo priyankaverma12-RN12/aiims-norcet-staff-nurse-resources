@@ -16,19 +16,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Preoperative safety
 
-Wrong-site surgery se serious harm ho sakta hai. Jab patient aur record mein difference ho, toh nurse process rok kar surgical team se identity, procedure aur side confirm karwati hai.
+Wrong-site surgery can cause serious harm. If the patient information does not match the record, stop the process and confirm identity, procedure and side with the surgical team.
 
 ### PACU
 
-Opioid brain ke breathing control ko slow kar sakta hai. Patient ki saans aur alertness gir rahi hai, isliye airway aur ventilation support pehle chahiye.
+Opioids may depress the brain's breathing control. If breathing and alertness are decreasing, airway and ventilation support are the priority.
 
 ### Postoperative wound
 
-Wound khulkar organs bahar aa jaayein toh evisceration kehte hain. Nurse tissues ko sterile moist dressing se protect karti hai aur emergency help leti hai. Organs ko andar force nahi karna chahiye.
+Evisceration occurs when a wound opens and organs protrude. Protect the tissue with a sterile moist dressing and seek emergency help. Do not force the organs back inside.
 
 ### Anesthesia
 
-Kuch susceptible patients mein anesthesia drugs se muscles ka metabolism bahut tez ho sakta hai. CO2 badhna aur rigidity early warning hain. Team emergency malignant hyperthermia protocol follow karti hai.
+In some susceptible patients, anesthetic drugs can cause a rapid increase in muscle metabolism. Rising carbon dioxide and rigidity are early warning signs. The team should follow the emergency malignant hyperthermia protocol.
 
 ## Sources
 

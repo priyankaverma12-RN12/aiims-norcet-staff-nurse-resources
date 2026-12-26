@@ -16,19 +16,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Anaphylaxis
 
-Anaphylaxis mein allergic reaction airway ko narrow aur BP ko low kar sakti hai. IM epinephrine airway aur circulation ko support karti hai. Emergency team ko activate karna bhi zaroori hai.
+In anaphylaxis, an allergic reaction may narrow the airway and lower BP. Intramuscular epinephrine helps support the airway and circulation. Activate emergency help as well.
 
 ### SLE
 
-Lupus mein defense system kidney ko damage kar sakti hai. Urine mein protein aur BP badhna kidney involvement ke clues hain. Nurse renal assessment arrange karti hai.
+In lupus, the immune system may damage the kidneys. Protein in urine and rising blood pressure are possible signs of kidney involvement. Arrange a renal assessment.
 
 ### Immunosuppression
 
-Immunosuppressants rejection rokne ke liye defense system ka response kam karti hain. Infection jaldi serious ho sakti hai. Nurse fever ko promptly report karti hai.
+Immunosuppressants reduce the immune response to prevent rejection. Infections can become serious quickly. Report fever promptly.
 
 ### Immunity
 
-Vaccine immune system ko antigen pehchanne ka chance deti hai. Memory cells ban sakti hain, jisse future exposure par faster response mil sakta hai.
+A vaccine gives the immune system a chance to recognize an antigen. Memory cells may develop, allowing a faster response when the body encounters it again.
 
 ## Sources
 

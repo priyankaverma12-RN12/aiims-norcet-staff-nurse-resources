@@ -17,19 +17,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Triage
 
-Stridor airway narrowing ka sign ho sakta hai. Saans ka rasta band hone se jaan ko turant khatra hota hai. Isliye nurse airway emergency ko pehle leti hai.
+Stridor may indicate narrowing of the airway. Airway obstruction can immediately threaten life. Prioritize the airway emergency.
 
 ### Shock
 
-Sepsis mein infection par body ka response circulation ko disturb kar sakta hai. Brain aur kidney tak blood kam pahunchne se confusion aur urine kam hota hai. Urgent treatment escalation chahiye.
+The body's response to infection in sepsis can disrupt circulation. Reduced blood flow to the brain and kidneys can cause confusion and lower urine output. Escalate urgently for treatment.
 
 ### Poisoning
 
-Corrosive substance food pipe aur airway ko jala sakti hai. Vomiting se substance dobara tissue ko damage kar sakti hai. Nurse airway assess karke emergency guidance leti hai.
+A corrosive substance can burn the food pipe and airway. Vomiting may expose tissues to the substance again and cause more damage. Assess the airway and seek emergency guidance.
 
 ### ICU line safety
 
-Central line seedha large vein mein jaati hai. Loose aur dirty dressing se germs entry kar sakte hain. Nurse insertion site assess karke aseptic dressing change karti hai.
+A central line enters a large vein. Germs may enter through a loose or dirty dressing. Assess the insertion site and change the dressing using aseptic technique.
 
 ## Sources
 

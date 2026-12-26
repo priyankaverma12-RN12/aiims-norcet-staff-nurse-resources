@@ -17,19 +17,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Cell injury
 
-Cell ki membrane bahut damage ho jaaye toh cell apna internal balance maintain nahi kar paata. Irreversible injury mein cell death ho sakti hai.
+When a cell membrane is severely damaged, the cell may no longer maintain its internal balance. Irreversible injury can cause cell death.
 
 ### Inflammation
 
-Injury ya infection par vessels widen ho sakti hain. Blood zyada aane se area red aur warm lagta hai. Fluid leak se swelling bhi ho sakti hai.
+Blood vessels may widen in response to injury or infection. Increased blood flow makes the area red and warm. Fluid leaking into tissues may cause swelling.
 
 ### Biochemical tests
 
-Albumin blood ke andar paani rokne mein help karta hai. Liver albumin kam banaye toh fluid tissues ya abdomen mein jama ho sakta hai.
+Albumin helps keep water within the blood vessels. If the liver produces less albumin, fluid may collect in tissues or the abdomen.
 
 ### Thrombosis
 
-Bed rest mein leg muscles kam move karti hain. Venous blood ka flow slow ho sakta hai, jise stasis kehte hain. Isse clot banne ka risk badhta hai.
+During bed rest, the leg muscles move less. Venous blood flow can slow, a condition called stasis. This increases the risk of a blood clot.
 
 ## Sources
 

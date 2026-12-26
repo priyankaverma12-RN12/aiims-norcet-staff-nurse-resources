@@ -17,19 +17,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Sampling
 
-Researcher pehle random starting point choose karta hai aur phir fixed gap se records select karta hai. Ise systematic sampling kehte hain. List mein hidden pattern ho toh bias possible hai.
+The researcher first chooses a random starting point, then selects records at fixed intervals. This is systematic sampling. A hidden pattern in the list can introduce bias.
 
 ### Statistics
 
-Median ordered numbers ka beech wala value hai. Yahan 5 values hain aur third value 4 hai. Mean 25/5 yani 5 hota hai.
+The median is the middle value in a set of ordered numbers. Here there are five values and the third is 4. The mean is 25 ÷ 5 = 5.
 
 ### Study design
 
-Cohort study mein groups ko exposure ke basis par observe kiya jaata hai aur baad mein outcome compare hota hai. Isse incidence aur association study ho sakte hain.
+A cohort study observes groups according to their exposure and later compares outcomes. It can examine incidence and associations.
 
 ### Research ethics
 
-Research participation voluntary hoti hai. Consent sign karne ke baad bhi participant withdraw kar sakta hai. Researcher procedure samjhata hai aur routine care ko punishment ke roop mein nahi rokta.
+Research participation is voluntary. A participant can withdraw even after signing consent. Explain the procedures and do not withhold routine care as a punishment.
 
 ## Sources
 

@@ -14,11 +14,11 @@
 
 **Topic priority:** 🟠 HIGH YIELD · **Study-ready, not studied.** Earlier group 01 Q4, Q10 and Q17 + [27 new questions](../MCQs/01B-Clinical-Judgment-and-Reasoning-27-MCQs.md) = 30 allocated. Group 30 integrated prioritization cases remain separately assigned and not counted here.
 
-Clinical judgment ka matlab hai ki nurse patient ki condition samajhkar ek safe decision leti hai. Clinical reasoning woh sochne ka process hai jisse nurse decision tak pahunchti hai. Critical thinking ka matlab hai ki nurse evidence ko dhyan se dekhti hai, apne assumptions ko check karti hai aur doosri possible explanations par bhi sochti hai.
+Clinical judgment means understanding a patient's condition and making a safe decision. Clinical reasoning is the thinking process that leads to that decision. Critical thinking means examining evidence carefully, checking assumptions and considering other possible explanations.
 
-Maan lo ek patient pehle theek se baat kar raha tha, lekin ab use baar-baar jagana pad raha hai. Sirf itna dekhkar ki patient so raha hai, nurse ye decide nahi karegi ki sab theek hai. Woh patient ki breathing, vital signs, medicines, pehle ki condition aur doosri relevant findings ko ek saath dekhegi. Nurse apne experience, clinical guidelines, patient ki actual condition aur preferences ko dhyan mein rakhkar decision leti hai.
+Imagine a patient who was speaking normally but now needs to be woken repeatedly. Do not assume everything is fine just because the patient appears to be sleeping. Review breathing, vital signs, medicines, previous condition and other relevant findings together. Make decisions using clinical experience, guidelines, actual patient condition and patient preferences.
 
-Clinical Judgment Measurement Model, jise CJMM kehte hain, nursing students ko is tarah sochna sikhane ka ek educational framework hai. Ye official NORCET model hone ka claim nahi hai.
+The Clinical Judgment Measurement Model (CJMM) is an educational framework used to teach nursing students this kind of thinking. It is not claimed to be the official NORCET model.
 
 ```mermaid
 flowchart TD
@@ -33,18 +33,18 @@ flowchart TD
 
 | Activity | Simple explanation | Example |
 |---|---|---|
-| Recognize cues | Nurse aisi relevant finding ko pehchaanti hai jo patient ki condition samajhne mein madad kar sakti hai. | Jo patient aam taur par alert rehta tha, woh ab unusually sleepy lag raha hai. |
-| Analyze cues | Nurse related findings ko ek saath dekhti hai aur samajhti hai ki unka kya matlab ho sakta hai. | Nurse neend, breathing mein badlav, medicine history aur observations ko ek saath dekhti hai. |
-| Prioritize hypotheses | Nurse possible problems mein se pehle us problem ko consider karti hai jo evidence se support hoti hai aur jismein delay se serious nuksaan ho sakta hai. | Nurse ventilation aur doosri serious causes ko turant assess karti hai. |
-| Generate solutions | Nurse sochti hai ki patient ki current condition mein kaunse steps safe hain aur practically kiye ja sakte hain. | Nurse prompt assessment, urgent help aur protocol ke hisaab se care ka plan banati hai. |
-| Take action | Nurse zaroori action leti hai aur relevant healthcare team ko patient ki condition batati hai. | Nurse deterioration ko escalate karti hai aur indicated support deti hai. |
-| Evaluate outcomes | Nurse dobara patient ki condition check karti hai aur dekhti hai ki action ka kya result hua. | Agar reassessment mein condition aur kharab milti hai, toh nurse care ko adjust karti hai aur zaroori help leti hai. |
+| Recognize cues | Identify relevant observations that help explain the patient's condition. | A patient who is usually alert now appears unusually sleepy. |
+| Analyze cues | Consider related findings together and explore what they may mean. | Review drowsiness, breathing changes, medication history and observations together. |
+| Prioritize hypotheses | Consider the possible problem best supported by evidence and most likely to cause serious harm if delayed. | Immediately assess ventilation and other serious possible causes. |
+| Generate solutions | Consider safe, practical steps suited to the patient's present condition. | Plan prompt assessment, urgent help and care according to protocol. |
+| Take action | Carry out the necessary action and inform the relevant healthcare team about the patient's condition. | Escalate deterioration and provide indicated support. |
+| Evaluate outcomes | Reassess the patient's condition and evaluate the effect of the action taken. | If reassessment shows worsening condition, adjust care and seek necessary help. |
 
-Agar patient ki jaan ko turant khatra hai, toh nurse ko poori history lene ke liye urgent care delay nahi karni chahiye. ABC ka matlab airway, breathing aur circulation hai. ABCDE mein disability, yaani neurological condition, aur exposure, yaani zaroorat ke hisaab se body examine karna, bhi aata hai. Ye structured assessment helpful hai, lekin patient ki actual situation ko dhyan mein rakhna zaroori hai. Cardiac arrest mein appropriate resuscitation algorithm follow kiya jaata hai.
+When a patient's life is immediately threatened, do not delay urgent care to obtain a complete history. ABC means airway, breathing and circulation. ABCDE adds disability (neurological condition) and exposure (examination as needed). This structured assessment helps, but always take the patient's actual situation into account. Follow the appropriate resuscitation algorithm in cardiac arrest.
 
-Exam mein kabhi-kabhi kaha jaata hai ki actual problem ko risk se pehle address karo. Lekin ye har situation ka fixed rule nahi hai. Agar kisi serious problem ka risk turant jaan ko khatre mein daal sakta hai, toh woh bhi priority ban sakta hai.
+Exams sometimes suggest addressing an actual problem before a risk. This is not a fixed rule for every situation. A risk that may immediately threaten life can also be the priority.
 
-Early warning score nurse ko deterioration pehchaanne mein madad karta hai, lekin ye clinical judgment ki jagah nahi le sakta. Agar nayi finding concerning hai, toh score zyada na hone par bhi nurse ko review arrange karna chahiye. Purane baseline ke saath nayi findings compare karne se trend samajh aata hai. Kabhi ek hi bahut abnormal value bhi urgent response ki wajah ban sakti hai.
+An early warning score helps identify deterioration but does not replace clinical judgment. Arrange appropriate review for a concerning new finding even if the score is not high. Compare new findings with baseline to understand the trend. Sometimes one very abnormal value is enough to require an urgent response.
 
 <a name="common-cognitive-errors"></a>
 
@@ -62,11 +62,11 @@ Early warning score nurse ko deterioration pehchaanne mein madad karta hai, leki
 **YouTube MCQ practice: verification pending** — dedicated cognitive-bias question practice not verified.
 <!-- /job4-metadata -->
 
-Anchoring tab hota hai jab nurse pehli possible explanation par atak jaati hai aur nayi information milne par bhi apni soch nahi badalti. Maan lo kisi patient ki drowsiness ko pehle thakaan maana gaya tha. Agar baad mein breathing abnormal milti hai, toh nurse ko thakaan wali explanation par atke nahi rehna chahiye.
+Anchoring occurs when a person becomes fixed on the first possible explanation and does not adjust their thinking when new information emerges. For example, a patient's drowsiness may initially be attributed to tiredness. If abnormal breathing is later found, do not remain fixed on the earlier explanation.
 
-Confirmation bias tab hota hai jab hum sirf wahi evidence dekhte hain jo hamari pehle se bani hui soch ko support karta hai. Premature closure tab hota hai jab hum doosri possible causes ko check kiye bina bahut jaldi conclusion par pahunch jaate hain. Hindsight bias tab hota hai jab outcome pata chalne ke baad humein lagta hai ki pehle se hi sab kuch clear hona chahiye tha, jabki us waqt information limited ho sakti thi.
+Confirmation bias occurs when we focus only on evidence that supports a prior belief. Premature closure means reaching a conclusion too quickly without assessing other possible causes. Hindsight bias occurs when, after learning the outcome, we believe everything should have been clear earlier, even though information at the time may have been limited.
 
-In mistakes se bachne ke liye nurse ko un findings par bhi dhyan dena chahiye jo uski pehli explanation se match nahi karti hain. Nurse timing check karti hai, doosri possibilities par sochti hai, zaroorat padne par team se advice leti hai aur apni uncertainty ko accept karke reassessment karti hai. Data verify karna important hai, lekin unstable patient ko zaroori urgent care dene mein delay nahi hona chahiye.
+To avoid these errors, pay attention to findings that do not fit the first explanation. Check timing, consider alternatives, seek team advice when needed, accept uncertainty and reassess. Verify data, but do not delay necessary urgent care for an unstable patient.
 
 <a name="nursing-role-and-examples"></a>
 
@@ -84,13 +84,13 @@ In mistakes se bachne ke liye nurse ko un findings par bhi dhyan dena chahiye jo
 **▶️ [YouTube MCQ practice — Nursing process and critical thinking](https://www.youtube.com/watch?v=Nczi2xT76QA)** · ADAPT NCLEX REVIEW, description and published topic chapters verified; supplementary clinical reasoning scenarios, exact question coverage/playback pending.
 <!-- /job4-metadata -->
 
-Maan lo nursing assistant batata hai ki patient pehle khud grooming kar leta tha, lekin aaj nahi kar paa raha hai. Ye ek valuable clue hai. Nurse ki responsibility hai ki woh patient ka assessment kare aur samjhe ki ye change kyun hua ho sakta hai.
+Suppose a nursing assistant reports that a patient could previously manage grooming independently but cannot do so today. This is a valuable clue. The nurse is responsible for assessing the patient to understand the possible reason for the change.
 
-Agar patient kisi symptom ki report karta hai aur shuru mein objective sign nahi milta, toh nurse ko patient ki baat dismiss nahi karni chahiye. Nurse dobara assessment karti hai aur agar concern bana rehta hai, toh relevant team ko batati hai. Agar team ke members ki rai alag hai, toh discussion evidence aur patient ki urgent safety par focused hona chahiye.
+If a patient reports a symptom without an obvious objective sign initially, do not dismiss it. Reassess the patient and inform the relevant team if concern persists. When team members disagree, focus discussion on evidence and the patient's urgent safety.
 
-Agar required monitoring available nahi hai, toh nurse ko ye problem jaldi escalate karni chahiye. Critical test result aane par nurse protocol ke hisaab se team ko inform karti hai aur patient ki condition assess karti hai. Reassessment kab karna hai, ye intervention ka effect shuru hone ke expected time, patient ke risk aur applicable protocol par depend karta hai.
+Escalate promptly if required monitoring is unavailable. When a critical test result is received, inform the team and assess the patient according to protocol. Reassessment timing depends on the expected onset of the intervention's effect, patient risk and applicable protocol.
 
-Care plan banate waqt nurse patient ki consent, values, family preferences aur cultural context ko dhyan mein rakhti hai. Kisi incident ke baad reflection ka matlab hai ki team ye samjhe ki individual decision-making aur system ki conditions ne outcome ko kaise affect kiya. Sirf kisi ko blame karne ki jagah improvement par focus karna useful hota hai.
+Consider patient consent, values, family preferences and cultural context when planning care. After an incident, reflection helps the team understand how individual decisions and system conditions affected the outcome. Focus on improvement rather than simply blaming someone.
 
 <a name="references-and-videos"></a>
 
