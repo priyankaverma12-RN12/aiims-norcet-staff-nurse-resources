@@ -1,48 +1,56 @@
 # 09C — Catheter Maintenance and CAUTI Prevention
 
-**Study-ready, not yet studied.** Is lesson mein catheter maintenance, bedside complications aur prescribed bladder irrigation ko samjhenge. Ye trained nursing staff ke authorized clinical protocol ke liye study material hai.
+**Study-ready, not yet studied.** In this lesson, we will learn about catheter maintenance, bedside complications and prescribed bladder irrigation. This study material describes authorized clinical procedures for trained nursing staff.
 
 [Chapter](../README.md) · [23 new MCQs](../MCQs/09C-Catheter-Maintenance-and-CAUTI-Prevention-23-MCQs.md) · [Evidence](../Previous-Year-Questions/09C-Catheter-Maintenance-Reported-Evidence.md)
 
-## Closed drainage aur infection prevention
+<a name="closed-drainage-aur-infection-prevention"></a>
 
-CAUTI ka matlab catheter-associated urinary tract infection hai. Catheter urethra ki natural protective barrier ko bypass karta hai. Microorganisms catheter ke outer surface ya drainage circuit ke through ascend kar sakte hain. Jab bacteria surface par chipak kar protective layer banate hain, toh use biofilm kehte hain. Free urine flow hone se device sterile prove nahi hota.
+## Closed drainage and infection prevention
 
-Nurse har shift mein catheter ki ongoing need, patient comfort, urine output aur circuit check karti hai. Hand hygiene catheter touch karne se pehle aur baad mein zaroori hai. Drainage system ko closed rakho aur bag ko bladder se neeche support karo, floor par nahi. Tubing mein bend, compression aur dependent loops avoid karo. Bag ko separate clean container mein aseptically empty karne ka local protocol follow karo. Routine meatal hygiene appropriate hai. Infection prevent karne ke liye routine antiseptic instillation, unnecessary irrigation ya daily antibiotic prophylaxis mat karo.
+CAUTI means catheter-associated urinary tract infection. A catheter bypasses the natural protective barrier of the urethra. Microorganisms can travel upward along the outer catheter surface or through the drainage circuit. When bacteria attach to a surface and form a protective layer, this is called a biofilm. Free urine flow does not prove that the catheter is sterile.
 
-## Blockage, bypassing aur spasms
+During every shift, the nurse checks the ongoing need for the catheter, patient comfort, urine output and the drainage circuit. Perform hand hygiene before and after touching the catheter. Keep the drainage system closed and support the bag below bladder level, off the floor. Avoid bends, compression and dependent loops in the tubing. Follow local protocol for aseptically emptying the bag into a separate clean container. Routine meatal hygiene is appropriate. Do not use routine antiseptic instillation, unnecessary irrigation or daily preventive antibiotics solely to prevent infection.
 
-Jab drainage kam ho, toh pehle patient assess karo. Pain, bladder fullness, fluid intake/output, vitals aur tubing ka course dekho. Mechanical obstruction aur low kidney urine production different problems hain. Painful retention ya sudden deterioration mein prompt escalation chahiye.
+<a name="blockage-bypassing-aur-spasms"></a>
 
-Long-term catheter par crystalline deposits ban sakte hain. Proteus jaise urease-producing organisms urea ko break karte hain. Isse urine alkaline ho sakta hai aur struvite ya calcium phosphate crystals catheter ke lumen ko obstruct kar sakte hain. Repeated blockage mein stone aur infection evaluation ki zaroorat ho sakti hai. Previous catheter changes ki date, reason aur visible deposits document karo.
+## Blockage, bypassing and spasms
 
-Catheter ke around urine leak ho toh use bypassing kehte hain. Bypassing ka cause automatically small catheter nahi hota. Partial blockage, spasm, constipation, traction ya oversized catheter bhi contribute kar sakte hain. Balloon mein extra fluid bharna ya blindly bore increase karna safe nahi hai.
+When drainage decreases, first assess the patient. Check pain, bladder fullness, fluid intake and output, vital signs and the course of the tubing. Mechanical obstruction and low urine production by the kidneys are different problems. Painful retention or sudden deterioration requires prompt escalation.
 
-Bladder spasm mein detrusor muscle involuntarily contract karti hai. Patent drainage ke saath cramping aur urgency possible hain. Obstruction aur acute complications assess karne ke baad clinician-directed anticholinergic treatment consider ho sakta hai. Constipation bladder discomfort worsen kar sakti hai. Individual bowel plan aur appropriate fluid intake useful hain. Renal ya cardiac fluid restriction ko ignore mat karo.
+Crystalline deposits can form on a long-term catheter. Urease-producing organisms such as Proteus break down urea. This can make the urine alkaline, allowing struvite or calcium phosphate crystals to obstruct the catheter lumen. Repeated blockage may require evaluation for stones and infection. Document the dates and reasons for previous catheter changes and any visible deposits.
 
-## Mobility aur home care
+Urine leakage around the catheter is called bypassing. Bypassing does not automatically mean the catheter is too small. Partial blockage, spasms, constipation, traction or an oversized catheter may also contribute. Adding extra fluid to the balloon or blindly increasing the catheter size is unsafe.
 
-Leg bag ka weight suitable holder par rehna chahiye, catheter tubing par nahi. Straps se circulation restrict nahi honi chahiye. Skin par persistent redness mile toh pressure relieve karke skin assess karo. Catheter valve selected patients ko mobility aur discreet drainage mein help kar sakta hai. Small bladder capacity, poor compliance, severe cognitive impairment ya inability to empty safely mein specialist suitability assessment chahiye. Approved overnight free-drainage plan mein compatible bag aur open valve use kiya ja sakta hai.
+During a bladder spasm, the detrusor muscle contracts involuntarily. Cramping and urgency may occur even when urine drains freely. After assessing for obstruction and acute complications, clinician-directed anticholinergic treatment may be considered. Constipation can worsen bladder discomfort. An individual bowel plan and appropriate fluid intake are helpful. Do not ignore renal or cardiac fluid restrictions.
+
+<a name="mobility-aur-home-care"></a>
+
+## Mobility and home care
+
+A suitable holder should support the weight of a leg bag rather than the catheter tubing. Straps should not restrict circulation. If persistent redness appears, relieve the pressure and assess the skin. A catheter valve may help selected patients move around and drain urine discreetly. Small bladder capacity, poor compliance, severe cognitive impairment or inability to empty safely require specialist assessment of suitability. An approved overnight free-drainage plan may use a compatible bag and an open valve.
 
 ## Continuous bladder irrigation (CBI)
 
-Urological surgery ya significant haematuria ke baad blood clots bladder outlet block kar sakte hain. Prescribed CBI ka purpose catheter patency maintain karna aur clot accumulation reduce karna hai. Three-way catheter mein balloon, irrigation input aur drainage ke separate channels hote hain. Sterile prescribed irrigant aur correct connection verify karo.
+After urological surgery or significant haematuria, blood clots may block the bladder outlet. Prescribed CBI keeps the catheter open and reduces clot accumulation. A three-way catheter has separate channels for the balloon, irrigation input and drainage. Verify the prescribed sterile irrigant and the correct connection.
 
 ![Original closed irrigation circuit and safety checks](../Assets/09C-Catheter-Maintenance-and-Irrigation.svg)
 
-Irrigation ke time total drainage sirf kidney urine nahi hoti. Ismein instilled fluid bhi hota hai. Same interval mein **net urinary drainage = total drainage minus instilled irrigant**. Agar 2400 mL irrigant aur 2820 mL drainage hai, toh net 420 mL hai. Leakage, retained fluid ya measurement error calculation ko affect kar sakte hain.
+During irrigation, total drainage is not just urine produced by the kidneys. It also includes the instilled fluid. Over the same interval, **net urinary drainage = total drainage minus instilled irrigant**. If 2400 mL of irrigant is instilled and 2820 mL drains, the net output is 420 mL. Leakage, retained fluid or measurement error can affect the calculation.
 
-Agar input 900 mL aur drainage 500 mL ho, saath mein pain badh raha ho, toh 400 mL difference ko negative urine production mat samjho. Further inflow rok kar outflow assessment aur urgent trained help arrange karo. Forceful irrigation unsafe hai. Manual washout sirf trained staff local protocol ke according karte hain. Increasing haematuria, clots, pallor ya tachycardia mein bleeding aur circulation assess karo aur surgical team ko promptly inform karo.
+If the input is 900 mL and the drainage is 500 mL while pain is worsening, do not interpret the 400 mL difference as negative urine production. Stop further inflow, assess outflow and arrange urgent trained help. Forceful irrigation is unsafe. Only trained staff should perform manual washout according to local protocol. If haematuria or clots increase, or pallor or tachycardia develops, assess bleeding and circulation and promptly inform the surgical team.
 
-Handover mein instilled volume, total drainage, net output, colour, clots, pain, interventions aur response document karo.
+During handover, document the instilled volume, total drainage, net output, colour, clots, pain, interventions and response.
 
-## Symptomatic CAUTI aur culture
+<a name="symptomatic-cauti-aur-culture"></a>
 
-Pyuria ka matlab urine mein white blood cells hain. Catheter users mein pyuria ya bacteriuria akeli symptomatic infection establish nahi karti. Symptoms, alternative causes aur clinical assessment important hain. Routine asymptomatic culture aur antibiotic treatment se unnecessary harm ho sakta hai.
+## Symptomatic CAUTI and culture
 
-NICE NG113 symptomatic CAUTI mein seven days se zyada old catheter ko remove ya, still indicated ho toh replace karne par consideration deta hai. Antibiotic treatment delay nahi hona chahiye. EAU two-week criterion describe karta hai. ICMR 2026 workflow device-related replacement intervals bhi discuss karta hai. CDC arbitrary fixed-interval change solely for infection prevention recommend nahi karta. Manufacturer limits, clinical indications aur approved local care plan follow karo.
+Pyuria means white blood cells in the urine. In catheter users, pyuria or bacteriuria alone does not establish symptomatic infection. Symptoms, alternative causes and clinical assessment matter. Routine culture and antibiotic treatment in asymptomatic patients can cause unnecessary harm.
 
-Culture indicated ho toh prescribed replacement ke baad new catheter ke sampling port se aseptic sample le sakte hain. Catheter remove ho gaya aur patient void kar sakta hai toh fresh midstream sample appropriate ho sakta hai. Urgent treatment ko specimen ke liye delay nahi karna chahiye.
+NICE NG113 advises considering removal of a catheter that has been in place for more than seven days in symptomatic CAUTI, or replacement if it is still indicated. Antibiotic treatment should not be delayed. EAU describes a two-week criterion. The ICMR 2026 workflow also discusses device-related replacement intervals. CDC does not recommend arbitrary fixed-interval changes solely to prevent infection. Follow manufacturer limits, clinical indications and the approved local care plan.
+
+When culture is indicated, an aseptic specimen may be obtained through the new catheter's sampling port after prescribed replacement. If the catheter has been removed and the patient can pass urine, a fresh midstream specimen may be appropriate. Urgent treatment should not be delayed for specimen collection.
 
 ## Study links and clinical sources
 
