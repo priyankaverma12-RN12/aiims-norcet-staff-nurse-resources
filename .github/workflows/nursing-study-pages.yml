@@ -6,6 +6,7 @@ on:
     paths:
       - 'website/**'
       - 'Chapters/**'
+      - 'Mock-Tests/**'
       - 'Assets/**'
       - '.github/workflows/nursing-study-pages.yml'
 # Default-deny: grant permissions only to the job that needs them.

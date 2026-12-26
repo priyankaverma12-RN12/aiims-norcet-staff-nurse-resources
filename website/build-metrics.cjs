@@ -2,7 +2,9 @@
 // Inventory of detected question occurrences, not a deduplicated or authenticated exam count.
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const {execFileSync}=require('node:child_process');
-const {parseBank,bankSignature}=require('./quiz.js');
+const {parseBank,bankSignature,questionDifficulty}=require('./quiz.js');
+const {createHash}=require('node:crypto');
+const {buildMasterCatalog,masterPaperProfile}=require('./master-mocks.cjs');
 const {resourceMeta,historicalBankVersions,historicalBankExpectedOverlap,successorBankPath}=require('./titles.js');
 const root=path.resolve(__dirname,'..');
 const {countSlots}=require('./progress.js');
@@ -198,8 +200,19 @@ for(const list of Object.values(videoCatalog))list.sort((a,b)=>a.kind.localeComp
 console.log('VIDEO CATALOG:',JSON.stringify({chapters:Object.values(videoCatalog).filter(v=>v.length).length,links:Object.values(videoCatalog).reduce((n,v)=>n+v.length,0),uniqueVideos:new Set(Object.values(videoCatalog).flat().map(v=>v.id)).size,byKind:Object.fromEntries(['theory','mcq','pyq'].map(k=>[k,new Set(Object.values(videoCatalog).flat().filter(v=>v.kind===k).map(v=>v.id)).size]))}));
 for(const c of chapters){const list=videoCatalog[c.id]||[];console.log('VIDEO CHAPTER:',JSON.stringify({chapter:c.id,unique:new Set(list.map(v=>v.id)).size,links:list.length,byKind:Object.fromEntries(['theory','mcq','pyq'].map(k=>[k,new Set(list.filter(v=>v.kind===k).map(v=>v.id)).size]))}));}
 const missionTarget=48000;
-const activeRecords=chapters.flatMap(c=>c.records);
-const activeSlots=cats.reduce((sum,k)=>sum+totals[k],0);
+// Root full-syllabus mocks are distinct from the 36 chapter inventories.
+const masterDir=path.join(root,'Mock-Tests');
+const masterFiles=walk(masterDir).map(f=>({path:path.relative(root,f).split(path.sep).join('/'),markdown:fs.readFileSync(f,'utf8')})).filter(f=>masterPaperProfile(f.path));
+const reviewedDigests=JSON.parse(fs.readFileSync(path.join(__dirname,'master-mock-releases.json'),'utf8'));
+const masterSeries=buildMasterCatalog(masterFiles,chapters.map(c=>c.id),reviewedDigests,{parseBank,countSlots,questionDifficulty,practiceKey,bankSignature,digest:s=>createHash('sha256').update(s,'utf8').digest('hex')},[...missionStems]);
+const beforeMaster=missionStems.size;
+for(const record of masterSeries.records){
+ const file=masterFiles.find(f=>f.path===record.path);
+ for(const item of parseBank(file.markdown).items)missionStems.add(normalizeMissionStem(item.stem));
+}
+assert.equal(missionStems.size-beforeMaster,masterSeries.slots,'Master series must add one distinct active stem per scored question');
+const activeRecords=[...chapters.flatMap(c=>c.records),...masterSeries.records];
+const activeSlots=cats.reduce((sum,k)=>sum+totals[k],0)+masterSeries.slots;
 const scoreableOccurrences=activeRecords.reduce((sum,r)=>sum+r.scoreable,0);
 const distinctParserKeys=new Set(activeRecords.flatMap(r=>r.questionKeys)).size;
 function missionProgress(distinctStems){assert(Number.isSafeInteger(distinctStems)&&distinctStems>=0,'Invalid distinct stem count');return {targetQuestions:missionTarget,distinctStems,remainingQuestions:Math.max(0,missionTarget-distinctStems),completionPercent:Number((distinctStems*100/missionTarget).toFixed(2))}}
@@ -208,7 +221,7 @@ assert.equal(missionProgress(48001).remainingQuestions,0);
 assert(missionStems.size<=scoreableOccurrences&&distinctParserKeys<=scoreableOccurrences&&scoreableOccurrences<=activeSlots,'Mission and slot inventory consistency');
 const missionGoal={...missionProgress(missionStems.size),activeSlots,scoreableOccurrences,distinctParserKeys};
 console.log('MISSION GOAL:',JSON.stringify(missionGoal));
-const output={schema:1,missionGoal,videoCatalog,historicalRecords,draftRecords,generatedAt:new Date().toISOString(),sourceCommit:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),method:'Counts include questions with four answer choices in published study files, excluding unfinished draft question sets. Draft records remain separately available. Some questions appear in both topic practice and mock tests. Reported exam questions may not be official papers. Theory counts use published theory documents, one topic per document; indexes, research notes and drafts are excluded. Notes without questions do not add to question counts.',chapters,totals,banks,resources};
+const output={schema:1,missionGoal,masterSeries,videoCatalog,historicalRecords,draftRecords,generatedAt:new Date().toISOString(),sourceCommit:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),method:'Counts include questions with four answer choices in published chapter study files and reviewed root full-syllabus mocks, excluding unfinished draft question sets. Chapter totals and banks below exclude the separate master series. Draft records remain separately available. Some questions appear in both topic practice and mock tests. Reported exam questions may not be official papers. Theory counts use published theory documents, one topic per document; indexes, research notes and drafts are excluded. Notes without questions do not add to question counts.',chapters,totals,banks,resources};
 fs.writeFileSync(path.join(__dirname,'study-metrics.json'),JSON.stringify(output));
 console.log('STUDY METRICS:',JSON.stringify({chapters:chapters.length,totals,banks}), 'all per-file sums verified.');
 console.log('RESOURCE TITLES:',Object.keys(resources).length,'Markdown documents indexed with consistent display metadata.');

@@ -1,5 +1,5 @@
 """Build the published chapter-source and image snapshot; audit local Markdown references."""
-import json, re, shutil, posixpath, collections, tempfile
+import json, re, shutil, posixpath, collections, tempfile, hashlib
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from xml.etree import ElementTree as ET
@@ -12,13 +12,21 @@ files={p.relative_to(root).as_posix():p for p in (root/"Chapters").rglob("*") if
 files.update({p.relative_to(root).as_posix():p for p in (root/"Assets").rglob("*") if p.is_file()})
 directories=collections.defaultdict(dict)
 assets=[]
-# Only the existing reader-visible Chapters Markdown namespace is published here.
-# Do not copy Drafts, repository metadata, or non-Markdown attachments.
+# Publish the existing Chapters Markdown and exclusively exact-digest approved master papers.
+# Unreleased master papers, Drafts, repository metadata and non-Markdown attachments stay excluded.
+master_releases=json.loads((site/"master-mock-releases.json").read_text(encoding="utf-8"))
+for name,digest in master_releases.items():
+    if not re.fullmatch(r"Mock-Tests/(?:NORCET-12-Staff-Nurse-Test-Series-[0-9]{3}-100|NORCET-Mains-Test-Series-[0-9]{3}-160)\.md",name):
+        raise ValueError("Invalid master release path: "+name)
+    p=root/name
+    if p.is_symlink() or not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest()!=digest:
+        raise ValueError("Master release digest mismatch: "+name)
+    files[name]=p
 source_cache=site/"source-cache"
 if source_cache.exists(): shutil.rmtree(source_cache)
 source_count=0
 for name,p in sorted(files.items()):
-    if name.startswith("Chapters/") and p.suffix.lower()==".md" and not p.is_symlink():
+    if (name.startswith("Chapters/") or name in master_releases) and p.suffix.lower()==".md" and not p.is_symlink():
         dest=source_cache/name
         dest.parent.mkdir(parents=True,exist_ok=True)
         shutil.copyfile(p,dest)
@@ -66,7 +74,7 @@ for name,p in sorted(files.items()):
         if dest not in files and dest not in directories and not (root/dest).is_file() and not (root/dest).is_dir():
             missing.append({"document":name,"reference":ref,"target":dest,"type":"image" if image else "link"})
 assert (source_cache/"Chapters/NORCET-Full-Chapter-Index.md").is_file(), "Missing reader index snapshot"
-print("CHAPTER SOURCE SNAPSHOT:",source_count,"Markdown files",flush=True)
+print("CHAPTER SOURCE SNAPSHOT:",source_count,"Markdown files (including reviewed root series where available)",flush=True)
 catalog={"directories":{k:list(v.values()) for k,v in directories.items()},"asset_count":len(assets),"assets":assets}
 (site/"site-catalog.json").write_text(json.dumps(catalog,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
 report={"markdown_documents":md_count,"assets_copied":len(assets),"image_references":image_refs,"link_references":link_refs,"mermaid_blocks":chart_count,"missing_references":missing,"invalid_svg":invalid_svg,"mermaid_examples":chart_samples}

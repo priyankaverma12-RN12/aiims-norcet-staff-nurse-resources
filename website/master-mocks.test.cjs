@@ -1,7 +1,7 @@
 'use strict';
 const assert=require('node:assert/strict');
 const {createHash}=require('node:crypto');
-const {PROFILE,masterPaperNumber,normalizedStem,buildMasterCatalog,activeMasterSection}=require('./master-mocks.cjs');
+const {PROFILE,MAINS_PROFILE,masterPaperNumber,masterPaperProfile,seriesNumber,normalizedStem,buildMasterCatalog,activeMasterSection}=require('./master-mocks.cjs');
 const {parseBank,questionDifficulty,bankSignature}=require('./quiz.js');
 const {countSlots}=require('./progress.js');
 const {practiceKey}=require('./routine.js');
@@ -56,4 +56,27 @@ assert.equal(activeMasterSection(0,1080000).index,1);
 assert.equal(activeMasterSection(0,5399999).index,4);
 assert.equal(activeMasterSection(0,5400000),null);
 assert.throws(()=>activeMasterSection(5,4),/clock/);
+const mainsPath='Mock-Tests/NORCET-Mains-Test-Series-001-160.md';
+const mainsMd='# Mains non-clinical fixture\n\n'+Array.from({length:160},(_,i)=>[
+ '## Q'+(i+1)+'. Mains synthetic stem '+(i+1),'Chapter: '+chapters[i%35],'Difficulty: '+(i<48?'Easy':i<128?'Medium':'Difficult'),'',
+ '- A. Alpha choice','- B. Beta choice','- C. Gamma choice','- D. Delta choice','',
+ '<details><summary>Answer</summary>','', 'Correct answer: '+'ABCD'[i%4],
+ '- A. Test explanation alpha.','- B. Test explanation beta.','- C. Test explanation gamma.','- D. Test explanation delta.','','</details>',''
+].join('\n')).join('\n');
+const admitMains=markdown=>run([{path:mainsPath,markdown}],{[mainsPath]:digest(markdown)});
+assert.equal(masterPaperProfile(mainsPath),MAINS_PROFILE);
+assert.equal(seriesNumber(mainsPath),1);
+assert.equal(masterPaperNumber(mainsPath),null);
+assert.equal(masterPaperProfile(mainsPath.replace('001','101')),null);
+assert.equal(admitMains(mainsMd).slots,160);
+assert.equal(admitMains(mainsMd).records[0].coverage[GK],0);
+assert.deepEqual(admitMains(mainsMd).records[0].difficulty,{easy:48,medium:80,difficult:32});
+assert.throws(()=>admitMains(mainsMd.replace('Chapter: '+chapters[0],'Chapter: '+GK)),/160 nursing/);
+assert.throws(()=>admitMains(mainsMd.replace('Difficulty: Easy','Difficulty: Medium')),/48 easy/);
+assert.equal(run([{path:mainsPath,markdown:mainsMd}]).slots,0);
+assert.equal(run([{path,markdown:md},{path:mainsPath,markdown:mainsMd}],{[path]:digest(md),[mainsPath]:digest(mainsMd)}).slots,260);
+assert.deepEqual(activeMasterSection(0,2699999,MAINS_PROFILE),{index:0,first:0,lastExclusive:40,deadline:2700000});
+assert.deepEqual(activeMasterSection(0,2700000,MAINS_PROFILE),{index:1,first:40,lastExclusive:80,deadline:5400000});
+assert.deepEqual(activeMasterSection(0,10799999,MAINS_PROFILE),{index:3,first:120,lastExclusive:160,deadline:10800000});
+assert.equal(activeMasterSection(0,10800000,MAINS_PROFILE),null);
 console.log('Master mock admission and section-boundary regression passed (synthetic fixtures only).');
