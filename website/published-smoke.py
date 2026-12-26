@@ -22,7 +22,7 @@ for c in expected["chapters"]:
 
 # The trusted checkout, not the live page, defines required version declarations.
 # Keep the fixed required asset set so a missing declaration cannot weaken the gate.
-REQUIRED_VERSIONED_ASSETS = {"styles.css","ambient.css","studio.css","design-system.css","studio.js","app.js","titles.js","progress.js","routine.js","study-ui.js","quiz.js","media.js","favicon.svg"}
+REQUIRED_VERSIONED_ASSETS = {"styles.css","ambient.css","studio.css","design-system.css","studio.js","app.js","titles.js","progress.js","routine.js","study-ui.js","quiz.js","timing.js","media.js","favicon.svg"}
 
 class VersionedAssetParser(HTMLParser):
     def __init__(self):
@@ -438,6 +438,31 @@ with sync_playwright() as p:
         response=api.get(urljoin(base,"source-cache/"+source)+"?build="+commit,headers={"Cache-Control":"no-cache"})
         assert response.ok and response.body()==(site.parent/source).read_bytes(), "Published chapter source differs: "+source
         print("Published chapter source exact readback:",source,flush=True)
+    # Verify the generated presentation index was published from the same parser
+    # snapshot, without adding answer keys or a second scoring identity.
+    response=api.get(urljoin(base,"question-index/manifest.json")+"?build="+commit,headers={"Cache-Control":"no-cache"})
+    assert response.ok, "Question presentation manifest missing"
+    manifest=response.json()
+    assert manifest["schema"]==1 and manifest["sourceCommit"]==commit
+    assert {m["id"] for m in manifest["chapters"]}=={c["id"] for c in expected["chapters"]}
+    for m in manifest["chapters"]:
+        c=next(c for c in expected["chapters"] if c["id"]==m["id"])
+        for kind in ("mcq","pyq"):
+            records=[r for r in c["records"] if r["category"]==kind or kind=="mcq" and r["category"]!="pyq" and expected["resources"][r["path"]]["type"]=="Mixed theory and MCQ practice"]
+            slots=sum(r["slots"] for r in records);scoreable=sum(r["scoreable"] for r in records)
+            assert m["summary"][kind]=={"banks":len(records),"slots":slots,"scoreable":scoreable,"sourceOnlySlots":max(0,slots-scoreable)}, (m["id"],kind)
+    response=api.get(urljoin(base,"question-index/Nursing-Foundations.json")+"?build="+commit,headers={"Cache-Control":"no-cache"})
+    assert response.ok
+    section_index=response.json()
+    assert section_index["sourceCommit"]==commit and section_index["chapter"]=="Nursing-Foundations"
+    original={r["path"]:r for r in chapter["records"]}
+    for records in section_index["sections"].values():
+        for indexed in records:
+            r=original[indexed["path"]]
+            assert indexed["signature"]==r["signature"]
+            assert [q["fingerprint"] for q in indexed["questions"]]==r["questionKeys"]
+            assert all(set(q)=={"id","fingerprint","position","stem","topic","difficulty"} for q in indexed["questions"])
+    print("Published question presentation manifest and exact Foundation fingerprints passed",flush=True)
     api.dispose()
     browser=p.chromium.launch()
     for width,height in [(1440,900),(390,844)]:
@@ -1328,22 +1353,23 @@ with sync_playwright() as p:
             expect(page.locator("html")).to_have_attribute("data-theme",theme)
             for panel in (page.locator("#weak-topics-panel"), page.locator("#test-history-panel")):
                 expect(panel).not_to_have_attribute("open","")
-                expect(panel.locator(".study-panel-body")).to_be_hidden()
-                expect(panel.locator(".insight-count")).to_be_visible()
-                panel.locator("summary").click()
+                expect(panel.locator(":scope > .study-panel-body")).to_be_hidden()
+                expect(panel.locator(":scope > summary .insight-count")).to_be_visible()
+                panel.locator(":scope > summary").click()
                 expect(panel).to_have_attribute("open","")
                 expect(panel.locator(".insight-card").first).to_be_visible()
                 assert panel.locator(".insight-card").first.bounding_box()["height"] <= 240
                 assert panel.locator(".insight-metric").evaluate_all("els=>new Set(els.map(e=>getComputedStyle(e).backgroundColor)).size >= 2")
-                assert panel.locator("summary").bounding_box()["height"]>=44
-                panel.locator("summary").click()
-                expect(panel.locator(".study-panel-body")).to_be_hidden()
-                panel.locator("summary").click()
+                assert panel.locator(":scope > summary").bounding_box()["height"]>=44
+                panel.locator(":scope > summary").click()
+                expect(panel.locator(":scope > .study-panel-body")).to_be_hidden()
+                panel.locator(":scope > summary").click()
                 expect(panel.locator(".insight-card").first).to_be_visible()
             fit()
             print(f"Compact study insights {theme} {width}x{height}: collapsed defaults, count, color, size and reversible disclosure passed.",flush=True)
         expect(page.locator("#weak-topics-panel")).to_contain_text("0 / 5 correct",timeout=30000)
         expect(page.locator("#test-history-panel")).to_contain_text("Date not recorded")
+        expect(page.locator("#test-history-panel")).to_contain_text("Duration unavailable")
         expect(page.locator("#test-history-panel")).to_contain_text("Score 1.00 / 44")
         fit()
         page.locator("#weak-topics-panel").get_by_role("link",name="Practise this topic").click()
