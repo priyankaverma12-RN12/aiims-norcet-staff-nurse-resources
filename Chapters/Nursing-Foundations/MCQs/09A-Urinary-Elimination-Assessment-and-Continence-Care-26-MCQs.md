@@ -1,6 +1,6 @@
 # 09A — Urinary Elimination Assessment and Continence Care — 26 Original MCQs
 
-> Original practice, not previous-year exam claims. 26 new questions, 16 Medium and 10 Difficult. Existing Group 09 Q9, Q10, Q18 and Q19 allocated once to this topic, making 30 allocated questions. English stems/options and complete Roman Hinglish explanations. Clinical practice follows local protocols and individual assessment.
+> Original practice, not previous-year exam claims. 26 new questions, 16 Medium and 10 Difficult. Existing Group 09 Q9, Q10, Q18 and Q19 allocated once to this topic, making 30 allocated questions. English stems/options and complete plain-English explanations. Clinical practice follows local protocols and individual assessment.
 
 [Concept guide](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md) · [Evidence register](../Previous-Year-Questions/09A-Urinary-Elimination-Reported-Evidence.md) · [MCQ index](Nursing-Foundations-Topic-Wise-MCQ-Index.md)
 
@@ -20,20 +20,20 @@ D. Continuous fistula-related leakage
 
 **Correct answer: B. Stress incontinence**
 
-- **A — Incorrect:** Urgency leakage mein usually achanak strong urge ke baad urine nikalta hai. Yahan pehle urge nahi tha.
-- **B — Correct:** Lifting se abdomen ka pressure badhta hai. Urethral closure aur pelvic support is pressure ko counter nahi kar paate, isliye stress leakage hota hai.
-- **C — Incorrect:** Overflow mein bladder empty nahi ho pata aur residual urine badhta hai. Sirf exertion ke samay chhote drops is pattern ka best clue nahi hain.
-- **D — Incorrect:** Fistula mein urine abnormal passage se continuously ya baar-baar leak ho sakta hai. Sirf lifting se linked leakage iske favour mein nahi hai.
+- **A — Incorrect:** Urgency leakage usually happens after a sudden strong urge. There was no preceding urge here.
+- **B — Correct:** Lifting raises abdominal pressure. Urethral closure and pelvic support cannot counter that pressure, resulting in stress leakage.
+- **C — Incorrect:** Overflow occurs when the bladder does not empty properly and residual urine increases. Small drops only during exertion are not the best clue for this pattern.
+- **D — Incorrect:** A fistula may cause continuous or repeated leakage through an abnormal passage. Leakage only when lifting does not support this pattern.
 
 **Clinical reference:** [NIDDK bladder control](https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/symptoms-causes)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#2-common-symptom-patterns-ko-distinguish-karo)
 
-**Historical evidence limitation:** Is report mein Bonney test aur stress leakage ka sambandh poochha gaya tha. Hamara sawal symptom pattern ki pehchan par hai. Isko exact PYQ ya routine diagnostic test ki recommendation mat samjho. Official answer key independently authenticate nahi hui hai.
+**Historical evidence limitation:** The report asked about the relationship between Bonney's test and stress leakage. This question identifies symptom patterns. It is not an exact PYQ or a recommendation for routine diagnostic testing. The official answer key has not been independently authenticated.
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
-**▶️ [YouTube MCQ practice — stress incontinence, Stancoast NCLEX Coaching](https://www.youtube.com/watch?v=4mTRsT8qYs0).** Publisher description mein stress, urge aur overflow incontinence ki question practice di gayi hai. Exact item aur playback verify nahi hue hain.
+**▶️ [YouTube MCQ practice — stress incontinence, Stancoast NCLEX Coaching](https://www.youtube.com/watch?v=4mTRsT8qYs0).** The publisher's description lists question practice on stress, urge and overflow incontinence. The exact item and playback have not been verified.
 
 </details>
 
@@ -55,20 +55,20 @@ D. Urgency urinary incontinence
 
 **Correct answer: D. Urgency urinary incontinence**
 
-- **A — Incorrect:** Stress leakage cough ya exertion ke pressure se linked hota hai. Is case mein sudden urge primary clue hai.
-- **B — Incorrect:** Functional incontinence mein toilet access ya mobility/cognition ki difficulty main problem hoti hai. Yahan patient normally chal sakta hai aur urgent sensation prominent hai.
-- **C — Incorrect:** Hesitancy ka matlab urine stream start hone mein delay hai. Yeh urge ke baad involuntary leakage ko describe nahi karta.
-- **D — Correct:** Patient ko strong urge aata hai aur toilet pahunchne se pehle leak hota hai. Is symptom pattern ko urgency urinary incontinence document karna appropriate hai.
+- **A — Incorrect:** Stress leakage is related to the pressure from coughing or exertion. Here, sudden urgency is the main clue.
+- **B — Incorrect:** Functional incontinence mainly involves difficulty reaching the toilet or problems with mobility or cognition. This patient can walk normally and has a prominent urgent sensation.
+- **C — Incorrect:** Hesitancy means a delay starting the urine stream. It does not describe involuntary leakage after an urge.
+- **D — Correct:** The patient experiences a strong urge and leaks before reaching the toilet. Urgency urinary incontinence is an appropriate description of this symptom pattern.
 
 **Clinical reference:** [NIDDK bladder control](https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/symptoms-causes)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#2-common-symptom-patterns-ko-distinguish-karo)
 
-**Historical evidence limitation:** Is report mein urgency leakage ka common underlying mechanism poochha gaya tha. Hamara sawal symptom pattern ki pehchan par hai. Detrusor overactivity ko har urgency incontinence case mein confirmed diagnosis mat samjho. Existing evidence register mein isi report se alag mechanism adaptation hai, use dobara count nahi kiya gaya. Official answer key independently authenticate nahi hui hai.
+**Historical evidence limitation:** The report asked about a common underlying mechanism of urgency leakage. This question identifies symptom patterns. Detrusor overactivity is not a confirmed diagnosis in every urgency incontinence case. A separate mechanism adaptation from the same report appears in the evidence register and is not counted twice. The official answer key has not been independently authenticated.
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
-**▶️ [YouTube MCQ practice — urge incontinence, Stancoast NCLEX Coaching](https://www.youtube.com/watch?v=4mTRsT8qYs0).** Publisher description mein stress, urge aur overflow incontinence ki question practice di gayi hai. Exact item aur playback verify nahi hue hain.
+**▶️ [YouTube MCQ practice — urge incontinence, Stancoast NCLEX Coaching](https://www.youtube.com/watch?v=4mTRsT8qYs0).** The publisher's description lists question practice on stress, urge and overflow incontinence. The exact item and playback have not been verified.
 
 </details>
 
@@ -90,16 +90,16 @@ D. Strictly avoid all oral fluids
 
 **Correct answer: A. Supervised pelvic floor muscle training plus bladder training**
 
-- **A — Correct:** Sneezing wala symptom stress component hai aur sudden urge wala urgency component. Pelvic floor training aur bladder training dono ko individual plan mein include karna dono symptoms address karta hai.
-- **B — Incorrect:** Bladder training urgency mein useful hai lekin stress component ke liye pelvic floor therapy bhi consider karni chahiye.
-- **C — Incorrect:** Routine catheter leakage ki convenience ke liye appropriate nahi hai. Infection aur injury ka risk badhta hai.
-- **D — Incorrect:** Paani bilkul band karna dehydration aur concentrated urine ka risk badhata hai. Fluid advice individual honi chahiye.
+- **A — Correct:** Sneezing triggers the stress component and sudden urgency triggers the urgency component. An individual plan with pelvic floor and bladder training addresses both.
+- **B — Incorrect:** Bladder training helps urgency, but pelvic floor therapy should also be considered for stress symptoms.
+- **C — Incorrect:** Routine catheterization for leakage convenience is inappropriate and increases infection and injury risks.
+- **D — Incorrect:** Stopping all water intake raises the risk of dehydration and concentrated urine. Fluid advice should be individualized.
 
 **Clinical reference:** [NICE NG123](https://www.nice.org.uk/guidance/ng123/chapter/recommendations)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#pelvic-floor-muscle-training)
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 
@@ -123,20 +123,20 @@ D. Fit absorbent pads and omit further assessment
 
 **Correct answer: C. Arrange evaluation for retention and its underlying cause**
 
-- **A — Incorrect:** Stress incontinence mein exertion-related leakage prominent hota hai. Weak stream aur incomplete emptying ko ignore karna unsafe hai.
-- **B — Incorrect:** Longer intervals bladder ko aur distend kar sakte hain agar retention present hai. Pehle emptying problem evaluate karna zaroori hai.
-- **C — Correct:** Ye symptoms overflow ya retention suggest karte hain. Nurse history, bladder assessment aur appropriate clinical review arrange karegi taaki obstruction ya weak bladder contraction identify ho sake.
-- **D — Incorrect:** Pads temporary containment de sakte hain. Lekin underlying retention ko treat ya exclude nahi karte.
+- **A — Incorrect:** Stress incontinence prominently involves exertion-related leakage. Ignoring weak stream and incomplete emptying is unsafe.
+- **B — Incorrect:** Longer intervals may further distend the bladder if retention is present. Assess the emptying problem first.
+- **C — Correct:** These symptoms suggest overflow or retention. The nurse arranges history, bladder assessment and clinical review to identify obstruction or weak bladder contraction.
+- **D — Incorrect:** Pads may provide temporary containment but do not treat or exclude underlying retention.
 
 **Clinical reference:** [NIDDK retention](https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes/)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#4-retention-aur-post-void-residual-pvr)
 
-**Historical evidence limitation:** Is report mein retention ka basic meaning poochha gaya tha. Hamara sawal incomplete emptying ke cues dekhkar assessment choose karne par hai. Yeh related concept hai, exact historical question nahi. Official answer key independently authenticate nahi hui hai.
+**Historical evidence limitation:** The report asked for the basic meaning of retention. This question asks the learner to choose an assessment based on incomplete-emptying cues. It is a related concept, not the exact historical question. The official answer key has not been independently authenticated.
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
-**▶️ [YouTube MCQ practice — overflow and incomplete emptying, Stancoast NCLEX Coaching](https://www.youtube.com/watch?v=4mTRsT8qYs0).** Publisher description mein stress, urge aur overflow incontinence ki question practice di gayi hai. Exact item aur playback verify nahi hue hain.
+**▶️ [YouTube MCQ practice — overflow and incomplete emptying, Stancoast NCLEX Coaching](https://www.youtube.com/watch?v=4mTRsT8qYs0).** The publisher's description lists question practice on stress, urge and overflow incontinence. The exact item and playback have not been verified.
 
 </details>
 
@@ -158,16 +158,16 @@ D. Only the colour of the first morning urine
 
 **Correct answer: B. Times and volumes of voids, drinks, urgency and leakage episodes**
 
-- **A — Incorrect:** Pad count leakage burden ka ek part hai. Isse intake, void timing aur urgency ka relationship pata nahi chalta.
-- **B — Correct:** Timing aur measured volume ke saath drinks, urgency aur leakage record karne se pattern samajh aata hai. Clinician treatment aur follow-up compare kar sakta hai.
-- **C — Incorrect:** Weight fluid status mein useful ho sakta hai, lekin bladder symptoms ka pattern nahi dikhata.
-- **D — Incorrect:** Urine colour ek limited observation hai. Diary ka purpose daily voiding aur leakage behaviour track karna hai.
+- **A — Incorrect:** Pad count reflects one part of leakage burden. It does not show the relationship between intake, voiding times and urgency.
+- **B — Correct:** Recording time, measured volume, fluid intake, urgency and leakage reveals the pattern. Clinicians can compare treatment and follow-up.
+- **C — Incorrect:** Weight may help assess fluid status but does not show the pattern of bladder symptoms.
+- **D — Incorrect:** Urine colour is a limited observation. A diary tracks daily voiding and leakage behaviour.
 
 **Clinical reference:** [NICE NG123](https://www.nice.org.uk/guidance/ng123/chapter/recommendations)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#3-assessment-pehle-pattern-samjho-phir-intervention-choose-karo)
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 
@@ -191,16 +191,16 @@ D. Record at least three days, including variations in usual activities
 
 **Correct answer: D. Record at least three days, including variations in usual activities**
 
-- **A — Incorrect:** Ek void se normal pattern aur leakage triggers judge nahi hote.
-- **B — Incorrect:** Sirf ek working day se leisure days aur poore din ke changes miss ho sakte hain.
-- **C — Incorrect:** Night events important ho sakte hain lekin daytime symptoms bhi record karne chahiye.
-- **D — Correct:** NICE women ke initial assessment mein minimum three days ka diary recommend karta hai. Usual activity changes include karne se representative pattern milta hai.
+- **A — Incorrect:** One void does not establish the usual pattern or leakage triggers.
+- **B — Incorrect:** Only one working day may miss leisure days and variations across the whole day.
+- **C — Incorrect:** Night events may matter, but daytime symptoms should also be recorded.
+- **D — Correct:** NICE recommends at least three days of diary recording in the initial assessment of women. Include usual activity variations to obtain a representative pattern.
 
 **Clinical reference:** [NICE NG123](https://www.nice.org.uk/guidance/ng123/chapter/recommendations)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#3-assessment-pehle-pattern-samjho-phir-intervention-choose-karo)
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 
@@ -224,18 +224,18 @@ D. Perform exercises only when leakage occurs
 
 **Correct answer: A. Continue the supervised programme for at least three months, with review**
 
-- **A — Correct:** Pelvic floor strengthening ka benefit gradually develop hota hai. NICE women with stress or mixed incontinence ke liye supervised programme kam se kam three months recommend karta hai.
-- **B — Incorrect:** Ek week mein improvement na hona programme failure prove nahi karta.
-- **C — Incorrect:** Catheter stress incontinence ke routine rehabilitation ka substitute nahi hai aur avoidable risks laata hai.
-- **D — Incorrect:** Regular planned practice chahiye. Sirf leakage ke moment par exercise karne se prescribed training dose complete nahi hoti.
+- **A — Correct:** Pelvic floor strengthening develops gradually. NICE recommends a supervised programme lasting at least three months for women with stress or mixed incontinence.
+- **B — Incorrect:** Lack of improvement in one week does not prove programme failure.
+- **C — Incorrect:** A catheter is not a substitute for routine stress incontinence rehabilitation and adds avoidable risks.
+- **D — Incorrect:** Regular planned practice is required. Exercising only when leakage occurs does not complete the prescribed training dose.
 
-**Related exam evidence:** Is reported obstetric question mein pelvic floor strengthening ka purpose poochha gaya tha. Isse is question ki three-month training duration ya correct contraction assessment ka historical appearance prove nahi hota. Official paper aur key verify nahi hue hain.
+**Related exam evidence:** The reported obstetric question asked the purpose of pelvic floor strengthening. It does not establish historical appearance of this question's three-month training duration or assessment of correct contraction. The official paper and key have not been verified.
 
 **Clinical reference:** [NICE NG123](https://www.nice.org.uk/guidance/ng123/chapter/recommendations)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#pelvic-floor-muscle-training)
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 
@@ -259,18 +259,18 @@ D. Declare pelvic floor therapy ineffective without assessment
 
 **Correct answer: C. Arrange competent assessment of contraction technique, with consent and privacy**
 
-- **A — Incorrect:** Galat movement ki repetitions badhane se correct muscle training nahi hogi.
-- **B — Incorrect:** Straining abdomen ka pressure badhata hai. Yeh intended pelvic floor contraction ka replacement nahi hai.
-- **C — Correct:** Pehle correct contraction confirm karna chahiye. Trained clinician consent aur privacy ke saath assessment kare, phir suitable exercise plan sikhaye.
-- **D — Incorrect:** Technique correct kiye bina treatment ineffective declare karna premature hai.
+- **A — Incorrect:** Repeating the wrong movement does not train the intended muscle.
+- **B — Incorrect:** Straining increases abdominal pressure. It does not replace intended pelvic floor contraction.
+- **C — Correct:** First confirm the correct contraction. A trained clinician assesses with consent and privacy, then teaches a suitable exercise plan.
+- **D — Incorrect:** Declaring treatment ineffective before correcting technique is premature.
 
-**Related exam evidence:** Is reported obstetric question mein pelvic floor strengthening ka purpose poochha gaya tha. Isse is question ki three-month training duration ya correct contraction assessment ka historical appearance prove nahi hota. Official paper aur key verify nahi hue hain.
+**Related exam evidence:** The reported obstetric question asked the purpose of pelvic floor strengthening. It does not establish historical appearance of this question's three-month training duration or assessment of correct contraction. The official paper and key have not been verified.
 
 **Clinical reference:** [NICE NG123](https://www.nice.org.uk/guidance/ng123/chapter/recommendations)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#pelvic-floor-muscle-training)
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 
@@ -294,18 +294,18 @@ D. One week
 
 **Correct answer: B. Six weeks**
 
-- **A — Incorrect:** Do din mein structured behavioural training ka adequate trial nahi hota.
-- **B — Correct:** NICE urgency ya mixed urinary incontinence wali women ko kam se kam six weeks bladder training offer karne ko kehta hai.
-- **C — Incorrect:** Ek teaching session se plan samjha sakte hain lekin ongoing practice aur review zaroori hai.
-- **D — Incorrect:** One week recommended minimum duration se kam hai.
+- **A — Incorrect:** Two days do not provide an adequate trial of structured behavioural training.
+- **B — Correct:** NICE recommends offering at least six weeks of bladder training to women with urgency or mixed urinary incontinence.
+- **C — Incorrect:** One teaching session introduces the plan, but ongoing practice and review are necessary.
+- **D — Incorrect:** One week is shorter than the recommended minimum duration.
 
 **Clinical reference:** [NICE NG123](https://www.nice.org.uk/guidance/ng123/chapter/recommendations)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#bladder-training)
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
-**▶️ [Related MCQ practice — Canadian Nurse Expert, NCLEX-RN elimination knowledge check](https://www.youtube.com/watch?v=vdQdgMbIF-A).** Publisher description mein bladder training par question practice explicitly listed hai. NICE ki six-week duration wali exact item, timestamp aur playback verify nahi hue hain.
+**▶️ [Related MCQ practice — Canadian Nurse Expert, NCLEX-RN elimination knowledge check](https://www.youtube.com/watch?v=vdQdgMbIF-A).** The publisher's description explicitly lists bladder training question practice. The exact NICE six-week item, timestamp and playback have not been verified.
 
 </details>
 
@@ -327,18 +327,18 @@ D. Use the diary to set a tolerable interval and gradually extend it with urge-c
 
 **Correct answer: D. Use the diary to set a tolerable interval and gradually extend it with urge-control techniques**
 
-- **A — Incorrect:** Sudden extreme delay distress aur safety problems cause kar sakta hai. Training gradually progress karni chahiye.
-- **B — Incorrect:** Total fluid restriction safe behavioural therapy nahi hai.
-- **C — Incorrect:** Painful distension ya inability to void ko ignore nahi karna chahiye. Yeh retention ka red flag ho sakta hai.
-- **D — Correct:** Baseline diary se realistic interval choose hota hai. Relaxation aur appropriate urge-control strategies ke saath interval gradually badhaya jaata hai.
+- **A — Incorrect:** A sudden extreme delay may cause distress and safety issues. Progress training gradually.
+- **B — Incorrect:** Total fluid restriction is not safe behavioural therapy.
+- **C — Incorrect:** Do not ignore painful distension or inability to void; these may be warning signs of retention.
+- **D — Correct:** Choose realistic intervals from the baseline diary. Gradually increase intervals using relaxation and appropriate urge-control strategies.
 
 **Clinical reference:** [NHS continence treatment](https://www.nhs.uk/conditions/urinary-incontinence/treatment/)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#bladder-training)
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
-**▶️ [Related MCQ practice — Canadian Nurse Expert, NCLEX-RN elimination knowledge check](https://www.youtube.com/watch?v=vdQdgMbIF-A).** Publisher description mein bladder training question practice explicitly listed hai. Is exact gradual interval scenario, timestamp aur playback verify nahi hue hain.
+**▶️ [Related MCQ practice — Canadian Nurse Expert, NCLEX-RN elimination knowledge check](https://www.youtube.com/watch?v=vdQdgMbIF-A).** The publisher's description explicitly lists bladder training question practice. This exact gradual-interval scenario, timestamp and playback have not been verified.
 
 </details>
 
@@ -360,16 +360,16 @@ D. Record pad use without offering toileting opportunities
 
 **Correct answer: A. Regularly ask about wetness and the need to void, offer assistance and reinforce participation**
 
-- **A — Correct:** Prompted voiding mein regular interaction, patient ko void karne ka prompt, timely assistance aur positive reinforcement hota hai. Cognition ke according plan adapt hota hai.
-- **B — Incorrect:** Resident khud request initiate nahi kar paata, isliye waiting se avoidable accidents ho sakte hain.
-- **C — Incorrect:** Prolonged holding bladder training ka bhi safe universal rule nahi hai. Dementia mein distress aur ability ka respect karna chahiye.
-- **D — Incorrect:** Pad records monitoring ke liye useful hain lekin active toileting assistance replace nahi karte.
+- **A — Correct:** Prompted voiding involves regular interaction, asking the patient to void, timely assistance and positive reinforcement. Adapt the plan to cognition.
+- **B — Incorrect:** The resident cannot initiate requests independently, so waiting may lead to avoidable accidents.
+- **C — Incorrect:** Prolonged holding is not a universal safe bladder-training rule. Respect abilities and distress in dementia.
+- **D — Incorrect:** Pad records are useful for monitoring but do not replace active toileting assistance.
 
 **Clinical reference:** [OpenStax nursing](https://openstax.org/books/fundamentals-nursing/pages/26-4-the-nurses-role-in-urinary-elimination)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#prompted-voiding-aur-timed-toileting)
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 
@@ -393,18 +393,18 @@ D. Start a catheter because the patient cannot announce urgency
 
 **Correct answer: C. Provide planned toileting opportunities around the observed pattern and review outcomes**
 
-- **A — Incorrect:** Agar nurse sirf wet episode ke baad toilet offer karti hai, toh pehle se leakage prevent karne ka mauka chhoot jaata hai. Dependent patient ko planned assistance ki zaroorat ho sakti hai.
-- **B — Incorrect:** Patient apni need reliably communicate nahi kar pa raha hai. Isliye usse khud schedule calculate karne ko kehne ke bajay caregiver ko safe toileting plan arrange karna chahiye.
-- **C — Correct (best available option):** Nurse observed voiding pattern ke aas-paas pehle se toilet ki assistance plan karti hai aur phir dekhti hai ki leakage kam hua ya nahi. Is approach ko technically habit training ya habit retraining kehna zyada accurate hai, kyunki schedule patient ke usual pattern par based hai. Timed voiding mein caregiver fixed time intervals par toilet offer karta hai, jaise har do ghante. Dono scheduled toileting ke forms hain, lekin same technique nahi hain. Is question mein C hi preventive scheduled assistance ka option hai. Stem ki strict terminology aur option ki wording perfectly match nahi karti.
-- **D — Incorrect:** Patient ki communication difficulty apne aap mein indwelling catheter ka indication nahi hai. Catheter se infection aur injury ka risk ho sakta hai, isliye nurse individual assessment aur authorized indication ke according decision leti hai.
+- **A — Incorrect:** Offering the toilet only after a wet episode misses the opportunity to prevent leakage. Dependent patients may need planned help.
+- **B — Incorrect:** The patient cannot reliably communicate their need. The caregiver should arrange a safe toileting plan rather than asking the patient to calculate a schedule.
+- **C — Correct (best available option):** The nurse plans toileting assistance around the observed voiding pattern, then reviews whether leakage decreases. This approach is technically more accurately called habit training or habit retraining because the schedule uses the patient's usual pattern. In timed voiding, a caregiver offers toileting at fixed intervals, such as every two hours. Both are forms of scheduled toileting, but they are not the same technique. C is the only preventive scheduled assistance option in this question. The strict terminology in the stem does not perfectly match the option.
+- **D — Incorrect:** Communication difficulty alone is not an indwelling catheter indication. Catheterization can cause infection and injury, so the nurse follows individual assessment and authorized indications.
 
-**Terminology clarification:** [CHSS — scheduled voiding](https://www.chsselearning.org.uk/advancing-modules/04-bladder-and-bowel-rehabilitation-following-stroke/assessment-and-intervention/scheduled-voiding/) aur [Cochrane — timed voiding](https://pmc.ncbi.nlm.nih.gov/articles/PMC6993947/) fixed-interval timed voiding aur individual-pattern habit retraining ko alag batate hain. Original English stem, options aur key learner history ke liye preserve kiye gaye hain. Is item ko exact terminology test ke roop mein use na karein jab tak stem correction separately approve aur validate na ho.
+**Terminology clarification:** [CHSS — scheduled voiding](https://www.chsselearning.org.uk/advancing-modules/04-bladder-and-bowel-rehabilitation-following-stroke/assessment-and-intervention/scheduled-voiding/) and [Cochrane — timed voiding](https://pmc.ncbi.nlm.nih.gov/articles/PMC6993947/) distinguish fixed-interval timed voiding from individual-pattern habit retraining. The original English stem, choices and answer key are preserved for learner history. Do not use this item as a strict terminology test until a separate stem correction is approved and validated.
 
 **Clinical reference:** [NIDDK treatment](https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/treatment)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#prompted-voiding-aur-timed-toileting)
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 
@@ -428,16 +428,16 @@ D. Increase urge-suppressing medicine without evaluating bowel function
 
 **Correct answer: B. Faecal loading may contribute to bladder symptoms and should be assessed**
 
-- **A — Incorrect:** Rectal stool loading bladder outlet aur pelvic function ko affect kar sakta hai. Dono systems ka assessment relevant hai.
-- **B — Correct:** Constipation retention ya temporary incontinence ka contributor ho sakta hai. Bowel history aur clinical evaluation se reversible factor identify ho sakta hai.
-- **C — Incorrect:** Reversible causes improve hone par symptoms bhi improve ho sakte hain. Permanent label lagana premature hai.
-- **D — Incorrect:** Medication increase se constipation ya retention worsen ho sakta hai. Pehle prescriber review aur assessment zaroori hai.
+- **A — Incorrect:** Rectal stool loading may affect the bladder outlet and pelvic function. Assess both systems.
+- **B — Correct:** Constipation can contribute to retention or temporary incontinence. Bowel history and clinical evaluation may reveal a reversible factor.
+- **C — Incorrect:** Symptoms may improve if reversible causes are addressed. A permanent label is premature.
+- **D — Incorrect:** Increasing medicine may worsen constipation or retention. Arrange prescriber review and assessment first.
 
 **Clinical reference:** [NIDDK retention](https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes/)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#4-retention-aur-post-void-residual-pvr)
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 
@@ -461,16 +461,16 @@ D. Assess for retention promptly and seek prescriber review
 
 **Correct answer: D. Assess for retention promptly and seek prescriber review**
 
-- **A — Incorrect:** Urine start na hona aur fullness treatment success ka sign nahi hai. Retention develop ho sakta hai.
-- **B — Incorrect:** Extra doses antimuscarinic effect ko badha kar emptying aur worsen kar sakti hain.
-- **C — Incorrect:** Holding exercises suspected retention mein suitable nahi hain. Pehle bladder emptying assess karni chahiye.
-- **D — Correct:** Antimuscarinics bladder contraction affect kar sakte hain. New symptoms ko promptly assess karke medicine review arrange karna safe approach hai.
+- **A — Incorrect:** Inability to start urination and fullness are not signs of treatment success. Retention may develop.
+- **B — Incorrect:** Extra doses may increase antimuscarinic effects and further impair emptying.
+- **C — Incorrect:** Holding exercises are inappropriate when retention is suspected. Assess bladder emptying first.
+- **D — Correct:** Antimuscarinics may affect bladder contraction. Promptly assess new symptoms and arrange a medicine review.
 
 **Clinical reference:** [NIDDK retention](https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes/)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#4-retention-aur-post-void-residual-pvr)
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 
@@ -494,12 +494,12 @@ D. Restrict fluids irrespective of cardiac or renal status
 
 **Correct answer: A. Discuss dose timing with the prescriber while maintaining the prescribed treatment**
 
-- **A — Correct:** Medication timing nocturnal symptoms contribute kar sakta hai. Prescriber indication aur dosing requirements dekhkar timing adjust kar sakta hai.
-- **B — Incorrect:** Diuretic ko apne aap stop karne se underlying fluid overload ya blood pressure condition worsen ho sakti hai.
-- **C — Incorrect:** Bedtime par doses combine karna nocturnal urine production aur medication-related harm badha sakta hai.
-- **D — Incorrect:** Cardiac aur renal fluid plans individual hote hain. Blanket restriction safe nahi hai.
+- **A — Correct:** Medication timing may contribute to night symptoms. The prescriber can adjust timing based on indication and dosing requirements.
+- **B — Incorrect:** Stopping the diuretic independently may worsen underlying fluid overload or blood pressure.
+- **C — Incorrect:** Combining doses at bedtime may increase nocturnal urine production and medication-related harm.
+- **D — Incorrect:** Cardiac and renal fluid plans are individual. Blanket restriction is unsafe.
 
-**Related exam evidence:** Is third-party report mein morning furosemide aur raat ki sleep disturbance ka relation poochha gaya tha. Is question mein prescriber ke saath dose timing review karna hai. Official paper aur key verify nahi hue hain. Apne aap medicine stop ya dose change mat karo.
+**Related exam evidence:** The third-party report asked about the relationship between morning furosemide and sleep disturbance at night. This question asks learners to review dose timing with the prescriber. The official paper and key have not been verified. Do not independently stop or change the medication.
 
 [Additional clinical reference — diuretic timing and sleep disturbance, South Tees NHS](https://www.southtees.nhs.uk/resources/diuretics-water-tablets/)
 
@@ -507,7 +507,7 @@ D. Restrict fluids irrespective of cardiac or renal status
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#lifestyle-and-medication-review)
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 
@@ -531,16 +531,16 @@ D. Drink all daily fluids just before sleep
 
 **Correct answer: C. Maintain suitable hydration and individualise intake using the diary and clinical advice**
 
-- **A — Incorrect:** Severe restriction dehydration aur concentrated urine cause kar sakta hai. Isse bladder symptoms bhi worsen ho sakte hain.
-- **B — Incorrect:** Unlimited intake urgency ya frequency badha sakta hai. Fluid advice balance aur clinical context par depend karti hai.
-- **C — Correct:** Suitable hydration maintain karte hue intake pattern aur symptoms evaluate karna chahiye. Diary se unnecessary extremes identify ho sakte hain.
-- **D — Incorrect:** Bedtime par saare fluids lene se nocturia badh sakti hai.
+- **A — Incorrect:** Severe restriction can cause dehydration and concentrated urine and may worsen bladder symptoms.
+- **B — Incorrect:** Unlimited intake can increase urgency or frequency. Fluid advice depends on balance and clinical context.
+- **C — Correct:** Maintain suitable hydration while assessing intake patterns and symptoms. A diary can identify unnecessary extremes.
+- **D — Incorrect:** Drinking all fluids at bedtime may increase nocturia.
 
 **Clinical reference:** [NHS continence treatment](https://www.nhs.uk/conditions/urinary-incontinence/treatment/)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#lifestyle-and-medication-review)
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 
@@ -564,16 +564,16 @@ D. Assume the diary proves a structural obstruction
 
 **Correct answer: B. Trial a reduction in caffeine and review the symptom diary**
 
-- **A — Incorrect:** Energy drinks mein bhi caffeine ho sakta hai. Is replacement se identified trigger reduce nahi hoga.
-- **B — Correct:** Caffeine reduction urgency aur frequency management ka useful conservative trial hai. Diary repeat karke response review karte hain.
-- **C — Incorrect:** Caffeine increase symptoms worsen kar sakta hai, especially jab temporal association already dikhta hai.
-- **D — Incorrect:** Diary association obstruction diagnose nahi karti. Clinical findings ke according further evaluation decide hoti hai.
+- **A — Incorrect:** Energy drinks may also contain caffeine and would not reduce the identified trigger.
+- **B — Correct:** Reducing caffeine can be a useful conservative trial for urgency and frequency. Repeat diary recording to review response.
+- **C — Incorrect:** Increasing caffeine may worsen symptoms, especially when a timing association is already apparent.
+- **D — Incorrect:** A diary association does not diagnose obstruction. Further evaluation depends on clinical findings.
 
 **Clinical reference:** [NICE NG123](https://www.nice.org.uk/guidance/ng123/chapter/recommendations)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#lifestyle-and-medication-review)
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 
@@ -597,16 +597,16 @@ D. Escalate immediately for suspected cauda equina syndrome
 
 **Correct answer: D. Escalate immediately for suspected cauda equina syndrome**
 
-- **A — Incorrect:** New bladder dysfunction aur saddle sensory change spinal emergency ke signs ho sakte hain. Routine delayed appointment unsafe hai.
-- **B — Incorrect:** Exercise nerve compression ko address nahi karta aur emergency review delay kar sakta hai.
-- **C — Incorrect:** Age-related leakage maan lena serious neurological deficit miss kar sakta hai.
-- **D — Correct:** Cauda equina nerve root compression bladder control aur perineal sensation affect kar sakta hai. Urgent emergency evaluation aur spinal pathway activate karna priority hai.
+- **A — Incorrect:** New bladder dysfunction and saddle sensory changes may be signs of a spinal emergency. A routine delayed appointment is unsafe.
+- **B — Incorrect:** Exercise does not relieve nerve compression and may delay urgent assessment.
+- **C — Incorrect:** Assuming age-related leakage may miss a serious neurological deficit.
+- **D — Correct:** Cauda equina nerve root compression can affect bladder control and perineal sensation. Prioritize emergency assessment and activate the spinal pathway.
 
 **Clinical reference:** [NSW emergency low back pain](https://aci.health.nsw.gov.au/networks/eci/clinical/tools/orthopaedic-and-musculoskeletal/acute-low-back-pain)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#4-retention-aur-post-void-residual-pvr)
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 
@@ -630,16 +630,16 @@ D. Ignore all future bladder assessments
 
 **Correct answer: A. Ascites can produce a falsely high reading, so verify with appropriate clinical assessment**
 
-- **A — Correct:** Automated ultrasound fluid ko bladder urine samajh sakta hai. Ascites ke context mein inconsistent result confirm karna zaroori hai.
-- **B — Incorrect:** Scanner useful tool hai lekin perfect nahi hai. Clinical findings aur device limitations consider karne chahiye.
-- **C — Incorrect:** Ascites false elevation cause kar sakta hai. Always low kehna incorrect hai.
-- **D — Incorrect:** Ek unreliable reading ka matlab future assessment abandon karna nahi hai. Appropriate alternative verification arrange karte hain.
+- **A — Correct:** Automated ultrasound may mistake other fluid for bladder urine. Confirm an inconsistent result in a patient with ascites.
+- **B — Incorrect:** The scanner is useful but imperfect. Consider clinical findings and device limitations.
+- **C — Incorrect:** Ascites may cause a falsely elevated result. It is incorrect to say the reading is always low.
+- **D — Incorrect:** One unreliable reading does not justify abandoning future assessment. Arrange appropriate alternative verification.
 
 **Clinical reference:** [PVR clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK539839/)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#4-retention-aur-post-void-residual-pvr)
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 
@@ -663,16 +663,16 @@ D. Only on the following morning
 
 **Correct answer: C. As soon as possible after the void**
 
-- **A — Incorrect:** Meal timing residual measurement ka defining factor nahi hai. Delay se bladder refill ho sakta hai.
-- **B — Incorrect:** One hour mein kidneys additional urine produce karengi. Measured volume original residual ko overestimate kar sakta hai.
-- **C — Correct:** PVR ka matlab voluntary void ke baad remaining urine hai. Prompt measurement bladder refill ka effect minimise karta hai.
-- **D — Incorrect:** Next morning volume original void ka residual represent nahi karega.
+- **A — Incorrect:** Meal timing does not define residual measurement. Delay may allow the bladder to refill.
+- **B — Incorrect:** The kidneys produce additional urine over one hour. The measured volume may overestimate the original residual.
+- **C — Correct:** PVR is the urine left after voluntary voiding. Prompt measurement reduces the effect of bladder refilling.
+- **D — Incorrect:** The next morning's volume would not represent the residual from the original void.
 
 **Clinical reference:** [PVR clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK539839/)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#4-retention-aur-post-void-residual-pvr)
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 
@@ -696,16 +696,16 @@ D. Require daily pad weighing before any conservative advice
 
 **Correct answer: B. Do not use pad-weight tests routinely in the initial assessment**
 
-- **A — Incorrect:** NICE routine initial assessment mein pad tests recommend nahi karta. Selected specialist situations alag ho sakti hain.
-- **B — Correct:** History, appropriate examination, urine testing aur bladder diary initial assessment guide karte hain. Routine pad-weight testing necessary nahi hai.
-- **C — Incorrect:** Pad weight leakage quantify kar sakta hai lekin symptom type aur clinical history replace nahi karta.
-- **D — Incorrect:** Conservative advice ke liye every patient ko daily weighing prerequisite banana recommended routine approach nahi hai.
+- **A — Incorrect:** NICE does not recommend routine pad tests in initial assessment. Selected specialist circumstances may differ.
+- **B — Correct:** History, appropriate examination, urine testing and bladder diary guide initial assessment. Routine pad-weight testing is unnecessary.
+- **C — Incorrect:** Pad weight may quantify leakage but does not replace symptom type and clinical history.
+- **D — Incorrect:** Daily weighing for every patient is not a recommended prerequisite for conservative advice.
 
 **Clinical reference:** [NICE NG123](https://www.nice.org.uk/guidance/ng123/chapter/recommendations)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#3-assessment-pehle-pattern-samjho-phir-intervention-choose-karo)
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 
@@ -729,16 +729,16 @@ D. Nocturia
 
 **Correct answer: D. Nocturia**
 
-- **A — Incorrect:** Nocturnal enuresis mein sleep ke dauran involuntary wetting hoti hai. Yahan patient jag kar voluntarily void karta hai.
-- **B — Incorrect:** Stress leakage exertion se linked hota hai. Night-time voluntary voiding us pattern ko establish nahi karta.
-- **C — Incorrect:** Anuria absent ya extremely low urine production hai. Patient clearly urine pass kar raha hai.
-- **D — Correct:** Nocturia mein patient sleep se jagkar urine pass karta hai. Is symptom ko leakage se separately document karna chahiye.
+- **A — Incorrect:** Nocturnal enuresis is involuntary wetting during sleep. This patient wakes and voluntarily passes urine.
+- **B — Incorrect:** Stress leakage is linked to exertion. Voluntary night-time voiding does not establish that pattern.
+- **C — Incorrect:** Anuria is absent or very low urine production. This patient passes urine.
+- **D — Correct:** Nocturia means waking from sleep to urinate. Record this symptom separately from leakage.
 
 **Clinical reference:** [NIDDK bladder control](https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/symptoms-causes)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#2-common-symptom-patterns-ko-distinguish-karo)
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 
@@ -762,16 +762,16 @@ D. Replace the device with an indwelling catheter without assessing indication
 
 **Correct answer: A. Remove the constricting device, assess skin and circulation, and escalate as indicated**
 
-- **A — Correct:** Constricting device circulation aur skin integrity compromise kar sakta hai. Pressure remove karke tissue assessment aur necessary escalation important hai.
-- **B — Incorrect:** Tighter tape constriction worsen karega aur injury ka risk badhayega.
-- **C — Incorrect:** Urine drainage continue hone par bhi local tissue injury possible hai. Swelling ignore nahi karni chahiye.
-- **D — Incorrect:** External device complication automatic indwelling catheter indication nahi banata. Alternative patient assessment se decide hota hai.
+- **A — Correct:** A constricting device can impair circulation and skin integrity. Remove the pressure, assess tissue and escalate as needed.
+- **B — Incorrect:** Tighter tape worsens constriction and raises injury risk.
+- **C — Incorrect:** Local tissue injury can occur even when urine continues to drain. Do not ignore swelling.
+- **D — Incorrect:** An external-device complication does not automatically indicate an indwelling catheter. Choose an alternative after individual assessment.
 
 **Clinical reference:** [CDC CAUTI recommendations](https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#6-dignity-containment-aur-skin-protection)
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 
@@ -795,16 +795,16 @@ D. Assume every lesion is a fungal infection
 
 **Correct answer: C. Suspect incontinence-associated dermatitis and assess for coexisting pressure damage**
 
-- **A — Incorrect:** Stage 3 pressure injury full-thickness skin loss describe karti hai. Diffuse superficial moisture-related findings ko bina assessment stage 3 nahi kehna chahiye.
-- **B — Incorrect:** Erythema aur moisture exposure skin damage ka sign ho sakte hain. Ageing ke naam par ignore nahi karna chahiye.
-- **C — Correct:** Urine exposure aur diffuse distribution IAD suggest karte hain. Pressure injury saath mein bhi ho sakti hai, isliye cause aur skin integrity assess karna chahiye.
-- **D — Incorrect:** Fungal infection complicate kar sakta hai lekin every lesion fungal prove nahi hota. Specific signs aur clinical assessment chahiye.
+- **A — Incorrect:** Stage 3 pressure injury involves full-thickness skin loss. Do not classify diffuse superficial moisture-related findings as Stage 3 without assessment.
+- **B — Incorrect:** Redness and moisture exposure may indicate skin damage. Do not dismiss them as normal ageing.
+- **C — Correct:** Urine exposure and diffuse distribution suggest IAD. Pressure injury can coexist, so assess cause and skin integrity.
+- **D — Incorrect:** Fungal infection may complicate the condition, but not every lesion is fungal. Specific signs and clinical assessment are required.
 
 **Clinical reference:** [IAD differential study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12210662/)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#6-dignity-containment-aur-skin-protection)
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 
@@ -828,16 +828,16 @@ D. Evaluate only the number of pads purchased
 
 **Correct answer: B. Document improvement in leakage burden and patient-defined quality of life**
 
-- **A — Incorrect:** Complete dryness desirable ho sakti hai lekin meaningful improvement bhi treatment benefit hai. Patient goals consider karna chahiye.
-- **B — Correct:** Leakage frequency reduce hui hai aur participation improve hua hai. Diary aur patient-defined quality of life dono progress evaluate karne mein useful hain.
-- **C — Incorrect:** Residual symptoms aur ongoing goals ke according review continue ho sakta hai. Improvement alone follow-up cancel karne ka reason nahi hai.
-- **D — Incorrect:** Pad purchases actual leakage ya quality of life ko accurately represent nahi karte.
+- **A — Incorrect:** Complete dryness may be desirable, but meaningful improvement is also a treatment benefit. Consider patient goals.
+- **B — Correct:** Leakage frequency decreased and participation improved. Both diary findings and patient-defined quality of life help evaluate progress.
+- **C — Incorrect:** Review may continue based on remaining symptoms and goals. Improvement alone is not a reason to cancel follow-up.
+- **D — Incorrect:** Pad purchases do not accurately represent actual leakage or quality of life.
 
 **Clinical reference:** [NIDDK treatment](https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/treatment)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#7-evaluation-and-patient-education)
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 
@@ -861,16 +861,16 @@ D. Arrange prompt clinical evaluation through the appropriate haematuria referra
 
 **Correct answer: D. Arrange prompt clinical evaluation through the appropriate haematuria referral pathway**
 
-- **A — Incorrect:** Visible blood ko uncomplicated stress incontinence ka normal feature nahi maana chahiye. Underlying urinary pathology investigate karni pad sakti hai.
-- **B — Incorrect:** Exercise trial red-flag evaluation ko delay nahi karna chahiye.
-- **C — Incorrect:** Pad colour change blood ka cause address nahi karta. Clinical evaluation necessary hai.
-- **D — Correct:** Unexplained haematuria further assessment ka red flag hai. Nurse promptly appropriate referral arrange karegi aur severity ke hisaab se urgency decide hogi.
+- **A — Incorrect:** Visible blood is not a normal feature of uncomplicated stress incontinence. Underlying urinary pathology may require investigation.
+- **B — Incorrect:** Do not delay evaluation of red flags for an exercise trial.
+- **C — Incorrect:** Changing pad colour does not address the cause of blood. Clinical evaluation is necessary.
+- **D — Correct:** Unexplained haematuria is a warning sign requiring further assessment. The nurse promptly arranges appropriate referral, with urgency based on severity.
 
 **Clinical reference:** [NICE NG123](https://www.nice.org.uk/guidance/ng123/chapter/recommendations)
 
 [Related concept](../Concepts/09A-Urinary-Elimination-Assessment-and-Continence-Care.md#3-assessment-pehle-pattern-samjho-phir-intervention-choose-karo)
 
-**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Is specific question ki coverage aur playback verify nahi hue hain.)
+**Supplementary general MCQ practice lead:** [Nexus Nursing Institute — NCLEX Practice for Urinary Elimination](https://www.youtube.com/watch?v=x1a-q6SY3sk) (General urinary-elimination question-practice description indexed. Coverage of this exact question and playback have not been verified.)
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 
