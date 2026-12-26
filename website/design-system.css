@@ -599,3 +599,13 @@ html[data-theme=dark]{
  .studio-react #reader .practice-start-actions>button{flex:1 1 135px}
  .studio-react :is(#library,#metrics,#progress-page,#reader,#saved-page) input[type=search],.studio-react #reader .quiz-config :is(input:not([type=checkbox]),select){font-size:16px}
 }
+
+/* Narrow home hero had a 300.6px measurement against the unchanged 300px limit. */
+@media(max-width:360px){
+ .studio-react #home .hero{padding-block:12px;gap:8px}
+ .studio-react #home .hero-actions{margin-top:6px;gap:5px}
+}
+.studio-react .studio-find{min-height:44px;min-width:156px;padding:0 9px;gap:6px}
+@media(max-width:700px){
+ .studio-react .studio-find{width:44px;min-width:44px;padding:0}
+}
