@@ -839,6 +839,12 @@ try:
         expect(page.locator(".file-card").first).to_be_visible()
         page.goto(base+"?"+urlencode({"doc":"Chapters/Cardiovascular-System/MCQs/"}))
         ready(page)
+        mcq=page.locator("#unified-mcq")
+        expect(mcq).to_be_visible()
+        expect(mcq.locator(".unified-pyq-card[data-mode=interactive]").first).to_be_visible()
+        assert mcq.locator(".unified-pyq-card").count()<=12
+        expect(mcq.locator(".unified-mcq-resources")).not_to_have_attribute("open","")
+        mcq.locator(".unified-mcq-resources > summary").click()
         for name in mixed_names:
             expect(page.locator(".file-card[href*='"+name+"']")).to_be_visible()
         page.goto(base+"?"+urlencode({"doc":mixed_prefix+mixed_names[0]}))

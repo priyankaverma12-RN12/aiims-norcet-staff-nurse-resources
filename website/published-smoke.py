@@ -925,6 +925,11 @@ with sync_playwright() as p:
         expect(page.locator(".file-card").first).to_be_visible()
         go({"doc":"Chapters/Cardiovascular-System/MCQs/"})
         ready()
+        mcq=page.locator("#unified-mcq")
+        expect(mcq.locator(".unified-pyq-card[data-mode=interactive]").first).to_be_visible()
+        assert mcq.locator(".unified-pyq-card").count()<=12
+        expect(mcq.locator(".unified-mcq-resources")).not_to_have_attribute("open","")
+        mcq.locator(".unified-mcq-resources > summary").click()
         for name in mixed_names:
             expect(page.locator(".file-card[href*='"+name+"']")).to_be_visible()
         go({"doc":mixed_prefix+mixed_names[0]})

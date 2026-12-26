@@ -296,6 +296,41 @@ function createCollectionTiming(root,mode='pyq'){
  return {refresh,enable,complete};
 }
 
+function renderCollectionQuestion(row,card,meta,collectionTiming,updateSummary){
+ const path=row.record.path;
+   card.classList.add('pyq-card');
+   const q=row.q,parts=pyqPromptParts(q.extra),fieldset=node('fieldset',undefined,'unified-pyq-options'),legend=node('legend',undefined,'unified-pyq-stem');fieldset.style.minWidth='0';
+   // renderQuiz uses the same sanitization and resource resolution as the existing reader.
+   renderQuiz(legend,q.stem,path);unwrapPyqParagraph(legend);fieldset.append(legend);
+   const difficulty=questionDifficulty(q);if(difficulty!=='unknown')meta.append(node('span',difficulty[0].toUpperCase()+difficulty.slice(1),'unified-pyq-difficulty'));
+   if(parts.prompt){const prompt=node('div',undefined,'unified-pyq-prompt');renderQuiz(prompt,parts.prompt,path);fieldset.append(prompt)}
+   if(parts.notes){const notes=node('details',undefined,'unified-pyq-question-source'),body=node('div');notes.append(node('summary','Question metadata and source links'),body);renderQuiz(body,parts.notes,path);card.append(notes)}
+   if(row.display.topic)card.append(node('p',row.display.topic,'unified-pyq-topic muted'));
+   const controls=node('div',undefined,'unified-pyq-actions'),check=node('button','Check answer','unified-pyq-check primary-action'),feedback=node('p','','unified-pyq-feedback');check.type='button';feedback.setAttribute('role','status');
+   const explanation=node('details',undefined,'unified-pyq-explanation'),explanationBody=node('div');explanation.append(node('summary','Answer and explanation'),explanationBody);explanation.hidden=true;
+   let selected='',checked=false;const choices=[];
+   for(let i=0;i<q.options.length;i++){
+    const letter='ABCD'[i],label=node('label',undefined,'unified-pyq-choice quiz-option'),radio=node('input'),copy=node('span',undefined,'unified-pyq-choice-copy'),inner=node('span');radio.type='radio';radio.name='unified-question-'+row.ordinal;radio.value=letter;copy.append(node('strong',letter+'. '),inner);renderQuiz(inner,q.options[i],path);unwrapPyqParagraph(inner);label.append(radio,copy);fieldset.append(label);choices.push({letter,radio,label});
+    radio.addEventListener('change',()=>{selected=radio.value;check.disabled=false});
+   }
+   const mark=node('button','Bookmark','unified-pyq-bookmark');mark.type='button';
+   function updateMark(){const saved=getMarks().some(m=>m.path===path&&m.stem===q.stem);mark.textContent=saved?'Bookmarked':'Bookmark';mark.setAttribute('aria-pressed',String(saved))}
+   updateMark();mark.onclick=()=>{const all=getMarks(),exists=all.some(m=>m.path===path&&m.stem===q.stem);const marks=exists?all.filter(m=>!(m.path===path&&m.stem===q.stem)):[...all,{path,stem:q.stem}];try{localStorage.setItem('nursing-marks-v1',JSON.stringify(marks));updateMark();document.dispatchEvent(new CustomEvent('study-bookmarks-change'))}catch{feedback.textContent='Bookmark could not be saved.'}};
+   document.addEventListener('study-bookmarks-change',updateMark);
+   function reflectSaved(){const prior=loadRoutine().banks[row.record.path]?.questions?.[practiceKey(row.q)];card.dataset.previouslyChecked=String(!!prior);if(prior&&!checked)feedback.textContent=prior.right?'Previously checked correctly.':'Previously checked incorrectly. Practise again.'}
+   check.disabled=true;check.onclick=()=>{
+    if(!selected||checked)return;
+    // Full original bank is crucial: updateRoutine removes fingerprints not in
+    // its items argument. Passing only this question would erase prior bank progress.
+    const saved=recordRoutine(path,row.bank,{[q.id]:selected},false);
+    checked=true;card.dataset.checked='true';card.dataset.outcome=selected===q.key?'correct':'incorrect';collectionTiming.complete(card,row,selected);
+    feedback.textContent=(selected===q.key?'Correct!':'Incorrect. Correct answer: '+q.key+'.')+(saved.saved?' Progress saved.':' Progress could not be saved on this browser.');
+    check.disabled=true;for(const choice of choices){choice.radio.disabled=true;if(choice.letter===q.key)choice.label.dataset.outcome='correct';else if(choice.letter===selected)choice.label.dataset.outcome='incorrect'}
+    renderQuiz(explanationBody,q.explanation,path);explanation.hidden=false;explanation.open=true;updateSummary();
+   };
+   reflectSaved();controls.append(check,mark);card.dataset.questionKey=practiceKey(q);collectionTiming.enable(card,row);card.append(fieldset,controls,feedback,explanation);
+}
+
 async function unifiedPyqDirectory(p,content,files){
  if(!/^Chapters\/[^/]+\/Previous-Year-Questions\/$/.test(p))return false;
  const data=await getMetrics(),chapter=data?.chapters.find(c=>c.id===p.split('/')[1]);
@@ -355,37 +390,7 @@ async function unifiedPyqDirectory(p,content,files){
   const sourceLink=node('a','Original source','unified-pyq-source-link');sourceLink.href=route(path)+(row.q?'&question='+encodeURIComponent(row.q.stem):'');
   meta.append(node('span',row.mode==='original'?'Additional source content':row.mode==='failure'?'Unavailable source':'Question '+row.ordinal,'unified-pyq-number'),node('span',row.display.exam),node('span',row.display.year==='Not specified'?'Year not stated':row.display.year),node('span',row.display.evidence));head.append(meta,sourceLink);card.append(head);
   if(row.mode==='interactive'){
-   card.classList.add('pyq-card');
-   const q=row.q,parts=pyqPromptParts(q.extra),fieldset=node('fieldset',undefined,'unified-pyq-options'),legend=node('legend',undefined,'unified-pyq-stem');fieldset.style.minWidth='0';
-   // renderQuiz uses the same sanitization and resource resolution as the existing reader.
-   renderQuiz(legend,q.stem,path);unwrapPyqParagraph(legend);fieldset.append(legend);
-   const difficulty=questionDifficulty(q);if(difficulty!=='unknown')meta.append(node('span',difficulty[0].toUpperCase()+difficulty.slice(1),'unified-pyq-difficulty'));
-   if(parts.prompt){const prompt=node('div',undefined,'unified-pyq-prompt');renderQuiz(prompt,parts.prompt,path);fieldset.append(prompt)}
-   if(parts.notes){const notes=node('details',undefined,'unified-pyq-question-source'),body=node('div');notes.append(node('summary','Question metadata and source links'),body);renderQuiz(body,parts.notes,path);card.append(notes)}
-   if(row.display.topic)card.append(node('p',row.display.topic,'unified-pyq-topic muted'));
-   const controls=node('div',undefined,'unified-pyq-actions'),check=node('button','Check answer','unified-pyq-check primary-action'),feedback=node('p','','unified-pyq-feedback');check.type='button';feedback.setAttribute('role','status');
-   const explanation=node('details',undefined,'unified-pyq-explanation'),explanationBody=node('div');explanation.append(node('summary','Answer and explanation'),explanationBody);explanation.hidden=true;
-   let selected='',checked=false;const choices=[];
-   for(let i=0;i<q.options.length;i++){
-    const letter='ABCD'[i],label=node('label',undefined,'unified-pyq-choice quiz-option'),radio=node('input'),copy=node('span',undefined,'unified-pyq-choice-copy'),inner=node('span');radio.type='radio';radio.name='unified-pyq-'+row.ordinal;radio.value=letter;copy.append(node('strong',letter+'. '),inner);renderQuiz(inner,q.options[i],path);unwrapPyqParagraph(inner);label.append(radio,copy);fieldset.append(label);choices.push({letter,radio,label});
-    radio.addEventListener('change',()=>{selected=radio.value;check.disabled=false});
-   }
-   const mark=node('button','Bookmark','unified-pyq-bookmark');mark.type='button';
-   function updateMark(){const saved=getMarks().some(m=>m.path===path&&m.stem===q.stem);mark.textContent=saved?'Bookmarked':'Bookmark';mark.setAttribute('aria-pressed',String(saved))}
-   updateMark();mark.onclick=()=>{const all=getMarks(),exists=all.some(m=>m.path===path&&m.stem===q.stem);const marks=exists?all.filter(m=>!(m.path===path&&m.stem===q.stem)):[...all,{path,stem:q.stem}];try{localStorage.setItem('nursing-marks-v1',JSON.stringify(marks));updateMark();document.dispatchEvent(new CustomEvent('study-bookmarks-change'))}catch{feedback.textContent='Bookmark could not be saved.'}};
-   document.addEventListener('study-bookmarks-change',updateMark);
-   function reflectSaved(){const prior=known(row,loadRoutine());card.dataset.previouslyChecked=String(!!prior);if(prior&&!checked)feedback.textContent=prior.right?'Previously checked correctly.':'Previously checked incorrectly. Practise again.'}
-   check.disabled=true;check.onclick=()=>{
-    if(!selected||checked)return;
-    // Full original bank is crucial: updateRoutine removes fingerprints not in
-    // its items argument. Passing only this question would erase prior bank progress.
-    const saved=recordRoutine(path,row.bank,{[q.id]:selected},false);
-    checked=true;card.dataset.checked='true';card.dataset.outcome=selected===q.key?'correct':'incorrect';collectionTiming.complete(card,row,selected);
-    feedback.textContent=(selected===q.key?'Correct!':'Incorrect. Correct answer: '+q.key+'.')+(saved.saved?' Progress saved.':' Progress could not be saved on this browser.');
-    check.disabled=true;for(const choice of choices){choice.radio.disabled=true;if(choice.letter===q.key)choice.label.dataset.outcome='correct';else if(choice.letter===selected)choice.label.dataset.outcome='incorrect'}
-    renderQuiz(explanationBody,q.explanation,path);explanation.hidden=false;explanation.open=true;updateSummary();
-   };
-   reflectSaved();controls.append(check,mark);card.dataset.questionKey=practiceKey(q);collectionTiming.enable(card,row);card.append(fieldset,controls,feedback,explanation);
+   renderCollectionQuestion(row,card,meta,collectionTiming,updateSummary);
   }else{
    card.append(node('p',row.mode==='source'?'Read-only source question · not scored':row.mode==='failure'?'This source could not load. Open the original or retry.':'Additional original source content · not scored','unified-pyq-readonly muted'));
    if(row.mode==='source')card.append(row.card);
@@ -401,6 +406,36 @@ async function unifiedPyqDirectory(p,content,files){
  function draw(){matching=matchingRows();shown=0;list.replaceChildren();appendPage();collectionTiming.refresh()}
  search.addEventListener('input',draw);for(const select of [exam,year,evidence,practice])select.addEventListener('change',draw);more.onclick=()=>{appendPage();collectionTiming.refresh()};document.addEventListener('study-progress-change',updateSummary);
  draw();return true;
+}
+
+// Use the generated search index for discovery only. The canonical original
+// bank must still verify against inventory before displaying interactive choices.
+async function unifiedMcqDirectory(p,content,files){
+ const match=p.match(/^Chapters\/([A-Za-z0-9-]+)\/MCQs\/$/);if(!match)return false;
+ const data=await getMetrics(),chapter=data?.chapters.find(c=>c.id===match[1]);if(!chapter)return false;
+ const records=chapter.records.filter(r=>r.category==='mcq'||r.category!=='pyq'&&getResourceMeta(r.path).type==='Mixed theory and MCQ practice'),byPath=new Map(records.map(r=>[r.path,r]));
+ let index;try{const result=await fetch('question-index/'+encodeURIComponent(chapter.id)+'.json?build='+encodeURIComponent(data.sourceCommit));if(!result.ok)return false;index=await result.json()}catch{return false}
+ const indexed=index?.sections?.mcq;if(index?.schema!==1||index.sourceCommit!==data.sourceCommit||index.chapter!==chapter.id||!Array.isArray(indexed)||indexed.length!==records.length)return false;
+ const seen=new Set(),rows=[];for(const bank of indexed){const r=byPath.get(bank.path);if(!r||seen.has(bank.path)||bank.signature!==r.signature||bank.scoreable!==r.scoreable||!Array.isArray(bank.questions)||bank.questions.length!==r.scoreable)return false;seen.add(bank.path);for(const [i,q] of bank.questions.entries()){if(q.fingerprint!==r.questionKeys[i]||q.position!==i+1||typeof q.stem!=='string'||typeof q.topic!=='string'||typeof q.id!=='string')return false;rows.push({indexed:q,record:r,ordinal:rows.length+1})}}
+ if(!rows.length)return false;
+ const root=node('section',undefined,'unified-pyq unified-mcq');root.id='unified-mcq';root.dataset.scoreable=String(rows.length);root.setAttribute('aria-label','Chapter question practice');
+ const filters=node('div',undefined,'unified-pyq-filters metrics-filters'),summary=node('p','','unified-pyq-summary');summary.setAttribute('role','status');
+ const search=node('input');search.type='search';search.placeholder='Find a question or topic';search.setAttribute('aria-label','Search chapter MCQs');const searchLabel=node('label','Search');searchLabel.append(search);filters.append(searchLabel);
+ function select(label,options){const wrapper=node('label',label),el=node('select');el.setAttribute('aria-label',label);for(const [value,title] of options){const option=node('option',title);option.value=value;el.append(option)}wrapper.append(el);filters.append(wrapper);return el}
+ const topics=[...new Set(rows.map(x=>x.indexed.topic))].sort(),topic=select('Topic',[['all','All topics'],...topics.map(t=>[t,t])]),difficulty=select('Difficulty',[['all','All difficulties'],...['easy','medium','difficult','unknown'].map(t=>[t,t[0].toUpperCase()+t.slice(1)])]),status=select('Practice status',[['all','All questions'],['unanswered','Not yet checked'],['incorrect','Previously incorrect']]);
+ const list=node('div',undefined,'unified-pyq-list'),nav=node('div',undefined,'unified-pyq-actions'),prev=node('button','Previous'),next=node('button','Next');prev.type=next.type='button';nav.append(prev,next);
+ const archive=node('details',undefined,'unified-pyq-resources unified-mcq-resources'),archiveBody=node('div',undefined,'unified-pyq-resources-list');archive.append(node('summary','Original question banks and progress'),archiveBody);
+ const original=new Set();for(const f of files){const path=f.path+(f.type==='dir'?'/':'');if(!safe(path)||getResourceMeta(path).draft||original.has(path))continue;original.add(path);const a=node('a',knownTitle(path),'file-card');a.href=route(path);archiveBody.append(resourceCardWithProgress(a,path,{count:false}))}for(const r of records){if(original.has(r.path))continue;const a=node('a',knownTitle(r.path),'file-card');a.href=route(r.path);archiveBody.append(resourceCardWithProgress(a,r.path,{count:false}))}
+ content.append(root);root.append(filters,summary,list,nav,archive);
+ const timing=createCollectionTiming(root,'learning'),banks=new Map(),cards=new Map();let generation=0,page=0,matching=[];
+ function stats(){const from=page*12,to=Math.min(from+12,matching.length);summary.textContent=matching.length?(from+1)+'–'+to+' of '+matching.length+' questions · '+rows.length+' scoreable in chapter':'No matching questions';prev.disabled=page===0;next.disabled=to>=matching.length}
+ async function source(row){const r=row.record;if(!banks.has(r.path))banks.set(r.path,read(r.path).then(md=>{const bank=parseBank(md);if(!pyqRecordVerified(r,bank))throw Error('Original question bank does not match deployment');return bank.items}).catch(error=>{banks.delete(r.path);throw error}));return banks.get(r.path)}
+ async function draw(reset=false){if(reset)page=0;const terms=search.value.toLowerCase().trim().split(/\s+/).filter(Boolean),routine=loadRoutine();matching=rows.filter(row=>{const q=row.indexed,state=routine.banks[row.record.path]?.questions?.[q.fingerprint];return(topic.value==='all'||topic.value===q.topic)&&(difficulty.value==='all'||difficulty.value===q.difficulty)&&(status.value==='all'||status.value==='unanswered'&&!state||status.value==='incorrect'&&state?.right===false)&&terms.every(t=>(q.stem+' '+q.topic+' '+row.record.title).toLowerCase().includes(t))});page=Math.min(page,Math.max(0,Math.ceil(matching.length/12)-1));const token=++generation;list.replaceChildren();stats();const pageRows=matching.slice(page*12,page*12+12);
+ for(const indexedRow of pageRows){const row=indexedRow,path=row.record.path;let card=cards.get(row.ordinal);if(card){list.append(card);continue}const shell=node('article',undefined,'unified-pyq-card');shell.dataset.sourcePath=path;shell.dataset.mode='pending';const head=node('div',undefined,'unified-pyq-card-head'),meta=node('div',undefined,'unified-pyq-meta'),link=node('a','Original bank','unified-pyq-source-link');link.href=route(path)+'&question='+encodeURIComponent(row.indexed.stem);meta.append(node('span','Question '+row.ordinal,'unified-pyq-number'));head.append(meta,link);const loading=node('p','Loading question…','muted');shell.append(head,loading);list.append(shell);
+ source(row).then(bank=>{if(token!==generation||!shell.isConnected)return;const q=bank[row.indexed.position-1];if(q.id!==row.indexed.id||practiceKey(q)!==row.indexed.fingerprint||q.stem!==row.indexed.stem)throw Error('Question identity changed');loading.remove();shell.dataset.mode='interactive';const actual={...row,q,bank,display:{topic:row.indexed.topic}};renderCollectionQuestion(actual,shell,meta,timing,stats);cards.set(row.ordinal,shell);timing.refresh()}).catch(()=>{if(token!==generation||!shell.isConnected)return;loading.textContent='This source could not be verified. Open the original question bank.';shell.dataset.mode='failure'})}
+ timing.refresh()
+ }
+ search.addEventListener('input',()=>draw(true));for(const el of [topic,difficulty,status])el.addEventListener('change',()=>draw(true));prev.onclick=()=>{page--;draw()};next.onclick=()=>{page++;draw()};draw(true);return true;
 }
 
 function unifiedPyqDocumentLink(content,p){
