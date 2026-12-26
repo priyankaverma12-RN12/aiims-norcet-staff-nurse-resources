@@ -556,3 +556,73 @@ html[data-theme=dark]{
  .studio-react #home .hero{padding-block:12px;gap:8px}
  .studio-react #home .hero-actions{margin-top:6px;gap:5px}
 }
+
+/* Compact reader surfaces and study setup: shared spacing, without shrinking tap targets. */
+.studio-react #reader .reader-head{padding:8px 10px;row-gap:2px;border-radius:var(--ds-radius)}
+.studio-react #reader .reader-head #reader-title{font-size:clamp(20px,2.5vw,28px);line-height:1.2;margin:2px 0}
+.studio-react #reader .reader-head #resource-subtitle{display:flex;flex-wrap:wrap;align-items:center;gap:3px 8px;margin:2px 0;line-height:1.3}
+.studio-react #reader #resource-subtitle .resource-question-count{display:inline-flex;flex-wrap:wrap;gap:4px;margin:0;padding:0}
+.studio-react #reader #resource-subtitle :is(.study-tag,.folder-progress-status){font-size:11px;line-height:1.3;margin:0}
+.studio-react #reader #resource-subtitle .folder-progress-status{display:inline}
+.studio-react #reader #resource-subtitle .study-tag{padding:1px 5px}
+.studio-react #reader:has(#content>.folder-summary) #reader-kind{display:none}
+.studio-react #reader #reader-sections-panel{margin:3px 0 0;padding:0}
+.studio-react #reader #reader-sections-panel>summary{min-height:var(--ds-control);padding:3px 6px}
+.studio-react #reader #sections{gap:5px}
+.studio-react #reader #sections>a{min-height:var(--ds-control);padding:5px 7px;gap:2px;border-radius:var(--ds-radius);line-height:1.2}
+.studio-react #reader #sections a>.resource-question-count{gap:2px 4px}
+.studio-react #reader .reading-location{min-height:var(--ds-control);padding:2px 8px;margin-block-end:5px}
+.studio-react #reader .reading-location #focus-study{min-height:var(--ds-control);padding:4px 8px;font-size:12px}
+.studio-react body.focus-study #reader :is(.reader-head,.reading-location,.reader-layout){width:100%;max-width:920px;margin-inline:auto;box-sizing:border-box}
+.studio-react body.focus-study:has(#practice[data-view=practice]) #reader :is(.reader-head,.reading-location,.reader-layout){max-width:920px;margin-inline:auto}
+.studio-react body.focus-study:has(#practice[data-view=practice]) #reader .reader-main{max-width:920px}
+.studio-react #reader .quiz-panel[data-view=setup]{padding:12px 14px;border-radius:var(--ds-radius);box-shadow:none;margin:0 0 8px}
+.studio-react #reader .practice-intro h2{font-size:17px;line-height:1.3;margin:0 0 3px}
+.studio-react #reader .practice-intro .practice-topic{font-size:14px;line-height:1.4;margin:0 0 2px;overflow-wrap:anywhere}
+.studio-react #reader .practice-intro .muted{font-size:12px;line-height:1.4;margin:3px 0}
+.studio-react #reader .practice-intro .study-mode-guide{display:block;font-size:12px;line-height:1.4;margin:4px 0}
+.studio-react #reader .quiz-panel[data-view=setup] .quiz-config{padding:0;margin:6px 0;gap:4px 9px;align-items:center}
+.studio-react #reader .quiz-config :is(input:not([type=checkbox]),select){min-height:var(--ds-control);padding:4px 7px}
+.studio-react #reader .quiz-config label{font-size:12px;line-height:1.3}
+.studio-react #reader .quiz-config label:has(input[type=checkbox]){min-height:var(--ds-control);display:flex;align-items:center}
+.studio-react #reader .quiz-bank-progress{padding:6px 9px;margin:5px 0;gap:3px;border-radius:var(--ds-radius)}
+.studio-react #reader .quiz-bank-progress>a{min-height:var(--ds-control)}
+.studio-react #reader .practice-start-actions{margin:6px 0;gap:5px}
+.studio-react #reader .practice-start-actions>button{min-height:var(--ds-control);padding:5px 9px;font-size:12px;line-height:1.3}
+.studio-react #reader .quiz-panel[data-view=practice] .quiz-option{min-height:52px;padding:7px 9px}
+.studio-react #reader .quiz-panel[data-view=practice] .question-meta button{min-height:var(--ds-control)}
+.studio-react #reader .quiz-panel[data-view=setup] :is(.quiz-controls,.practice-body):empty{display:none}
+.studio-react #progress-page .completion-chapter-actions{margin:0;padding:0;justify-content:flex-end}
+.studio-react #progress-page .completion-chapter-actions>button.completion-reset{width:auto;min-width:44px;max-width:100%;padding:4px 9px;white-space:nowrap;font-size:12px;line-height:1.25}
+.studio-react :is(#library,#metrics,#progress-page,#reader,#saved-page) input[type=search]{min-height:var(--ds-control);padding:5px 9px;line-height:1.3}
+.studio-react .studio-search-dialog .studio-search-box{padding:3px 5px;gap:5px}
+.studio-react .studio-search-dialog .studio-search-box input{min-height:var(--ds-control);padding:4px 0}
+.studio-react .studio-search-dialog .studio-search-results a{padding:6px 8px;min-height:var(--ds-control)}
+@media(max-width:600px){
+ .studio-react #reader .reader-head{padding:6px 8px}
+ .studio-react #reader .reader-head #reader-title{font-size:20px}
+ .studio-react #reader .quiz-panel[data-view=setup]{padding:8px 10px}
+ .studio-react #reader .practice-start-actions>button{flex:1 1 135px}
+ .studio-react :is(#library,#metrics,#progress-page,#reader,#saved-page) input[type=search],.studio-react #reader .quiz-config :is(input:not([type=checkbox]),select){font-size:16px}
+}
+
+.studio-react .studio-find{min-height:44px;min-width:156px;padding:0 9px;gap:6px}
+@media(max-width:700px){
+ .studio-react .studio-find{width:44px;min-width:44px;padding:0}
+}
+
+/* Wide directory rows present metadata and progress side by side; narrow layouts stack. */
+@media(min-width:1200px){
+ .studio-react #reader #content:has(>.folder-summary) .tracked-resource-card:has(>.file-card){
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.7fr);align-items:center;
+ }
+ .studio-react #reader #content:has(>.folder-summary) .tracked-resource-card>.file-card{min-width:0;margin:0}
+ .studio-react #reader #content:has(>.folder-summary) .tracked-resource-card>.tracked-resource-status{
+  grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto auto;align-self:stretch;
+  border:0;border-inline-start:1px solid var(--line);border-radius:0 var(--ds-radius) var(--ds-radius) 0;
+ }
+ .studio-react #reader #content:has(>.folder-summary) .tracked-resource-status>.study-tag{grid-column:1;grid-row:1;justify-self:start}
+ .studio-react #reader #content:has(>.folder-summary) .tracked-resource-line{grid-column:1;grid-row:2}
+ .studio-react #reader #content:has(>.folder-summary) .tracked-resource-status>.completion-meter{grid-column:1;grid-row:3}
+ .studio-react #reader #content:has(>.folder-summary) .tracked-resource-status>.completion-control{grid-column:2;grid-row:1/4;max-width:10rem}
+}

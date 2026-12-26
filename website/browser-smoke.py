@@ -1151,6 +1151,26 @@ try:
         expect(page.locator("#sections [aria-current=page] [data-role=theory-count]")).to_be_visible()
         page.unroute("https://api.github.com/repos/**/contents/**")
         print("Breadcrumb, active section, real Mermaid flowchart and image fallback passed.", flush=True)
+        # Exact reported Anatomy folder and chapter practice setup geometry.
+        for folder in ("MCQs","Mock-Tests"):
+            page.goto(base + "?" + urlencode({"doc":"Chapters/Anatomy-and-Physiology/"+folder+"/"}))
+            ready(page)
+            expect(page.locator(".file-card").first).to_be_visible()
+            assert page.locator(".reader-head").bounding_box()["height"]<265
+            assert page.locator("#resource-subtitle").evaluate("e=>!e.textContent.includes('Resource collection')")
+            no_overflow(page)
+        page.goto(base+"?"+urlencode({"doc":"Chapters/Anatomy-and-Physiology/Mock-Tests/Anatomy-and-Physiology-Mock-01-120-v2.md"}))
+        ready(page)
+        expect(page.locator(".practice-start-actions button").first).to_be_visible()
+        page.locator("#focus-study").click()
+        expect(page.locator("#focus-study")).to_have_attribute("aria-pressed","true")
+        assert page.locator(".practice-intro").bounding_box()["height"]<180
+        assert page.locator(".quiz-panel").evaluate("e=>Math.abs(e.getBoundingClientRect().left-document.querySelector('.reader-head').getBoundingClientRect().left)<2")
+        assert page.locator(".practice-start-actions button").first.bounding_box()["height"]>=44
+        page.locator("#focus-study").click()
+        expect(page.locator("#focus-study")).to_have_attribute("aria-pressed","false")
+        no_overflow(page)
+        print("Compact Anatomy chapter folders and aligned focus setup passed.",flush=True)
         desktop.close()
         for width, height in [(320, 720), (360, 800), (390, 844), (430, 932), (768, 1024), (844, 390)]:
             ctx = browser.new_context(viewport={"width": width, "height": height}, is_mobile=True, has_touch=True, reduced_motion="reduce" if width==360 else "no-preference")

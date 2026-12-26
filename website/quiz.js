@@ -137,11 +137,11 @@ function mountQuiz(md,path,content,render,route){
   const icon=/^(?:Start timed|Resume saved attempt)/.test(label)?'timer':/^(?:Learn with|Quick 5|Continue remaining)/.test(label)?'book':/^(?:Check answer|Submit)/.test(label)?'check':/^(?:Review|Practise mistakes|Revise|Try again)/.test(label)?'review':'';
   if(icon)b.dataset.uiIcon=icon;return b};
  const root=el('section',undefined,'quiz-panel');root.id='practice';content.before(root);
- const intro=el('div',undefined,'practice-intro');intro.append(el('p','STUDY • PRACTISE • REVIEW','kicker'),el('h2','Interactive practice'));
- const info=el('p',bank.items.length+' questions available for practice. '+(bank.rejected.length?'Some questions can only be read in the original notes.':'Choose a study mode below.'),'muted');intro.append(el('p',typeof knownTitle==='function'?knownTitle(path):'', 'practice-topic'),info);root.append(intro);
+ const intro=el('div',undefined,'practice-intro');intro.append(el('h2','Interactive practice'));
+ const info=el('p',bank.items.length+' questions available for practice.'+(bank.rejected.length?' Some questions are read-only.':''),'muted');intro.append(el('p',typeof knownTitle==='function'?knownTitle(path):'', 'practice-topic'),info);root.append(intro);
  if(!bank.items.length)return;
  root.dataset.scoreable='true';root.dataset.view='setup';
- const description=el('p','Choose a study mode. Learn with instant explanations or take a timed test with answers hidden until submission.','muted');intro.append(description);const tips=el('div',undefined,'study-mode-guide');for(const [label,detail] of [['Quick practice','5 questions · no timer'],['Learning','Check answers and learn as you go'],['Timed practice','Test yourself before seeing answers']]){const item=el('div');item.append(el('strong',label),el('small',detail));tips.append(item)}intro.append(tips);
+ const tips=el('p','Learning and quick practice show answers as you go; timed practice hides answers until submission.','study-mode-guide muted');intro.append(tips);
  const config=el('div',undefined,'quiz-config');
  const minutes=el('input');minutes.type='number';minutes.min='1';minutes.max='300';minutes.value=String(Number(md.match(/(?:Suggested time|Time limit)\s*:\s*(\d+)\s*minutes/i)?.[1]||Math.min(bank.items.length,135)));
  const timeLabel=el('label','Timer minutes ');timeLabel.append(minutes);
@@ -157,7 +157,7 @@ function mountQuiz(md,path,content,render,route){
  const signature=bankSignature(bank.items);
  let difficulty='all',completedAt=null;
  const difficultyLabel=el('label','Learning difficulty '),difficultySelect=el('select');const counts=difficultyCounts(bank.items);
- for(const [level,label] of [['all','All'],['easy','Easy'],['medium','Medium'],['difficult','Difficult'],['unknown','Unlabelled']]){const option=el('option',label+' ('+counts[level]+')');option.value=level;option.disabled=counts[level]===0;difficultySelect.append(option)}difficultyLabel.append(difficultySelect);difficultyLabel.className='learning-difficulty';difficultySelect.setAttribute('aria-label','Learning difficulty');difficultySelect.title='Learning and quick practice only. Timed tests use the full bank.';config.append(difficultyLabel);intro.append(el('p','Difficulty applies to learning and quick practice. Timed tests always retain the original full bank.','muted'));difficultySelect.onchange=()=>{difficulty=difficultySelect.value;drawStartActions()};
+ for(const [level,label] of [['all','All'],['easy','Easy'],['medium','Medium'],['difficult','Difficult'],['unknown','Unlabelled']]){const option=el('option',label+' ('+counts[level]+')');option.value=level;option.disabled=counts[level]===0;difficultySelect.append(option)}difficultyLabel.append(difficultySelect);difficultyLabel.className='learning-difficulty';difficultySelect.setAttribute('aria-label','Learning difficulty');difficultySelect.title='Learning and quick practice only. Timed tests use the full bank.';config.append(difficultyLabel);intro.append(el('p','Difficulty filters learning and quick practice; timed tests use the full bank.','muted'));difficultySelect.onchange=()=>{difficulty=difficultySelect.value;drawStartActions()};
  if(typeof attachBankProgress==='function')attachBankProgress(root,path);
  function persist(){try{localStorage.setItem(attemptKey,JSON.stringify({signature,selected,finished,deadline,penalty,at,submitReason,completedAt,...(durationMs>0?{durationMs}:{})}));return true}catch{return false}}
  function getSaved(){try{return validateAttempt(JSON.parse(localStorage.getItem(attemptKey)||'null'),bank.items)}catch{return null}}
