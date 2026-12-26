@@ -71,5 +71,9 @@ assert.equal(timedClock(600000,300000,0).percent,100);
 assert.equal(timedClock(600000,undefined,300000).percent,100);
 console.log('Canonical timed clock, ring fill and urgency states passed.');
 
+assert.equal(historyRow(p,'elapsed','timed',bank.items,{'1-0':'A'},0,3000,2000).elapsedMs,2000);
+assert.equal(Object.hasOwn(historyRow(p,'legacy','timed',bank.items,{'1-0':'A'},0,null),'elapsedMs'),false);
+require('./timing.test.cjs');
+
 // Run the root master-paper regression with the existing required quiz test entry point.
 require('./master-mocks.test.cjs');

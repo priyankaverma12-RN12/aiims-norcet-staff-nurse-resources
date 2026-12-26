@@ -300,6 +300,16 @@ def verify_video_folders(page):
         expect(metric_status).to_have_attribute("data-video-completed",str(metric_before))
         expect(chapter_status).to_have_attribute("data-video-completed",str(metric_before))
         if kind=="theory":
+            # Pending shortcut disappears only when all exact linked IDs are done,
+            # and returns after the original saved state is restored.
+            pending_fixture=metrics_page.evaluate("""()=>{const old=localStorage.getItem(videoDoneKey),done=loadVideoDone();for(const v of studyInventory.videoCatalog['Nursing-Foundations'])if(validVideoId(v.id))done.add(v.id);storage(videoDoneKey,JSON.stringify([...done]));refreshVideoDone();return old}""")
+            try:
+                expect(tile.locator("[data-pending-videos]")).to_be_hidden()
+                expect(chapter_row.locator("[data-pending-videos]")).to_be_hidden()
+            finally:
+                metrics_page.evaluate("""old=>{if(old===null)localStorage.removeItem(videoDoneKey);else localStorage.setItem(videoDoneKey,old);refreshVideoDone()}""",pending_fixture)
+            expect(tile.locator("[data-pending-videos]")).to_be_visible()
+            expect(chapter_row.locator("[data-pending-videos]")).to_be_visible()
             # Both global and chapter-specific links must follow the current Metrics scope.
             metrics_page.evaluate("()=>{const s=document.querySelector('#metrics-chapter');s.value='';s.dispatchEvent(new Event('change'))}")
             expect(tile.locator("[data-pending-videos]")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=pending")
@@ -940,6 +950,7 @@ try:
         assert page.evaluate("(p)=>bankProgress(loadRoutine(),p).checked",sample)==7
         page.get_by_role("button",name="Back to study material").click()
         print("Quick practice length and seven unique checked questions tracked.",flush=True)
+        assert page.evaluate("p=>{const r=readQuestionTimings(p).filter(x=>x.mode==='quick');return r.length===5&&r.every(x=>Number.isFinite(x.durationMs)&&x.durationMs>=0)}",sample)
 
         page.locator(".quiz-config input[type=number]").fill("10")
         page.get_by_role("button", name="Start timed practice").click()
@@ -972,6 +983,8 @@ try:
         page.get_by_role("button", name="Submit and see results").click()
         expect(page.locator(".quiz-panel [role=status]")).to_contain_text("1 correct")
         expect(page.locator(".quiz-panel [role=status]")).to_contain_text("43 skipped")
+        expect(page.locator(".attempt-duration")).to_contain_text("Time taken:")
+        assert page.evaluate("p=>{const h=readHistoryRows().find(r=>r.path===p&&r.mode==='timed');const a=readQuestionTimings(p).filter(r=>r.mode==='timed'&&r.attemptId.startsWith(h.id+':'));return Number.isFinite(h.elapsedMs)&&h.elapsedMs>=0&&a.length===1&&a[0].outcome==='correct'&&Number.isFinite(a[0].durationMs)}",sample)
         expect(page.locator(".result-heading")).to_be_visible()
         expect(page.locator(".result-score")).to_contain_text("1.00 / 44")
         expect(page.locator(".result-score")).to_contain_text("2.3%")
@@ -1007,13 +1020,13 @@ try:
         page.once("dialog", lambda dialog: dialog.accept())
         page.get_by_role("button",name="Start timed practice").click()
         page.locator(".quiz-option input[value=A]").check()
-        timing=page.evaluate("p=>{const a=JSON.parse(localStorage.getItem('nursing-attempt-v1:'+p));return [a.deadline,a.durationMs]}",sample)
+        timing=page.evaluate("p=>{const a=JSON.parse(localStorage.getItem('nursing-attempt-v1:'+p));return [a.deadline,a.durationMs,a.startedAt]}",sample)
         page.get_by_role("button",name="Save & exit").click()
         expect(page.locator(".quiz-timer-ring")).to_have_count(0)
         page.locator(".quiz-config input[type=checkbox]").uncheck()
         page.get_by_role("button",name="Resume saved attempt").click()
         expect(page.locator(".quiz-timer-ring")).to_be_visible()
-        assert page.evaluate("p=>{const a=JSON.parse(localStorage.getItem('nursing-attempt-v1:'+p));return [a.deadline,a.durationMs]}",sample)==timing
+        assert page.evaluate("p=>{const a=JSON.parse(localStorage.getItem('nursing-attempt-v1:'+p));return [a.deadline,a.durationMs,a.startedAt]}",sample)==timing
         expect(page.locator(".quiz-option input[value=A]")).to_be_checked()
         page.get_by_role("button",name="Submit test").click()
         page.get_by_role("button",name="Submit and see results").click()
@@ -1072,6 +1085,14 @@ try:
         page.locator("#marks .saved-question-copy > a").first.click()
         ready(page)
         page.goto(base)
+        history=page.locator("#test-history-panel")
+        history.locator(":scope > summary").click()
+        expect(history.locator(".attempt-duration").first).to_be_visible()
+        history.locator(".timing-history > summary").click()
+        expect(history.locator(".timing-history-row .question-time").first).to_be_visible()
+        assert "questionKey=" in history.locator(".timing-history-row a").first.get_attribute("href")
+        history.locator(".timing-history > summary").click()
+        history.locator(":scope > summary").click()
         page.locator("#recent-panel > summary").click()
         expect(page.locator("#recent .recent-card").first).to_be_visible()
         expect(page.locator("#recent .recent-continue").first).to_have_text("Resume study →")
@@ -1379,6 +1400,7 @@ try:
             mobile.clock.fast_forward(31000)
             expect(mobile.locator(".quiz-timer-ring")).to_have_count(0)
             expect(mobile.locator(".quiz-panel [role=status]")).to_contain_text("44 skipped")
+            assert mobile.evaluate("p=>{const h=readHistoryRows().find(r=>r.path===p&&r.mode==='timed');return h.elapsedMs===60000&&!readQuestionTimings(p).some(r=>r.attemptId.startsWith(h.id+':'))}",sample)
             assert mobile.evaluate("()=>performanceStudyStats(loadRoutine()).daily.unanswered")==44
             assert mobile.evaluate("()=>performanceStudyStats(loadRoutine()).daily.solved")==0
             expect(mobile.locator(".result-heading")).to_be_visible()
@@ -1671,26 +1693,27 @@ try:
                 expect(audit_page.locator("html")).to_have_attribute("data-theme",theme)
                 for panel in (audit_page.locator("#weak-topics-panel"), audit_page.locator("#test-history-panel")):
                     expect(panel).not_to_have_attribute("open","")
-                    expect(panel.locator(".study-panel-body")).to_be_hidden()
-                    expect(panel.locator(".insight-count")).to_be_visible()
-                    panel.locator("summary").click()
+                    expect(panel.locator(":scope > .study-panel-body")).to_be_hidden()
+                    expect(panel.locator(":scope > summary .insight-count")).to_be_visible()
+                    panel.locator(":scope > summary").click()
                     expect(panel).to_have_attribute("open","")
                     expect(panel.locator(".insight-card").first).to_be_visible()
                     assert panel.locator(".insight-card").first.bounding_box()["height"] <= 240
                     assert panel.locator(".insight-metric").evaluate_all("els=>new Set(els.map(e=>getComputedStyle(e).backgroundColor)).size >= 2")
-                    assert panel.locator("summary").bounding_box()["height"]>=44
-                    panel.locator("summary").click()
-                    expect(panel.locator(".study-panel-body")).to_be_hidden()
-                    panel.locator("summary").click()
+                    assert panel.locator(":scope > summary").bounding_box()["height"]>=44
+                    panel.locator(":scope > summary").click()
+                    expect(panel.locator(":scope > .study-panel-body")).to_be_hidden()
+                    panel.locator(":scope > summary").click()
                     expect(panel.locator(".insight-card").first).to_be_visible()
                 no_overflow(audit_page)
                 print(f"Compact study insights {theme} {width}x{height}: collapsed defaults, count, color, size and reversible disclosure passed.",flush=True)
             expect(weak).to_contain_text("0 / 5 correct")
             expect(score_history).to_contain_text("Date not recorded")
+            expect(score_history).to_contain_text("Duration unavailable")
             expect(score_history).to_contain_text("Score 1.00 / 44")
-            score_history.locator("select").select_option("Mock test")
+            score_history.locator(":scope > .study-panel-body > .insight-filter select").select_option("Mock test")
             expect(score_history).to_contain_text("No saved session scores yet")
-            score_history.locator("select").select_option("MCQ practice")
+            score_history.locator(":scope > .study-panel-body > .insight-filter select").select_option("MCQ practice")
             expect(score_history).to_contain_text("Score 1.00 / 44")
             no_overflow(audit_page)
             weak.get_by_role("link",name="Practise this topic").click()
