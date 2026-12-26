@@ -2,7 +2,8 @@
 // Optional service. Not part of GitHub Pages and not deployed by this repo.
 const http=require('node:http'),fs=require('node:fs');
 const {createCompetition}=require('./competition.cjs');
-function createServer(api,{origin}={}){
+function createServer(api,{origin,resolveVerifiedSubject=null}={}){
+ if(api.verifiedIdentityRequired&&typeof resolveVerifiedSubject!=='function')throw Error('Trusted server authentication adapter required');
  if(typeof origin!=='string'||!/^https:\/\/[A-Za-z0-9.-]+(?::\d+)?$/.test(origin))throw Error('An exact HTTPS browser origin is required');
  return http.createServer(async(req,res)=>{
   res.setHeader('Cache-Control','no-store');res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('Content-Type','application/json; charset=utf-8');res.setHeader('Vary','Origin');
@@ -22,7 +23,7 @@ function createServer(api,{origin}={}){
    if(req.method==='GET'&&route==='/weekly/current')return send(200,{exam:api.current()});
    const rank=route.match(/^\/weekly\/leaderboard\/([a-zA-Z0-9-]{1,80})$/);
    if(req.method==='GET'&&rank)return send(200,api.leaderboard(rank[1]));
-   if(req.method==='POST'&&route==='/weekly/start')return send(201,api.start(await read()));
+   if(req.method==='POST'&&route==='/weekly/start'){const body=await read();if(Object.hasOwn(body,'subject')||Object.hasOwn(body,'trustedSubject'))return send(400,{error:'Client-provided identity is not accepted'});const subject=api.verifiedIdentityRequired?await resolveVerifiedSubject(req):null;return send(201,api.start(body,subject))}
    if(!token)return send(401,{error:'Entry token required'});
    if(req.method==='GET'&&route==='/weekly/state')return send(200,api.state(token));
    if(req.method==='POST'&&route==='/weekly/answer')return send(200,api.answer(token,await read()));
