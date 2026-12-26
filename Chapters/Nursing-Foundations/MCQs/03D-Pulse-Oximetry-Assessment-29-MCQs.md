@@ -15,20 +15,20 @@
 - **C.** Arterial oxygen partial pressure in mmHg
 - **D.** Hemoglobin concentration in g/dL
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Peripheral arterial hemoglobin oxygen saturation**
 
-Pulse oximeter ek chhota device hai jo skin ke through light bhejkar arterial blood mein hemoglobin ki oxygen saturation estimate karta hai. Hemoglobin red blood cells mein maujood protein hai jo oxygen carry karta hai. Agar display par SpO2 96% hai, toh iska matlab hai ki functional hemoglobin ke oxygen-binding sites ka lagbhag 96% oxygen se occupied hai. Iska matlab ye nahi ki poore blood ka 96% hissa oxygen hai. Maan lo patient mein severe anemia hai. Available hemoglobin kam hone ke bawajood saturation high ho sakti hai. Tissues tak oxygen pahunchne ke liye hemoglobin ki quantity aur cardiac output bhi important hain.
+A pulse oximeter estimates arterial blood hemoglobin oxygen saturation by sending light through the skin. Hemoglobin is the oxygen-carrying protein in red blood cells. A display of 96% means about 96% of functional hemoglobin's oxygen-binding sites hold oxygen, not that 96% of blood is oxygen. Severe anemia, for example, can reduce the amount of hemoglobin even when saturation is high. Hemoglobin quantity and cardiac output also matter for oxygen delivery to tissues.
 
 **Option-by-option reasoning**
 
-- **A:** Nasal cannula se milne wali oxygen ki concentration flow rate aur patient ki breathing jaise factors par depend karti hai. SpO2 patient ke blood ki saturation estimate karti hai, cannula ki delivered concentration nahi.
-- **B:** Pulse oximeter peripheral arterial hemoglobin ki oxygen saturation estimate karta hai. Isliye B sahi hai.
-- **C:** PaO2 arterial blood mein dissolved oxygen ka partial pressure hai, jise mmHg mein express karte hain. Pulse oximeter ise directly measure nahi karta.
-- **D:** Hemoglobin concentration batati hai ki blood mein oxygen-carrying protein kitna hai. Iske liye blood test chahiye, saturation reading nahi.
+- **A:** Oxygen concentration delivered by nasal cannula depends on flow and the patient's breathing. SpO2 estimates saturation in the blood, not the delivered oxygen concentration.
+- **B:** A pulse oximeter estimates peripheral arterial hemoglobin oxygen saturation.
+- **C:** PaO2 is the partial pressure of oxygen dissolved in arterial blood and is measured in mmHg. A pulse oximeter does not measure it directly.
+- **D:** Hemoglobin concentration is the amount of oxygen-carrying protein in blood. A blood test is needed to measure it, not a saturation reading.
 
-**Exam clue:** SpO2 saturation ka percentage hai, PaO2 oxygen ka partial pressure hai aur Hb blood mein hemoglobin ki concentration hai. Teenon ko alag samjho.
+**Exam clue:** SpO2 is a saturation percentage, PaO2 is oxygen partial pressure, and Hb is hemoglobin concentration. They are different measurements.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/sites/books/NBK525974/)
 
@@ -55,20 +55,20 @@ Pulse oximeter ek chhota device hai jo skin ke through light bhejkar arterial bl
 - **C.** Electrical conduction between ECG electrodes
 - **D.** Measurement of exhaled carbon dioxide by infrared gas analysis
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Different absorption of red and infrared light by oxygenated and deoxygenated hemoglobin**
 
-Conventional pulse oximeter mein ek light source aur ek detector hota hai. Light source red light, lagbhag 660 nm, aur infrared light, lagbhag 940 nm, bhejta hai. Oxygen se bound hemoglobin aur oxygen se unbound hemoglobin in dono wavelengths ko alag tareeke se absorb karte hain. Detector tak kitni light pahunchi aur heartbeat ke saath absorption kaise badli, is information ko device analyze karta hai. Calibration algorithm is ratio se saturation estimate karta hai. Motion artifact, poor circulation aur abnormal hemoglobin forms reading ko affect kar sakte hain.
+A conventional pulse oximeter has a light source and detector. The source emits red light (about 660 nm) and infrared light (about 940 nm). Hemoglobin with and without bound oxygen absorb the two wavelengths differently. The device analyzes how much light reaches the detector and how absorption changes with heartbeats. A calibration algorithm uses this ratio to estimate saturation. Motion, poor circulation and abnormal forms of hemoglobin may affect readings.
 
 **Option-by-option reasoning**
 
-- **A:** Oxygenated aur deoxygenated hemoglobin red aur infrared light ko different amounts mein absorb karte hain. Device isi difference ka use karta hai, isliye A sahi hai.
-- **B:** Inflatable cuff artery par pressure apply karta hai aur BP measurement mein use hota hai. Pulse oximetry light absorption par based hai.
-- **C:** ECG electrodes heart ki electrical activity detect karte hain. Pulse oximeter electrical conduction intervals measure nahi karta.
-- **D:** Capnography exhaled air mein carbon dioxide assess karti hai. Conventional pulse oximeter hemoglobin ki oxygen saturation estimate karta hai, exhaled CO2 nahi.
+- **A:** Oxygenated and deoxygenated hemoglobin absorb different amounts of red and infrared light. The device uses this difference.
+- **B:** An inflatable cuff applies arterial pressure for BP measurement. Pulse oximetry uses light absorption.
+- **C:** ECG electrodes detect electrical activity of the heart. A pulse oximeter does not measure conduction intervals.
+- **D:** Capnography assesses carbon dioxide in exhaled air. Conventional pulse oximetry estimates hemoglobin oxygen saturation rather than exhaled CO2.
 
-**Exam clue:** Pulse oximetry mein red aur infrared light ka absorption compare hota hai. ECG aur capnography alag measurements hain.
+**Exam clue:** Pulse oximetry compares absorption of red and infrared light. ECG and capnography are different measurements.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/sites/books/NBK525974/)
 <!-- /job5-rationale -->
@@ -93,20 +93,20 @@ Conventional pulse oximeter mein ek light source aur ek detector hota hai. Light
 - **C.** To determine cardiac electrical conduction intervals
 - **D.** To help distinguish the arterial contribution from relatively constant tissue and blood absorption
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. To help distinguish the arterial contribution from relatively constant tissue and blood absorption**
 
-Sensor ki light skin, bone, tissue aur blood ke through jaati hai. In structures ka kuch absorption relatively constant rehta hai. Jab heart beat karta hai, toh sensor site par arterial blood volume thoda badalta hai aur light absorption bhi heartbeat ke saath change hoti hai. Is changing signal ko pulsatile component kehte hain. Device is component ko relatively constant background se distinguish karke arterial saturation estimate karne ki koshish karta hai. Maan lo finger cold hai ya patient move kar raha hai. Arterial signal weak ho sakta hai ya motion ki wajah se extra variation aa sakti hai, jisse estimate unreliable ho jaata hai.
+Sensor light passes through skin, bone, tissue and blood. Some absorption remains relatively constant. With each heartbeat, arterial blood volume at the sensor site changes slightly, changing the amount of light absorbed. This is the pulsatile component. The device distinguishes this moving signal from the relatively constant background to estimate arterial saturation. A cold finger may have a weak arterial signal, and patient movement can produce extra variation, making the estimate unreliable.
 
 **Option-by-option reasoning**
 
-- **A:** Hemoglobin ki light absorption hi saturation estimate karne ka main basis hai. Agar ise poori tarah remove kar diya jaaye, toh oxygenated aur deoxygenated hemoglobin ka difference measure nahi hoga.
-- **B:** Tissues kitni oxygen consume karte hain, ye pulse oximeter directly measure nahi karta. Saturation aur tissue oxygen consumption alag quantities hain.
-- **C:** Heart ki electrical conduction intervals ECG se assess ki jaati hain. Optical pulse signal se exact electrical rhythm establish nahi hota.
-- **D:** Heartbeat-related signal identify karne se arterial contribution ko relatively constant tissue aur blood absorption se alag karne mein madad milti hai. Isliye D sahi hai.
+- **A:** Hemoglobin light absorption is the basis for estimating oxygen saturation. Removing it entirely would prevent measurement of the difference between oxygenated and deoxygenated hemoglobin.
+- **B:** A pulse oximeter does not directly measure how much oxygen tissues consume. Saturation and tissue oxygen consumption are different quantities.
+- **C:** ECG assesses electrical conduction intervals. An optical pulse signal does not establish the exact electrical rhythm.
+- **D:** Identifying the heartbeat-related signal helps distinguish arterial absorption from relatively constant tissue and blood absorption.
 
-**Exam clue:** Pulsatile signal arterial blood ki changing volume se related hai. Poor perfusion aur movement is signal ko unreliable bana sakte hain.
+**Exam clue:** The pulsatile signal reflects changing arterial blood volume. Poor perfusion and movement can make it unreliable.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/sites/books/NBK525974/)
 <!-- /job5-rationale -->
@@ -131,20 +131,20 @@ Sensor ki light skin, bone, tissue aur blood ke through jaati hai. In structures
 - **C.** Reduce motion, assess the patient and obtain a stable signal at a suitable site
 - **D.** Average every fluctuating value without checking signal
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Reduce motion, assess the patient and obtain a stable signal at a suitable site**
 
-Tremor mein patient ki finger baar-baar move hoti hai. Pulse oximeter heartbeat se hone wali optical changes analyze karta hai, lekin movement bhi signal mein changes produce kar sakti hai. Is extra variation ko motion artifact kehte hain. Agar patient clinically stable hai, toh nurse uski condition assess karti hai, hand ko comfortably support karti hai aur compatible sensor ki position check karti hai. Zaroorat ho toh approved alternate site use karke stable reading obtain kar sakti hai. Agar patient breathless ya unstable hai, toh displayed change ko sirf artifact maan kar urgent assessment aur indicated care delay nahi karni chahiye.
+Tremors cause repeated finger movement. The pulse oximeter analyzes optical changes related to heartbeats, but motion can also cause signal changes, called motion artifact. If the patient is stable, assess their condition, comfortably support the hand and check the compatible sensor position. Use an approved alternative site if needed to obtain a stable signal. Do not assume a displayed change is only artifact or delay urgent assessment and indicated care if the patient is breathless or unstable.
 
 **Option-by-option reasoning**
 
-- **A:** Sensor ko zyada tight karne se skin par pressure badh sakta hai aur local blood flow kam ho sakta hai. Isse measurement aur unreliable ho sakti hai.
-- **B:** Fluctuating values mein lowest reading true desaturation bhi ho sakti hai ya artifact bhi. Bina patient aur signal assess kiye ise confirmed saturation nahi maanna chahiye.
-- **C:** Patient assess karna, motion kam karna aur suitable site par stable signal verify karna measurement problem ko safely address karta hai. Isliye C sahi hai.
-- **D:** Agar readings unreliable hain, toh unka average bhi necessarily reliable nahi hoga. Pehle signal ki quality verify karni chahiye.
+- **A:** Tightening the sensor may increase pressure on skin and reduce local blood flow, making measurement less reliable.
+- **B:** The lowest fluctuating value may represent true desaturation or artifact. Do not accept it as confirmed without assessing the patient and signal.
+- **C:** Assessing the patient, reducing movement and verifying a stable signal at a suitable site safely addresses the measurement problem.
+- **D:** The average of unreliable readings may also be unreliable. Verify signal quality first.
 
-**Exam clue:** Patient ki condition pehle assess karo. Motion kam karke suitable sensor signal verify karo aur genuine distress ko ignore mat karo.
+**Exam clue:** Assess the patient first, reduce movement and verify the sensor signal at a suitable site. Do not ignore genuine distress.
 
 [Concept reference](https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters)
 <!-- /job5-rationale -->
@@ -169,20 +169,20 @@ Tremor mein patient ki finger baar-baar move hoti hai. Pulse oximeter heartbeat 
 - **C.** Add a fixed five percentage points to the display
 - **D.** Cover the polished nail with another opaque layer
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Use an appropriate unobstructed sensor site or remove interfering polish when feasible and recheck**
 
-Finger pulse oximeter ki light nail ke through bhi pass ho sakti hai. Dark nail polish kuch light absorb kar sakti hai aur detector tak pahunchne wale signal ko affect kar sakti hai. Har polish ka effect same nahi hota, kyunki colour, device aur measurement conditions alag ho sakti hain. Agar stable patient ki finger reading inconsistent hai, toh nurse feasible hone par interfering polish remove kar sakti hai ya approved unobstructed site use kar sakti hai. Phir signal aur saturation dobara check karni chahiye. Patient mein concerning symptoms hon toh polish remove karne ke liye urgent assessment delay nahi karna chahiye.
+Finger sensor light may pass through the nail. Dark nail polish can absorb some light and affect the signal reaching the detector. Effects differ by polish color, device and measurement conditions. For a stable patient with inconsistent readings, remove interfering polish if feasible or use an approved unobstructed site. Recheck the signal and saturation. Do not delay urgent assessment to remove polish when concerning symptoms are present.
 
 **Option-by-option reasoning**
 
-- **A:** Interfering polish remove karne ya compatible unobstructed site use karne se optical interference kam ho sakti hai. Isliye A sahi hai.
-- **B:** Different colours aur devices mein polish ka effect vary kar sakta hai. Har reading mein same error assume karna reliable nahi hai.
-- **C:** Display mein fixed five percentage points add karna validated correction nahi hai. Isse actual desaturation chhup sakti hai.
-- **D:** Opaque layer lagane se sensor ki light transmission aur affect ho sakti hai. Isse interference reliably correct nahi hogi.
+- **A:** Removing interfering polish or using a compatible unobstructed site may reduce optical interference.
+- **B:** Polish effects vary across colors and devices. Assuming the same error for every reading is unreliable.
+- **C:** Adding five percentage points is not a validated correction and may hide real desaturation.
+- **D:** An opaque layer can interfere further with light transmission rather than reliably correcting the error.
 
-**Exam clue:** Nail polish interfere kar rahi ho toh approved alternate site ya feasible removal use karke recheck karo. Apni taraf se saturation number adjust mat karo.
+**Exam clue:** When nail polish causes interference, use an approved alternative site or remove it when feasible and recheck. Do not independently adjust the number.
 
 [Concept reference](https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters)
 <!-- /job5-rationale -->
@@ -207,20 +207,20 @@ Finger pulse oximeter ki light nail ke through bhi pass ho sakti hai. Dark nail 
 - **C.** Estimate saturation from the infant's skin color alone
 - **D.** Use an age- and site-appropriate compatible pediatric sensor
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Use an age- and site-appropriate compatible pediatric sensor**
 
-Infant ki fingers chhoti hoti hain aur skin delicate hoti hai. Adult clip agar loose fit ho raha hai, toh light emitter aur detector properly align nahi ho sakte. Isse measurement unstable ho sakti hai. Agar nurse clip ko tight tape se fix karne ki koshish kare, toh skin aur blood flow par unnecessary pressure pad sakta hai. Nurse patient ki age, size aur approved site ke hisaab se device-compatible pediatric sensor choose karti hai. Manufacturer instructions ke according sensor lagana aur skin aur perfusion regularly check karna important hai.
+Infants have small fingers and delicate skin. A loose adult clip may prevent proper alignment of the light emitter and detector, making the signal unstable. Fixing it with tight tape may cause unnecessary pressure on skin and blood flow. Choose a device-compatible pediatric sensor for the patient's age, size and approved site. Follow manufacturer application instructions and check skin and perfusion regularly.
 
 **Option-by-option reasoning**
 
-- **A:** Oversized clip ko tight tape se secure karne par pressure injury aur circulation compromise ka risk ho sakta hai. Correct size ka sensor arrange karna chahiye.
-- **B:** Adult sensor har age ya body site ke liye validated nahi hota. Device ki compatibility aur application instructions check karni chahiye.
-- **C:** Skin colour clinical assessment mein useful ho sakta hai, lekin isse exact oxygen saturation estimate nahi ki ja sakti.
-- **D:** Age aur site ke according compatible pediatric sensor correct fit aur reliable optical measurement mein help karta hai. Isliye D sahi hai.
+- **A:** Fixing an oversized clip with tight tape can compromise circulation and cause pressure injury. Arrange a suitable sensor.
+- **B:** Adult sensors are not validated for every age or body site. Verify device compatibility and application instructions.
+- **C:** Skin color can be clinically useful but does not give an exact oxygen saturation.
+- **D:** An age- and site-appropriate compatible pediatric sensor helps achieve proper fit and reliable optical measurement.
 
-**Exam clue:** Infant ke liye suitable pediatric sensor choose karo aur application site ki skin aur circulation check karo.
+**Exam clue:** Use a suitable pediatric sensor for an infant and check skin and circulation at the application site.
 
 [Concept reference](https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters)
 <!-- /job5-rationale -->
@@ -245,20 +245,20 @@ Infant ki fingers chhoti hoti hain aur skin delicate hoti hai. Adult clip agar l
 - **C.** Temporary interruption of pulsatile arterial flow at the sensor site
 - **D.** The cuff permanently changes hemoglobin's oxygen affinity
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Temporary interruption of pulsatile arterial flow at the sensor site**
 
-BP cuff jab inflate hota hai, toh woh upper arm ki artery par pressure apply karta hai. Isse cuff ke neeche, jaise finger tak, pulsatile blood flow temporary kam ya band ho sakta hai. Finger oximeter ko arterial saturation estimate karne ke liye heartbeat-related optical signal chahiye. Jab cuff inflated hai, toh signal weak ya absent ho sakta hai aur cuff deflate hone par wapas aa sakta hai. Nurse patient ki clinical condition assess karti hai. Agar uninterrupted monitoring required hai, toh suitable alternate limb ya approved sensor site consider karna chahiye.
+When inflated, a BP cuff applies pressure to the upper-arm artery. Pulsatile blood flow below the cuff, such as at the finger, may temporarily decrease or stop. A finger oximeter needs a heartbeat-related optical signal to estimate arterial saturation. The signal may weaken or disappear during cuff inflation and return after deflation. Assess the patient's clinical status. If continuous monitoring is required, consider a suitable alternative limb or approved sensor site.
 
 **Option-by-option reasoning**
 
-- **A:** BP cuff inflate hone se pulse oximeter BP measure karne wala device nahi ban jaata. Dono devices alag physiological quantities measure karte hain.
-- **B:** Local finger signal temporary disappear hone se systemic arterial saturation girna automatically prove nahi hota. Patient ko assess karna phir bhi zaroori hai.
-- **C:** Cuff compression se distal pulsatile arterial flow temporary interrupt ho sakta hai. Isliye C sahi hai.
-- **D:** Routine cuff compression hemoglobin ki oxygen affinity ko permanently change nahi karti. Yahan optical signal ki temporary loss samajhni hai.
+- **A:** Inflating a BP cuff does not turn the pulse oximeter into a BP device. They measure different physiological quantities.
+- **B:** Temporary loss of the local finger signal does not automatically prove a decrease in systemic arterial saturation. Patient assessment is still necessary.
+- **C:** Cuff compression can temporarily interrupt pulsatile arterial flow farther down the limb.
+- **D:** Routine cuff compression does not permanently change hemoglobin oxygen affinity. The issue is temporary loss of the optical signal.
 
-**Exam clue:** BP cuff ke inflation se same limb par distal oximeter signal temporary disappear ho sakta hai. Continuous monitoring ke liye suitable alternate site consider karo.
+**Exam clue:** Inflating a BP cuff may temporarily interrupt the distal oximeter signal on the same limb. Consider a suitable alternative site for continuous monitoring.
 
 [Concept reference](https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters)
 <!-- /job5-rationale -->
@@ -283,20 +283,20 @@ BP cuff jab inflate hota hai, toh woh upper arm ki artery par pressure apply kar
 - **C.** Poor signal confirms that arterial oxygen saturation is exactly zero
 - **D.** Increase the alarm delay and accept the displayed value without review
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Reduced peripheral perfusion can make the optical estimate unreliable**
 
-Shock mein organs tak sufficient blood flow pahunchne mein problem ho sakti hai. Body circulation maintain karne ki koshish mein skin aur fingers ki blood vessels narrow kar sakti hai. Isse finger par arterial pulse wave weak ho sakti hai, even jab sensor correctly placed ho. Oximeter ko adequate pulsatile signal na milne par saturation estimate unreliable ho sakti hai. Nurse patient ka urgent ABCDE assessment karti hai, perfusion check karti hai aur clinical help activate karti hai. Indication ke according alternate monitoring ya arterial blood gas assessment arrange ki ja sakti hai. Reading verify karne ke liye resuscitation delay nahi karni chahiye.
+In shock, organs may not receive sufficient blood flow. To maintain circulation, the body may narrow vessels in the skin and fingers, weakening the finger pulse wave even with proper sensor placement. Poor pulsatile signal can make the oximeter estimate unreliable. Urgently assess ABCDE and perfusion, activate clinical help, and arrange alternate monitoring or arterial blood gas assessment when indicated. Do not delay resuscitation while trying to verify a reading.
 
 **Option-by-option reasoning**
 
-- **A:** Weak optical signal se ventilation normal hone ka proof nahi milta. Ventilation assess karne ke liye breathing aur relevant clinical findings bhi check karni hoti hain.
-- **B:** Poor peripheral perfusion ki wajah se pulsatile optical signal weak ho sakta hai aur saturation estimate unreliable ho sakti hai. Isliye B sahi hai.
-- **C:** Signal absent hone ka matlab device reliable estimate nahi de paa raha ho sakta hai. Isse arterial saturation exactly zero confirm nahi hoti.
-- **D:** Alarm delay badhakar reading accept karne se actual deterioration miss ho sakti hai. Patient assessment aur suitable monitoring verification chahiye.
+- **A:** A weak optical signal does not confirm normal ventilation. Assess breathing and relevant clinical findings too.
+- **B:** Poor peripheral perfusion may weaken the pulsatile optical signal and make saturation estimation unreliable.
+- **C:** An absent signal may mean that the device cannot provide a reliable estimate. It does not establish an arterial saturation of exactly zero.
+- **D:** Accepting the reading after increasing the alarm delay could miss deterioration. Assess the patient and verify monitoring appropriately.
 
-**Exam clue:** Shock mein weak oximeter signal ko clinical deterioration ke context mein assess karo. Urgent care ko perfect reading ke liye delay mat karo.
+**Exam clue:** Interpret a weak oximeter signal in shock alongside actual clinical deterioration. Do not delay urgent care while seeking a perfect reading.
 
 [Concept reference](https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters)
 <!-- /job5-rationale -->
@@ -321,20 +321,20 @@ Shock mein organs tak sufficient blood flow pahunchne mein problem ho sakti hai.
 - **C.** Turn off clinical monitoring solely because the two numbers differ
 - **D.** Check optical signal quality, probe placement and clinical status before accepting the saturation
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Check optical signal quality, probe placement and clinical status before accepting the saturation**
 
-Pulse oximeter optical pulsations se pulse rate aur saturation estimate karta hai. Maan lo nurse ne simultaneously patient ki clinical pulse verify ki hai, lekin oximeter bahut different pulse rate dikha raha hai. Motion, weak signal, incorrect sensor placement ya rhythm-related pulse differences possible ho sakte hain. Nurse actual patient condition check karti hai, sensor position aur available waveform verify karti hai aur readings compare karti hai. Agar rhythm ka concern hai, toh appropriate ECG assessment arrange ki ja sakti hai. Electrical heart rate aur peripheral palpable pulse har situation mein identical nahi hote.
+A pulse oximeter estimates pulse rate and saturation from optical pulsations. A large difference from a simultaneously verified clinical pulse can be due to movement, weak signals, poor sensor placement or rhythm-related pulse differences. Assess actual patient condition, verify sensor position and available waveform, and compare readings. Arrange an ECG when a rhythm concern is present. Electrical heart rate and palpable peripheral pulse are not always identical.
 
 **Option-by-option reasoning**
 
-- **A:** Saturation estimate ke liye reliable pulsatile optical signal important hai. Marked pulse mismatch ke bawajood saturation ko automatically accurate nahi maanna chahiye.
-- **B:** Oximeter ka pulse rate mechanical optical pulsations se estimate hota hai. Ise confirmed ECG electrical heart rate ke roop mein record nahi kar sakte.
-- **C:** Numbers disagree karne par monitoring band karne se patient safety compromise ho sakti hai. Discrepancy ka reason assess karna chahiye.
-- **D:** Patient ki condition, signal quality aur sensor placement check karne se unreliable measurement identify ki ja sakti hai. Isliye D sahi hai.
+- **A:** A reliable pulsatile optical signal is important for saturation estimation. Do not assume saturation is accurate when pulse rates differ markedly.
+- **B:** The oximeter estimates pulse from mechanical optical pulsations. Do not record it as a confirmed electrical heart rate from ECG.
+- **C:** Stopping monitoring simply because numbers disagree may compromise safety. Assess the reason for the discrepancy.
+- **D:** Checking the patient, signal quality and sensor placement helps identify unreliable measurements.
 
-**Exam clue:** Oximeter pulse aur verified clinical pulse match na karein toh patient aur optical signal dono assess karo.
+**Exam clue:** If the oximeter's pulse and verified clinical pulse do not match, assess the patient and the optical signal.
 
 [Concept reference](https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters)
 <!-- /job5-rationale -->
@@ -359,20 +359,20 @@ Pulse oximeter optical pulsations se pulse rate aur saturation estimate karta ha
 - **C.** Check sensor positioning and shield it from excessive ambient light as instructed by the manufacturer
 - **D.** Place an unapproved heavy weight over the sensor
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Check sensor positioning and shield it from excessive ambient light as instructed by the manufacturer**
 
-Pulse oximeter ka photodetector sensor ki light ko receive karta hai. Agar procedure ke dauran bahut bright external light detector tak pahunch rahi hai, toh woh optical signal mein interference create kar sakti hai. Nurse sensor ka alignment aur position check karti hai aur manufacturer ki instructions ke according approved light shielding use karti hai. Agar monitoring clinically required hai, toh use safely continue karna chahiye. Heavy weight ya unapproved tight covering lagane se skin aur circulation ko harm ho sakta hai.
+A photodetector receives the light emitted by the pulse oximeter sensor. Bright external light reaching it during a procedure can interfere with the optical signal. Check sensor alignment and position, and use approved shielding according to manufacturer instructions. Safely continue monitoring when clinically required. Heavy weights or unapproved tight coverings can harm the skin and circulation.
 
 **Option-by-option reasoning**
 
-- **A:** Room ki light aur badhane se external optical interference zyada ho sakti hai. Isse har reading improve nahi hoti.
-- **B:** Required monitoring disconnect karne se procedure ke dauran oxygenation change miss ho sakta hai. Pehle interference safely resolve karna chahiye.
-- **C:** Sensor position verify karna aur manufacturer-approved shielding use karna suspected ambient light interference ko address karta hai. Isliye C sahi hai.
-- **D:** Heavy weight sensor site par pressure increase karke skin aur blood flow ko harm kar sakta hai. Approved shielding mein unnecessary compression nahi honi chahiye.
+- **A:** Increasing room light may worsen optical interference instead of improving every reading.
+- **B:** Disconnecting required monitoring may miss oxygenation changes during a procedure. Try to resolve the interference safely.
+- **C:** Verifying the sensor position and using manufacturer-approved shielding addresses possible interference from surrounding light.
+- **D:** A heavy weight may apply pressure and harm skin and blood flow. Approved shielding should not cause unnecessary compression.
 
-**Exam clue:** Bright light interference ka doubt ho toh correct sensor positioning aur approved shielding se signal verify karo.
+**Exam clue:** If bright light may be interfering, verify the sensor signal using correct positioning and approved shielding.
 
 [Concept reference](https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters)
 <!-- /job5-rationale -->
@@ -397,20 +397,20 @@ Pulse oximeter ka photodetector sensor ki light ko receive karta hai. Agar proce
 - **C.** Leave the probe unchanged because optical sensors never injure skin
 - **D.** Tighten the probe to prevent all signal loss
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Inspect skin, reposition or change the sensor site as allowed, and continue necessary monitoring safely**
 
-Continuous monitoring mein probe lambe samay tak skin ko touch karti hai. Pressure, adhesive irritation ya kabhi heat se skin damage ho sakta hai. Maan lo finger par redness dikh rahi hai. Nurse probe site inspect karti hai aur approved alternative site par compatible sensor lagati hai. Manufacturer aur facility ke inspection aur rotation intervals follow karne chahiye. Agar continuous monitoring necessary hai, toh safe alternative arrange karke monitoring continue karo.
+During continuous monitoring, the probe stays in contact with skin for a long period. Pressure, adhesive irritation or sometimes heat can damage skin. If redness develops, inspect the area and use a compatible sensor at an approved alternative site. Follow manufacturer and facility intervals for inspection and rotation. If continuous monitoring is needed, arrange a safe alternative and keep monitoring.
 
 **Option-by-option reasoning**
 
-- **A:** Unapproved ointment optical light transmission ya adhesive compatibility affect kar sakti hai. Skin care aur sensor instructions dono verify karne chahiye.
-- **B:** Skin inspect karne aur approved site change karne se further pressure injury ka risk kam hota hai aur monitoring continue reh sakti hai. Isliye B sahi hai.
-- **C:** Optical sensor bhi skin ke contact mein rehta hai aur injury cause kar sakta hai. Redness ignore nahi karni chahiye.
-- **D:** Probe tight karne se pressure aur circulation problem badh sakti hai. Suitable fit use karna chahiye.
+- **A:** An unapproved ointment may affect light transmission or adhesive compatibility. Verify both skin care and sensor instructions.
+- **B:** Inspecting skin and moving the sensor to an approved site reduces the risk of further pressure injury while maintaining monitoring.
+- **C:** Optical sensors also touch the skin and can cause injury. Do not ignore redness.
+- **D:** Tightening the probe can worsen pressure and circulation problems. Use a suitable fit.
 
-**Exam clue:** Continuous monitoring mein skin regularly inspect karo aur approved site rotation follow karo.
+**Exam clue:** Inspect skin regularly during continuous monitoring and follow approved site rotation.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -433,20 +433,20 @@ Continuous monitoring mein probe lambe samay tak skin ko touch karti hai. Pressu
 - **C.** Immerse every electronic probe in disinfectant
 - **D.** Cover visible contamination with fresh tape
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Clean and disinfect it using the approved manufacturer-compatible process**
 
-Reusable probe ek patient ki skin ko touch karne ke baad microorganisms carry kar sakti hai. Doosre patient par use karne se pehle visible dirt remove karo aur manufacturer-compatible disinfectant ko required contact time tak use karo. Contact time ka matlab hai disinfectant ko effective hone ke liye surface par kitni der rehna chahiye. Facility infection prevention procedure follow karo. Electronic probe ko liquid mein tabhi immerse karo jab instructions permit karein. Single-use sensor ko routine reusable equipment mat samjho.
+A reusable probe may carry microorganisms after touching a patient's skin. Before using it for the next patient, remove visible dirt and use a manufacturer-compatible disinfectant for the required contact time, meaning the period the product must remain on the surface to work effectively. Follow facility infection prevention procedures. Immerse an electronic probe in liquid only if the instructions allow it. Do not treat a single-use sensor as routine reusable equipment.
 
 **Option-by-option reasoning**
 
-- **A:** Approved cleaning aur disinfection se contamination transfer ka risk kam hota hai aur equipment compatibility maintain hoti hai. Isliye A sahi hai.
-- **B:** Dry tissue visible dirt ka kuch hissa hata sakti hai, lekin required disinfection establish nahi karti.
-- **C:** Har electronic sensor immersion tolerate nahi karta. Liquid se device damage ya malfunction ho sakta hai.
-- **D:** Fresh tape contamination ko cover kar sakti hai, lekin microorganisms remove ya inactivate nahi karti.
+- **A:** Approved cleaning and disinfection reduce the risk of contamination transfer and maintain equipment compatibility.
+- **B:** Dry tissue can remove some visible dirt but does not establish required disinfection.
+- **C:** Not all electronic sensors tolerate immersion. Liquid can cause damage or malfunction.
+- **D:** New tape may cover contamination but does not remove or inactivate microorganisms.
 
-**Exam clue:** Reusable probe ko next patient se pehle approved process se clean aur disinfect karo.
+**Exam clue:** Before using a reusable probe on the next patient, clean and disinfect it according to the approved process.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -469,20 +469,20 @@ Reusable probe ek patient ki skin ko touch karne ke baad microorganisms carry ka
 - **C.** Conventional pulse oximetry may mistake carboxyhemoglobin for oxygenated hemoglobin
 - **D.** Normal SpO2 excludes carbon monoxide poisoning
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Conventional pulse oximetry may mistake carboxyhemoglobin for oxygenated hemoglobin**
 
-Carbon monoxide, yaani CO, hemoglobin se bind karke carboxyhemoglobin banata hai. Isse blood ki oxygen carry karne aur tissues tak release karne ki ability impair ho sakti hai. Conventional two-wavelength pulse oximeter carboxyhemoglobin aur oxyhemoglobin ko reliably distinguish nahi karta. Isliye smoke exposure ke baad patient ko headache aur confusion hone par bhi display 98% dikha sakta hai. Nurse is reassuring number par depend nahi karti. Urgent clinical evaluation, indicated oxygen treatment aur blood co-oximetry arrange karni chahiye. Co-oximetry different hemoglobin forms measure karne mein help karti hai.
+Carbon monoxide (CO) binds to hemoglobin to form carboxyhemoglobin, impairing the blood's ability to carry and release oxygen to tissues. A conventional two-wavelength pulse oximeter cannot reliably distinguish carboxyhemoglobin from oxyhemoglobin. It may therefore display 98% after smoke exposure even when a patient has headache and confusion. Do not rely on this reassuring number. Arrange urgent clinical evaluation, indicated oxygen treatment and blood co-oximetry, which measures different forms of hemoglobin.
 
 **Option-by-option reasoning**
 
-- **A:** Conventional pulse oximeter blood CO concentration directly measure nahi karta. Suspected exposure mein appropriate blood co-oximetry chahiye.
-- **B:** Cyanosis na dikhne par bhi CO poisoning possible hai. Exposure history aur symptoms important hain.
-- **C:** Carboxyhemoglobin ko conventional oximeter reliably distinguish nahi karta, isliye falsely reassuring saturation aa sakti hai. Isliye C sahi hai.
-- **D:** 98% SpO2 suspected CO poisoning exclude nahi karti. Confusion aur smoke exposure urgent assessment maangte hain.
+- **A:** A conventional pulse oximeter does not directly measure blood CO concentration. Suspected exposure requires appropriate blood co-oximetry.
+- **B:** CO poisoning can occur without visible cyanosis. Exposure history and symptoms are important.
+- **C:** A conventional oximeter cannot reliably distinguish carboxyhemoglobin, so saturation may be falsely reassuring.
+- **D:** SpO2 of 98% does not rule out suspected CO poisoning. Confusion and smoke exposure require urgent assessment.
 
-**Exam clue:** Smoke exposure mein normal SpO2 se CO poisoning rule out mat karo. Urgent clinical evaluation zaroori hai.
+**Exam clue:** Normal SpO2 after smoke exposure does not rule out CO poisoning. Urgent clinical evaluation is necessary.
 
 [Concept reference](https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html)
 <!-- /job5-rationale -->
@@ -507,20 +507,20 @@ Carbon monoxide, yaani CO, hemoglobin se bind karke carboxyhemoglobin banata hai
 - **C.** The number proves that arterial PaO2 is exactly 85 mmHg
 - **D.** Every value near 85% establishes methemoglobinemia
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Dyshemoglobins may distort conventional readings and appropriate co-oximetry is needed**
 
-Methemoglobinemia mein hemoglobin ke iron ka form ferrous se ferric state mein oxidize ho jaata hai. Is wajah se affected hemoglobin oxygen normally bind nahi kar paata. Conventional red aur infrared light absorption ka ratio significant methemoglobin present hone par reading ko lagbhag 85% ki taraf le ja sakta hai. Ye exact fixed reading nahi hai. Nurse exposure history, symptoms aur overall condition assess karti hai aur appropriate multiwavelength blood co-oximetry arrange karti hai. Patient unstable ho toh urgent care test confirmation ke liye delay nahi honi chahiye.
+In methemoglobinemia, hemoglobin iron is oxidized from the ferrous state to the ferric state, so affected hemoglobin cannot bind oxygen normally. Significant methemoglobin may alter conventional red and infrared light absorption toward a displayed saturation of about 85%, but this is not a fixed value. Assess exposure history, symptoms and overall condition and arrange appropriate multiwavelength blood co-oximetry. Do not delay urgent care in an unstable patient while waiting for confirmation.
 
 **Option-by-option reasoning**
 
-- **A:** Same sensor repeat karne se abnormal hemoglobin ki optical limitation resolve nahi hoti. Symptoms ko promptly report aur assess karna chahiye.
-- **B:** Dyshemoglobins conventional optical readings distort kar sakte hain aur appropriate co-oximetry different forms identify karne mein help karti hai. Isliye B sahi hai.
-- **C:** 85% saturation aur PaO2 85 mmHg alag measurements hain. Ek se doosri exact value establish nahi hoti.
-- **D:** 85% ke paas reading true hypoxemia ya artifact se bhi aa sakti hai. Number alone methemoglobinemia confirm nahi karta.
+- **A:** Repeating the same sensor does not resolve its optical limitation with abnormal hemoglobin. Report and assess symptoms promptly.
+- **B:** Abnormal hemoglobin forms can distort conventional readings. Appropriate co-oximetry helps identify the different forms.
+- **C:** 85% saturation and PaO2 of 85 mmHg are different measurements; one does not establish the exact other value.
+- **D:** A mid-80s reading can also reflect true hypoxemia or artifact. The number alone does not diagnose methemoglobinemia.
 
-**Exam clue:** Mid-80s ki persistent reading ek possible clue hai. Diagnosis ke liye clinical context aur appropriate co-oximetry chahiye.
+**Exam clue:** Persistent mid-80s readings may be a clue, but diagnosis requires clinical context and appropriate co-oximetry.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/sites/books/NBK537317/)
 <!-- /job5-rationale -->
@@ -545,20 +545,20 @@ Methemoglobinemia mein hemoglobin ke iron ka form ferrous se ferric state mein o
 - **C.** Anemia necessarily makes the displayed saturation zero
 - **D.** The reading directly proves tissue oxygen delivery is adequate
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Reduced total oxygen-carrying capacity due to anemia**
 
-SpO2 batati hai ki available functional hemoglobin ka kitna proportion oxygen se bound hai. Lekin anemia mein total hemoglobin kam hota hai. Maan lo bus ki 98% seats occupied hain, lekin bus mein seats hi bahut kam hain. Isi tarah Hb 6 g/dL par 98% saturation ke bawajood oxygen carry karne ki capacity reduced ho sakti hai. Approximate Hb-bound oxygen content 1.34 × 6 × 0.98 = 7.88 mL O2/dL hai. Hb 15 g/dL par same saturation se lagbhag 19.70 mL O2/dL milta hai. Dono calculations dissolved oxygen exclude karti hain. Nurse symptoms aur perfusion assess karti hai.
+SpO2 describes the proportion of available functional hemoglobin that is bound to oxygen. Anemia means less total hemoglobin. Imagine 98% of seats occupied on a bus that has very few seats; similarly, Hb of 6 g/dL may provide less oxygen-carrying capacity even at 98% saturation. Estimated hemoglobin-bound oxygen content is 1.34 × 6 × 0.98 = 7.88 mL O2/dL. With Hb 15 g/dL at the same saturation, it is about 19.70 mL O2/dL. Both calculations exclude dissolved oxygen. Assess symptoms and perfusion.
 
 **Option-by-option reasoning**
 
-- **A:** Hemoglobin ki quantity kam hone se high saturation ke bawajood total oxygen-carrying capacity kam ho sakti hai. Isliye A sahi hai.
-- **B:** SpO2 available hemoglobin ka saturated proportion estimate karti hai, uski concentration nahi. Hb level blood test se pata chalta hai.
-- **C:** Anemia mein remaining hemoglobin oxygen bind kar sakta hai. Isliye saturation necessarily zero nahi hoti.
-- **D:** Tissues tak oxygen delivery blood oxygen content aur blood flow par depend karti hai. Saturation alone sufficient delivery prove nahi karti.
+- **A:** Less hemoglobin can reduce total oxygen-carrying capacity despite high saturation.
+- **B:** SpO2 measures the proportion of available hemoglobin that is saturated, not its concentration. A blood test measures Hb.
+- **C:** Remaining hemoglobin in anemia can still bind oxygen, so saturation is not necessarily zero.
+- **D:** Oxygen delivery depends on blood oxygen content and blood flow, not saturation alone.
 
-**Exam clue:** SpO2 ko occupied seats ka percentage samjho. Hb ki quantity kam ho toh high percentage ke bawajood oxygen content kam ho sakta hai.
+**Exam clue:** Think of SpO2 as a percentage of occupied seats. With less hemoglobin, oxygen content may be reduced even if the percentage is high.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/books/NBK499818/)
 <!-- /job5-rationale -->
@@ -583,20 +583,20 @@ SpO2 batati hai ki available functional hemoglobin ka kitna proportion oxygen se
 - **C.** Wait for desaturation before assessing sedation
 - **D.** Hypoventilation and carbon dioxide retention remain possible despite preserved oxygen saturation
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Hypoventilation and carbon dioxide retention remain possible despite preserved oxygen saturation**
 
-Ventilation ka matlab air ka lungs mein aana aur bahar jaana hai, jisse carbon dioxide remove hoti hai. Oxygenation ka matlab blood tak oxygen pahunchna hai. Supplemental oxygen ki wajah se sedation ke dauran SpO2 kuch samay normal reh sakti hai, jabki shallow breathing ke kaaran carbon dioxide clearance kam ho rahi ho. Increasing drowsiness aur shallow breaths respiratory depression ke warning signs hain. Nurse airway, effective breathing aur sedation urgently assess karti hai, clinical help activate karti hai aur indicated ventilation monitoring ya blood gas arrange karti hai.
+Ventilation moves air into and out of the lungs, allowing carbon dioxide removal. Oxygenation brings oxygen into blood. Supplemental oxygen can keep SpO2 normal for a time during sedation even if shallow breathing reduces carbon dioxide clearance. Increasing drowsiness and shallow breathing are warning signs of respiratory depression. Urgently assess airway, effective breathing and sedation, activate help and arrange indicated ventilation monitoring or blood gas testing.
 
 **Option-by-option reasoning**
 
-- **A:** Opioids respiratory drive depress kar sakte hain. Supplemental oxygen par normal SpO2 is problem ko exclude nahi karti.
-- **B:** PaCO2 arterial carbon dioxide pressure hai. Pulse oximeter ise directly measure nahi karta.
-- **C:** Drowsiness aur shallow breaths already concerning hain. Desaturation ka wait karne se urgent care delay ho sakti hai.
-- **D:** Normal displayed saturation ke bawajood inadequate ventilation aur CO2 retention possible hain. Isliye D sahi hai.
+- **A:** Opioids can depress breathing drive. Normal SpO2 while receiving oxygen does not rule this out.
+- **B:** PaCO2 is arterial carbon dioxide pressure, which a pulse oximeter does not measure directly.
+- **C:** Drowsiness and shallow breathing are already concerning. Waiting for desaturation could delay urgent care.
+- **D:** Inadequate ventilation and carbon dioxide retention are possible despite a normal displayed saturation.
 
-**Exam clue:** Oxygen support par normal SpO2 ko adequate ventilation ka proof mat samjho. Breathing depth aur alertness bhi assess karo.
+**Exam clue:** Normal SpO2 during oxygen support does not establish adequate ventilation. Assess breathing depth and alertness too.
 
 [Concept reference](https://www.resus.org.uk/library/abcde-approach)
 <!-- /job5-rationale -->
@@ -621,20 +621,20 @@ Ventilation ka matlab air ka lungs mein aana aur bahar jaana hai, jisse carbon d
 - **C.** Every healthy person at any altitude must have exactly 100% saturation
 - **D.** Altitude cannot influence arterial oxygenation
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Expected saturation may differ with altitude and individual clinical context**
 
-High altitude par atmospheric pressure kam hota hai. Hawa mein oxygen ka fraction approximately same reh sakta hai, lekin inspired oxygen ka partial pressure kam ho jaata hai. Isse arterial oxygenation aur expected SpO2 lower ho sakti hai. Patient ka acclimatization, altitude, usual baseline aur illness bhi reading affect karte hain. Nurse new symptoms aur baseline se change assess karti hai. Har low reading ko device fault ya normal altitude response assume nahi karna chahiye.
+Atmospheric pressure is lower at high altitude. The fraction of oxygen in the air may remain approximately the same, but its inspired partial pressure is lower. This can reduce arterial oxygenation and expected SpO2. Acclimatization, altitude, usual baseline and illness also affect readings. Assess symptoms and changes from baseline. Do not assume every low reading is a device error or a normal response to altitude.
 
 **Option-by-option reasoning**
 
-- **A:** Altitude par low reading actual physiological change ho sakti hai. Device fault bina verification conclude nahi karna chahiye.
-- **B:** Expected SpO2 altitude aur individual clinical context ke according vary kar sakti hai. Isliye B sahi hai.
-- **C:** Healthy people mein bhi saturation exactly 100% hona universal requirement nahi hai, especially altitude par.
-- **D:** Atmospheric pressure inspired oxygen partial pressure ko affect karta hai aur arterial oxygenation badal sakti hai.
+- **A:** A lower reading at altitude may reflect an actual physiological change. Do not assume an equipment error without checking.
+- **B:** Expected SpO2 can vary according to altitude and the individual's clinical context.
+- **C:** A saturation of exactly 100% is not a universal requirement in healthy people, especially at altitude.
+- **D:** Atmospheric pressure affects inspired oxygen partial pressure and may change arterial oxygenation.
 
-**Exam clue:** Altitude par oxygen fraction similar reh sakta hai, lekin partial pressure kam ho sakta hai. Patient ka baseline aur symptoms assess karo.
+**Exam clue:** At altitude, oxygen fraction may be similar but partial pressure is lower. Assess the patient's baseline and symptoms.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/sites/books/NBK525974/)
 <!-- /job5-rationale -->
@@ -659,20 +659,20 @@ High altitude par atmospheric pressure kam hota hai. Hawa mein oxygen ka fractio
 - **C.** Accept any saturation below 88% automatically because COPD is present
 - **D.** Change the prescribed target independently based only on device reading
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Interpret readings against the individualized prescribed range and assess clinical condition**
 
-Kuch patients mein carbon dioxide retain hone ka risk hota hai, jise hypercapnic respiratory failure ka risk kehte hain. Aise selected patients ke liye clinician controlled oxygen target 88–92% prescribe kar sakta hai. Excess oxygen kuch patients mein ventilation-perfusion matching aur Haldane effect, yaani oxygenation ke saath hemoglobin ki CO2 carry karne ki capacity mein change, ke through CO2 retention worsen kar sakti hai. Nurse prescribed target, breathing, consciousness aur indicated blood gas findings review karti hai. Critical illness mein emergency oxygen aur necessary support delay nahi karna chahiye.
+Some patients are at risk of retaining carbon dioxide, which can lead to hypercapnic respiratory failure. For selected patients, a clinician may prescribe a controlled oxygen target of 88–92%. Excess oxygen may worsen CO2 retention through changes in ventilation-perfusion matching and the Haldane effect, a change in hemoglobin's ability to carry CO2 with oxygenation. Review the prescribed target, breathing, consciousness and indicated blood gas results. Do not delay emergency oxygen and necessary support during critical illness.
 
 **Option-by-option reasoning**
 
-- **A:** Patient-specific prescribed range ke against reading interpret karne aur clinical condition assess karne se controlled oxygen therapy safely monitor hoti hai. Isliye A sahi hai.
-- **B:** Har patient ko 100% saturation tak le jaana necessary ya appropriate nahi hota. Individual target verify karna chahiye.
-- **C:** COPD present hone par bhi prescribed lower limit se neeche saturation automatically acceptable nahi hai. Patient ko assess karke appropriate action lo.
-- **D:** Sirf display dekhkar target independently change nahi karna chahiye. Authorized clinical plan aur applicable protocol follow karo.
+- **A:** Interpreting readings against the prescribed individual range and assessing the patient supports safe monitoring of controlled oxygen therapy.
+- **B:** Raising every patient's saturation to 100% is not necessarily appropriate. Verify the individual target.
+- **C:** Even with COPD, saturation below the prescribed lower limit is not automatically acceptable. Assess and take appropriate action.
+- **D:** Do not independently adjust the target from the display alone. Follow the authorized plan and protocol.
 
-**Exam clue:** Oxygen target patient-specific hota hai. Prescribed range, symptoms aur clinical response saath mein dekho.
+**Exam clue:** Oxygen targets are patient-specific. Consider the prescribed range, symptoms and clinical response together.
 
 [Concept reference](https://www.resus.org.uk/library/abcde-approach)
 <!-- /job5-rationale -->
@@ -697,20 +697,20 @@ Kuch patients mein carbon dioxide retain hone ka risk hota hai, jise hypercapnic
 - **C.** Record the reading as room-air saturation
 - **D.** Increasing oxygen requirement can indicate worsening respiratory status even with unchanged saturation
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Increasing oxygen requirement can indicate worsening respiratory status even with unchanged saturation**
 
-Maan lo patient ki SpO2 pehle room air par 95% thi aur ab supplemental oxygen par 95% hai. Number same hai, lekin body ko same saturation maintain karne ke liye extra support chahiye. Ye worsening respiratory condition ka important clue ho sakta hai. Nurse oxygen device, actual flow ya set concentration, respiratory effort, symptoms aur trend record karti hai. Increasing oxygen requirement par prompt clinical assessment aur indicated escalation chahiye.
+A patient may have been at 95% on room air and now needs supplemental oxygen to maintain 95%. The number is unchanged, but extra support is needed. This can be an important sign of worsening respiratory status. Record the device, actual flow or set concentration, respiratory effort, symptoms and trends. An increasing oxygen requirement calls for prompt clinical assessment and escalation when indicated.
 
 **Option-by-option reasoning**
 
-- **A:** Same saturation number se condition stable prove nahi hoti. Oxygen requirement increase hona deterioration indicate kar sakta hai.
-- **B:** Oxygen support level ke bina serial readings ka clinical meaning incomplete hota hai. Flow aur device record karna chahiye.
-- **C:** Supplemental oxygen mil rahi ho toh room air likhna inaccurate documentation hai. Actual support record karo.
-- **D:** Same saturation ke liye extra oxygen ki requirement worsening respiratory status ka clue ho sakti hai. Isliye D sahi hai.
+- **A:** An unchanged saturation does not prove stability. An increased oxygen requirement may indicate deterioration.
+- **B:** Serial readings are incomplete without the support level. Document flow and device.
+- **C:** Recording room air when the patient receives supplemental oxygen is inaccurate. Document actual support.
+- **D:** Needing extra oxygen to maintain the same saturation may indicate worsening respiratory status.
 
-**Exam clue:** Saturation ke saath oxygen requirement ka trend dekho. Sirf number same hone ko improvement mat samjho.
+**Exam clue:** Track oxygen requirement alongside saturation. An unchanged number does not establish improvement.
 
 [Concept reference](https://www.resus.org.uk/library/abcde-approach)
 <!-- /job5-rationale -->
@@ -735,20 +735,20 @@ Maan lo patient ki SpO2 pehle room air par 95% thi aur ab supplemental oxygen pa
 - **C.** SpO2, time, oxygen device or room air, prescribed flow or concentration, and relevant symptoms
 - **D.** Saturation percentage alone without oxygen support details
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. SpO2, time, oxygen device or room air, prescribed flow or concentration, and relevant symptoms**
 
-Serial oximetry ka purpose alag-alag times ki readings compare karna hai. Iske liye actual SpO2 ke saath measurement time aur oxygen support pata hona chahiye. Maan lo morning reading room air par thi aur afternoon reading mask oxygen par hai. Dono ko bina context compare karna misleading hoga. Nurse oxygen device, actual flow ya set concentration, applicable target, symptoms aur intervention ke baad response record karti hai. Nasal cannula ke flow se exact inspired oxygen fraction assume nahi karna chahiye.
+The purpose of serial oximetry is to compare readings over time. Include actual SpO2, measurement time and oxygen support. A morning reading on room air and an afternoon reading on mask oxygen cannot be compared meaningfully without context. Document the oxygen device, actual flow or set concentration, applicable target, symptoms and response after an intervention. Do not assume the exact inspired oxygen fraction from nasal cannula flow alone.
 
 **Option-by-option reasoning**
 
-- **A:** Cylinder size se patient ki actual saturation aur delivered oxygen support establish nahi hota. Clinical measurements record karne chahiye.
-- **B:** Oxygenation normal likhna vague hai. Measured value aur time ke bina trend compare karna difficult hai.
-- **C:** SpO2, time, actual oxygen support aur relevant symptoms record karne se serial observations meaningful banti hain. Isliye C sahi hai.
-- **D:** Sirf saturation percentage likhne se increased oxygen requirement jaise important changes hide ho sakte hain.
+- **A:** Cylinder size does not establish the patient's saturation or actual delivered oxygen support. Record clinical measurements.
+- **B:** Writing 'normal oxygenation' is vague. Without the numerical value and time, trends are difficult to compare.
+- **C:** Documenting SpO2, time, actual oxygen support and relevant symptoms makes serial observations meaningful.
+- **D:** Recording only the saturation percentage may hide changes such as increased oxygen requirement.
 
-**Exam clue:** Har saturation entry mein time, oxygen device ya room air, relevant flow aur symptoms record karo.
+**Exam clue:** Include time, oxygen device or room air, relevant flow or concentration, and symptoms with each saturation entry.
 
 [Concept reference](https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters)
 <!-- /job5-rationale -->
@@ -773,20 +773,20 @@ Serial oximetry ka purpose alag-alag times ki readings compare karna hai. Iske l
 - **C.** Assume artifact before checking the patient
 - **D.** Delay patient assessment until a technician arrives
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Assess the patient immediately, verify the signal and escalate or provide indicated care based on findings**
 
-Sudden low saturation alarm actual hypoxemia ya unreliable optical signal ki wajah se aa sakta hai. Patient alert dikh raha hai, lekin isse oxygenation normal prove nahi hoti. Nurse immediately airway, breathing, circulation aur consciousness assess karti hai. Saath mein sensor placement, signal quality aur pulse correspondence verify karti hai. Findings ke hisaab se indicated oxygen ya respiratory support aur escalation arrange karo. Severe distress mein reliable display ka wait nahi karna chahiye.
+A sudden low saturation alarm may reflect actual hypoxemia or an unreliable optical signal. An alert patient does not necessarily have normal oxygenation. Immediately assess airway, breathing, circulation and consciousness. At the same time, verify sensor placement, signal quality and whether its pulse matches the clinical pulse. Arrange indicated oxygen or respiratory support and escalation according to findings. Do not wait for a reliable display in severe distress.
 
 **Option-by-option reasoning**
 
-- **A:** Immediate patient assessment aur signal verification se true deterioration aur possible artifact dono address hote hain. Isliye A sahi hai.
-- **B:** Saare alarms silence karne se later genuine deterioration miss ho sakti hai. Alarm ka cause identify aur resolve karna chahiye.
-- **C:** Patient check kiye bina artifact assume karne se actual hypoxemia miss ho sakti hai.
-- **D:** Technician ka wait urgent clinical assessment delay karega. Equipment support patient care ke saath arrange ki ja sakti hai.
+- **A:** Immediate patient assessment and signal verification address both true deterioration and possible artifact.
+- **B:** Silencing all alarms may cause later genuine deterioration to be missed. Identify and resolve the cause of the alarm.
+- **C:** Assuming an artifact without assessing the patient may miss actual hypoxemia.
+- **D:** Waiting for a technician would delay urgent clinical assessment. Equipment support can be arranged alongside patient care.
 
-**Exam clue:** Alarm par patient ko immediately assess karo aur signal verify karo. Indicated urgent care ko delay mat karo.
+**Exam clue:** Immediately assess the patient when an alarm sounds and verify the signal. Do not delay indicated urgent care.
 
 [Concept reference](https://www.resus.org.uk/library/abcde-approach)
 <!-- /job5-rationale -->
@@ -811,20 +811,20 @@ Sudden low saturation alarm actual hypoxemia ya unreliable optical signal ki waj
 - **C.** Set every alarm to 100% regardless of indication
 - **D.** Verify patient-specific ordered targets and approved alarm settings before relying on monitoring
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Verify patient-specific ordered targets and approved alarm settings before relying on monitoring**
 
-Alarm limits woh thresholds hain jinke cross hone par monitor warning deta hai. Har patient ka clinical target same nahi hota. Previous patient ki settings reuse karne se current patient mein dangerous low saturation par timely alarm na aaye, ya unnecessary alarms repeatedly aa sakte hain. Nurse current prescribed target aur institutional alarm policy verify karti hai. Approved process se appropriate limits set karwati hai aur ensure karti hai ki alarm audible hai aur staff ko response ki responsibility pata hai.
+Alarm limits are thresholds at which the monitor gives a warning. Clinical targets differ between patients. Reusing a previous patient's limits may delay a warning about dangerously low saturation or repeatedly cause unnecessary alarms. Verify the current prescribed target and institutional alarm policy. Set appropriate limits using the approved process and ensure that alarms are audible and staff know who must respond.
 
 **Option-by-option reasoning**
 
-- **A:** Different clinical conditions mein oxygen targets different ho sakte hain. Previous patient ki setting automatically suitable nahi hai.
-- **B:** Lower alarm disable karne se true hypoxemia detect hone mein delay ho sakta hai.
-- **C:** Har alarm ko 100% par set karne se inappropriate alarm burden create ho sakta hai. Individual target follow karna chahiye.
-- **D:** Current patient ke ordered target aur approved alarm settings verify karna safe monitoring ke liye appropriate hai. Isliye D sahi hai.
+- **A:** Oxygen targets can differ by clinical condition. A previous patient's settings are not automatically suitable.
+- **B:** Disabling the low alarm could delay detection of real hypoxemia.
+- **C:** Setting every alarm to 100% may create unnecessary alarms. Follow individualized targets.
+- **D:** Verifying the current patient's prescribed target and approved alarm settings supports safe monitoring.
 
-**Exam clue:** Alarm thresholds patient-specific target aur facility policy ke according verify karo.
+**Exam clue:** Verify alarm thresholds according to the individual patient's target and facility policy.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -847,20 +847,20 @@ Alarm limits woh thresholds hain jinke cross hone par monitor warning deta hai. 
 - **C.** Ensure appropriate portable monitoring, power, sensor and assigned responsibility are arranged
 - **D.** Assume intermittent visual inspection is always an equivalent substitute
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Ensure appropriate portable monitoring, power, sensor and assigned responsibility are arranged**
 
-Transfer ke dauran patient ki oxygen requirement aur deterioration ka risk continue reh sakta hai. Agar continuous monitoring indicated hai, toh departure se pehle suitable portable monitor, charged battery, compatible sensor aur required oxygen supply arrange karni chahiye. Team clear karti hai ki transfer ke waqt patient ko kaun monitor karega aur concern hone par kya response hoga. Agar disconnection ho jaaye, toh actual monitoring gap honestly record karke safe monitoring restore karo. Urgent transfer ki planning clinical team ke saath coordinate honi chahiye.
+Oxygen needs and deterioration risk may continue during transfer. If continuous monitoring is indicated, arrange a suitable portable monitor, charged battery, compatible sensor and required oxygen supply before departure. Establish who monitors the patient during transfer and how they respond to concerns. If a disconnection occurs, accurately document the monitoring gap and restore safe monitoring. Coordinate urgent transfer planning with the clinical team.
 
 **Option-by-option reasoning**
 
-- **A:** Destination par monitor available hona travel ke dauran monitoring gap cover nahi karta. En-route safety ka plan chahiye.
-- **B:** Repeated disconnection ke bawajood continuous monitoring likhna actual events ko misrepresent karta hai.
-- **C:** Portable equipment, power, compatible sensor aur assigned responsibility arrange karne se monitoring continuity support hoti hai. Isliye C sahi hai.
-- **D:** Visual inspection important hai, lekin jab continuous monitoring clinically indicated ho toh ye hamesha equivalent substitute nahi hai.
+- **A:** Availability of a monitor at the destination does not cover the monitoring gap during travel. Make a plan for en-route safety.
+- **B:** Documenting continuous monitoring despite repeated disconnections misrepresents actual events.
+- **C:** Portable equipment, power, a compatible sensor and assigned staff help maintain uninterrupted monitoring.
+- **D:** Visual assessment is important, but it is not always equivalent when continuous monitoring is clinically indicated.
 
-**Exam clue:** Transfer shuru karne se pehle monitoring equipment aur responsible staff ka arrangement verify karo.
+**Exam clue:** Before transfer, verify the monitoring equipment and who is responsible for the patient.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -883,20 +883,20 @@ Transfer ke dauran patient ki oxygen requirement aur deterioration ka risk conti
 - **C.** All wellness devices have identical clinical validation to medical-purpose devices
 - **D.** Ignore symptoms whenever a numerical value is above 95%
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Clinical assessment takes priority and wellness-device readings cannot independently exclude illness**
 
-Consumer wellness devices ka intended use medical-purpose monitor se alag ho sakta hai. Har device clinical diagnosis ya treatment decisions ke liye validated nahi hota. Maan lo patient ko progressively zyada breathlessness ho rahi hai, lekin home device reassuring saturation dikha raha hai. Symptoms ko ignore nahi karna chahiye. Prompt clinical assessment arrange karo aur severe symptoms mein emergency help lo. Treatment decisions symptoms, examination aur indicated reliable tests ke basis par hone chahiye.
+Consumer wellness devices may have a different intended use from medical-purpose monitors, and not every device is validated for diagnosis or treatment decisions. For a patient with progressively worsening breathlessness and a reassuring home device reading, do not ignore symptoms. Arrange prompt clinical assessment and seek emergency help if symptoms are severe. Treatment decisions should depend on symptoms, examination and indicated reliable tests.
 
 **Option-by-option reasoning**
 
-- **A:** Sirf consumer device number dekhkar medicine change karne se incorrect treatment ka risk ho sakta hai. Clinical review chahiye.
-- **B:** Progressive symptoms ko priority dena aur device ki limitations recognize karna appropriate hai. Isliye B sahi hai.
-- **C:** Wellness aur medical-purpose devices ki validation requirements different ho sakti hain. Har device equally reliable assume nahi karna chahiye.
-- **D:** 95% se upar reading bhi ventilation impairment ya doosri serious illness exclude nahi karti. Symptoms assess karne chahiye.
+- **A:** Changing medicines based only on a consumer device number risks incorrect treatment. Clinical review is needed.
+- **B:** Prioritizing progressive symptoms and recognizing device limitations is appropriate.
+- **C:** Validation requirements can differ between wellness and medical devices. Do not assume all devices are equally reliable.
+- **D:** A reading above 95% can still be associated with ventilation impairment or another serious condition. Assess symptoms.
 
-**Exam clue:** Progressive breathlessness mein reassuring wellness-device reading par alone depend mat karo. Clinical assessment lo.
+**Exam clue:** Do not depend on a reassuring wellness-device number alone in progressive breathlessness. Obtain clinical assessment.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -919,20 +919,20 @@ Consumer wellness devices ka intended use medical-purpose monitor se alag ho sak
 - **C.** Use ethnicity alone to diagnose hypoxemia
 - **D.** Interpret with symptoms, trend and appropriate confirmatory assessment when indicated, without a fixed skin-color correction
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Interpret with symptoms, trend and appropriate confirmatory assessment when indicated, without a fixed skin-color correction**
 
-Research mein kuch pulse oximeters ke performance mein skin pigmentation-related differences documented hain. Kuch situations mein actual arterial saturation displayed estimate se lower ho sakti hai, jise occult hypoxemia kehte hain. Lekin har person mein error ka direction aur amount same nahi hota. Nurse symptoms, baseline trend, signal quality aur clinical context assess karti hai. Indicated ho toh appropriate confirmatory measurement arrange karo. Concerning symptoms par timely escalation karni chahiye aur skin colour ya ethnicity ke basis par fixed numerical correction ya diagnosis nahi banana chahiye.
+Research has documented differences in performance of some pulse oximeters related to skin pigmentation. In some circumstances, actual arterial saturation may be lower than the displayed estimate, known as occult hypoxemia. The direction and size of error are not the same in every person. Assess symptoms, baseline trends, signal quality and clinical context. Arrange an appropriate confirmatory measurement when indicated. Escalate concerning symptoms promptly and do not make a fixed numerical correction or diagnosis based on skin color or ethnicity.
 
 **Option-by-option reasoning**
 
-- **A:** Har darker-skinned patient ki reading se exactly teen points subtract karna validated correction nahi hai. Individual error vary kar sakta hai.
-- **B:** Skin pigmentation-related accuracy limitations documented hain. Unhe completely ignore karne se hypoxemia miss ho sakti hai.
-- **C:** Ethnicity se individual oxygenation directly measure nahi hoti. Diagnosis ke liye relevant clinical evidence chahiye.
-- **D:** Symptoms, trend aur indicated confirmation ko consider karna bina fixed correction ke known limitations address karta hai. Isliye D sahi hai.
+- **A:** Subtracting exactly three percentage points for every darker-skinned patient is not a validated correction. The individual error may vary.
+- **B:** Skin pigmentation-related accuracy limitations are documented. Ignoring them entirely may cause hypoxemia to be missed.
+- **C:** Ethnicity does not directly measure a person's oxygenation. Diagnosis needs relevant clinical evidence.
+- **D:** Considering symptoms, trends and indicated confirmation addresses known limitations without applying a fixed correction.
 
-**Exam clue:** Skin colour ke basis par fixed saturation correction mat lagao. Clinical findings aur indicated confirmatory assessment use karo.
+**Exam clue:** Do not make a fixed saturation correction based on skin color. Use clinical findings and indicated confirmatory assessment.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -955,20 +955,20 @@ Research mein kuch pulse oximeters ke performance mein skin pigmentation-related
 - **C.** PaO2 is oxygen partial pressure and SpO2 is an estimate of hemoglobin saturation
 - **D.** Both are the same numerical variable expressed in percent
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. PaO2 is oxygen partial pressure and SpO2 is an estimate of hemoglobin saturation**
 
-PaO2 ka matlab arterial blood mein dissolved oxygen ka partial pressure hai. ABG, yaani arterial blood gas test, ise mmHg ya kPa mein report kar sakta hai. SpO2 hemoglobin ki oxygen saturation ka noninvasive percentage estimate hai. Dono oxygen dissociation curve ke through related hain, lekin same quantity nahi hain. Temperature, pH aur other factors pressure aur saturation ke relationship ko influence kar sakte hain. Isliye ek SpO2 percentage ko exact PaO2 value ke roop mein interpret nahi karna chahiye.
+PaO2 is the partial pressure of oxygen dissolved in arterial blood. An arterial blood gas (ABG) test may report it in mmHg or kPa. SpO2 is a noninvasive percentage estimate of hemoglobin oxygen saturation. They are related through the oxygen dissociation curve, but are not the same quantity. Temperature, pH and other factors can influence the relationship between pressure and saturation. Do not interpret a single SpO2 percentage as an exact PaO2 value.
 
 **Option-by-option reasoning**
 
-- **A:** Hemoglobin concentration blood mein Hb ki quantity batati hai. PaO2 dissolved oxygen ka partial pressure hai.
-- **B:** Arterial pH acid-base status ka measurement hai. Conventional pulse oximeter pH directly measure nahi karta.
-- **C:** PaO2 oxygen partial pressure aur SpO2 hemoglobin saturation estimate hai. Isliye C sahi hai.
-- **D:** PaO2 pressure units mein aur SpO2 percentage mein express hoti hai. Dono interchangeable numerical variables nahi hain.
+- **A:** Hemoglobin concentration measures the amount of Hb in blood. PaO2 is the partial pressure of dissolved oxygen.
+- **B:** Arterial pH measures acid-base status. Conventional pulse oximetry does not directly measure pH.
+- **C:** PaO2 measures oxygen partial pressure, while SpO2 estimates hemoglobin saturation.
+- **D:** PaO2 is expressed in pressure units and SpO2 as a percentage. The numbers are not interchangeable.
 
-**Exam clue:** PaO2 pressure batati hai aur SpO2 saturation ka estimate deti hai. Dono ko clinical context ke saath interpret karo.
+**Exam clue:** PaO2 measures pressure and SpO2 estimates saturation. Interpret both in their clinical context.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/books/NBK499818/)
 <!-- /job5-rationale -->
@@ -993,20 +993,20 @@ PaO2 ka matlab arterial blood mein dissolved oxygen ka partial pressure hai. ABG
 - **C.** The oximeter directly measures all dissolved oxygen
 - **D.** The curve is linear at every oxygen pressure
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Hemoglobin saturation changes little across a range of relatively high oxygen partial pressures**
 
-Oxygen dissociation curve hemoglobin saturation aur PaO2 ka relationship dikhati hai. Iska shape S jaisa, yaani sigmoid, hota hai. High PaO2 range mein hemoglobin ki binding sites already nearly occupied hoti hain. Isliye pressure mein kaafi change hone par bhi saturation mein chhota change dikhta hai. Curve ke is upper flat part ko plateau kehte hain. High SpO2 se excess arterial oxygen, yaani hyperoxia, accurately quantify nahi ki ja sakti. Nurse relevant clinical context aur indicated ABG findings use karti hai.
+The oxygen dissociation curve shows the relationship between hemoglobin saturation and PaO2. It is S-shaped (sigmoid). At high PaO2, nearly all hemoglobin binding sites are already occupied, so a substantial pressure change produces only a small saturation change. This upper flat portion is called the plateau. High SpO2 cannot accurately measure excessive arterial oxygen (hyperoxia). Use clinical context and indicated blood gas findings.
 
 **Option-by-option reasoning**
 
-- **A:** SpO2 95% se upar ho tab bhi arterial oxygen partial pressure considerably change ho sakti hai.
-- **B:** Upper plateau par hemoglobin saturation pressure ke comparison mein relatively little change karti hai. Isliye B sahi hai.
-- **C:** Conventional oximeter hemoglobin saturation estimate karta hai. Dissolved oxygen directly measure nahi karta.
-- **D:** Curve sigmoid hoti hai, isliye har pressure range mein saturation ka change linear nahi hota.
+- **A:** Arterial oxygen partial pressure can change considerably even when SpO2 is above 95%.
+- **B:** On the upper plateau, hemoglobin saturation changes relatively little compared with oxygen pressure.
+- **C:** A conventional pulse oximeter estimates hemoglobin saturation rather than directly measuring dissolved oxygen.
+- **D:** The curve is sigmoid, so saturation does not change linearly with pressure across every range.
 
-**Exam clue:** Upper plateau par high SpO2 significant PaO2 changes hide kar sakti hai. Indicated ho toh blood gas assessment use karo.
+**Exam clue:** High SpO2 on the upper plateau can hide substantial changes in PaO2. Use blood gas assessment when indicated.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/books/NBK499818/)
 <!-- /job5-rationale -->
@@ -1031,20 +1031,20 @@ Oxygen dissociation curve hemoglobin saturation aur PaO2 ka relationship dikhati
 - **C.** Record the previous saturation to avoid an alarming chart entry
 - **D.** Wait for repeated identical readings before responding to any distress
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Assess the new symptoms and respiratory status while verifying the sensor and measurement context**
 
-Position change ke waqt sensor move ho sakta hai aur optical artifact aa sakta hai. Lekin body posture se breathing mechanics aur lungs mein ventilation-perfusion matching bhi change ho sakti hai. Yahan patient new breathlessness report kar raha hai, isliye nurse us symptom ko seriously leti hai. Airway, breathing, oxygenation aur relevant vital signs assess karo. Saath mein probe fit aur signal verify karo aur findings ke according prompt care ya escalation arrange karo. Actual reading, position aur symptoms record karne chahiye.
+The sensor may move during a change of position and produce an optical artifact. However, body position can also affect breathing mechanics and matching of ventilation and blood flow in the lungs. The patient reports new breathlessness, which must be taken seriously. Assess airway, breathing, oxygenation and relevant vital signs. Check probe fit and signal at the same time, and arrange prompt care or escalation according to findings. Record the actual reading, position and symptoms.
 
 **Option-by-option reasoning**
 
-- **A:** New symptoms aur respiratory status assess karne ke saath measurement verify karna possible true deterioration aur artifact dono address karta hai. Isliye A sahi hai.
-- **B:** Position change ki har low reading artifact nahi hoti. Actual respiratory condition change ho sakti hai.
-- **C:** Previous reading ko current reading ki jagah chart karna clinical trend hide karega. Actual observations document karo.
-- **D:** Distress hone par identical repeat readings ka wait karna timely care delay kar sakta hai.
+- **A:** Assessing new symptoms and respiratory status while verifying the measurement addresses both possible deterioration and artifact.
+- **B:** Not every low measurement after position change is an artifact. The actual respiratory condition may change.
+- **C:** Charting the previous reading instead of the current one would hide the clinical trend. Record what was observed.
+- **D:** Waiting for identical repeated readings during distress may delay timely care.
 
-**Exam clue:** Position change ke baad new breathlessness aur low reading mile toh patient assess karo aur sensor verify karo.
+**Exam clue:** After a change in position with new breathlessness and a low reading, assess the patient and verify the sensor.
 
 [Concept reference](https://www.resus.org.uk/library/abcde-approach)
 <!-- /job5-rationale -->
@@ -1069,20 +1069,20 @@ Position change ke waqt sensor move ho sakta hai aur optical artifact aa sakta h
 - **C.** Review alarm-response workflow and ensure clinical assessment, actions and reassessment are recorded
 - **D.** Remove low values from the record to improve apparent quality
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Review alarm-response workflow and ensure clinical assessment, actions and reassessment are recorded**
 
-Alarm acknowledge karne ka matlab hai ki alert notice hua hai. Isse patient ka assessment, clinical action ya improvement automatically prove nahi hota. Quality audit mein team dekhti hai ki alarm kisko receive hua, kaun patient assess karta hai, response kitni jaldi hua aur intervention ke baad reassessment record hua ya nahi. System barriers, staff education aur patient-specific thresholds review karke workflow improve kiya ja sakta hai. Original safety data preserve karo aur subsequent audit se improvement evaluate karo.
+Acknowledging an alarm shows that it was noticed, but does not prove that the patient was assessed, an action was taken or the condition improved. In a quality audit, review who received the alarm, who assessed the patient, how quickly staff responded and whether reassessment after intervention was documented. Review system barriers, staff education and patient-specific limits to improve workflow. Preserve original safety data and assess improvements through a later audit.
 
 **Option-by-option reasoning**
 
-- **A:** Alarm acknowledgment se patient ki clinical problem resolve hone ka evidence nahi milta. Actual response aur reassessment chahiye.
-- **B:** Universal wider alarm limits se important desaturation alerts miss ho sakte hain. Individual prescribed targets consider karne chahiye.
-- **C:** Alarm-response workflow aur assessment, intervention aur reassessment documentation review karne se clinical response ki gaps identify hoti hain. Isliye C sahi hai.
-- **D:** Low values delete karne se safety data conceal hota hai aur true improvement measure karna difficult ho jaata hai.
+- **A:** Acknowledging an alarm does not establish that the clinical problem resolved. Actual actions and reassessment are needed.
+- **B:** Universally widening alarm limits could miss important desaturation events. Consider individual prescribed targets.
+- **C:** Reviewing alarm response workflow and documentation of assessment, intervention and reassessment can identify gaps in clinical response.
+- **D:** Deleting low values conceals safety data and makes genuine improvement difficult to measure.
 
-**Exam clue:** Alarm ka response tabhi clinically meaningful hai jab patient assessment, indicated action aur actual reassessment documented hon.
+**Exam clue:** An alarm response is clinically meaningful when patient assessment, indicated action and actual reassessment are documented.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->

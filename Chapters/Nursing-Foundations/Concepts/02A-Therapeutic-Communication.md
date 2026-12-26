@@ -22,9 +22,9 @@
 **🎬 [Teaching — Therapeutic communication and nurse–patient relationship](https://www.youtube.com/watch?v=JAB2nyI-8Ds)** · YourMindGuru title/metadata indexed; playback pending.
 <!-- /job4-metadata -->
 
-Therapeutic communication ka matlab hai patient se aise baat karna jisse uski takleef samajh aaye, use emotional support mile aur woh apni care ke decisions mein participate kar sake. Sirf friendly baat karna kaafi nahi hai. Nurse dhyan se sunti hai, relevant questions poochti hai, privacy ka respect karti hai aur patient ko safe care samjhati hai.
+Therapeutic communication means talking with a patient in a way that helps the nurse understand their distress, provide emotional support and involve them in decisions about their care. Being friendly alone is not enough. Listen carefully, ask relevant questions, respect privacy and explain safe care.
 
-Communication mein ek person message bhejta hai aur doosra uska meaning samajhta hai. Feedback se pata chalta hai ki message sahi samjha gaya ya nahi. Maan lo nurse medicine ka time batati hai, lekin patient language barrier ki wajah se confuse ho jaata hai. Nurse ko ye check karna chahiye ki patient ne actually kya samjha. Noise, language difference, hearing ya vision ki dikkat, pain, fear aur pehle se bani assumptions communication mein rukawat ban sakti hain.
+In communication, one person sends a message and another interprets it. Feedback helps confirm whether the message was understood correctly. For example, the nurse may explain a medicine's timing but the patient may be confused by a language barrier. Check what the patient actually understood. Noise, language differences, hearing or vision difficulties, pain, fear and previous assumptions can interfere with communication.
 
 ```mermaid
 flowchart LR
@@ -37,17 +37,17 @@ flowchart LR
 
 | Technique | Simple meaning and example |
 |---|---|
-| Open-ended question | Nurse aisa question poochti hai jisme patient apni baat detail mein bata sake. Jaise, What is worrying you most? |
-| Focused closed question | Nurse ek specific fact jaldi clarify karti hai, khaaskar urgent assessment mein. Jaise, Is the pain new? |
-| Reflection | Nurse patient ki feeling ko gently reflect karti hai, taaki use lage ki uski baat samjhi gayi hai. Jaise, You sound worried about going home. |
-| Clarification | Jab patient ka message clear nahi hai, toh nurse uska actual meaning poochti hai. Jaise, What do you mean by feeling weak? |
-| Focusing | Nurse patient ki main concern identify karti hai aur usi par relevant questions poochkar baat ko aage badhati hai. |
-| Offering self | Nurse appropriate presence aur support offer karti hai. Jaise, I can sit with you while we discuss this. |
-| Silence | Nurse patient ko sochne aur apni baat kehne ka samay deti hai, bina har pause ko turant bharne ki koshish kiye. |
-| Summarizing | Nurse important points aur agreed plan dobara batati hai aur patient ko correction ya clarification ka mauka deti hai. |
-| Empathy | Nurse patient ki feelings aur experience samajhne ki koshish karti hai, bina ye claim kiye ki usne bilkul wahi experience khud kiya hai. |
+| Open-ended question | Ask a question that lets the patient describe their concern in detail. For example, What is worrying you most? |
+| Focused closed question | Quickly clarify a specific fact, especially during an urgent assessment. For example, Is the pain new? |
+| Reflection | Gently reflect the patient's feeling to show it was understood. For example, You sound worried about going home. |
+| Clarification | If a message is unclear, ask what the patient means. For example, What do you mean by feeling weak? |
+| Focusing | Identify the main concern and explore it using relevant questions. |
+| Offering self | Offer appropriate presence and support. For example, I can sit with you while we discuss this. |
+| Silence | Give the patient time to think and speak without immediately filling every pause. |
+| Summarizing | Restate important points and the agreed plan, allowing the patient to correct or clarify them. |
+| Empathy | Try to understand the patient's feelings and experience without claiming to have had exactly the same experience. |
 
-False reassurance ka matlab hai patient ko aisi guarantee dena jiske liye nurse ke paas evidence nahi hai. Maan lo patient operation se dar raha hai. Sirf ye kehna ki sab kuch pakka theek hoga, uske concern ko address nahi karta. Nurse uski feeling acknowledge karti hai aur batati hai ki abhi kya pata hai, kya uncertain hai aur next step kya hoga. Patient ki baat dismiss karna, personal advice thopna, argue karna, topic badalna aur judgmental labels use karna communication ko block kar sakte hain. Closed questions har baar galat nahi hote. Jab urgent situation mein specific information jaldi chahiye, tab focused closed questions useful ho sakte hain.
+False reassurance means giving a patient a guarantee without evidence. For example, simply telling a patient who fears surgery that everything will definitely be fine does not address their concern. Acknowledge their feelings and explain what is known, what is uncertain and the next step. Dismissing the patient's concerns, imposing personal advice, arguing, changing the subject or using judgmental labels may block communication. Closed questions are not always wrong: a focused closed question can be useful when specific urgent information is needed.
 
 <a name="barriers-and-adaptation"></a>
 
@@ -67,11 +67,11 @@ False reassurance ka matlab hai patient ko aisi guarantee dena jiske liye nurse 
 **🎬 [Teaching — Therapeutic communication and nurse–patient relationship](https://www.youtube.com/watch?v=JAB2nyI-8Ds)** · YourMindGuru title/metadata indexed; playback pending.
 <!-- /job4-metadata -->
 
-Jab patient aur nurse ki language alag ho, toh qualified interpreter arrange karna chahiye. Nurse interpreter ke through bhi patient se directly baat karti hai, information chhote parts mein deti hai aur understanding check karti hai. Complex ya sensitive care decisions ke liye kisi bachche ko interpreter banana appropriate nahi hai. Agar patient ko sunne ya dekhne mein dikkat hai, toh nurse usse poochti hai ki kaunsa accessible communication method use karna aasaan rahega.
+Arrange a qualified interpreter when the patient and nurse speak different languages. Continue speaking directly to the patient through the interpreter, give information in small parts and check understanding. A child should not be used as an interpreter for complex or sensitive care decisions. If the patient has difficulty seeing or hearing, ask which accessible communication method works best for them.
 
-Aphasia ka matlab language ko samajhne ya express karne mein difficulty ho sakti hai. Patient bol nahi paa raha hai, iska matlab ye automatically nahi hai ki woh decision lene mein incapable hai. Nurse appropriate communication aid arrange karti hai. Patient sir hila kar haan bolta hai, toh understanding assume nahi karni chahiye. Teach-back mein nurse patient se apne words mein next step batane ko kehti hai, taaki nurse check kar sake ki uski teaching kitni clear thi. Complex information ko chhote parts mein samjhana useful hai.
+Aphasia can involve difficulty understanding or expressing language. Inability to speak does not automatically mean the patient lacks decision-making capacity. Arrange suitable communication aids. Do not assume a nod means understanding. During teach-back, ask the patient to explain the next step in their own words to check how clearly teaching was delivered. Explain complex information in small parts.
 
-Nurse cultural norms aur nonverbal behavior ko patient ke context mein samajhti hai aur stereotypes se bachti hai. Sensitive baat private jagah par karni chahiye aur safeguarding concern ho toh appropriate action lena chahiye. Remote communication mein approved secure method aur reliable connection use karna chahiye.
+Interpret cultural norms and nonverbal behavior in the patient's individual context and avoid stereotypes. Discuss sensitive matters privately and take appropriate action for safeguarding concerns. Use an approved secure method and a reliable connection for remote communication.
 
 <a name="professional-relationship"></a>
 
@@ -91,9 +91,9 @@ Nurse cultural norms aur nonverbal behavior ko patient ke context mein samajhti 
 **🎬 [Teaching — Therapeutic communication and nurse–patient relationship](https://www.youtube.com/watch?v=JAB2nyI-8Ds)** · YourMindGuru title/metadata indexed; playback pending.
 <!-- /job4-metadata -->
 
-Professional nurse-patient relationship ke orientation phase mein nurse apna role aur care ka purpose samjhati hai, trust develop karti hai aur confidentiality ki limits batati hai. Working phase mein nurse patient ki concerns explore karti hai aur agreed goals aur strategies par kaam karti hai. Termination phase mein nurse progress aur relationship khatam hone se judi feelings review karti hai aur zaroorat par continuity of care arrange karti hai.
+During the orientation phase of a professional nurse-patient relationship, explain the nurse's role and purpose of care, develop trust and explain limits of confidentiality. During the working phase, explore concerns and work on agreed goals and strategies. During the termination phase, review progress and feelings related to the relationship ending, and arrange continuity of care when needed.
 
-Professional boundaries ka purpose patient-centered relationship ko protect karna hai. Nurse ka role personal friendship ya informal medical advice channel nahi hai. Nurse apni preferences patient par impose nahi karti aur uske informed decisions ka respect karti hai. Patient apni abilities aur consent ke hisaab se care mein participate karta hai.
+Professional boundaries protect a patient-centered relationship. The nurse's role is not a personal friendship or informal medical advice channel. Do not impose personal preferences; respect the patient's informed decisions. The patient participates in care according to their abilities and consent.
 
 <a name="sources-and-resources"></a>
 

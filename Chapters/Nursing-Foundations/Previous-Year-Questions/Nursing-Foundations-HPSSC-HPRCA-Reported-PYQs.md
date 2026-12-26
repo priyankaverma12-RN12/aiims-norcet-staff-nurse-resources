@@ -15,20 +15,20 @@
 - **C.** Adrenaline
 - **D.** Dopamine
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Heparin**
 
-ABG yani arterial blood gas mein arterial blood ki oxygen, carbon dioxide aur acid-base condition measure ki jaati hai. Agar sample clot ho jaaye toh analyzer ka result unreliable ho sakta hai. Isliye lab-approved preheparinized device, preferably balanced dry heparin, aur correct sample volume use karo. Air bubbles aur transport delay bhi avoid karne hain.
+An arterial blood gas (ABG) measures oxygen, carbon dioxide and acid-base status in arterial blood. Clotting may make the analyzer result unreliable. Use a laboratory-approved preheparinized device, preferably with balanced dry heparin, and the correct sample volume. Avoid air bubbles and transport delays.
 
 **Option-wise explanation:**
 
-- **A (Sahi):** Heparin sample ke andar clot formation kam karti hai. Approved ABG syringe mein yahi suitable anticoagulant hai.
-- **B (Galat):** Warfarin oral medicine hai jo liver mein vitamin K dependent clotting factors par effect karti hai. Tablet ko sample mein daalna valid ABG collection technique nahi hai.
-- **C (Galat):** Adrenaline emergency medicine hai jo cardiovascular response par effect karti hai. Yeh ABG sample ka anticoagulant nahi hai.
-- **D (Galat):** Dopamine cardiovascular support ke liye use ho sakti hai. Iska role collected blood ko clot-free rakhna nahi hai.
+- **A (Correct):** Heparin reduces clot formation in the sample. It is the appropriate anticoagulant in an approved ABG syringe.
+- **B (Incorrect):** Warfarin is an oral medicine affecting vitamin K-dependent clotting factors in the liver. Adding a tablet to a sample is not a valid ABG technique.
+- **C (Incorrect):** Adrenaline is an emergency medicine that affects cardiovascular responses. It is not an ABG anticoagulant.
+- **D (Incorrect):** Dopamine may support cardiovascular function but does not keep collected blood free of clots.
 
-**Exam clue:** ABG ke liye lab-approved heparinized device yaad rakho.
+**Exam clue:** Remember a laboratory-approved heparinized device for ABG collection.
 
 **Clinical reference:** [Clinical guidance](https://www.ncbi.nlm.nih.gov/books/NBK138661/?report=reader)
 
@@ -49,17 +49,17 @@ ABG yani arterial blood gas mein arterial blood ki oxygen, carbon dioxide aur ac
 - **C.** Trendelenburg alone
 - **D.** Lithotomy
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Lithotomy**
 
-Lithotomy position mein patient peeth ke bal leti hai. Hips aur knees flexed rehte hain aur dono legs appropriate support par rakhi jaati hain. Isse pelvic aur perineal area examination ke liye accessible ho jaata hai. Nurse privacy, consent, safe leg support aur pressure ya nerve injury ke risk ka dhyan rakhti hai. Har gynecological procedure ke liye lithotomy zaroori nahi hoti. Patient ki condition aur procedure ke hisaab se position select hoti hai.
+In lithotomy position, the patient lies on their back with hips and knees flexed and both legs appropriately supported. This provides access to the pelvic and perineal areas for examination. Maintain privacy, consent and safe leg support, and consider pressure or nerve injury risks. Lithotomy is not necessary for every gynecological procedure; choose the position according to the procedure and patient condition.
 
 **Option-wise explanation:**
-- **A (Galat):** Prone mein patient pet ke bal leti hai. Dono legs supported rakhkar pelvic examination ka described access is position se nahi milta.
-- **B (Galat):** High Fowler mein patient ka upper body upright hota hai. Yeh breathing support ke liye useful ho sakti hai, lekin stirrups wali pelvic examination position nahi hai.
-- **C (Galat):** Trendelenburg mein poora bed head-down tilt hota hai. Yeh apne aap mein lithotomy ki leg support aur pelvic access wali position nahi hai.
-- **D (Sahi):** Lithotomy mein hips aur knees flexed aur legs supported rehti hain. Isse pelvic examination ke liye suitable access milta hai.
+- **A (Incorrect):** In prone position, the patient lies on the stomach. It does not provide the described pelvic examination access with both legs supported.
+- **B (Incorrect):** High Fowler position places the upper body upright. It can support breathing but is not the described pelvic examination position with stirrups.
+- **C (Incorrect):** Trendelenburg tilts the entire bed head-down. This alone is not the lithotomy position with leg support and pelvic access.
+- **D (Correct):** Lithotomy supports the legs with hips and knees flexed, providing suitable access for pelvic examination.
 
 **Exam clue:** Pelvic examination with both legs supported = lithotomy.
 
@@ -81,17 +81,17 @@ Lithotomy position mein patient peeth ke bal leti hai. Hips aur knees flexed reh
 - **C.** Individualized repositioning at an appropriate interval
 - **D.** Daily bathing as the only intervention
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Individualized repositioning at an appropriate interval**
 
-Bedbound patient apni position khud change nahi kar paata. Jab body ka weight ek hi bony area par der tak padta hai, toh tissue deform ho sakta hai aur blood supply affect ho sakti hai. Repositioning ka matlab patient ko safely nayi position mein lana hai, taaki pehle loaded pressure points se pressure hat sake. 2026 International Guideline R4–R7 ke mutabik interval patient ki skin response, mobility, clinical condition, comfort aur support surface ke hisaab se individualize karna chahiye. Appropriate pressure redistribution surface par kai at-risk patients ke liye do ya teen ghante ka interval consider ho sakta hai, lekin yeh conditional recommendation hai aur sab par fixed rule nahi hai. Nutrition, moisture management aur skin checks bhi continue karo.
+A bedbound patient cannot independently change position. When body weight rests on one bony area for a prolonged time, tissue can deform and blood supply may be affected. Repositioning means safely moving the patient into another position to relieve pressure on the previously loaded areas. According to the cited 2026 International Guideline R4–R7, individualize the interval based on skin response, mobility, clinical condition, comfort and support surface. A two- or three-hour interval may be considered for many at-risk patients on an appropriate pressure redistribution surface, but this is conditional, not a fixed rule for everyone. Continue nutrition support, moisture management and skin checks.
 
 **Option-wise explanation:**
-- **A (Galat):** Nutrition healing aur tissue health support karti hai, lekin nutrition alone se loaded bony point ka pressure directly nahi hatta.
-- **B (Galat):** Moisture control skin barrier protect karta hai, lekin prolonged mechanical pressure ko apne aap relieve nahi karta.
-- **C (Sahi):** Individualized repositioning loaded area se pressure redistribute karti hai. Isliye given choices mein sustained pressure ko directly reduce karne wala action hai.
-- **D (Galat):** Bathing cleanliness maintain karti hai, lekin sirf daily bath se prolonged pressure ka risk address nahi hota.
+- **A (Incorrect):** Nutrition supports healing and tissue health, but alone does not directly remove weight from a pressure point.
+- **B (Incorrect):** Moisture control protects the skin barrier but does not itself relieve prolonged mechanical pressure.
+- **C (Correct):** Individualized repositioning redistributes pressure away from the loaded area. Among the listed choices, it directly reduces sustained pressure.
+- **D (Incorrect):** Bathing maintains cleanliness, but daily bathing alone does not address prolonged pressure.
 
 **Exam clue:** Pressure relief directly by repositioning, interval individualized.
 
@@ -113,11 +113,11 @@ Bedbound patient apni position khud change nahi kar paata. Jab body ka weight ek
 - **C.** Code Black
 - **D.** Code Green
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Code Blue**
 
-Code Blue commonly cardiac arrest ya medical resuscitation response indicate karta hai. Actual emergency codes facility-specific ho sakte hain. Local code aur response policy learn karna important hai.
+Code Blue commonly indicates a cardiac arrest or medical resuscitation response. Actual emergency codes may vary by facility. Learn the local code and response procedure.
 
 </details>
 
@@ -132,18 +132,18 @@ Code Blue commonly cardiac arrest ya medical resuscitation response indicate kar
 - **C.** Posterior gluteal region as universal first choice
 - **D.** Forearm dermis
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Anterolateral thigh, vastus lateralis**
 
-Infant ke thigh ke front aur outer side par vastus lateralis muscle hoti hai. Is age mein routine IM vaccination ke liye yeh generally preferred site hai. Nurse age, muscle mass, vaccine instructions aur correct needle length check karti hai. Is rule ko har age aur har medicine par blindly apply nahi karna chahiye.
+The vastus lateralis muscle is on the front and outer thigh of an infant. It is generally preferred for routine IM vaccination at this age. Check age, muscle mass, vaccine instructions and correct needle length. Do not apply this rule to every age and medicine without review.
 
 **Option-wise explanation:**
 
-- **A (Galat):** Abdominal fat selected subcutaneous medicines ke liye use ho sakta hai. Routine infant IM vaccine ka target skeletal muscle hai.
-- **B (Sahi):** Vastus lateralis infant mein suitable muscle mass aur safe anatomical access provide karti hai. Routine infant IM vaccine ke liye yeh best listed option hai.
-- **C (Galat):** Posterior gluteal region universal first choice nahi hai. Sciatic nerve injury aur unintended fat deposition ke concerns bhi hain.
-- **D (Galat):** Forearm dermis intradermal tests ya selected intradermal products ke liye relevant ho sakti hai. Yeh routine IM vaccine ka target nahi hai.
+- **A (Incorrect):** Abdominal fat may be used for selected subcutaneous medicines. Routine infant IM vaccination targets skeletal muscle.
+- **B (Correct):** The vastus lateralis provides suitable muscle mass and safe anatomical access in infants. It is the best listed option for routine infant IM vaccination.
+- **C (Incorrect):** The posterior gluteal region is not a universal first choice. Sciatic nerve injury and unintended deposition in fat are possible concerns.
+- **D (Incorrect):** Forearm dermis may be suitable for intradermal tests or selected intradermal products. It is not the routine IM vaccine target.
 
 **Exam clue:** Infant routine IM vaccine = anterolateral thigh.
 
@@ -166,11 +166,11 @@ Infant ke thigh ke front aur outer side par vastus lateralis muscle hoti hai. Is
 - **C.** Hydrogen gas
 - **D.** Alcohol alone as the named classic formulation
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Glutaraldehyde**
 
-Classic Cidex glutaraldehyde-based formulation thi. Brand family mein different products bhi ho sakte hain, isliye actual container ki active ingredient aur processing instructions verify karna chahiye. Chemical exposure precautions important hain.
+Classic Cidex was a glutaraldehyde-based formulation. The brand family may include other products, so verify the actual container's active ingredient and processing instructions. Chemical exposure precautions are important.
 
 </details>
 
@@ -185,11 +185,11 @@ Classic Cidex glutaraldehyde-based formulation thi. Brand family mein different 
 - **C.** Blood glucose
 - **D.** Color discrimination, especially red-green defects
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Color discrimination, especially red-green defects**
 
-Ishihara plates colored dot patterns use karti hain jisme numbers ya shapes identify kiye jaate hain. Ye especially red-green color vision deficiency screen karti hain. Hearing, anesthesia aur glucose other tools se assess hote hain.
+Ishihara plates use colored-dot patterns containing numbers or shapes. They primarily screen for red-green color vision deficiency. Hearing, anesthesia and glucose require other assessment tools.
 
 </details>
 
@@ -204,19 +204,19 @@ Ishihara plates colored dot patterns use karti hain jisme numbers ya shapes iden
 - **C.** 20 G
 - **D.** 22 G
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. 20 G**
 
 <!-- job5-rationale -->
-20 G commonly pink hoti hai. Routine adult red-cell transfusion ke liye suitable patient mein 20–22 G access acceptable ho sakta hai. Rapid transfusion mein larger suitable access often needed hota hai. Device patency, patient vein, urgency aur local blood bank policy verify karo. Historical source Q51 mein color-size combinations ambiguous hain, isliye current adaptation specifically pink 20 G convention test karti hai.
+20 G is commonly pink. For routine adult red-cell transfusion in a suitable patient, 20–22 G access may be acceptable. Rapid transfusion often requires appropriately larger access. Verify device patency, vein suitability, urgency and local blood bank policy. Color-size combinations in historical source Q51 are ambiguous, so this adaptation specifically tests the pink 20 G convention.
 
 **Option-by-option reasoning**
 
-- **A:** 24 G commonly yellow hai. Small access selected patients mein usable ho sakta hai, but pink convention nahi hai.
-- **B:** 18 G commonly green hai. Rapid transfusion mein suitable ho sakta hai, par stated pink color ka answer nahi.
-- **C:** 20 G commonly pink hai aur suitable routine adult transfusion access ho sakti hai.
-- **D:** 22 G commonly blue hai. Routine transfusion mein suitable ho sakti hai, par pink color nahi.
+- **A:** 24 G is commonly yellow. Small access may be usable in selected patients but does not match the pink convention.
+- **B:** 18 G is commonly green. It may be suitable for rapid transfusion but does not match the stated pink color.
+- **C:** 20 G is commonly pink and may provide suitable access for routine adult transfusion.
+- **D:** 22 G is commonly blue. It may be suitable for routine transfusion but is not pink.
 
 **Exam clue:** Pink = 20 G, verify printed device size rather than color alone.
 
@@ -240,11 +240,11 @@ Ishihara plates colored dot patterns use karti hain jisme numbers ya shapes iden
 - **C.** A purposeful human-to-human professional relationship
 - **D.** An employer-employee contract between nurse and patient
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. A purposeful human-to-human professional relationship**
 
-Nurse-patient relationship professional aur therapeutic hoti hai. Patient dignity, trust aur boundaries maintain karna important hai. Authority ya personal disclosure relationship ka defining purpose nahi hai.
+The nurse-patient relationship is professional and therapeutic. Maintain patient dignity, trust and boundaries. Authority or personal disclosure is not its defining purpose.
 
 </details>
 
@@ -259,11 +259,11 @@ Nurse-patient relationship professional aur therapeutic hoti hai. Patient dignit
 - **C.** 0
 - **D.** 1
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. 3**
 
-GCS eye response minimum 1, verbal minimum 1 aur motor minimum 1 hai. Total minimum 3 aur maximum 15 hai. Untestable components separately document karne chahiye.
+The minimum Glasgow Coma Scale (GCS) scores are 1 for eye, 1 for verbal and 1 for motor response. The total ranges from 3 to 15. Document untestable components separately.
 
 </details>
 
@@ -278,11 +278,11 @@ GCS eye response minimum 1, verbal minimum 1 aur motor minimum 1 hai. Total mini
 - **C.** 17 gtt/min
 - **D.** 83 gtt/min
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. 21 gtt/min**
 
-12 hours = 720 minutes. Rate 1000 x 15 / 720 = 20.83, approximately 21 gtt/min. 83 mL/hour approximate pump rate hai, drops/min nahi.
+12 hours = 720 minutes. The rate is 1000 × 15 / 720 = 20.83, or about 21 drops/min. Approximately 83 mL/hour is the pump volume rate, not drops/min.
 
 </details>
 
@@ -297,11 +297,11 @@ GCS eye response minimum 1, verbal minimum 1 aur motor minimum 1 hai. Total mini
 - **C.** 37°C
 - **D.** 121°C
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. 121°C**
 
-121°C common steam sterilization cycle temperature hai. Actual exposure time, pressure, load aur device validation manufacturer protocol se decide hote hain. Temperature alone sterility guarantee nahi karta.
+121°C is a common steam sterilization cycle temperature. Actual exposure time, pressure, load and device validation are determined by manufacturer protocol. Temperature alone does not guarantee sterility.
 
 </details>
 
@@ -316,11 +316,11 @@ GCS eye response minimum 1, verbal minimum 1 aur motor minimum 1 hai. Total mini
 - **C.** Hepatic portal vein
 - **D.** Radial artery
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Radial artery**
 
-Radial artery wrist par accessible hoti hai. Vein arterial pulse ke liye correct site nahi hai. Pulmonary artery aur portal vein routine palpable peripheral pulse sites nahi hain.
+The radial artery can be accessed at the wrist. A vein is not the correct site for an arterial pulse. The pulmonary artery and portal vein are not routinely palpable peripheral pulse sites.
 
 </details>
 
@@ -335,11 +335,11 @@ Radial artery wrist par accessible hoti hai. Vein arterial pulse ke liye correct
 - **C.** Fried's rule
 - **D.** Young's rule
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Fried's rule**
 
-Fried's rule historical infant dose formula hai. Young age in years aur Clark weight-based historical rules hain. Parkland burn fluid formula hai. Real pediatric dosing ke liye current drug-specific weight-based prescribing aur maximum dose checks use karo, historical rules ko bedside dosing instruction mat samjho.
+Fried's rule is a historical infant dose formula. Young's age-in-years rule and Clark's weight-based rule are also historical. Parkland is a burn fluid formula. For actual pediatric dosing, use current drug-specific weight-based prescribing and maximum dose checks rather than treating historical rules as bedside instructions.
 
 </details>
 
@@ -354,18 +354,18 @@ Fried's rule historical infant dose formula hai. Young age in years aur Clark we
 - **C.** Complete the full administrative form first
 - **D.** Inventory belongings first
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Immediate clinical assessment and vital signs with escalation as needed**
 
-Clinically unstable patient mein airway, breathing ya circulation compromise ho sakta hai. Nurse immediate ABCDE assessment karti hai, vital signs check karti hai aur urgent help activate karti hai. Life-threatening problem milne par authorized emergency care assessment ke saath hi shuru karo. Paperwork aur routine orientation baad mein ki ja sakti hain. Patient ko safe monitoring aur appropriate team support ki zaroorat hai.
+An unstable patient may have airway, breathing or circulation problems. Immediately assess ABCDE and vital signs and activate urgent help. When a life-threatening problem is found, begin authorized emergency care alongside assessment. Paperwork and routine orientation can wait. Maintain safe monitoring and appropriate team support.
 
 **Option-wise explanation:**
 
-- **A (Galat):** Meal schedule routine orientation ka part hai. Respiratory ya circulatory deterioration ko pehle address karna zaroori hai.
-- **B (Sahi):** Immediate assessment, vital signs aur escalation potentially life-threatening problems ko identify aur treat karne ki priority hain.
-- **C (Galat):** Full administrative form pehle complete karne se urgent care delay ho sakti hai.
-- **D (Galat):** Belongings inventory useful hai lekin unstable patient ki immediate clinical safety se pehle nahi.
+- **A (Incorrect):** A meal schedule is routine orientation. Respiratory or circulatory deterioration must be addressed first.
+- **B (Correct):** Immediate assessment, vital signs and escalation are the priorities for identifying and managing potentially life-threatening problems.
+- **C (Incorrect):** Completing all administrative forms first may delay urgent care.
+- **D (Incorrect):** A belongings inventory is useful but comes after the immediate clinical safety of an unstable patient.
 
 **Exam clue:** Unstable admission = assess and stabilize before paperwork.
 
@@ -375,7 +375,7 @@ Clinically unstable patient mein airway, breathing ya circulation compromise ho 
 
 **Dedicated YouTube MCQ practice:** Specific coverage verification pending.
 
-**Previous evidence note (preserved):** Acute patient mein ABC aur vital signs assess karna routine paperwork se pehle important hai. Indexed question admission ke first nursing step par tha, lekin full page reopen nahi hua. Isliye scenario independently clarify kiya gaya hai aur exact official answer claim nahi kiya.
+**Previous evidence note (preserved):** In an acutely unwell patient, ABC and vital-sign assessment take priority over routine paperwork. The indexed question concerned the first nursing step during admission, but the full source page could not be reopened. The scenario was therefore independently clarified and no exact official answer is claimed.
 
 </details>
 

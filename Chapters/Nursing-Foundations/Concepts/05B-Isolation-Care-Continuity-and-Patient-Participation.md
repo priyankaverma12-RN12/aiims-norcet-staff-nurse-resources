@@ -6,9 +6,9 @@
 
 ## 🔴 Essential care
 
-🔴 **MOST IMPORTANT.** Isolation ka purpose infection transmission reduce karna hai, patient ki required care reduce karna nahi. PPE aur room-entry preparation time le sakte hain. Nurse ko care efficiently organize karni hai but time-sensitive assessment, pain reassessment, feeding assistance, toileting, repositioning, prescribed mobility and monitoring delay nahi karni chahiye. Care clustering convenient ho sakti hai, but clinical schedule needs ke according decide karo. Example: analgesia dene ke baad required response assessment next medicine round tak postpone nahi karna chahiye just to save PPE.
+🔴 **MOST IMPORTANT.** Isolation is intended to reduce infection transmission, not reduce required patient care. PPE and preparation before room entry may take time. Organize care efficiently but do not delay time-sensitive assessment, pain reassessment, feeding assistance, toileting, repositioning, prescribed mobility or monitoring. Grouping care can be convenient, but schedules must follow clinical needs. For example, do not postpone a required pain-response assessment until the next medicine round just to save PPE.
 
-Patient ke reachable call bell aur working response system ko check karo. Meals deliver hone ka matlab patient ne khana kha liya nahi hai. Actual intake aur assistance needs assess karo. Isolation alone bed rest ka indication nahi hai. Approved setting mein supervised mobility preserve karo. Delirium-prone patients ke liye orientation cues aur day-night routine maintain karo.
+Check the patient's reachable call bell and functioning response system. Delivery of a meal does not establish that it was eaten. Assess actual intake and assistance needs. Isolation alone is not an indication for bed rest. Maintain supervised mobility in an approved setting. Provide orientation cues and preserve day-night routines for patients at risk of delirium.
 
 [MCQ Q1–6](../MCQs/05B-Isolation-Care-Continuity-and-Patient-Participation-20-MCQs.md#q1-a-patient-on-contact-precautions-needs-scheduled-analgesia-and-an-early-pain-reassessment-the-nurse-proposes-postponing-reassessment-to-the-next-medication-round-to-conserve-gowns-which-plan-is-best).
 
@@ -16,9 +16,9 @@ Patient ke reachable call bell aur working response system ko check karo. Meals 
 
 ## 🟠 Psychosocial and accessible care
 
-🟠 **HIGH YIELD.** Isolation patient ko lonely, anxious ya stigmatized feel kara sakta hai. Simple language mein precautions ka purpose, current restrictions and review process explain karo. Punishment jaisi language use mat karo. Duration uncertain ho toh false promise mat karo. Withdrawal ko automatically adjustment mat samjho, patient ka mood, unmet needs and safety assess karo.
+🟠 **HIGH YIELD.** Isolation may cause loneliness, anxiety or stigma. Explain the purpose of precautions, current restrictions and review process in simple language. Avoid language suggesting punishment. Do not make false promises if the duration is uncertain. Do not automatically assume withdrawal means adjustment; assess mood, unmet needs and safety.
 
-Masks and respirators communication difficult bana sakte hain. Required protective equipment remove karne ke bajay written instructions, approved communication aids, visual cues and confirmation of understanding use karo. Safe telephone or video interaction, reading and other preferred activities offer karo. Privacy aur patient preference protect karo.
+Masks and respirators can make communication difficult. Instead of removing required protective equipment, use written instructions, approved communication aids, visual cues and confirmation of understanding. Offer safe phone or video contact, reading and other preferred activities. Respect privacy and patient preference.
 
 [MCQ Q7–10](../MCQs/05B-Isolation-Care-Continuity-and-Patient-Participation-20-MCQs.md#q7-an-isolated-patient-with-hearing-impairment-cannot-understand-the-nurse-through-required-face-protection-what-is-the-most-appropriate-adaptation).
 
@@ -28,9 +28,9 @@ Masks and respirators communication difficult bana sakte hain. Required protecti
 
 🟠 **HIGH YIELD.**
 
-Family caregiver ko patient care mein include karna helpful ho sakta hai, especially child or distressed patient. Visitor ki susceptibility, symptoms, exposure risk and local policy assess karo. Appropriate precautions and exit hygiene explain karo. Family caregiver ko doosre patients ki care directly karne ke liye encourage mat karo. Staff ko notify karna better hai. Wound covering unnecessarily remove mat karo. Required clinical wound review trained staff arrange karein.
+Including a family caregiver can help, especially for a child or distressed patient. Assess the visitor's susceptibility, symptoms, exposure risk and local policy. Explain appropriate precautions and hand hygiene on exit. Do not encourage a caregiver to provide direct care to other patients; notify staff instead. Do not unnecessarily remove wound coverings. Arrange required wound assessment by trained staff.
 
-Terminal illness mein symptomatic family visitor ka request aaye toh responsible team ke saath individualized compassionate risk assessment karo. Exception automatic nahi hoti. Protected visit where permitted or remote alternatives discuss karo. Other patients and staff ke exposure risk ko consider karo.
+If a symptomatic family member requests a visit during terminal illness, arrange an individualized, compassionate risk assessment with the responsible team. Exceptions are not automatic. Discuss a protected visit where permitted or remote alternatives, and consider exposure risks to other patients and staff.
 
 [MCQ Q11–14](../MCQs/05B-Isolation-Care-Continuity-and-Patient-Participation-20-MCQs.md#q11-a-child-under-transmission-based-precautions-becomes-distressed-when-a-parent-is-not-present-the-parent-is-willing-to-participate-in-care-what-is-the-best-plan).
 
@@ -40,9 +40,9 @@ Terminal illness mein symptomatic family visitor ka request aaye toh responsible
 
 🟠 **HIGH YIELD.**
 
-Medically necessary examination isolation ke karan cancel nahi karna chahiye. Agar equally suitable bedside service available hai, team se arrange karo. Transport required ho toh affected site containment, appropriate precautions, receiving department readiness and equipment processing plan karo. Contact precautions transport ke liye contaminated PPE remove karke hand hygiene karo, destination par indicated clean PPE use karo. Pathogen-specific respiratory protection and local transport protocol alag se follow karo.
+Do not cancel a medically necessary examination because of isolation. Arrange an equally suitable bedside service with the team if available. If transport is required, plan containment of affected sites, appropriate precautions, receiving department readiness and equipment processing. For transport under contact precautions, remove contaminated PPE, perform hand hygiene and apply indicated clean PPE at the destination. Also follow pathogen-specific respiratory protection and local transport protocol.
 
-Receiving residential facility ki layout aur residents ka risk acute hospital se different ho sakta hai. Relevant infection status and precautions securely communicate karo. Home advice disease-specific honi chahiye. Har family ko indefinitely hospital-level PPE use karne ko mat bolo, aur har infection mein all precautions immediately stop karne ka advice bhi mat do.
+The layout and resident risks of a receiving residential facility may differ from an acute hospital. Communicate relevant infection status and precautions securely. Home guidance should be disease-specific. Do not advise every family to use hospital-level PPE indefinitely or to stop all precautions immediately for every infection.
 
 [MCQ Q15–18](../MCQs/05B-Isolation-Care-Continuity-and-Patient-Participation-20-MCQs.md#q15-a-patient-on-contact-precautions-needs-a-medically-necessary-examination-in-another-department-a-nurse-who-has-just-completed-contaminated-bedside-care-offers-to-push-the-trolley-in-the-same-used-gown-what-is-appropriate).
 
@@ -62,7 +62,7 @@ flowchart TD
  D -->|No| F[Continue and review at transitions]
 ```
 
-Audit mein sirf PPE consumption ya isolation sign count nahi, timely clinically required assessments, actual care delivery, patient concerns and adherence examine karo. Missed care mile toh blame karne ke bajay supply, workload, workflow and access barriers identify karo. Precautions remove karna quality gap ka automatic solution nahi hai.
+During audit, assess timely clinically required observations, actual delivery of care, patient concerns and adherence rather than merely counting PPE use or isolation signs. Identify supply, workload, workflow and access barriers when care is missed, instead of assigning blame. Removing precautions is not an automatic solution to a quality gap.
 
 [MCQ Q19–20](../MCQs/05B-Isolation-Care-Continuity-and-Patient-Participation-20-MCQs.md#q19-a-ward-audit-compares-isolated-and-nonisolated-patients-and-finds-substantially-more-overdue-assessments-in-the-isolated-group-what-is-the-most-useful-next-action).
 
@@ -76,16 +76,16 @@ Q21–30 extend the care plan beyond the initial essential care, family support 
 
 | Decision | Practical nursing explanation |
 |---|---|
-| Meal utensils | Routine transmission precautions alone disposable crockery require nahi karti. Approved dishwasher processing appropriate hai unless specific pathogen or facility instructions differ. Handwashing basin mein utensils clean mat karo. |
-| Mask intolerance | Urgent transport mein breathing assessment first. Mask if tolerated, clinical support and receiving team notification. Required precautions ko risk-based adapt karo, abandon nahi. |
-| Shared approved room | Physical separation and privacy curtain incidental contact kam karte hain. Separate patient-care activities, hand hygiene and prescribed protection still required. |
-| Symptomatic household visitor | Suspected pertussis jaise infections mein exposure and symptom screening before visit. Household exposure already hona other patients ko safe nahi banata. |
-| Personal communication aid | Patient ka own device useful ho sakta hai. Individual use and compatible safe cleaning arrange karo. |
-| Cognitive impairment | Accessible tissues, supported reminders and risk-based placement. Routine restraint or blame appropriate nahi. |
-| Confidentiality | Approved precaution sign necessary entry precautions communicate kare. Sensitive diagnosis authorized staff ko secure channel se share karo. |
-| Precaution review | Improvement alone transmission end hone ka proof nahi. Timely disease-specific review request karo, authorized decision tak required measures continue. |
-| Missed physiotherapy | Clinical need reassess karke trained staff and protection arrange karo. |
-| Diagnostic accessory | Processing-compatible or single-patient option choose karo, necessary hearing assessment abandon mat karo. |
+| Meal utensils | Routine transmission precautions alone do not require disposable crockery. Approved dishwasher processing is appropriate unless pathogen-specific or facility instructions differ. Do not clean utensils in a handwashing basin. |
+| Mask intolerance | Assess breathing first during urgent transport. Use a mask if tolerated, provide clinical support and notify the receiving team. Adapt required precautions according to risk rather than abandoning them. |
+| Shared approved room | Physical separation and a privacy curtain reduce incidental contact. Separate patient-care activities, hand hygiene and prescribed protection remain necessary. |
+| Symptomatic household visitor | Screen for exposure and symptoms before visiting in suspected infections such as pertussis. Prior household exposure does not make other patients safe. |
+| Personal communication aid | The patient's own device may help. Arrange individual use and compatible safe cleaning. |
+| Cognitive impairment | Provide accessible tissues, supported reminders and risk-based placement. Routine restraint or blame is inappropriate. |
+| Confidentiality | Use an approved sign to communicate necessary entry precautions. Share a sensitive diagnosis with authorized staff through a secure channel. |
+| Precaution review | Clinical improvement alone does not prove transmission has ended. Request timely disease-specific review and maintain required measures until the authorized decision. |
+| Missed physiotherapy | Reassess clinical need and arrange trained staff and protection. |
+| Diagnostic accessory | Choose an option compatible with required processing or for single-patient use; do not abandon necessary hearing assessment. |
 
 [MCQ Q21–30](../MCQs/05B-Isolation-Care-Continuity-and-Patient-Participation-20-MCQs.md#q21-a-patient-under-routine-contact-precautions-asks-whether-all-used-meal-plates-must-be-discarded-the-hospital-has-an-approved-mechanical-dishwashing-process-and-no-special-pathogen-specific-restriction-which-response-is-best). Filename retained to preserve earlier links. [CDC precautions](https://www.cdc.gov/infection-control/hcp/isolation-precautions/precautions.html), [fundamental elements including dishware and visitor screening](https://www.cdc.gov/infection-control/hcp/isolation-precautions/prevention.html) and [recommendations](https://www.cdc.gov/infection-control/hcp/isolation-precautions/recommendations.html) retrieved. [Blueprint Nursing NCLEX Prep: Isolations Precautions](https://www.youtube.com/watch?v=CIkbKuWUHwU), published chapter 03:32 practice question, and [Thatnursingprof TYPES OF ISOLATION AND PPE](https://www.youtube.com/watch?v=lsoVrJcioFA), indexed question invitation, are supplementary practice leads. Actual question content and specific Q21–30 matches not verified. All specific dedicated practice pending.
 

@@ -8,7 +8,7 @@
 
 ## 🔴 Weight and frequency
 
-🔴 **MOST IMPORTANT.** Jab medicine mg/kg mein likhi ho, iska matlab hai prescribed drug amount patient ke weight ke according calculate hota hai. Weight hamesha correct current measurement aur unit se verify karo. Bachchon mein chhota weight difference bhi dose ko significantly affect kar sakta hai. Agar kg ki jagah lb use karoge toh calculation roughly 2.2 times zyada ho sakti hai. Neonatal weight grams mein ho toh pehle 1000 se divide karke kg nikalo.
+🔴 **MOST IMPORTANT.** When medicine is prescribed in mg/kg, calculate the amount of drug from the patient's weight. Verify the current measured weight and correct units. A small weight difference can significantly affect a child's dose. Using pounds instead of kilograms can make the calculation about 2.2 times too high. For a newborn's weight in grams, divide by 1000 to get kilograms.
 
 | Prescription expression | Arithmetic meaning |
 |---|---|
@@ -18,9 +18,9 @@
 | Every 12 hours | Two scheduled doses in 24 hours |
 | Once weekly | One dose in seven days, not one daily |
 
-Example: training patient 18 kg hai. Order 4 mg/kg per dose every 8 hours hai. Har dose 18 × 4 = 72 mg. Daily total 72 × 3 = 216 mg. Agar order 4 mg/kg/day hota toh total 72 mg per day hota, har dose 24 mg hoti. Per day aur per dose ka difference pehle identify karo.
+Example: The training patient's weight is 18 kg. The order is 4 mg/kg per dose every 8 hours. Each dose is 18 × 4 = 72 mg. The daily total is 72 × 3 = 216 mg. If the order were 4 mg/kg/day, the total would be 72 mg per day, with 24 mg per dose. First identify whether the order specifies a daily amount or a per-dose amount.
 
-Example: weight 2400 g = 2.4 kg hai. Fictional 5 mg/kg order se 12 mg calculated dose hai. 10 mg/mL concentration se 1.2 mL calculate hoga. Actual neonatal indication, age, dose, concentration and administration method independently verify karna zaroori hai.
+Example: Weight 2400 g = 2.4 kg. A fictional 5 mg/kg order gives a calculated dose of 12 mg. At 10 mg/mL, the calculated volume is 1.2 mL. Independently verify the actual neonatal indication, age, dose, concentration and method of administration.
 
 [Practice Q1–5](../MCQs/07B-Weight-Based-Dosing-and-Safe-Dose-Range-27-MCQs.md#q1-a-child-weighs-44-lb-but-an-electronic-calculation-incorrectly-treats-44-as-kilograms-for-a-fictional-3-mgkg-order-using-22-lbkg-what-correct-dose-and-erroneous-dose-would-result).
 
@@ -30,13 +30,13 @@ Example: weight 2400 g = 2.4 kg hai. Fictional 5 mg/kg order se 12 mg calculated
 
 🔴 **MOST IMPORTANT.**
 
-Safe-dose range ka matlab reference mein specified lower aur upper dose boundary hai. Har drug ka range alag hota hai. Age, indication, organ function and other factors bhi matter karte hain. Dose calculation mathematically correct ho sakti hai but prescribed frequency or maximum dose ki wajah se unsafe ho sakti hai.
+The safe-dose range is the lower and upper dose limit specified in a reference. The range varies by drug. Age, indication, organ function and other factors also matter. A mathematically correct dose may still be unsafe because of the prescribed frequency or maximum dose.
 
-Example: fictional 12-kg child ke reference mein 6–10 mg/kg per dose hai. Minimum 12 × 6 = 72 mg aur maximum 12 × 10 = 120 mg. Ordered 60 mg minimum se 12 mg kam hai. Nurse isko independently change nahi karti. Current clinical indication aur authorized order clarify karti hai.
+Example: A fictional reference for a 12-kg child states 6–10 mg/kg per dose. The minimum is 12 × 6 = 72 mg and the maximum is 12 × 10 = 120 mg. An ordered 60 mg is 12 mg below the minimum. The nurse does not change it independently. Clarify the current clinical indication and authorized order.
 
-Example: fictional 18-kg child ka per-dose rule 10 mg/kg aur daily maximum 30 mg/kg/day hai. 180 mg har 6 hours prescribed hai. Single dose 180 mg correct per-dose limit meet karti hai, but four doses = 720 mg/day. Daily maximum 540 mg/day hai. Excess 180 mg/day. Isliye frequency clarify karo, sirf single dose verify karke proceed mat karo.
+Example: A fictional rule for an 18-kg child gives 10 mg/kg per dose and a daily maximum of 30 mg/kg/day. The order is 180 mg every 6 hours. A single dose of 180 mg meets the per-dose limit, but four doses total 720 mg/day. The daily maximum is 540 mg/day, so the excess is 180 mg/day. Clarify the frequency instead of proceeding after checking only one dose.
 
-Absolute cap ka matlab weight-based answer se upar ek maximum allowed amount hai. Fictional 25-kg patient × 8 mg/kg = 200 mg. Agar protocol cap 180 mg hai, toh mathematical capped result 180 mg hai. Actual discrepancy authorized prescriber se clarify karo.
+An absolute cap is the highest allowed amount, even when the weight-based calculation gives a larger dose. A fictional 25-kg patient × 8 mg/kg = 200 mg. If the protocol cap is 180 mg, the capped mathematical result is 180 mg. Clarify any actual discrepancy with the authorized prescriber.
 
 ```mermaid
 flowchart TD
@@ -56,13 +56,13 @@ flowchart TD
 
 🟠 **HIGH YIELD.**
 
-Weight-based calculation se usually mass ya drug-specific units nikalti hain. Actual liquid volume ke liye supplied concentration bhi chahiye. Example: 14 kg × 7 mg/kg = 98 mg. Supplied 35 mg/5 mL = 7 mg/mL. Final volume 98/7 = 14 mL. Reverse check 14 × 7 = 98 mg. Rounding and device suitability local policy se check karo.
+A weight-based calculation usually gives the drug mass or drug-specific units. To find the liquid volume, the supplied concentration is also needed. Example: 14 kg × 7 mg/kg = 98 mg. Supplied 35 mg/5 mL = 7 mg/mL. Final volume = 98/7 = 14 mL. Reverse check: 14 × 7 = 98 mg. Follow local policy for rounding and device suitability.
 
-Micrograms aur mg ke units align karo. 32 kg × 25 micrograms/kg = 800 micrograms = 0.8 mg. Supplied 0.4 mg/mL se calculated volume 2 mL hai. Drug-specific activity units ko mg mein arbitrary conversion mat karo.
+Align microgram and mg units. 32 kg × 25 micrograms/kg = 800 micrograms = 0.8 mg. At 0.4 mg/mL, the calculated volume is 2 mL. Do not arbitrarily convert drug-specific activity units into mg.
 
-Body surface area (BSA) body ki approximate surface size ko square meters mein express karti hai. Some authorized protocols mg/m² use karte hain. Mosteller formula: BSA = square root of (height in cm × weight in kg ÷ 3600). Fictional height 100 cm and weight 25 kg se BSA = 0.83333 m². 60 mg/m² × BSA = 50 mg. BSA method and actual dose limits protocol se verify karo. BSA har pediatric medicine ke liye standard replacement of weight-based dosing nahi hai.
+Body surface area (BSA) expresses approximate body surface size in square meters. Some authorized protocols use mg/m². Mosteller formula: BSA = square root of (height in cm × weight in kg ÷ 3600). A fictional height of 100 cm and weight of 25 kg gives BSA = 0.83333 m². 60 mg/m² × BSA = 50 mg. Verify the BSA method and actual dose limits against the protocol. BSA is not a standard replacement for weight-based dosing for every pediatric medicine.
 
-Kabhi dose bands use hote hain, aur kuch medicines mein actual weight ke bajay specified dosing weight. Nurse apne se different body-weight method choose nahi karti. Exact boundary, protocol and authorized weight verify karo.
+Some protocols use dose bands, and some medicines require a specified dosing weight rather than actual body weight. The nurse must not choose another weight method independently. Verify the exact boundary, protocol and authorized weight.
 
 [Practice Q11–18](../MCQs/07B-Weight-Based-Dosing-and-Safe-Dose-Range-27-MCQs.md#q11-a-14-kg-patient-has-a-hypothetical-order-of-7-mgkg-per-dose-available-liquid-is-35-mg-per-5-ml-which-volume-is-correct).
 
@@ -72,13 +72,13 @@ Kabhi dose bands use hote hain, aur kuch medicines mein actual weight ke bajay s
 
 🔴 **MOST IMPORTANT.**
 
-Administered amount ko per-kg reference se compare karna ho toh mass ÷ weight calculate karo. 90 mg administered to 15 kg = 6 mg/kg per dose. Agar reference daily amount mein hai toh actual documented daily total pehle calculate karo. Ek dose missed ho toh automatically double dose mat do. Actual record reconcile karke clinically important delay promptly escalate karo.
+To compare an administered dose with a per-kg reference, divide mass by weight. 90 mg administered to a 15-kg patient = 6 mg/kg per dose. If the reference is a daily amount, first calculate the actual documented daily total. Do not automatically double a dose after a missed dose. Reconcile the actual record and promptly escalate any clinically important delay.
 
-Premature rounding avoid karo. 2.8 kg × 0.3 mg/kg = 0.84 mg. Weight ko pehle 3 kg karne se 0.90 mg aayega. Actual measurement precision and drug-specific dosing policy follow karo. Calculation check, clinical suitability and authorization alag safeguards hain.
+Avoid rounding too early. 2.8 kg × 0.3 mg/kg = 0.84 mg. Rounding the weight to 3 kg first gives 0.90 mg. Follow actual measurement precision and drug-specific dosing policy. Calculation checks, clinical suitability and authorization are separate safeguards.
 
 ### Historical exam formulas
 
-Older exams may ask Fried's rule (age in months/150 × adult dose), Young's rule (age in years/(age + 12) × adult dose), or Clark's rule (weight in pounds/150 × adult dose). Inko historical examination knowledge ke roop mein pehchano. Ye general adult-dose scaling formulas modern pediatric drug-specific recommendations replace nahi karti. Infant aur child ki drug metabolism and safety adult se differ kar sakti hai. Real child ke liye age, measured weight, drug-specific reference, indication and authorized prescription use karo.
+Older exams may ask Fried's rule (age in months/150 × adult dose), Young's rule (age in years/(age + 12) × adult dose), or Clark's rule (weight in pounds/150 × adult dose). Recognize these as historical examination knowledge. These general adult-dose scaling formulas do not replace modern pediatric drug-specific recommendations. Infants and children may handle medicines differently from adults. For a real child, use age, measured weight, the drug-specific reference, indication and authorized prescription.
 
 [Practice Q19–27](../MCQs/07B-Weight-Based-Dosing-and-Safe-Dose-Range-27-MCQs.md#q19-a-fictional-10-kg-child-has-a-prescription-of-20-mgkgday-in-two-equal-doses-only-one-dose-is-documented-in-the-24-hour-period-what-administered-amount-per-kilogram-is-documented) · [Reported examination questions](../Previous-Year-Questions/07B-Weight-Based-Dose-Reported-Evidence.md).
 
