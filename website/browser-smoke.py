@@ -300,6 +300,16 @@ def verify_video_folders(page):
         expect(metric_status).to_have_attribute("data-video-completed",str(metric_before))
         expect(chapter_status).to_have_attribute("data-video-completed",str(metric_before))
         if kind=="theory":
+            # Pending shortcut disappears only when all exact linked IDs are done,
+            # and returns after the original saved state is restored.
+            pending_fixture=metrics_page.evaluate("""()=>{const old=localStorage.getItem(videoDoneKey),done=loadVideoDone();for(const v of studyInventory.videoCatalog['Nursing-Foundations'])if(validVideoId(v.id))done.add(v.id);storage(videoDoneKey,JSON.stringify([...done]));refreshVideoDone();return old}""")
+            try:
+                expect(tile.locator("[data-pending-videos]")).to_be_hidden()
+                expect(chapter_row.locator("[data-pending-videos]")).to_be_hidden()
+            finally:
+                metrics_page.evaluate("""old=>{if(old===null)localStorage.removeItem(videoDoneKey);else localStorage.setItem(videoDoneKey,old);refreshVideoDone()}""",pending_fixture)
+            expect(tile.locator("[data-pending-videos]")).to_be_visible()
+            expect(chapter_row.locator("[data-pending-videos]")).to_be_visible()
             # Both global and chapter-specific links must follow the current Metrics scope.
             metrics_page.evaluate("()=>{const s=document.querySelector('#metrics-chapter');s.value='';s.dispatchEvent(new Event('change'))}")
             expect(tile.locator("[data-pending-videos]")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=pending")

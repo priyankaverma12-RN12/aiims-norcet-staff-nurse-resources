@@ -438,6 +438,31 @@ with sync_playwright() as p:
         response=api.get(urljoin(base,"source-cache/"+source)+"?build="+commit,headers={"Cache-Control":"no-cache"})
         assert response.ok and response.body()==(site.parent/source).read_bytes(), "Published chapter source differs: "+source
         print("Published chapter source exact readback:",source,flush=True)
+    # Verify the generated presentation index was published from the same parser
+    # snapshot, without adding answer keys or a second scoring identity.
+    response=api.get(urljoin(base,"question-index/manifest.json")+"?build="+commit,headers={"Cache-Control":"no-cache"})
+    assert response.ok, "Question presentation manifest missing"
+    manifest=response.json()
+    assert manifest["schema"]==1 and manifest["sourceCommit"]==commit
+    assert {m["id"] for m in manifest["chapters"]}=={c["id"] for c in expected["chapters"]}
+    for m in manifest["chapters"]:
+        c=next(c for c in expected["chapters"] if c["id"]==m["id"])
+        for kind in ("mcq","pyq"):
+            records=[r for r in c["records"] if r["category"]==kind or kind=="mcq" and r["category"]!="pyq" and expected["resources"][r["path"]]["type"]=="Mixed theory and MCQ practice"]
+            slots=sum(r["slots"] for r in records);scoreable=sum(r["scoreable"] for r in records)
+            assert m["summary"][kind]=={"banks":len(records),"slots":slots,"scoreable":scoreable,"sourceOnlySlots":max(0,slots-scoreable)}, (m["id"],kind)
+    response=api.get(urljoin(base,"question-index/Nursing-Foundations.json")+"?build="+commit,headers={"Cache-Control":"no-cache"})
+    assert response.ok
+    section_index=response.json()
+    assert section_index["sourceCommit"]==commit and section_index["chapter"]=="Nursing-Foundations"
+    original={r["path"]:r for r in chapter["records"]}
+    for records in section_index["sections"].values():
+        for indexed in records:
+            r=original[indexed["path"]]
+            assert indexed["signature"]==r["signature"]
+            assert [q["fingerprint"] for q in indexed["questions"]]==r["questionKeys"]
+            assert all(set(q)=={"id","fingerprint","position","stem","topic","difficulty"} for q in indexed["questions"])
+    print("Published question presentation manifest and exact Foundation fingerprints passed",flush=True)
     api.dispose()
     browser=p.chromium.launch()
     for width,height in [(1440,900),(390,844)]:
