@@ -277,6 +277,25 @@ function pyqSourceItems(record,md){
 // A bounded queue loads only the active chapter's PYQ sources, not the full site's
 // question bank. Rendering is progressive (12 cards at a time) and filters apply
 // to the complete loaded index. A failed source remains linked, never scored.
+// One active timer for a visible unified collection; never score viewing or bookkeeping.
+function createCollectionTiming(root,mode='pyq'){
+ const clock=typeof createActiveQuestionClock==='function'?createActiveQuestionClock():null;
+ if(!clock)return {refresh(){},enable(){},complete(){}};
+ const session=newTimingAttemptId(mode),cards=new Map();let frame=0,disposed=false;
+ function eligible(card){return card?.isConnected&&root.contains(card)&&!card.dataset.checked}
+ function activate(card){if(disposed||!eligible(card)||document.visibilityState==='hidden'||!document.hasFocus())return;const key=card.dataset.collectionClockKey;if(key&&clock.current()!==key)clock.enter(key);else clock.resume()}
+ function refresh(){if(disposed||frame)return;frame=requestAnimationFrame(()=>{frame=0;if(!root.isConnected){dispose();return}if(document.visibilityState==='hidden'||!document.hasFocus()){clock.pause();return}let best=null,distance=Infinity;for(const card of cards.keys()){if(!eligible(card))continue;const r=card.getBoundingClientRect();if(r.bottom<=0||r.top>=innerHeight||r.width===0||r.height===0)continue;const d=Math.abs(Math.max(0,r.top)-innerHeight*.28);if(d<distance){distance=d;best=card}}if(best)activate(best);else clock.leave()})}
+ function pause(){clock.pause()}
+ function visibility(){if(document.hidden)pause();else refresh()}
+ function input(event){const card=event.target.closest?.('[data-collection-clock-key]');if(card)activate(card)}
+ function dispose(){if(disposed)return;disposed=true;clock.leave();if(frame)cancelAnimationFrame(frame);observer.disconnect();window.removeEventListener('scroll',refresh,true);window.removeEventListener('resize',refresh);window.removeEventListener('blur',pause);window.removeEventListener('focus',refresh);window.removeEventListener('pagehide',pause);window.removeEventListener('pageshow',refresh);document.removeEventListener('visibilitychange',visibility);root.removeEventListener('pointerdown',input,true);root.removeEventListener('focusin',input,true);cards.clear()}
+ const observer=new MutationObserver(()=>{if(!root.isConnected)dispose()});observer.observe(document.body,{childList:true,subtree:true});
+ window.addEventListener('scroll',refresh,true);window.addEventListener('resize',refresh);window.addEventListener('blur',pause);window.addEventListener('focus',refresh);window.addEventListener('pagehide',pause);window.addEventListener('pageshow',refresh);document.addEventListener('visibilitychange',visibility);root.addEventListener('pointerdown',input,true);root.addEventListener('focusin',input,true);
+ function enable(card,row){const key=String(row.ordinal);card.dataset.collectionClockKey=key;cards.set(card,row)}
+ function complete(card,row,selected){const key=card.dataset.collectionClockKey,elapsed=clock.current()===key?clock.leave():clock.elapsed(key);recordQuestionTiming({path:row.record.path,fingerprint:practiceKey(row.q),attemptId:session+':'+key,questionNumber:row.bank.indexOf(row.q)+1,mode,outcome:selected===row.q.key?'correct':'incorrect',completedAt:Date.now(),durationMs:Number.isFinite(elapsed)?elapsed:null});refresh()}
+ return {refresh,enable,complete};
+}
+
 async function unifiedPyqDirectory(p,content,files){
  if(!/^Chapters\/[^/]+\/Previous-Year-Questions\/$/.test(p))return false;
  const data=await getMetrics(),chapter=data?.chapters.find(c=>c.id===p.split('/')[1]);
@@ -319,7 +338,7 @@ async function unifiedPyqDirectory(p,content,files){
  addOptions(year,[...new Set(rows.map(r=>r.display.year))].sort((a,b)=>(Number(b)||0)-(Number(a)||0)));
  addOptions(evidence,[...new Set(rows.map(r=>r.display.evidence))].sort());
  for(const [value,label] of [['unanswered','Not yet checked'],['incorrect','Previously incorrect'],['interactive','Interactive only'],['source','Read-only sources']]){const option=node('option',label);option.value=value;practice.append(option)}
- const cards=new Map();let matching=[],shown=0;
+ const cards=new Map(),collectionTiming=createCollectionTiming(root);let matching=[],shown=0;
  function known(row,routine){return row.q?routine.banks[row.record.path]?.questions?.[practiceKey(row.q)]:null}
  function updateSummary(){
   const routine=loadRoutine(),checked=interactive.filter(row=>known(row,routine)).length;
@@ -361,12 +380,12 @@ async function unifiedPyqDirectory(p,content,files){
     // Full original bank is crucial: updateRoutine removes fingerprints not in
     // its items argument. Passing only this question would erase prior bank progress.
     const saved=recordRoutine(path,row.bank,{[q.id]:selected},false);
-    checked=true;card.dataset.checked='true';card.dataset.outcome=selected===q.key?'correct':'incorrect';
+    checked=true;card.dataset.checked='true';card.dataset.outcome=selected===q.key?'correct':'incorrect';collectionTiming.complete(card,row,selected);
     feedback.textContent=(selected===q.key?'Correct!':'Incorrect. Correct answer: '+q.key+'.')+(saved.saved?' Progress saved.':' Progress could not be saved on this browser.');
     check.disabled=true;for(const choice of choices){choice.radio.disabled=true;if(choice.letter===q.key)choice.label.dataset.outcome='correct';else if(choice.letter===selected)choice.label.dataset.outcome='incorrect'}
     renderQuiz(explanationBody,q.explanation,path);explanation.hidden=false;explanation.open=true;updateSummary();
    };
-   reflectSaved();controls.append(check,mark);card.dataset.questionKey=practiceKey(q);card.append(fieldset,controls,feedback,explanation);
+   reflectSaved();controls.append(check,mark);card.dataset.questionKey=practiceKey(q);collectionTiming.enable(card,row);card.append(fieldset,controls,feedback,explanation);
   }else{
    card.append(node('p',row.mode==='source'?'Read-only source question · not scored':row.mode==='failure'?'This source could not load. Open the original or retry.':'Additional original source content · not scored','unified-pyq-readonly muted'));
    if(row.mode==='source')card.append(row.card);
@@ -379,8 +398,8 @@ async function unifiedPyqDirectory(p,content,files){
   if(!matching.length)list.append(node('p','No questions match these filters. Try another exam, year or topic.','muted'));
   updateSummary();
  }
- function draw(){matching=matchingRows();shown=0;list.replaceChildren();appendPage()}
- search.addEventListener('input',draw);for(const select of [exam,year,evidence,practice])select.addEventListener('change',draw);more.onclick=appendPage;document.addEventListener('study-progress-change',updateSummary);
+ function draw(){matching=matchingRows();shown=0;list.replaceChildren();appendPage();collectionTiming.refresh()}
+ search.addEventListener('input',draw);for(const select of [exam,year,evidence,practice])select.addEventListener('change',draw);more.onclick=()=>{appendPage();collectionTiming.refresh()};document.addEventListener('study-progress-change',updateSummary);
  draw();return true;
 }
 

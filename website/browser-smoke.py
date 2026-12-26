@@ -803,6 +803,7 @@ try:
         path=interactive.get_attribute("data-source-path")
         key=interactive.get_attribute("data-question-key")
         backup=page.evaluate("()=>localStorage.getItem(routineKey)")
+        timing_before=page.evaluate('([p,k])=>readQuestionTimings(p,k).map(r=>questionTimingKey(r))',[path,key])
         try:
             info=page.evaluate("""async([p,k])=>{const items=parseBank(await read(p)).items,q=items.find(x=>practiceKey(x)===k),other=items.find(x=>practiceKey(x)!==k);const d=emptyRoutine();if(other)updateRoutine(d,p,items,{[other.id]:other.key});localStorage.setItem(routineKey,JSON.stringify(d));return {key:q.key,other:other?practiceKey(other):null,total:items.length}}""",[path,key])
             assert info["total"]>=2, "Expected a real multi-question source"
@@ -811,8 +812,11 @@ try:
             interactive.get_by_role("button",name="Check answer").click()
             expect(interactive).to_have_attribute("data-outcome","correct")
             expect(interactive.locator(".unified-pyq-explanation")).to_be_visible()
+            timing_new=page.evaluate("""([p,k,before])=>readQuestionTimings(p,k).filter(r=>!before.includes(questionTimingKey(r)))""",[path,key,timing_before])
+            assert len(timing_new)==1 and timing_new[0]["mode"]=="pyq" and timing_new[0]["outcome"]=="correct" and timing_new[0]["durationMs"] is not None, timing_new
             assert page.evaluate("""([p,k,other,total,folder])=>{const d=loadRoutine(),b=d.banks[p];return b.total===total&&b.questions[k].right&&(!other||b.questions[other].right)&&!d.banks[folder]}""",[path,key,info["other"],info["total"],pyq_folder])
         finally:
+            page.evaluate('([p,k,before])=>{for(const r of readQuestionTimings(p,k))if(!before.includes(questionTimingKey(r)))localStorage.removeItem(questionTimingKey(r))}',[path,key,timing_before])
             page.evaluate("""v=>{if(v===null)localStorage.removeItem(routineKey);else localStorage.setItem(routineKey,v);document.dispatchEvent(new CustomEvent('study-progress-change'))}""",backup)
         no_overflow(page)
         # Exact direct source URLs remain functional and provide a single-route return.
