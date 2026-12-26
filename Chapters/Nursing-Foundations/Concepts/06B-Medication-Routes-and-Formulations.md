@@ -6,19 +6,19 @@
 
 ## 🟠 Oral formulations
 
-🟠 **HIGH YIELD.** Route means drug body mein kis pathway se diya jaata hai. Formulation means drug ka physical preparation aur delivery design, e.g. tablet, suspension, capsule or patch. Same active ingredient hone se formulations interchangeable nahi ho jaati.
+🟠 **HIGH YIELD.** Route means the pathway by which a drug is given to the body. Formulation refers to its physical preparation and delivery design, such as a tablet, suspension, capsule or patch. Different formulations of the same active ingredient are not automatically interchangeable.
 
 | Formulation | Practical nursing reasoning |
 |---|---|
-| Immediate release | Drug relatively promptly release hota hai. Dose schedule formulation-dependent hai. |
-| Modified release (MR, SR, XL, LA) | Extended delivery design. Crushing can change release and cause excessive early exposure. Product-specific instructions verify karo. |
-| Enteric coated | Stomach mein release delay karne ke liye coating hoti hai. Crushing generally defeats its purpose. |
-| Orally disintegrating tablet | Mouth mein disintegrate hoti hai, but absorption necessarily sublingual nahi. Instructions follow karo. |
+| Immediate release | The drug is released relatively promptly. Dose timing depends on the formulation. |
+| Modified release (MR, SR, XL, LA) | Designed for extended drug delivery. Crushing can change release and cause excessive early exposure. Check product-specific instructions. |
+| Enteric coated | Has a coating to delay release in the stomach. Crushing generally defeats this purpose. |
+| Orally disintegrating tablet | Breaks down in the mouth, but is not necessarily absorbed under the tongue. Follow product instructions. |
 | Sublingual or buccal | Intended mucosal absorption, swallowing can alter effect. |
-| Suspension | Label ke according resuspend before measuring so drug particles evenly distributed hon. |
-| Effervescent | Specified water volume mein dissolve karke administer karo. Sodium and fluid restrictions consider karo. |
+| Suspension | Resuspend according to the label before measuring, so drug particles are evenly distributed. |
+| Effervescent | Dissolve in the specified volume of water before administering. Consider sodium and fluid restrictions. |
 
-Dysphagia mein liquid automatically safer nahi. Thin liquid bhi aspiration risk create kar sakti hai. Swallowing plan aur pharmacy advice ke according suitable formulation choose karo. Tablet splitting ke liye score line alone sufficient nahi. Some capsules open karna allowed hota hai but granules chew or crush nahi kar sakte. Hazardous drugs manipulate karne se staff exposure ho sakta hai, pharmacy-approved handling required. Oral liquid accurately measure karne ke liye graduated oral syringe use karo. Household spoon reliable nahi hai.
+For dysphagia, a liquid is not automatically safer because thin liquids can also pose an aspiration risk. Choose a suitable formulation according to the swallowing plan and pharmacist's advice. A score line alone is not enough to establish whether a tablet can be split. Some capsules may be opened but their granules must not be chewed or crushed. Manipulating hazardous medicines may expose staff, so use pharmacy-approved handling. Measure oral liquids accurately with a graduated oral syringe, not a household spoon.
 
 [Q1–8](../MCQs/06B-Medication-Routes-and-Formulations-25-MCQs.md#q1-a-patient-with-newly-assessed-dysphagia-can-safely-swallow-only-prescribed-thickened-fluids-a-thin-liquid-medicine-is-available-what-should-the-nurse-do).
 
@@ -26,7 +26,7 @@ Dysphagia mein liquid automatically safer nahi. Thin liquid bhi aspiration risk 
 
 ## 🔴 Enteral tube safety
 
-🔴 **MOST IMPORTANT.** Tube tip location (gastric vs jejunal), tube patency, drug absorption site, formulation and feed interaction check karo. Tube placement verification prescribed protocol se karo. Drug enteral tube ke liye unsuitable ho toh alternative route ya formulation authorized clinician and pharmacist se arrange karo.
+🔴 **MOST IMPORTANT.** Check the tube tip location (gastric or jejunal), patency, drug absorption site, formulation and interactions with feeds. Verify tube placement using the prescribed protocol. If a drug is unsuitable for enteral tube administration, arrange an authorized alternative route or formulation with the clinician and pharmacist.
 
 ```mermaid
 flowchart TD
@@ -38,7 +38,7 @@ flowchart TD
  F --> G[Restart feed per drug-specific plan and document]
 ```
 
-Separate medicines, prescribed water type and volume, enteral-specific syringe use karo. Feed container mein medicine mix karna dose delivery uncertain bana sakta hai. Fluid restriction mein flush omit mat karo, safe individual volume agree karke intake record karo. Resistance ho toh force mat karo. Blockage protocol follow karo. Feed break drug-specific hota hai, every drug ke liye long break necessary nahi. Enteral and IV connector incompatibility wrong-route errors prevent karne ke liye useful design barrier hai.
+Give medicines separately using the prescribed water type and volume and an enteral-specific syringe. Mixing medicine in the feed container may make dose delivery uncertain. With fluid restriction, do not omit flushing; agree a safe individual volume and record intake. Do not use force when there is resistance. Follow the blockage protocol. Feed interruptions depend on the medicine, and a long break is not needed for every drug. Non-interchangeable enteral and IV connectors provide a design barrier against wrong-route errors.
 
 [Q9–14](../MCQs/06B-Medication-Routes-and-Formulations-25-MCQs.md#q9-a-patient-with-a-feeding-tube-is-prescribed-a-drug-absorbed-mainly-in-the-stomach-or-proximal-intestine-the-tube-terminates-in-the-jejunum-what-is-appropriate).
 
@@ -48,9 +48,9 @@ Separate medicines, prescribed water type and volume, enteral-specific syringe u
 
 🟠 **HIGH YIELD.**
 
-Topical application usually local treatment target karti hai, but systemic absorption possible hai. Inunction means medicine ko prescribed way mein skin par rub karna. Transdermal system skin ke through sustained systemic delivery ke liye designed ho sakta hai. Local cream aur systemic patch automatically interchangeable nahi.
+Topical treatment usually targets a local effect, but systemic absorption can occur. Inunction means rubbing medicine into the skin in the prescribed way. A transdermal system may be designed to provide sustained systemic delivery through the skin. A local cream and a systemic patch are not automatically interchangeable.
 
-Patch ke product-specific instructions check karo: site, skin condition, replacement schedule, old patch removal, disposal, external heat, MRI compatibility and detachment. Fentanyl patch par external heat avoid karo because increased absorption overdose risk cause kar sakti hai. Patch cut karna routine safe practice nahi. MRI mein some patches metal-containing hote hain, specific product and MRI team se removal/replacement plan confirm karo. Used patch mein residual medicine ho sakti hai, children and pets se safely away dispose karo. Detachment ke liye extra patch automatically mat apply karo.
+Check product-specific patch instructions: site, skin condition, replacement timing, removal of the old patch, disposal, external heat, MRI compatibility and detachment. Avoid external heat on a fentanyl patch because increased absorption can cause overdose. Cutting patches is not routinely safe. Some patches contain metal, so confirm the removal and replacement plan with product instructions and the MRI team. Used patches may contain residual medicine; dispose of them safely away from children and pets. Do not automatically apply an extra patch when one detaches.
 
 [Q15–20](../MCQs/06B-Medication-Routes-and-Formulations-25-MCQs.md#q15-a-patient-prescribed-a-topical-cream-for-a-small-skin-lesion-asks-whether-a-transdermal-patch-can-replace-it-which-response-is-appropriate).
 
@@ -60,7 +60,7 @@ Patch ke product-specific instructions check karo: site, skin condition, replace
 
 🟠 **HIGH YIELD.**
 
-Oral medicine ka food timing drug-specific hai. Vomiting after administration mein absorbed dose uncertain ho sakti hai. Full dose automatically repeat mat karo, timing and formulation review karke authorized decision lo. Rectal administration mein indication, product and patient-specific contraindications check karo. Oral to parenteral conversion mein dose same hona necessary nahi because absorption and first-pass metabolism vary karte hain. Prescriber and pharmacist conversion verify karte hain.
+Food timing for oral medicines depends on the drug. After vomiting, the amount already absorbed may be uncertain. Do not automatically repeat the full dose; review timing and formulation and obtain an authorized decision. For rectal administration, check indication, product and individual contraindications. Oral-to-parenteral conversion may require a different dose because absorption and first-pass metabolism vary. The prescriber and pharmacist should verify conversions.
 
 [Q21–25](../MCQs/06B-Medication-Routes-and-Formulations-25-MCQs.md#q21-a-patient-takes-a-medicine-whose-label-requires-administration-on-an-empty-stomach-which-action-best-supports-effectiveness).
 

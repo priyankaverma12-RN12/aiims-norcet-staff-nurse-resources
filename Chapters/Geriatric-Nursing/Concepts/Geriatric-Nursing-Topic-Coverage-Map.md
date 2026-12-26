@@ -16,19 +16,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Delirium
 
-Delirium brain function ka sudden change hai jo infection, medicine ya metabolic problem se trigger ho sakta hai. Attention fluctuate kar sakti hai. Nurse underlying cause aur safety urgently assess karti hai.
+Delirium is a sudden change in brain function that may be triggered by infection, medicines or metabolic problems. Attention can fluctuate. Promptly assess the underlying cause and the patient's safety.
 
 ### Falls
 
-Dawai se BP khade hone par gir sakta hai. Nurse lying-standing BP safely check karti hai aur medicine review arrange karti hai. Falls ko prevent karne ke practical steps bhi chahiye.
+Medicines may cause blood pressure to fall when the patient stands. Safely check lying and standing BP and arrange a medication review. Practical steps to prevent falls are also needed.
 
 ### Polypharmacy
 
-Polypharmacy ka matlab kai medicines lena hai. Medicines aapas mein interact kar sakti hain. Complete list banane se duplication aur unsafe combinations identify karne mein help milti hai.
+Polypharmacy means taking multiple medicines. They can interact with one another. Making a complete medication list helps identify duplicate treatment and unsafe combinations.
 
 ### Function
 
-Activities of daily living mein bathing, dressing, toileting aur feeding jaise kaam aate hain. Nurse dekhti hai ki patient kaunsa kaam khud kar sakta hai aur kahan help chahiye.
+Activities of daily living include bathing, dressing, toileting and feeding. Assess what the patient can do independently and where help is needed.
 
 ## Sources
 

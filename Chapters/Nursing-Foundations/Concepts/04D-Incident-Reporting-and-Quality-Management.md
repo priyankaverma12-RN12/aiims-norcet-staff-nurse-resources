@@ -10,18 +10,18 @@
 **YouTube MCQ practice: verification pending.** [Supplementary Level Up RN lesson and quiz](https://leveluprn.com/blogs/fundamentals-of-nursing/7-quality-improvement-patient-safety-events-incident-reporting) — publisher transcript and 08:48 quiz chapter available. Direct YouTube watch URL and specific question verification pending. Existing DSSSB reported concept source reopened.
 <!-- /job4-metadata -->
 
-Patient safety incident ka matlab care se juda aisa event ya circumstance hai jisse patient ko unnecessary harm ho sakta tha ya ho chuka hai. Dekho, har safety problem mein patient ko injury hona zaruri nahi hai. WHO terminology mein hum yeh dekhte hain ki hazard pehle hi pakda gaya, incident patient tak pahuncha ya nahi aur usse koi harm hua ya nahi. Neeche ke examples se in categories ka difference samjho:
+A patient safety incident is an event or circumstance related to care that could have caused or did cause unnecessary harm. Safety problems do not always injure patients. WHO terminology distinguishes whether a hazard was identified before an incident, whether an incident reached the patient and whether harm occurred. The following examples explain these categories:
 
 | Category | Meaning | Example |
 |---|---|---|
-| Unsafe condition | Incident hone se pehle hi hazard identify ho jaata hai. | Staff ko ek faulty trolley milti hai jise abhi use nahi kiya gaya tha. |
-| Near miss | Incident patient tak nahi pahunchta hai. | Galat sample ko use karne se pehle hi pakad liya jaata hai. |
-| No-harm incident | Incident patient tak pahunchta hai lekin koi discernible harm nahi milta hai. | Patient ko unintended dose milti hai, lekin abhi tak koi injury detect nahi hui hai. |
-| Harmful incident | Care se related event ki wajah se patient ko harm hota hai. | Galat treatment ki wajah se patient ko injury ho jaati hai. |
+| Unsafe condition | A hazard is identified before an incident occurs. | Staff find a faulty trolley that has not yet been used. |
+| Near miss | The incident does not reach the patient. | An incorrect sample is detected before use. |
+| No-harm incident | An incident reaches the patient but no discernible harm is found. | A patient receives an unintended dose but no injury has yet been detected. |
+| Harmful incident | An event related to care harms a patient. | Incorrect treatment causes injury to the patient. |
 
-Alag reporting frameworks mein near miss ka meaning thoda broader ho sakta hai. Isliye exam mein agar framework specify kiya hai, toh uski definition ke hisaab se answer do. Agar incident mein abhi harm nahi dikha hai, tab bhi monitoring aur applicable reporting ki zarurat khatam nahi hoti. Adverse event, yaani care ke saath juda harmful event, preventable error ke bina bhi ho sakta hai. Sirf outcome dekhkar yeh decide nahi kiya ja sakta ki negligence hui thi ya event prevent kiya ja sakta tha.
+Some reporting frameworks use a broader meaning of near miss. If an exam specifies a framework, follow that definition. Even when harm is not yet evident, applicable reporting and monitoring may still be needed. An adverse event is a harmful event related to care and may occur without a preventable error. The outcome alone does not establish negligence or preventability.
 
-Sentinel event safety incidents ki ek particularly serious category hai. Is category ko decide karne ke liye current applicable accreditation aur hospital ki definitions dekhni hoti hain. Agar illness ke natural course se unrelated death, severe harm ya permanent harm hota hai, toh event criteria meet kar sakta hai. Kuch specified events harm na hone par bhi sentinel event qualify kar sakte hain. Isliye har fall ko automatically sentinel event nahi kaha jaata.
+A sentinel event is a particularly serious category of patient safety incident. Apply current relevant accreditation and hospital definitions. Death, severe harm or permanent harm unrelated to the natural course of illness may meet criteria. Some specified events can qualify even without harm. Not every fall is automatically a sentinel event.
 
 [MCQs Q1–5](../MCQs/04D-Incident-Reporting-and-Quality-Management-26-MCQs.md). [🔵 DSSSB Nursing Officer 28 August 2019 Shift 3 — reported concept](../Previous-Year-Questions/04D-Incident-Quality-Reported-Evidence.md).
 
@@ -33,7 +33,7 @@ Sentinel event safety incidents ki ek particularly serious category hai. Is cate
 **YouTube MCQ practice: verification pending** — specific just-culture questions not confirmed. Existing teaching links below are separate.
 <!-- /job4-metadata -->
 
-Jab koi incident ho, toh nurse ki first priority patient ki care hoti hai. Nurse patient ko assess karti hai, zarurat ke hisaab se stabilize karti hai, appropriate clinician aur supervisor ko inform karti hai aur clinical risk ke mutabik monitoring karti hai. Uske baad required safety reporting complete ki jaati hai. Clinical record mein actual event, assessment findings, interventions, kisko inform kiya aur patient ka response document hota hai. Separate incident report institutional policy ke hisaab se complete ki jaati hai. Yeh report clinical care documentation ki jagah nahi leti. Nurse observed facts aur assumptions ko alag rakhti hai aur existing records preserve karti hai. Baad mein information chhupana ya falsify karna sahi nahi hai. Jo facts establish ho chuke hain, unhe appropriate disclosure process se honestly communicate kiya jaata hai.
+When an incident occurs, the first priority is patient care. Assess the patient, stabilize when needed, inform the appropriate clinician and supervisor, and monitor according to clinical risk. Then complete required safety reporting. Document actual events, findings, interventions, who was informed and the patient's response in the clinical record. Complete a separate incident report according to institutional policy; it does not replace clinical documentation. Separate observed facts from assumptions, preserve existing records and do not hide or falsify information. Communicate established facts honestly through the appropriate disclosure process.
 
 ```mermaid
 flowchart TD
@@ -46,7 +46,7 @@ flowchart TD
  G --> H[Reassess and improve]
 ```
 
-Just culture ka matlab hai fair accountability aur system ki problems se seekhna. Iska matlab yeh nahi hai ki kisi ko apne actions ke liye kabhi accountable nahi maana jaayega. Anjaane mein hui error, risky shortcut aur reckless behavior ko review karte samay situation aur person ke choices dono dekhe jaate hain, taaki response proportionate ho. Sirf incident reports ki sankhya se actual harm incidence prove nahi hota. Jab staff ka reporting system par trust badhta hai, toh zyada incidents report ho sakte hain. Isliye confidentiality, timely feedback aur corrective actions ko track karna bhi zaruri hai.
+A just culture means fair accountability and learning from system problems. It does not mean that nobody is accountable for their actions. Review unintentional errors, risky shortcuts and reckless behavior in the context of circumstances and individual choices so that the response is proportionate. The number of incident reports alone does not establish true harm incidence. Reporting may increase when staff trust the system more. Confidentiality, timely feedback and tracking corrective actions also matter.
 
 [MCQs Q6–12](../MCQs/04D-Incident-Reporting-and-Quality-Management-26-MCQs.md).
 
@@ -60,12 +60,12 @@ Just culture ka matlab hai fair accountability aur system ki problems se seekhna
 
 | Method | Purpose |
 |---|---|
-| RCA | Root Cause Analysis mein event hone ke baad usmein contribute karne wale factors ko systematically investigate kiya jaata hai. |
-| FMEA | Failure Mode and Effects Analysis mein event hone se pehle process ke possible failures identify kiye jaate hain aur unki priority decide ki jaati hai. |
-| Fishbone diagram | Team possible causes ko categories mein organize karti hai, taaki investigation systematic ho. |
-| Pareto chart | Team problem categories ko unki frequency ke hisaab se rank karti hai. |
+| RCA | Root Cause Analysis systematically investigates contributing factors after an event. |
+| FMEA | Failure Mode and Effects Analysis identifies possible process failures before events occur and prioritizes them. |
+| Fishbone diagram | Organize possible causes into categories for a systematic investigation. |
+| Pareto chart | Rank problem categories according to their frequency. |
 
-Example: maan lo do alag systems ke connectors physically fit ho gaye, jabki unhe aapas mein connect nahi karna chahiye tha. Is wajah se wrong connection hua. Sirf nurse ko yaad dilana comparatively weak corrective action hai, kyunki future mein kisi aur se bhi wahi galti ho sakti hai. Agar approved design change galat connection ko physically prevent karta hai, toh staff ko sirf memory par depend nahi rehna padta. Intervention implement karne se pehle usko validate karna aur baad mein unintended consequences monitor karna zaruri hai. RCA sirf meeting karke khatam nahi hota. Corrective action ke liye responsible person assign hona chahiye aur result evaluate kiya jaana chahiye.
+For example, suppose connectors from two different systems physically fit together even though they should not connect, causing a wrong connection. Simply reminding nurses is a relatively weak corrective action because someone else could make the same mistake later. An approved design change that physically prevents the incorrect connection reduces reliance on memory. Validate the intervention before implementation and monitor unintended consequences afterward. RCA is not complete after a meeting alone; assign responsibility for corrective actions and evaluate results.
 
 [MCQs Q13–16](../MCQs/04D-Incident-Reporting-and-Quality-Management-26-MCQs.md).
 
@@ -79,16 +79,16 @@ Example: maan lo do alag systems ke connectors physically fit ho gaye, jabki unh
 **YouTube MCQ practice: verification pending** — specific PDSA and audit-measurement question videos not established. [Related MCQs](../MCQs/04D-Incident-Reporting-and-Quality-Management-26-MCQs.md).
 <!-- /job4-metadata -->
 
-PDSA = Plan, Do, Study, Act. Plan mein team aim aur prediction decide karti hai. Do mein proposed change ko small scale par test karti hai. Study mein actual data ko prediction se compare karti hai. Act mein result ke hisaab se change adopt, adapt ya abandon kiya jaata hai aur zarurat par dobara test hota hai. Audit cycle mein actual practice ko defined standard se compare kiya jaata hai, zaruri change implement hota hai aur phir re-audit karke dekha jaata hai ki practice improve hui ya nahi.
+PDSA = Plan, Do, Study, Act. In Plan, decide the aim and prediction. In Do, test the proposed change on a small scale. In Study, compare actual data with the prediction. In Act, adopt, adapt or abandon the change according to the result and retest if needed. In an audit cycle, compare actual practice with a defined standard, implement needed changes and repeat the audit to see whether practice improved.
 
 | Measure | Example |
 |---|---|
-| Structure | Team dekhti hai ki functioning emergency equipment available hai ya nahi. |
-| Process | Team measure karti hai ki eligible patients mein se kitne patients ko required assessment mila. |
-| Outcome | Team care-related injury rate measure karti hai. |
-| Balancing | Urgent-care process badalne ke baad team routine-care waiting time bhi measure karti hai, taaki doosre patients par possible adverse effect samajh aaye. |
+| Structure | Check whether functioning emergency equipment is available. |
+| Process | Measure how many eligible patients received the required assessment. |
+| Outcome | Measure the rate of care-related injury. |
+| Balancing | After changing an urgent-care process, also measure routine-care waiting time to understand possible adverse effects on other patients. |
 
-Compliance = compliant eligible cases / total eligible cases × 100. Example: agar 90 eligible cases mein 72 cases standard follow karte hain, toh 72/90 × 100 = 80% compliance hogi. Agar compliance 60% se 75% ho jaaye, toh difference 15 percentage points hai. Relative increase (75 − 60)/60 × 100 = 25% hai. Dono calculations ka meaning alag hai. Rates compare karte samay same definitions aur meaningful denominators use karo. Patient case mix aur reporting completeness ko bhi dhyan mein rakho. Quality assurance mein standards follow ho rahe hain ya nahi, yeh check kiya jaata hai. Quality improvement mein changes test karke unka effect evaluate kiya jaata hai. Detailed management statistics is starter topic ke scope se bahar hain.
+Compliance = compliant eligible cases / total eligible cases × 100. For example, if 72 of 90 eligible cases meet the standard, compliance is 72/90 × 100 = 80%. A rise from 60% to 75% is 15 percentage points. The relative increase is (75 − 60)/60 × 100 = 25%. These calculations have different meanings. Use consistent definitions and meaningful denominators when comparing rates. Consider patient case mix and completeness of reporting. Quality assurance checks whether standards are followed, while quality improvement tests changes and evaluates their effect. Detailed management statistics are outside this starter topic.
 
 [MCQs Q17–26](../MCQs/04D-Incident-Reporting-and-Quality-Management-26-MCQs.md).
 

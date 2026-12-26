@@ -16,19 +16,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Learning
 
-Jab patient procedure khud karke dikhata hai, toh nurse dekh sakti hai ki skill sahi seekhi ya nahi. Isko return demonstration kehte hain.
+When a patient performs a procedure themselves, the nurse can check whether the skill was learned correctly. This is called a return demonstration.
 
 ### Coping
 
-Jab patient ko surgery ka darr hota hai, toh pehle uski baat sunna helpful hai. Nurse simple information dekar uncertainty kam kar sakti hai aur support arrange kar sakti hai.
+If a patient is afraid of surgery, listen to their concerns first. Simple explanations may reduce uncertainty, and appropriate support can be arranged.
 
 ### Social determinants
 
-Health care tak pahunch paisa aur transport se affect ho sakti hai. Nurse reason samajhkar practical follow-up option dhoondhti hai. Isse patient ko blame kiye bina care improve hoti hai.
+Money and transportation can affect access to healthcare. Understand the barrier and look for a practical follow-up option. This helps improve care without blaming the patient.
 
 ### Culture and communication
 
-Consent tab meaningful hota hai jab patient information samjhe. Qualified interpreter aur teach-back understanding confirm karne mein madad karte hain.
+Consent is meaningful when the patient understands the information. A qualified interpreter and teach-back can help confirm understanding.
 
 ## Sources
 

@@ -6,11 +6,11 @@
 
 ## 🔴 High-alert and LASA
 
-🔴 **MOST IMPORTANT.** Medication safety sirf medicine dene ka skill nahi hai. Prescribing se dispensing, administration aur monitoring tak multiple barriers chahiye. High-alert medicine ka meaning hai error hone par serious harm ka increased risk. Error frequency necessarily higher nahi hoti. Examples include insulin, concentrated electrolytes, selected opioids and anticoagulants. Non-oncology methotrexate ke weekly regimen ko accidental daily order mein change karna serious toxicity cause kar sakta hai. Schedule discrepancy urgently clarify karo, independently change mat karo.
+🔴 **MOST IMPORTANT.** Medication safety includes much more than giving a medicine. Safety checks are needed from prescribing through dispensing, administration and monitoring. A high-alert medicine carries an increased risk of serious harm if an error occurs, but errors are not necessarily more frequent. Examples include insulin, concentrated electrolytes, selected opioids and anticoagulants. Accidentally changing a non-oncology weekly methotrexate regimen to daily can cause serious toxicity. Urgently clarify a schedule discrepancy rather than independently changing it.
 
-LASA = look-alike, sound-alike. Similar cartons, names, strengths and dosage forms confuse kar sakte hain. Complete generic name, formulation and strength compare karo. Tall Man lettering similar names ke distinguishing letters emphasize karti hai, full label check replace nahi karti. Pharmacy separation, restricted stock and standardized products as appropriate improve system safety.
+LASA means look-alike, sound-alike. Similar cartons, names, strengths and formulations can cause confusion. Compare the complete generic name, formulation and strength. Tall Man lettering emphasizes the different letters in similar names but does not replace verification of the full label. Pharmacy separation, restricted stock and standardized products may improve system safety where appropriate.
 
-Independent double check mein second clinician first clinician ka answer pehle copy nahi karta. Authorized protocol ke mutabik order, product, concentration, dose calculation and patient-specific parameters separately verify karta hai. Dono results compare karke discrepancy resolve karo. Selected high-risk medicines ke liye double check important layer hai, system design aur individual verification bhi required hain.
+In an independent double check, the second clinician does not first copy the initial clinician's answer. According to authorized protocol, they independently verify the order, product, concentration, dose calculation and patient-specific parameters. Compare the results and resolve discrepancies. A double check is an important layer for selected high-risk medicines, alongside safe systems and individual verification.
 
 [MCQ Q1–8](../MCQs/06A-Medication-Verification-and-Error-Prevention-22-MCQs.md#q1-a-prescription-for-a-patient-with-rheumatoid-arthritis-lists-oral-methotrexate-daily-but-the-previous-verified-regimen-was-once-weekly-what-should-the-nurse-do-before-the-next-dose).
 
@@ -27,11 +27,11 @@ Independent double check mein second clinician first clinician ka answer pehle c
 | Right dose | Current order, relevant clinical parameters and calculation |
 | Right route | Confirm prescribed delivery method and suitable formulation |
 | Right time | Prescribed schedule and clinically relevant timing |
-| Right documentation | Actual administration promptly record karo |
+| Right documentation | Promptly record the actual administration. |
 
-Additional rights include reason, assessment, education, response and refusal in different teaching frameworks. Fixed count ko universally identical mat samjho. Medication label ko MAR se multiple appropriate steps par compare karo, including before administration at bedside. Allergy history and prior reactions verify karo. Barcode technology extra barrier hai, human verification replace nahi karti. Cabinet screen correct hone par bhi physical product wrong ho sakta hai. Scan mismatch or unreadable code mein authorized exception procedure use karo. Dummy barcode ya spare wristband se bypass unsafe hai.
+Other rights include reason, assessment, education, response and refusal in different teaching frameworks. The number of rights is not identical in all systems. Compare the medication label with the medication administration record (MAR) at appropriate steps, including before bedside administration. Verify allergy history and previous reactions. Barcode systems add a safety check but do not replace human verification. The physical product may be wrong even if the cabinet screen is correct. For a barcode mismatch or unreadable code, follow the authorized exception procedure. Do not bypass checks using a dummy barcode or spare wristband.
 
-Interruption ke baad uncertainty ho toh known safe point se recheck karo. Unidentifiable prepared syringe administer mat karo. Ambiguous order clarify karo. Decimal notation: 0.5 mg not .5 mg, 5 mg not 5.0 mg. Route or frequency guess mat karo.
+If uncertainty follows an interruption, restart verification from a known safe point. Do not administer an unidentifiable prepared syringe. Clarify ambiguous orders. For decimal notation, write 0.5 mg, not .5 mg; and 5 mg, not 5.0 mg. Do not guess the route or frequency.
 
 ```mermaid
 flowchart TD
@@ -52,9 +52,9 @@ flowchart TD
 
 🟠 **HIGH YIELD.**
 
-Admission, transfer and discharge par current medicine list ko intended orders ke saath compare karo. Prescription drugs, OTC products, supplements, active ingredient, strength, dose, timing and recent changes collect karo. Different brands same ingredient contain kar sakte hain. Previous drug stopped hai ya continue karni hai, authorized plan clarify karo. Patient's report useful hai but appropriate sources se verify karo.
+At admission, transfer and discharge, compare the current medication list with the intended orders. Collect prescription medicines, over-the-counter products, supplements, active ingredients, strengths, doses, timing and recent changes. Different brands may contain the same ingredient. Clarify with the authorized plan whether a previous drug was stopped or must continue. The patient's report is useful but verify it with appropriate sources.
 
-Pediatric weight-based dosing mein current measured kg weight and drug-specific limits essential hain. Renal function change relevant drug dose review require kar sakta hai. Nurse independently universal half-dose formula apply nahi karti. Patient says tablet different hai toh verify before administration. Uncertain prior dose mein repeat dose automatically mat do. Actual administration verify karo, clinical status assess karo and time-critical medicine decision promptly clarify karo.
+For pediatric weight-based dosing, use the current measured weight in kilograms and drug-specific limits. Kidney function changes may require review of relevant doses. Do not independently apply a universal half-dose formula. If a patient says a tablet looks different, verify it before administration. If a prior dose is uncertain, do not automatically repeat it. Confirm actual administration, assess clinical status and promptly clarify decisions about time-critical medicines.
 
 [MCQ Q14–20](../MCQs/06A-Medication-Verification-and-Error-Prevention-22-MCQs.md#q14-a-patient-receives-a-new-prescription-for-a-medicine-also-present-in-the-home-list-under-a-different-brand-name-which-verification-prevents-unintended-duplication).
 
@@ -64,7 +64,7 @@ Pediatric weight-based dosing mein current measured kg weight and drug-specific 
 
 🟠 **HIGH YIELD.**
 
-Barcode audit mein scanner count ya alert dismiss speed se zyada actual bedside verification and resolved alerts matter karte hain. Electronic order discontinuation unclear ho toh old printed list se dose mat do. Current authorization clarify karo. Discrepancy ko report and correct karo. Existing incident classification and response remain covered in Group 04D.
+Barcode audits should focus on actual bedside verification and how alerts are resolved, not just the number of scanners or speed of dismissing alerts. If an electronic discontinuation order is unclear, do not administer from an old printed list. Clarify current authorization. Report and correct the discrepancy. Existing incident classification and response are covered in Group 04D.
 
 [MCQ Q21–22](../MCQs/06A-Medication-Verification-and-Error-Prevention-22-MCQs.md#q21-a-ward-audits-barcode-use-and-discovers-staff-scan-medication-labels-but-frequently-bypass-alerts-which-outcome-best-measures-improvement).
 

@@ -19,19 +19,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Therapeutic communication
 
-Hallucination mein patient ko aisi awaaz sunai de sakti hai jo bahar actually nahi hai. Nurse patient ki feeling respect karti hai aur safety assess karti hai, lekin awaaz ko real confirm nahi karti.
+During a hallucination, a patient may hear a voice that is not present externally. Respect the patient's feelings and assess safety without confirming that the voice is real.
 
 ### Suicide safety
 
-Jab patient immediate plan batata hai, toh safety priority ban jaati hai. Nurse patient ko safe environment mein rakhti hai aur urgent mental health team assessment arrange karti hai.
+When a patient reports an immediate plan to harm themselves, safety becomes the priority. Maintain a safe environment and arrange urgent mental health team assessment.
 
 ### Psychotropic drugs
 
-Antipsychotic medicine se rare severe reaction ho sakti hai. Fever, muscle rigidity aur confusion neuroleptic malignant syndrome ke clues hain. Emergency medical assessment chahiye.
+Antipsychotic medicine can rarely cause a severe reaction. Fever, muscle rigidity and confusion may indicate neuroleptic malignant syndrome. Obtain emergency medical assessment.
 
 ### Substance withdrawal
 
-Alcohol ke lambe use ke baad body uske effect ki aadat bana leti hai. Achanak stop karne par nervous system overactive ho sakta hai. Severe withdrawal seizures aur delirium tak ja sakti hai, isliye urgent protocol chahiye.
+After long-term alcohol use, the body may adapt to its effects. Suddenly stopping can cause overactivity of the nervous system. Severe withdrawal may cause seizures or delirium and requires urgent care according to protocol.
 
 ## Sources
 [Indian Nursing Council curriculum](https://thc.nic.in/Central%20Governmental%20Regulations/Indian%20Nursing%20Council%20%28Revised%20Regulations%20and%20Curriculum%20For%20B.Sc.%28Nursing%29%20%28Program%29%20Regulations%2C2020..pdf) · [AIIMS NORCET 10 official notice](https://www.aiimsraipur.edu.in/upload/vacancies/69a2c1a491171_Advertisement%20for%20NORCET%2010.pdf) · [NORCET 11 notice copy](https://dshelpingforever.co.in/wp-content/uploads/2026/07/AIIMS-NORCET-11-Recruitment-2026-Notification-PDF.pdf) · [OpenStax nursing textbooks](https://www2.openstax.org/nursing-2026)
@@ -41,7 +41,7 @@ Alcohol ke lambe use ke baad body uske effect ki aadat bana leti hai. Achanak st
 
 ## Complete chapter working coverage register — 28 November 2026
 
-Ye working map Mental Health Nursing I/II ke B.Sc. Nursing regulation outline aur nursing recruitment needs se banaya gaya hai. Ye official exam weightage nahi hai. Har meaningful topic mein detailed theory, 30–40 original questions, separately researched historical questions aur teaching/practice video evidence ki zarurat hai. GNM, PB B.Sc. aur current recruitment notices ka detailed crosswalk pending hai. Har group ke individual topics ko alag check karna hai.
+This working map is based on the B.Sc. Nursing regulation outline for Mental Health Nursing I/II and nursing recruitment needs. It is not official exam weightage. Each meaningful topic needs detailed theory, 30–40 original questions, separately researched historical questions and teaching and practice video evidence. A detailed crosswalk with GNM, PB B.Sc. and current recruitment notices is pending. Individual topics in each group should be checked separately.
 
 | Group | Topic scope | Editorial importance | Status |
 |---|---|---|---|

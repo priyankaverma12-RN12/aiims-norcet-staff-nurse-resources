@@ -16,19 +16,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Glaucoma
 
-Aankh ke andar fluid ka outflow block ho toh pressure achanak badh sakta hai. Severe pain aur halos ke saath vision ko permanent harm ho sakta hai. Emergency eye review chahiye.
+Blocked fluid drainage within the eye can cause a sudden increase in pressure. Severe pain and halos can be accompanied by a risk of permanent vision damage. Seek emergency eye review.
 
 ### Retinal detachment
 
-Retina aankh ke andar light ko signal mein badalti hai. Agar retina detach ho, toh flashes aur curtain jaisa shadow aa sakta hai. Jaldi treatment vision bachane mein help kar sakta hai.
+The retina changes light into signals inside the eye. If it detaches, the patient may see flashes or a curtain-like shadow. Prompt treatment may help preserve vision.
 
 ### Epistaxis
 
-Nose ki front vessels se bleeding ho toh soft part press karne se clot banne mein help milti hai. Aage jhukne se blood throat mein jaane ka risk kam hota hai.
+For bleeding from blood vessels at the front of the nose, pressing the soft part helps a clot form. Leaning forward reduces the risk of blood entering the throat.
 
 ### Post-tonsillectomy
 
-Tonsil ki surgery ke baad blood throat mein ja sakta hai aur child baar-baar swallow kar sakta hai. Pallor aur fast pulse blood loss ke clues hain. Nurse emergency review leti hai.
+After tonsil surgery, blood may flow into the throat and a child may swallow repeatedly. Pallor and a fast pulse can indicate blood loss. Seek emergency review.
 
 ## Sources
 

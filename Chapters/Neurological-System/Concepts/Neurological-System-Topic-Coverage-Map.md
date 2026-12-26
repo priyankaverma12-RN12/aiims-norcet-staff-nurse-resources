@@ -19,19 +19,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Stroke
 
-Stroke mein brain ke kisi part ko blood kam mil sakta hai ya bleeding ho sakti hai. Last known well ka time treatment options decide karne mein madad karta hai. Nurse emergency stroke pathway activate karti hai.
+During a stroke, part of the brain may have reduced blood supply or there may be bleeding. The time the patient was last known to be well helps determine treatment options. Activate the emergency stroke pathway.
 
 ### Seizures
 
-Seizure mein muscles bina control ke contract kar sakti hain. Nurse injury se bachati hai, time note karti hai aur saans assess karti hai. Muh mein kuch nahi daalna chahiye.
+During a seizure, muscles may contract without control. Protect the patient from injury, note the time and assess breathing. Do not put anything in the mouth.
 
 ### Raised intracranial pressure
 
-Skull ke andar pressure badhne par brainstem dab sakta hai. BP ka pattern, slow pulse aur irregular saans Cushing response ke clues hain. Is situation mein emergency escalation chahiye.
+When pressure rises inside the skull, the brainstem may be compressed. An altered BP pattern, slow pulse and irregular breathing may suggest the Cushing response. Escalate as an emergency.
 
 ### Neuromuscular disease
 
-Guillain-Barre mein nerves weak ho sakti hain aur breathing muscles bhi affect ho sakti hain. Vital capacity girna saans ki failure ka early clue hai. Nurse respiratory support ke liye jaldi help leti hai.
+In Guillain-Barré syndrome, the nerves may become weak and breathing muscles may also be affected. Falling vital capacity is an early sign of possible breathing failure. Seek help promptly for respiratory support.
 
 ## Sources
 

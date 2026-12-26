@@ -13,20 +13,20 @@
 - **C.** Ask the patient to take forced deep breaths during measurement
 - **D.** Use a smaller cuff to compensate
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Allow the recommended interval after tobacco use and a quiet rest before measuring**
 
-Cigarette peene ke turant baad nicotine sympathetic nervous system ko stimulate kar sakti hai. Iska matlab hai ki heart aur blood vessels ka response kuch samay ke liye badal sakta hai aur BP temporarily rise ho sakta hai. Agar patient stable hai aur routine BP check ke liye aaya hai, toh smoking, caffeine aur exercise ke baad kam se kam 30 minute ka gap rakho. Measurement se pehle patient ko lagbhag paanch minute shaant baithne do. Isse resting BP ka better estimate mil sakta hai. Agar patient acutely unwell hai, toh is preparation ke liye urgent assessment delay nahi karna chahiye.
+Nicotine can stimulate the sympathetic nervous system soon after smoking. This temporarily changes the response of the heart and blood vessels and may raise BP. For a stable patient having routine BP measured, allow at least 30 minutes after smoking, caffeine or exercise and about five minutes of quiet sitting before measurement. This helps estimate resting BP. Do not delay urgent assessment for this preparation if the patient is acutely unwell.
 
 **Option-by-option reasoning**
 
-- **A:** Recommended interval aur quiet rest se smoking ka temporary effect kam hone ka mauka milta hai. Isliye A sahi hai.
-- **B:** Nicotine ka effect sab patients mein same nahi hota. Isliye turant reading lekar usmein se guessed number subtract karna reliable correction nahi hai.
-- **C:** Forcefully deep breaths lene se patient ka normal resting breathing pattern aur circulatory response change ho sakta hai. Routine measurement mein quiet natural breathing preferable hai.
-- **D:** Cuff size actual arm circumference ke hisaab se select hota hai. Chhota cuff smoking ka effect correct nahi karega aur reading ko aur falsely high bana sakta hai.
+- **A:** The recommended interval and quiet rest give the temporary effect of smoking time to decrease.
+- **B:** Nicotine affects patients differently. Subtracting a guessed correction from an immediate reading is unreliable.
+- **C:** Forced deep breaths can alter natural resting breathing and the circulatory response. Quiet, natural breathing is preferable for a routine measurement.
+- **D:** Choose the cuff using the actual arm circumference. A smaller cuff will not correct the effect of smoking and can produce a falsely high reading.
 
-**Exam clue:** Stable routine BP mein smoking, caffeine aur exercise ke baad 30 minute ka gap aur measurement se pehle paanch minute quiet rest yaad rakho.
+**Exam clue:** For stable routine BP, remember a 30-minute interval after smoking, caffeine or exercise and five minutes of quiet rest before measurement.
 
 [Concept reference](https://www.cdc.gov/high-blood-pressure/measure/)
 <!-- /job5-rationale -->
@@ -51,20 +51,20 @@ Cigarette peene ke turant baad nicotine sympathetic nervous system ko stimulate 
 - **C.** Stand for the entire seated assessment
 - **D.** Back supported, feet flat and legs uncrossed
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Back supported, feet flat and legs uncrossed**
 
-Patient ki sitting position BP reading ko affect kar sakti hai. Maan lo patient ke feet hawa mein latak rahe hain aur back ko support nahi mila hai. Position maintain karne ke liye muscles ko extra kaam karna pad sakta hai. Legs cross karne se bhi reading change ho sakti hai. Routine seated BP ke liye nurse patient ka back support karti hai, feet floor par flat rakhti hai aur legs uncrossed rakhti hai. Arm relaxed aur supported ho aur cuff ka midpoint heart level par ho. Isse repeated readings comparable banane mein help milti hai.
+Sitting position can affect blood pressure. If the feet hang unsupported and the back is not supported, muscles may have to work harder to maintain posture. Crossing the legs can also change the reading. For routine seated BP, support the back, keep the feet flat on the floor and legs uncrossed, and support the relaxed arm with the cuff midpoint at heart level. This helps keep repeated readings comparable.
 
 **Option-by-option reasoning**
 
-- **A:** Feet aur back unsupported hone se muscle tension badh sakti hai. Ye standardized resting posture nahi hai.
-- **B:** Legs aur firmly cross karne se reading falsely elevate ho sakti hai. Accurate comparison ke liye legs uncrossed rakhni chahiye.
-- **C:** Standing BP ek alag position ki reading hai, jo orthostatic assessment mein useful ho sakti hai. Ye routine seated reading ka substitute nahi hai.
-- **D:** Supported back, flat feet aur uncrossed legs se standardized seated posture milta hai. Isliye D sahi hai.
+- **A:** Unsupported feet and back can increase muscle tension. This is not a standardized resting position.
+- **B:** Crossing the legs more firmly can falsely elevate the reading. Keep the legs uncrossed.
+- **C:** Standing BP is a different type of reading that can be useful in orthostatic assessment. It is not a substitute for routine seated BP.
+- **D:** A supported back, flat feet and uncrossed legs create a standardized seated position.
 
-**Exam clue:** Routine seated BP mein back aur arm supported rakho, feet flat rakho aur legs cross mat karo.
+**Exam clue:** Support the back and arm, keep feet flat, and do not cross the legs during routine seated BP.
 
 [Concept reference](https://www.cdc.gov/high-blood-pressure/measure/)
 <!-- /job5-rationale -->
@@ -89,20 +89,20 @@ Patient ki sitting position BP reading ko affect kar sakti hai. Maan lo patient 
 - **C.** Allow the patient to empty the bladder when feasible
 - **D.** Ask the patient to retain urine
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Allow the patient to empty the bladder when feasible**
 
-Jab bladder full hota hai, toh patient uncomfortable feel kar sakta hai aur autonomic nervous system ka response BP temporarily badha sakta hai. Maan lo patient routine check se pehle urine pass karna chahta hai. Agar woh clinically stable hai, toh nurse use pehle bladder empty karne ka mauka deti hai. Agar patient ko dizziness ya fall risk hai, toh safe assistance arrange karti hai. Isse measurement ke waqt discomfort aur avoidable variation kam ho sakte hain. Lekin acute deterioration mein BP aur urgent assessment postpone nahi karne chahiye.
+A full bladder may cause discomfort and an autonomic nervous system response that temporarily raises BP. If a stable patient needs to urinate before a routine check, allow them to empty the bladder first. Arrange safe assistance if dizziness or fall risk is present. This can reduce discomfort and avoidable variation. Do not postpone urgent assessment or BP measurement during acute deterioration.
 
 **Option-by-option reasoning**
 
-- **A:** Abdomen par pressure apply karna routine BP preparation ka part nahi hai. Isse discomfort ya harm ho sakta hai.
-- **B:** Sab readings mein se lowest number arbitrarily choose karne se actual BP ka biased estimate milega. Standard technique se readings leni chahiye.
-- **C:** Feasible hone par bladder empty karne se discomfort aur full bladder ka temporary BP effect kam ho sakta hai. Isliye C sahi hai.
-- **D:** Urine retain karne ko kehne se discomfort aur measurement variation badh sakti hai. Stable patient ko bladder empty karne dena better hai.
+- **A:** Applying pressure to the abdomen is not routine BP preparation and may cause discomfort or harm.
+- **B:** Arbitrarily choosing the lowest reading gives a biased estimate. Use standardized measurement.
+- **C:** Emptying the bladder when feasible can reduce discomfort and the temporary BP effect of a full bladder.
+- **D:** Asking the patient to hold urine may increase discomfort and measurement variation. A stable patient should be allowed to empty their bladder.
 
-**Exam clue:** Routine BP se pehle feasible ho toh bladder empty karwao, lekin urgent care ko delay mat karo.
+**Exam clue:** Allow bladder emptying before routine BP when feasible, but do not delay urgent care.
 
 [Concept reference](https://www.cdc.gov/high-blood-pressure/measure/)
 <!-- /job5-rationale -->
@@ -127,20 +127,20 @@ Jab bladder full hota hai, toh patient uncomfortable feel kar sakta hai aur auto
 - **C.** Apply cuff over thick clothing
 - **D.** Tighten rolled sleeve further
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Remove constrictive clothing and apply cuff to bare arm**
 
-BP cuff ka pressure bare upper arm par appropriate tareeke se transmit hona chahiye. Agar shirt sleeve bahut tight roll ki gayi hai, toh woh arm ko constrict kar sakti hai aur cuff ki position ya measurement affect kar sakti hai. Nurse patient ki privacy maintain karte hue clothing adjust karti hai, taaki upper arm bare ho aur koi tight band na ho. Phir arm circumference ke according suitable cuff lagati hai. Sirf shirt ka size dekhkar cuff size decide nahi kiya ja sakta.
+The cuff must apply pressure appropriately to the bare upper arm. A tightly rolled sleeve can constrict the arm and affect cuff position or measurement. Maintain privacy while adjusting clothing so the upper arm is bare and no tight band remains. Choose a suitable cuff according to arm circumference, not shirt size.
 
 **Option-by-option reasoning**
 
-- **A:** Shirt size se actual mid-upper-arm circumference reliably pata nahi chalta. Cuff choose karne ke liye arm measure karni chahiye.
-- **B:** Tight clothing remove karke bare arm par correct cuff lagane se proper fit aur pressure transmission mein help milti hai. Isliye B sahi hai.
-- **C:** Thick clothing cuff ko properly fit hone se rok sakti hai aur reading affect kar sakti hai. Bare arm preferable hai.
-- **D:** Sleeve aur tight karne se arm constriction badh sakti hai. Ye measurement ki problem solve nahi karega.
+- **A:** Shirt size does not reliably indicate actual mid-upper-arm circumference. Measure the arm before choosing the cuff.
+- **B:** Removing tight clothing and using the correct cuff on the bare arm helps obtain a proper fit and pressure transmission.
+- **C:** Thick clothing can prevent correct cuff fit and affect the reading. The bare arm is preferred.
+- **D:** Tightening the sleeve further increases constriction rather than solving the measurement problem.
 
-**Exam clue:** Cuff ko bare upper arm par lagao aur ensure karo ki clothing arm ko constrict na kare.
+**Exam clue:** Place the cuff on the bare upper arm and make sure clothing does not constrict it.
 
 [Concept reference](https://www.cdc.gov/high-blood-pressure/measure/)
 <!-- /job5-rationale -->
@@ -165,20 +165,20 @@ BP cuff ka pressure bare upper arm par appropriate tareeke se transmit hona chah
 - **C.** Apply the cuff loosely regardless of size
 - **D.** Obtain a compatible cuff with a validated range covering the circumference
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Obtain a compatible cuff with a validated range covering the circumference**
 
-BP cuff har arm size ke liye interchangeable nahi hota. Manufacturer cuff par compatible arm circumference ki range mark karta hai. Nurse patient ki mid-upper-arm circumference measure karke aisa validated compatible cuff choose karti hai jo us range ko cover kare. Bahut chhota cuff reading falsely high aur bahut bada cuff falsely low kar sakta hai. Agar standard upper-arm site suitable nahi hai, toh approved alternative technique use karo aur actual site document karo. Galat fit ke saath number mil jaana accurate measurement ka proof nahi hai.
+BP cuffs are not interchangeable for all arm sizes. Manufacturers mark the compatible arm circumference range. Measure the mid-upper-arm circumference and choose a validated, compatible cuff that covers it. Too small a cuff may give a falsely high result; too large may give a falsely low result. If the standard upper-arm site is unsuitable, use an approved alternative method and document the actual site. Obtaining a number with a poorly fitting cuff does not establish accuracy.
 
 **Option-by-option reasoning**
 
-- **A:** Available cuff ko force karke close karne se fit aur pressure transmission inaccurate ho sakte hain. Suitable size arrange karna chahiye.
-- **B:** Thigh circumference upper arm ka size nahi batati. Upper-arm cuff ke liye actual upper-arm circumference measure karni chahiye.
-- **C:** Cuff ko size ignore karke loose lagane se pressure artery tak reliably transmit nahi ho sakta. Manufacturer ki fit instructions follow karo.
-- **D:** Compatible cuff ki validated range patient ki actual arm circumference cover karegi. Isliye D sahi hai.
+- **A:** Forcing an available cuff to close can cause inaccurate fit and pressure transmission. Arrange a suitable size.
+- **B:** Thigh circumference does not indicate upper-arm size. Measure the actual upper-arm circumference.
+- **C:** A loose cuff that ignores the intended size may not transmit pressure reliably to the artery. Follow manufacturer fitting instructions.
+- **D:** A validated compatible cuff should cover the patient's actual arm circumference.
 
-**Exam clue:** Pehle arm circumference measure karo, phir device ke liye compatible aur validated cuff select karo.
+**Exam clue:** Measure arm circumference first, then choose a validated cuff compatible with the device.
 
 [Concept reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC11409525/)
 <!-- /job5-rationale -->
@@ -205,20 +205,20 @@ BP cuff har arm size ke liye interchangeable nahi hota. Manufacturer cuff par co
 - **C.** Approximately 75–100%
 - **D.** 20–30%
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Approximately 75–100%**
 
-Cuff ke andar inflatable bladder hota hai jo arm ke around pressure apply karta hai. AHA ki 2019 BP measurement statement bladder length ko arm circumference ki lagbhag 75–100% aur width ko 37–50% recommend karti hai. Length arm ke around coverage batati hai aur width arm ki long direction mein hoti hai. Maan lo circumference 32 cm hai. Bladder length 24–32 cm aur width lagbhag 11.8–16 cm ho sakti hai. Device ka validated cuff size range bhi check karna chahiye.
+The cuff contains an inflatable bladder that applies pressure around the arm. The AHA 2019 BP measurement statement recommends a bladder length of approximately 75–100% and width of 37–50% of arm circumference. Length is the coverage around the arm; width runs along the arm. For a circumference of 32 cm, bladder length may be 24–32 cm and width about 11.8–16 cm. Check the validated cuff-size range for the device.
 
 **Option-by-option reasoning**
 
-- **A:** 37–50% bladder width ka recommended range hai. Question length pooch raha hai, isliye ye sahi answer nahi hai.
-- **B:** Exactly 150% arm circumference AHA 2019 ki stated length recommendation nahi hai.
-- **C:** 75–100% arm circumference bladder length ke stated range se match karta hai. Isliye C sahi hai.
-- **D:** 20–30% length se arm ke around bladder coverage recommended range se bahut kam hogi.
+- **A:** The 37–50% range is for bladder width, not length.
+- **B:** Exactly 150% of arm circumference is not the stated AHA 2019 length recommendation.
+- **C:** 75–100% matches the stated range for bladder length.
+- **D:** 20–30% length would provide much less coverage around the arm than recommended.
 
-**Exam clue:** AHA 2019 ke according bladder length 75–100% aur width 37–50% arm circumference hoti hai.
+**Exam clue:** AHA 2019 recommends bladder length 75–100% and width 37–50% of arm circumference.
 
 [Concept reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC11409525/)
 <!-- /job5-rationale -->
@@ -245,20 +245,20 @@ Cuff ke andar inflatable bladder hota hai jo arm ke around pressure apply karta 
 - **C.** To locate the radial vein for auscultation
 - **D.** To establish oxygen saturation
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. To align the cuff artery marker and identify the auscultation site**
 
-Manual upper-arm BP mein nurse brachial artery locate karti hai, jo elbow ke antecubital area ke paas palpate ki ja sakti hai. Isse pata chalta hai ki cuff ka artery marker kis taraf align karna hai aur stethoscope kahan rakhna hai. Jab cuff pressure release hota hai, toh artery se aane wali Korotkoff sounds sunne ke liye suitable location important hai. Cuff ka size select karna ek separate step hai aur uske liye circumference measure karte hain.
+In manual upper-arm BP, locate the brachial artery near the front of the elbow. This helps align the cuff artery marker and identify where to place the stethoscope. A suitable location matters when listening for Korotkoff sounds as cuff pressure falls. Choosing cuff size is a separate step based on circumference.
 
 **Option-by-option reasoning**
 
-- **A:** Artery ki location se arm circumference pata nahi chalti. Cuff ka size actual measurement se choose karna chahiye.
-- **B:** Brachial artery locate karne se cuff marker align aur stethoscope suitable site par place karne mein help milti hai. Isliye B sahi hai.
-- **C:** Routine upper-arm BP auscultation brachial artery ke upar hoti hai, radial vein par nahi.
-- **D:** Oxygen saturation estimate karne ke liye pulse oximeter use hota hai. Brachial pulse locate karna uska measurement nahi hai.
+- **A:** The artery's location does not reveal arm circumference; measure the arm to choose cuff size.
+- **B:** Locating the brachial artery helps align the cuff marker and position the stethoscope correctly.
+- **C:** Routine upper-arm BP sounds are heard above the brachial artery, not the radial vein.
+- **D:** A pulse oximeter estimates oxygen saturation. Locating the brachial pulse does not measure it.
 
-**Exam clue:** Upper-arm manual BP mein brachial artery locate karke cuff marker aur auscultation site align karo.
+**Exam clue:** Locate the brachial artery to align the cuff marker and auscultation site during manual BP.
 
 [Concept reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC11409525/)
 <!-- /job5-rationale -->
@@ -283,20 +283,20 @@ Manual upper-arm BP mein nurse brachial artery locate karti hai, jo elbow ke ant
 - **C.** It replaces auscultation for every assessment
 - **D.** It calculates MAP without other data
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. It helps choose inflation pressure and avoid missing an auscultatory gap**
 
-Palpatory systolic estimate mein nurse cuff inflate karte hue radial pulse ke disappearance ka pressure note karti hai aur phir cuff deflate karti hai. Isse systolic BP ka approximate idea milta hai. Auscultatory measurement ke liye applicable protocol ke according estimated systolic se lagbhag 20–30 mmHg upar inflate karne se pehli Korotkoff sound miss hone ka risk kam hota hai. Kabhi sounds beech mein temporarily disappear hoti hain, jise auscultatory gap kehte hain. Palpatory estimate se is gap ki wajah se galat systolic endpoint choose karne se bachne mein help milti hai.
+To estimate systolic pressure by palpation, inflate the cuff while feeling the radial pulse and note the pressure at which it disappears, then deflate the cuff. This gives an approximate systolic pressure. For auscultation, inflating about 20–30 mmHg above this estimate, according to protocol, reduces the chance of missing the first Korotkoff sound. Sounds may temporarily disappear in an auscultatory gap. The estimate helps avoid choosing an incorrect systolic endpoint because of the gap.
 
 **Option-by-option reasoning**
 
-- **A:** Palpatory estimate suitable inflation level decide karne aur auscultatory gap miss hone ka risk kam karne mein help karta hai. Isliye A sahi hai.
-- **B:** Palpation se routine manual BP ka diastolic endpoint directly identify nahi hota. Uske liye auscultation ya appropriate alternative measurement chahiye.
-- **C:** Auscultation systolic aur diastolic dono endpoints identify kar sakti hai. Palpatory estimate har purpose ke liye uska replacement nahi hai.
-- **D:** Usual MAP formula ke liye systolic aur diastolic dono values chahiye. Sirf palpatory systolic estimate se MAP nahi nikal sakte.
+- **A:** The palpatory estimate helps choose an appropriate inflation pressure and reduces the risk of missing an auscultatory gap.
+- **B:** Palpation does not directly identify the diastolic endpoint in routine manual BP. Auscultation or an appropriate alternative is needed.
+- **C:** Auscultation can identify both systolic and diastolic endpoints. A palpatory estimate does not replace it for every purpose.
+- **D:** The usual MAP formula requires systolic and diastolic values. A systolic palpatory estimate alone cannot calculate MAP.
 
-**Exam clue:** Manual auscultation se pehle palpatory systolic estimate lene se suitable inflation pressure choose karne mein help milti hai.
+**Exam clue:** Take a palpatory systolic estimate before auscultation to guide cuff inflation.
 
 [Concept reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC11409525/)
 <!-- /job5-rationale -->
@@ -321,20 +321,20 @@ Palpatory systolic estimate mein nurse cuff inflate karte hue radial pulse ke di
 - **C.** Recognize a possible auscultatory gap rather than mistake temporary silence for diastolic pressure
 - **D.** Use the first temporary silence as definite diastolic
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Recognize a possible auscultatory gap rather than mistake temporary silence for diastolic pressure**
 
-Auscultatory gap ko ek example se samjho. Nurse cuff pressure release kar rahi hai aur pehle tapping sounds sunai deti hain. Phir kuch pressure range mein sounds gayab ho jaati hain, lekin deflation continue karne par wapas sunai deti hain. Is temporary silence ko auscultatory gap kehte hain. Agar nurse ise final disappearance samajh le, toh diastolic reading falsely high record ho sakti hai. Agar shuru ki sounds miss ho jaayein, toh systolic reading falsely low aa sakti hai. Palpatory systolic estimate aur controlled deflation se error ka risk kam hota hai.
+Imagine that tapping sounds begin as the cuff deflates, disappear within a range of pressure and then return when deflation continues. This temporary silence is an auscultatory gap. Mistaking it for final disappearance can result in a falsely high diastolic value. Missing the initial sounds can result in a falsely low systolic value. A palpatory systolic estimate and controlled deflation reduce these errors.
 
 **Option-by-option reasoning**
 
-- **A:** Cuff ko fully deflate kiye bina baar-baar inflate karne se venous congestion aur discomfort badh sakte hain. Approved measurement aur repeat technique follow karo.
-- **B:** Auscultatory gap ek measurement finding hai. Sirf iske basis par particular valve disorder confirm nahi hota.
-- **C:** Temporary silence ke baad sounds return hoti hain, isliye nurse gap ko final disappearance se alag pehchanti hai. Isliye C sahi hai.
-- **D:** Agar sounds wapas aa gayi hain, toh pehli silence final diastolic endpoint nahi thi. Use definite DBP record karna incorrect ho sakta hai.
+- **A:** Repeated inflation without fully deflating the cuff can cause venous congestion and discomfort. Follow approved measurement and repeat techniques.
+- **B:** An auscultatory gap is a measurement finding; it does not confirm a particular heart valve disorder.
+- **C:** The sounds return after temporary silence, so recognize the gap as different from the final disappearance.
+- **D:** If the sounds return, the first silence was not the final diastolic endpoint. Recording it as definite DBP may be incorrect.
 
-**Exam clue:** Auscultatory gap temporary silence hai. Routine adult diastolic endpoint usually final disappearance hota hai.
+**Exam clue:** An auscultatory gap is temporary silence. The usual adult diastolic endpoint is the final disappearance of sounds.
 
 [Concept reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC11409525/)
 <!-- /job5-rationale -->
@@ -359,20 +359,20 @@ Auscultatory gap ko ek example se samjho. Nurse cuff pressure release kar rahi h
 - **C.** 10–15 mmHg per second
 - **D.** 1 mmHg per ten seconds
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. About 2 mmHg per second**
 
-Manual BP mein nurse cuff pressure ko controlled speed se kam karti hai, taaki individual heartbeats aur sound transitions clearly identify ho sakein. Standard adult technique mein lagbhag 2 mmHg per second deflation useful hoti hai. Agar heart rate bahut slow hai, toh appropriate per-beat adjustment ki zaroorat ho sakti hai. Bahut fast deflation se systolic ya diastolic endpoint miss ho sakta hai. Bahut slow deflation se patient uncomfortable ho sakta hai aur venous congestion develop ho sakti hai.
+In manual BP, lower cuff pressure at a controlled rate so individual heartbeats and sound transitions can be identified. A standard adult rate of about 2 mmHg per second is useful. A very slow heart rate may require an appropriate per-beat adjustment. Deflating too quickly can miss the systolic or diastolic endpoint. Deflating too slowly can cause discomfort and venous congestion.
 
 **Option-by-option reasoning**
 
-- **A:** Pehli sound systolic endpoint batati hai. Uske turant baad cuff poora release karne se diastolic endpoint assess nahi ho paayega.
-- **B:** Lagbhag 2 mmHg per second controlled deflation se sounds ke transitions identify karne ka time milta hai. Isliye B sahi hai.
-- **C:** 10–15 mmHg per second bahut fast ho sakti hai. Isse important sound transition miss ho sakta hai.
-- **D:** 1 mmHg per ten seconds excessively slow hai aur cuff compression unnecessarily prolong ho sakti hai.
+- **A:** The first sound identifies the systolic endpoint. Completely releasing the cuff immediately afterward prevents identification of the diastolic endpoint.
+- **B:** Deflation at about 2 mmHg per second gives time to identify transitions in the sounds.
+- **C:** 10–15 mmHg per second may be too fast and miss important sound transitions.
+- **D:** 1 mmHg per ten seconds is excessively slow and may prolong cuff compression unnecessarily.
 
-**Exam clue:** Routine manual BP mein cuff ko lagbhag 2 mmHg per second ki controlled speed se deflate karo.
+**Exam clue:** Deflate the cuff at a controlled rate of approximately 2 mmHg per second in routine manual BP.
 
 [Concept reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC11409525/)
 <!-- /job5-rationale -->
@@ -397,20 +397,20 @@ Manual BP mein nurse cuff pressure ko controlled speed se kam karti hai, taaki i
 - **C.** Phase II, swishing
 - **D.** Phase III, louder sounds
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Phase V, disappearance of sounds**
 
-Korotkoff sounds manual BP measurement mein different phases mein change hoti hain. Phase I pehli consistent tapping sound hai aur usual adult systolic pressure represent karti hai. Phase II mein swishing aur phase III mein louder sounds ho sakti hain. Phase V mein sounds finally disappear ho jaati hain, jo routine adult diastolic pressure ka usual endpoint hai. Agar sounds very low pressure ya zero tak persist karein, toh local protocol ke according phase IV muffling aur observed phase V pattern document karna chahiye.
+Korotkoff sounds change in different phases during manual BP measurement. Phase I is the first consistent tapping sound and represents the usual adult systolic pressure. Phase II may have swishing sounds and phase III louder sounds. Phase V is the final disappearance of sound and the usual adult diastolic endpoint. If sounds persist to very low pressure or zero, document phase IV muffling and the observed phase V pattern according to local protocol.
 
 **Option-by-option reasoning**
 
-- **A:** Phase V mein sounds disappear hoti hain aur routine adult measurement mein ye usual diastolic endpoint hai. Isliye A sahi hai.
-- **B:** Phase I pehli repeated tapping sound hai, jo usual systolic pressure identify karti hai. Ye diastolic endpoint nahi hai.
-- **C:** Phase II intermediate swishing sounds ka stage hai. Routine diastolic value is stage se identify nahi hoti.
-- **D:** Phase III mein louder sounds ho sakti hain, lekin ye usual adult DBP endpoint nahi hai.
+- **A:** Phase V is when sounds disappear and is the usual adult diastolic endpoint.
+- **B:** Phase I is the first repeated tapping sound, indicating usual systolic rather than diastolic pressure.
+- **C:** Phase II is an intermediate stage with swishing sounds; it is not the routine diastolic endpoint.
+- **D:** Phase III can contain louder sounds, but it is not the usual adult diastolic endpoint.
 
-**Exam clue:** Korotkoff phase I systolic aur phase V usually adult diastolic pressure batati hai.
+**Exam clue:** Phase I indicates systolic pressure; phase V usually indicates adult diastolic pressure.
 
 [Concept reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC11409525/)
 <!-- /job5-rationale -->
@@ -435,20 +435,20 @@ Korotkoff sounds manual BP measurement mein different phases mein change hoti ha
 - **C.** Report peak cuff inflation as diastolic
 - **D.** Document observed muffling and disappearance pattern as appropriate and seek protocol-based interpretation
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Document observed muffling and disappearance pattern as appropriate and seek protocol-based interpretation**
 
-Kabhi manual BP measurement mein Korotkoff sounds very low cuff pressure ya zero ke paas tak audible rehti hain. Aisi situation mein usual phase V endpoint clearly identify karna mushkil ho sakta hai. Nurse actual sound pattern ko carefully observe karti hai. Phase IV mein sounds muffled, yaani dheemi ya soft ho jaati hain. Nurse observed muffling aur disappearance, ya disappearance na milne ki finding, applicable local protocol ke according record karti hai aur interpretation confirm karti hai. Guess karke diastolic number bharna reliable documentation nahi hai.
+Sometimes Korotkoff sounds remain audible almost to zero cuff pressure, making the usual phase V endpoint difficult to identify. Carefully observe the actual sound pattern. In phase IV, sounds become muffled or softer. Document the observed muffling and disappearance, or the absence of disappearance, according to local protocol and confirm interpretation. Do not guess a diastolic number.
 
 **Option-by-option reasoning**
 
-- **A:** Previous shift ki reading clinical comparison ke liye useful hai, lekin current diastolic value ki jagah use nahi kar sakte.
-- **B:** Systolic aur diastolic pressure equal maan lene ka koi evidence nahi hai. Observed pattern accurately document karna chahiye.
-- **C:** Peak inflation pressure intentionally estimated systolic se upar hota hai. Ye diastolic endpoint nahi hai.
-- **D:** Actual muffling aur disappearance pattern record karne aur protocol-based interpretation lene se unusual finding honestly preserve hoti hai. Isliye D sahi hai.
+- **A:** The previous shift's BP is useful for comparison, but cannot substitute for the current diastolic value.
+- **B:** There is no basis for treating systolic and diastolic pressures as equal. Record the observed pattern accurately.
+- **C:** Peak cuff inflation pressure is intentionally higher than estimated systolic pressure and is not the diastolic endpoint.
+- **D:** Documenting actual muffling and disappearance and seeking protocol-based interpretation preserves the unusual finding accurately.
 
-**Exam clue:** Atypical Korotkoff endpoints ko clearly document karo. Unmeasured numerical value invent mat karo.
+**Exam clue:** Clearly document atypical Korotkoff endpoints. Do not invent an unmeasured numerical value.
 
 [Concept reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC11409525/)
 <!-- /job5-rationale -->
@@ -473,20 +473,20 @@ Kabhi manual BP measurement mein Korotkoff sounds very low cuff pressure ya zero
 - **C.** Choose lower arm to avoid overdiagnosis
 - **D.** Average both arms indefinitely despite persistent difference
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Repeat to confirm, document both arms and use the consistently higher arm for later routine readings**
 
-Initial BP assessment mein jab dono arms suitable hon, toh nurse unki readings compare kar sakti hai. Maan lo ek arm ki reading doosri se higher aayi. Ek single difference se exact vascular cause confirm nahi hota. Nurse standardized technique se repeat karke dekhti hai ki difference persist karta hai ya nahi aur dono readings document karti hai. Routine follow-up mein generally consistently higher reading wali arm use ki jaati hai. Significant persistent difference clinical review maang sakta hai. Agar marked difference acute concerning symptoms ke saath hai, toh urgent evaluation zaroori ho sakti hai.
+At initial measurement, compare BP in both arms when both are suitable. A single higher reading in one arm does not establish an exact vascular cause. Repeat using standardized technique to see whether the difference persists and document both readings. The consistently higher-reading arm is generally used for routine follow-up. A significant persistent difference may need clinical review, and a marked difference with acute concerning symptoms may require urgent evaluation.
 
 **Option-by-option reasoning**
 
-- **A:** Ek reading ka difference specific acute obstruction prove nahi karta. Clinical context aur further assessment chahiye.
-- **B:** Repeat karke difference confirm karna, dono readings document karna aur consistently higher arm use karna appropriate routine follow-up hai. Isliye B sahi hai.
-- **C:** Lower reading wali arm deliberately choose karne se patient's BP underestimate ho sakta hai.
-- **D:** Persistent difference ko indefinitely average karne se clinically meaningful higher-arm reading chhup sakti hai. Consistent recommended site use karo.
+- **A:** One inter-arm difference does not prove a specific acute obstruction. Clinical context and further assessment are needed.
+- **B:** Confirm the difference by repeating, document both readings, and use the consistently higher arm for routine follow-up.
+- **C:** Deliberately choosing the lower arm may underestimate the patient's BP.
+- **D:** Indefinitely averaging a persistent difference could hide a clinically important higher-arm reading. Use the recommended consistent site.
 
-**Exam clue:** Inter-arm difference ko repeat karke confirm karo aur routine follow-up mein consistently higher arm use karo.
+**Exam clue:** Repeat to confirm an inter-arm difference and use the consistently higher arm for routine follow-up.
 
 [Concept reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC11409525/)
 <!-- /job5-rationale -->
@@ -511,20 +511,20 @@ Initial BP assessment mein jab dono arms suitable hon, toh nurse unki readings c
 - **C.** Apply two cuffs to the fistula arm
 - **D.** Skip BP in all dialysis patients
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Use a suitable alternative arm or approved site rather than routinely compressing the fistula arm**
 
-Arteriovenous fistula ya AV fistula artery aur vein ka surgically banaya gaya connection hai, jisse hemodialysis ke liye sufficient blood flow mil sake. Fistula ko patent aur functional rakhna patient ke treatment ke liye important hai. Routine BP cuff inflate karne se us arm par unnecessary compression pad sakti hai. Nurse suitable opposite arm ya approved alternative site choose karti hai. Agar dono arms unsuitable hain, toh local protocol aur clinical advice se safe measurement arrange karo. Emergency monitoring ko simply skip nahi karna chahiye.
+An arteriovenous (AV) fistula is a surgically created connection between an artery and vein that provides enough blood flow for hemodialysis. Keeping it open and working is important. Routine cuff inflation on that arm can cause unnecessary compression. Choose a suitable opposite arm or approved alternative site. If neither arm is suitable, use local protocol and clinical advice to arrange safe measurement. Do not simply skip emergency monitoring.
 
 **Option-by-option reasoning**
 
-- **A:** Suitable alternative site se BP assess ho sakta hai aur fistula arm unnecessary compression se protect rehti hai. Isliye A sahi hai.
-- **B:** Fistula mein high blood flow dialysis access ke liye useful hai. Ye routine BP measurement ke liye us arm ko prefer karne ka indication nahi hai.
-- **C:** Do cuffs lagane se unnecessary compression badhegi. Isse fistula protection nahi hogi.
-- **D:** Dialysis patients mein BP monitoring clinically important ho sakti hai. Suitable alternative site arrange karni chahiye, monitoring omit nahi karni chahiye.
+- **A:** A suitable alternative site allows BP assessment while protecting the fistula arm from unnecessary compression.
+- **B:** High blood flow through the fistula is useful for dialysis access, not a reason to prefer that arm for routine BP.
+- **C:** Using two cuffs increases unnecessary compression rather than protecting the fistula.
+- **D:** BP monitoring may be clinically important in dialysis patients. Arrange a suitable alternative instead of omitting monitoring.
 
-**Exam clue:** Dialysis fistula wali arm ko protect karo aur BP ke liye approved suitable alternative site use karo.
+**Exam clue:** Protect an arm with a dialysis fistula and use an approved suitable alternative site for BP.
 
 [Concept reference](https://www.kidney.org/kidney-topics/hemodialysis-access)
 <!-- /job5-rationale -->
@@ -549,20 +549,20 @@ Arteriovenous fistula ya AV fistula artery aur vein ka surgically banaya gaya co
 - **C.** Diagnose rhythm subtype from BP display
 - **D.** Assess the patient and verify with suitable alternative measurement and repeated readings
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Assess the patient and verify with suitable alternative measurement and repeated readings**
 
-Oscillometric BP machine cuff ke pressure mein heartbeat se hone wali oscillations analyze karke BP estimate karti hai. Irregular rhythm mein consecutive heartbeats ki timing aur strength change ho sakti hai. Isse kuch devices ka algorithm inconsistent readings de sakta hai. Nurse pehle patient ke symptoms aur perfusion assess karti hai, device ki validation aur cuff fit check karti hai aur suitable repeated manual ya alternative measurement arrange karti hai. Exact rhythm subtype samajhne ke liye ECG evaluation relevant ho sakti hai. Patient deteriorate kar raha ho toh equipment verification ke saath urgent escalation bhi karni chahiye.
+An oscillometric device estimates BP by analyzing cuff pressure changes caused by heartbeats. In an irregular rhythm, beat timing and strength can change, producing inconsistent readings on some devices. Assess symptoms and tissue perfusion first, check device validation and cuff fit, then arrange an appropriate repeated manual or alternative measurement. An ECG may help identify the exact rhythm. If the patient deteriorates, escalate urgently while verifying the equipment.
 
 **Option-by-option reasoning**
 
-- **A:** Sirf sabse bada number select karke definitive BP record karna biased measurement hai. Readings ko appropriate technique se verify karo.
-- **B:** Har automated monitor har arrhythmia ke liye equally validated nahi hota. Device ki limitations samajhni chahiye.
-- **C:** BP display se exact electrical rhythm subtype confirm nahi hota. Clinical rhythm assessment aur ECG ki zaroorat ho sakti hai.
-- **D:** Patient assessment aur suitable repeat ya alternative measurement se inconsistent reading verify ki ja sakti hai. Isliye D sahi hai.
+- **A:** Selecting only the highest reading as the definitive BP gives a biased result. Verify readings using an appropriate technique.
+- **B:** Not every automated device is equally validated for every arrhythmia. Understand its limitations.
+- **C:** The BP display cannot establish the exact electrical rhythm. Clinical rhythm assessment and an ECG may be needed.
+- **D:** Assessing the patient and using a suitable repeat or alternative technique helps verify an inconsistent reading.
 
-**Exam clue:** Irregular rhythm mein inconsistent BP aaye toh patient assess karo aur suitable technique se measurement verify karo.
+**Exam clue:** With an irregular rhythm and inconsistent BP, assess the patient and verify the measurement using an appropriate method.
 
 [Concept reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC11409525/)
 <!-- /job5-rationale -->
@@ -587,20 +587,20 @@ Oscillometric BP machine cuff ke pressure mein heartbeat se hone wali oscillatio
 - **C.** Prefer validated upper-arm device when suitable and maintain correct heart-level position for any approved wrist device
 - **D.** Hold wrist in lap regardless of position
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Prefer validated upper-arm device when suitable and maintain correct heart-level position for any approved wrist device**
 
-Wrist BP device ki reading wrist ki height se affect ho sakti hai. Maan lo wrist heart level se neeche hai, toh hydrostatic pressure ki wajah se reading falsely high aa sakti hai. Heart level se upar hone par reading low aa sakti hai. Jab suitable ho, validated upper-arm monitor generally preferred hota hai. Agar approved validated wrist device use karna ho, toh manufacturer instructions follow karke wrist ko correct heart-level position par rakhna chahiye.
+A wrist BP reading can be affected by how high the wrist is. A wrist below heart level can produce a falsely high reading due to hydrostatic pressure; one above heart level can produce a low reading. A validated upper-arm monitor is generally preferred when suitable. If using an approved validated wrist monitor, follow manufacturer instructions and keep the wrist at the correct heart-level position.
 
 **Option-by-option reasoning**
 
-- **A:** Device upside down karne se correct measurement establish nahi hoti. Manufacturer ki validated positioning follow karo.
-- **B:** Noninvasive wrist BP ek estimated reading hai. Ye direct intra-arterial pressure measurement ke exactly barabar nahi hai.
-- **C:** Suitable validated upper-arm device prefer karna aur approved wrist device ko heart level par use karna appropriate advice hai. Isliye C sahi hai.
-- **D:** Lap mein wrist heart level se neeche ho sakti hai. Is position mein reading falsely elevate ho sakti hai.
+- **A:** Turning the device upside down does not establish correct measurement. Follow its validated positioning instructions.
+- **B:** Noninvasive wrist BP is an estimate, not exactly the same as direct intra-arterial pressure measurement.
+- **C:** Prefer a suitable validated upper-arm device, or use an approved wrist device at heart level.
+- **D:** A wrist resting in the lap may be below heart level and falsely elevate the reading.
 
-**Exam clue:** Validated device choose karo aur measurement site ko manufacturer instructions ke according heart level par rakho.
+**Exam clue:** Use a validated device and place the measurement site at heart level according to manufacturer instructions.
 
 [Concept reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC11409525/)
 <!-- /job5-rationale -->
@@ -625,20 +625,20 @@ Wrist BP device ki reading wrist ki height se affect ho sakti hai. Maan lo wrist
 - **C.** 140/84 mmHg
 - **D.** 284/164 mmHg
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. 142/82 mmHg**
 
-BP ka average calculate karte waqt systolic values ka average alag nikalte hain aur diastolic values ka average alag. Yahan pehli reading 146/84 mmHg aur doosri 138/80 mmHg hai. Systolic average ke liye 146 aur 138 add karo, jisse 284 milta hai. Do se divide karne par 142 mmHg aata hai. Diastolic average ke liye 84 aur 80 add karo, jisse 164 milta hai. Do se divide karne par 82 mmHg aata hai. Isliye component-wise average 142/82 mmHg hai. Meaningful comparison ke liye dono readings appropriate standardized conditions mein honi chahiye.
+Calculate average systolic and diastolic pressures separately. The two readings are 146/84 and 138/80 mmHg. The systolic sum is 146 + 138 = 284, divided by two = 142 mmHg. The diastolic sum is 84 + 80 = 164, divided by two = 82 mmHg. The average is 142/82 mmHg. Both readings should be obtained under appropriate standardized conditions for meaningful comparison.
 
 **Option-by-option reasoning**
 
-- **A:** 142 mmHg systolic aur 82 mmHg diastolic values ke correct averages hain. Isliye A sahi hai.
-- **B:** 146/80 mein pehli reading ka systolic aur doosri reading ka diastolic use hua hai. Ye average nahi hai.
-- **C:** 140/84 given systolic aur diastolic values ke correct calculated averages nahi hain.
-- **D:** 284 aur 164 respective values ke sums hain. Average ke liye dono sums ko do se divide karna chahiye.
+- **A:** 142 mmHg and 82 mmHg are the correct averages of the systolic and diastolic values.
+- **B:** 146/80 uses the first systolic and second diastolic value instead of averaging.
+- **C:** 140/84 is not the correct calculated average of the given values.
+- **D:** 284 and 164 are the sums; divide each by two to obtain the averages.
 
-**Exam clue:** BP average mein systolic aur diastolic values ko separately add karke readings ki sankhya se divide karo.
+**Exam clue:** Average systolic and diastolic measurements separately by adding each set of readings and dividing by the number of readings.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
@@ -661,20 +661,20 @@ BP ka average calculate karte waqt systolic values ka average alag nikalte hain 
 - **C.** 90 mmHg
 - **D.** 110 mmHg
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. 110 mmHg**
 
-Mean arterial pressure ya MAP cardiac cycle ke dauran average arterial pressure ka estimate hai. Regular resting heart rate par diastole comparatively longer hoti hai, isliye usual approximation DBP + pulse pressure/3 use karti hai. Yahan BP 150/90 mmHg hai. Pehle pulse pressure nikaalo, jo 150 − 90 = 60 mmHg hai. Iska one-third 20 mmHg hai. Diastolic pressure 90 mein 20 add karne par approximate MAP 110 mmHg milta hai. Severe tachycardia ya altered arterial waveform mein ye formula less reliable ho sakta hai.
+Mean arterial pressure (MAP) estimates average arterial pressure during the cardiac cycle. At a regular resting heart rate, diastole is relatively longer, so a usual approximation is DBP + pulse pressure/3. With BP 150/90 mmHg, pulse pressure = 150 − 90 = 60 mmHg, and one-third is 20 mmHg. Adding 20 to 90 gives an approximate MAP of 110 mmHg. The formula can be less reliable with severe tachycardia or an altered arterial waveform.
 
 **Option-by-option reasoning**
 
-- **A:** 120 mmHg systolic aur diastolic ka simple average hai. Ye usual resting MAP approximation nahi hai.
-- **B:** 60 mmHg systolic aur diastolic pressure ka difference hai, yaani pulse pressure. Ye MAP nahi hai.
-- **C:** 90 mmHg diastolic BP hai. MAP ke approximate calculation mein pulse pressure ka one-third bhi add hota hai.
-- **D:** 90 + 60/3 = 110 mmHg hai. Isliye D correct approximate MAP hai.
+- **A:** 120 mmHg is the simple average of systolic and diastolic pressure, not the usual resting MAP approximation.
+- **B:** 60 mmHg is pulse pressure, the difference between systolic and diastolic pressure.
+- **C:** 90 mmHg is DBP. The MAP approximation also adds one-third of pulse pressure.
+- **D:** 90 + 60/3 = 110 mmHg is the correct approximate MAP.
 
-**Exam clue:** Ordinary resting rate mein MAP estimate karne ke liye DBP mein pulse pressure ka one-third add karo.
+**Exam clue:** At an ordinary resting rate, estimate MAP by adding one-third of pulse pressure to DBP.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/books/NBK538226/)
 <!-- /job5-rationale -->
@@ -699,20 +699,20 @@ Mean arterial pressure ya MAP cardiac cycle ke dauran average arterial pressure 
 - **C.** Appropriately repeated measurements and clinical confirmation are generally needed
 - **D.** Every elevated reading is an equipment failure
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Appropriately repeated measurements and clinical confirmation are generally needed**
 
-BP ek fixed number nahi hai. Patient ki activity, stress, medicines, time aur measurement conditions ke according reading change ho sakti hai. Maan lo stable adult ka routine office BP ek baar high aaya hai. Nurse correct cuff aur standardized position se repeat readings leti hai aur previous trend aur clinical context check karti hai. Clinician appropriate confirmation ke liye home ya ambulatory BP monitoring use kar sakta hai. Ek high reading ko ignore bhi nahi karna chahiye aur usse automatically chronic hypertension bhi confirm nahi karni chahiye. Severe elevation ke saath concerning symptoms hon toh urgent assessment zaroori hai.
+BP is not a fixed number. It can change with activity, stress, medicines, time and measurement conditions. If a stable adult has one elevated office reading, repeat measurements using correct cuff size and standardized positioning, then review the previous trend and clinical context. Clinicians may use home or ambulatory monitoring for confirmation. Do not ignore a high reading, but do not automatically diagnose chronic hypertension from one reading. Severe elevation with concerning symptoms needs urgent assessment.
 
 **Option-by-option reasoning**
 
-- **A:** Standardized office BP readings clinical assessment mein useful ho sakti hain. Unhe completely useless maanna sahi nahi hai.
-- **B:** Repeated high readings true persistent elevation represent kar sakti hain. Accurate readings ka low hona compulsory nahi hai.
-- **C:** Appropriate repeat measurements aur clinical confirmation se temporary elevation aur persistent hypertension ko differentiate karne mein help milti hai. Isliye C sahi hai.
-- **D:** Equipment fault ek possible cause hai, lekin har high BP reading ko equipment failure maan lena unsafe ho sakta hai.
+- **A:** Standardized office BP is useful in clinical assessment and is not completely useless.
+- **B:** Repeated high readings can represent persistent elevation. Accurate readings do not always have to be low.
+- **C:** Appropriate repeat readings and clinical confirmation help distinguish temporary elevation from persistent hypertension.
+- **D:** Equipment fault is possible, but assuming every high BP reading is equipment failure may be unsafe.
 
-**Exam clue:** Stable patient ki ek routine high reading ko repeat aur clinically confirm karo. Concerning symptoms hon toh urgent assessment delay mat karo.
+**Exam clue:** Repeat and clinically confirm a stable patient's elevated routine reading. Do not delay urgent assessment for concerning symptoms.
 
 [Concept reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC11409525/)
 <!-- /job5-rationale -->
@@ -737,20 +737,20 @@ BP ek fixed number nahi hai. Patient ki activity, stress, medicines, time aur me
 - **C.** Keep standing until the exact interval
 - **D.** Ask the patient to walk to provoke symptoms
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Assist to safe position and assess rather than force continued standing**
 
-Orthostatic assessment mein patient ko lying position se standing position mein laakar BP changes check kiye jaate hain. Standing par blood lower body mein pool ho sakta hai aur agar compensation adequate nahi hai, toh patient dizzy ya faint feel kar sakta hai. Yahan patient planned interval complete hone se pehle markedly dizzy ho gaya hai. Nurse use safely sitting ya lying position mein assist karti hai aur symptoms aur vital signs assess karti hai. Zaroorat ke according escalation karti hai aur actual test interruption document karti hai. Fixed time complete karne se zyada important patient ko fall aur injury se protect karna hai.
+In orthostatic assessment, move the patient from lying to standing and check BP changes. Blood can pool in the lower body when standing; inadequate compensation may cause dizziness or faintness. If marked dizziness starts before the planned interval ends, help the patient safely sit or lie down, assess symptoms and vital signs, escalate when indicated and document why the test was interrupted. Protecting the patient from a fall or injury matters more than completing a fixed time interval.
 
 **Option-by-option reasoning**
 
-- **A:** Jo standing reading measure hi nahi hui hai, use normal likhna inaccurate documentation hai. Actual findings aur test interruption record karo.
-- **B:** Safe position mein assist karne aur prompt assessment se syncope aur fall ka risk kam karne mein help milti hai. Isliye B sahi hai.
-- **C:** Marked dizziness ke bawajood standing continue karne se patient faint hokar gir sakta hai. Test ka fixed interval safety se zyada important nahi hai.
-- **D:** Dizzy patient ko symptoms provoke karne ke liye walk karwana fall risk badha sakta hai. Pehle safe position aur assessment chahiye.
+- **A:** A standing reading that was never measured cannot be recorded as normal. Document actual findings and the interrupted test.
+- **B:** Helping the patient into a safe position and assessing promptly reduces fainting and fall risk.
+- **C:** Continued standing with marked dizziness may cause the patient to faint and fall. Safety is more important than completing the interval.
+- **D:** Walking to provoke symptoms can increase fall risk. First provide a safe position and assessment.
 
-**Exam clue:** Orthostatic test mein marked dizziness ho toh unsafe standing rok kar patient ko protect karo aur actual symptoms document karo.
+**Exam clue:** If marked dizziness occurs during orthostatic assessment, stop unsafe standing, protect the patient and document the actual symptoms.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/sites/books/NBK596728/?report=classic)
 <!-- /job5-rationale -->
@@ -775,20 +775,20 @@ Orthostatic assessment mein patient ko lying position se standing position mein 
 - **C.** This proves a specific autonomic disorder
 - **D.** The 11 mmHg diastolic fall meets the usual numerical threshold
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. The 11 mmHg diastolic fall meets the usual numerical threshold**
 
-Orthostatic hypotension ka common numerical criterion standing ke teen minute ke andar systolic pressure mein kam se kam 20 mmHg ki fall ya diastolic pressure mein kam se kam 10 mmHg ki fall hai. Dono criteria ek saath meet hona compulsory nahi hai. Yahan supine BP 132/76 aur standing BP 118/65 mmHg hai. Systolic fall 132 − 118 = 14 mmHg hai. Diastolic fall 76 − 65 = 11 mmHg hai. Diastolic change usual threshold meet karta hai. Finding sustained hai ya nahi aur patient ki clinical condition kya hai, ye review karna chahiye. Exact cause further assessment se establish hota hai.
+A common numerical criterion for orthostatic hypotension is a fall of at least 20 mmHg systolic or at least 10 mmHg diastolic within three minutes of standing. Both are not required. Here the supine BP is 132/76 and standing BP 118/65. The systolic fall is 132 − 118 = 14 mmHg, and diastolic fall is 76 − 65 = 11 mmHg. The diastolic change meets the usual threshold. Review whether it is sustained and the patient's clinical condition. The exact cause requires further assessment.
 
 **Option-by-option reasoning**
 
-- **A:** Systolic fall 20 se kam hai, lekin diastolic fall 10 se zyada hai. Isliye koi bhi criterion meet nahi hua, ye statement galat hai.
-- **B:** 132 mein se 118 subtract karne par 14 mmHg aata hai, 24 mmHg nahi.
-- **C:** Numerical threshold meet hone se particular autonomic disorder automatically diagnose nahi hota. Clinical cause separately investigate karna padta hai.
-- **D:** 11 mmHg ki diastolic fall common numerical threshold meet karti hai. Isliye D sahi hai.
+- **A:** The systolic fall is less than 20, but the diastolic fall exceeds 10. It is incorrect to say neither criterion is met.
+- **B:** 132 − 118 = 14 mmHg, not 24 mmHg.
+- **C:** Meeting a numerical threshold does not automatically diagnose a specific autonomic disorder. Investigate the cause separately.
+- **D:** The 11 mmHg diastolic fall meets the usual numerical threshold.
 
-**Exam clue:** Orthostatic criterion mein systolic 20 mmHg ya diastolic 10 mmHg ki fall ya usse zyada consider ki jaati hai.
+**Exam clue:** Orthostatic criteria consider a fall of at least 20 mmHg systolic or 10 mmHg diastolic.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/sites/books/NBK596728/?report=classic)
 <!-- /job5-rationale -->
@@ -813,20 +813,20 @@ Orthostatic hypotension ka common numerical criterion standing ke teen minute ke
 - **C.** Site, position, technique and clinical context
 - **D.** Record as upper-arm BP
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Site, position, technique and clinical context**
 
-Agar dono upper arms unsuitable hain, toh nurse local protocol ke according approved alternative limb site par BP measure kar sakti hai. Different sites par anatomy, cuff fit aur position ki wajah se readings upper-arm BP se alag ho sakti hain. Isliye record mein actual site aur side, patient ki position, device, cuff aur technique ke saath relevant clinical context likhna chahiye. Maan lo agli shift ki nurse trend compare karna chahti hai. Site clearly likhi ho toh use pata chalega ki comparison suitable hai ya site-specific interpretation chahiye.
+If both upper arms are unsuitable, measure BP at an approved alternative limb site according to local protocol. Readings at different sites may differ due to anatomy, cuff fit or positioning. Record the actual site and side, patient position, device, cuff, technique and relevant context. This helps the next shift decide whether trends can be compared or need site-specific interpretation.
 
 **Option-by-option reasoning**
 
-- **A:** Measurement site note kiye bina different sites ki values directly compare karne se misleading trend ban sakta hai.
-- **B:** Cuff colour se measurement site, technique ya patient ki position establish nahi hoti. Relevant details record karni chahiye.
-- **C:** Site, position, technique aur clinical context record karne se actual measurement transparent rehti hai. Isliye C sahi hai.
-- **D:** Alternative site ki reading ko upper-arm BP label karna inaccurate hai aur future comparison ko affect kar sakta hai.
+- **A:** Comparing values from different sites without documenting the site may create a misleading trend.
+- **B:** Cuff color does not establish the measurement site, technique or patient position. Record the relevant details.
+- **C:** Documenting site, position, technique and clinical context makes the actual measurement clear.
+- **D:** Labeling an alternative-site reading as upper-arm BP is inaccurate and may affect future comparison.
 
-**Exam clue:** BP jahan aur jis technique se actually measure kiya hai, wahi clearly document karo.
+**Exam clue:** Clearly document where and how BP was actually measured.
 
 [Concept reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC11409525/)
 <!-- /job5-rationale -->
@@ -851,20 +851,20 @@ Agar dono upper arms unsuitable hain, toh nurse local protocol ke according appr
 - **C.** Normal displayed BP excludes shock
 - **D.** Wait for next routine observation
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Assess clinical condition and verify hemodynamics promptly while escalating concern**
 
-BP circulation ka important indicator hai, lekin sirf normal pressure se ye confirm nahi hota ki organs tak sufficient oxygenated blood pahunch raha hai. Early shock mein body blood vessels constrict karke pressure kuch samay tak maintain kar sakti hai. Maan lo monitor normal BP dikha raha hai, lekin patient ki mental status kharab ho rahi hai, skin clammy hai aur urine output kam ho raha hai. Ye worsening perfusion ke clues ho sakte hain. Nurse patient ka prompt ABCDE assessment karti hai, pulse, capillary refill aur relevant clinical findings check karti hai, hemodynamic measurement verify karti hai aur urgent help activate karti hai. Monitor ki normal reading ke basis par deterioration ignore nahi karna chahiye.
+BP is an important measure of circulation, but normal pressure alone does not establish adequate oxygenated blood flow to organs. In early shock, blood vessel constriction may maintain pressure for a time. A patient with normal displayed BP but worsening mental status, clammy skin and falling urine output may have poor tissue perfusion. Promptly assess ABCDE, pulse, capillary refill and relevant clinical findings, verify hemodynamic measurements and activate urgent help. Do not ignore deterioration because a monitor shows a normal BP.
 
 **Option-by-option reasoning**
 
-- **A:** BP arterial pressure measure karta hai. Tissue oxygen delivery blood flow aur oxygen content jaise factors par bhi depend karti hai, isliye BP direct delivery measurement nahi hai.
-- **B:** Patient ki worsening clinical condition ko priority dekar hemodynamics verify karna aur concern escalate karna appropriate hai. Isliye B sahi hai.
-- **C:** Compensation ki wajah se shock mein BP initially normal reh sakta hai. Normal displayed BP shock exclude nahi karti.
-- **D:** Critically unwell patient mein next routine observation tak wait karne se important treatment delay ho sakta hai. Prompt reassessment chahiye.
+- **A:** BP measures arterial pressure. Tissue oxygen delivery also depends on blood flow and oxygen content, so BP does not directly measure oxygen delivery.
+- **B:** Prioritize the worsening clinical condition, verify hemodynamics and escalate concern.
+- **C:** BP can initially remain normal due to compensation. A normal display does not rule out shock.
+- **D:** Waiting for the next routine observation in a critically unwell patient may delay important treatment. Reassess promptly.
 
-**Exam clue:** Patient ki actual perfusion ko monitor number ke saath assess karo. Worsening clinical findings par urgent escalation karo.
+**Exam clue:** Assess actual perfusion alongside the monitor reading. Escalate urgently if clinical findings worsen.
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->

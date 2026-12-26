@@ -1,54 +1,58 @@
 # Pharmacology — Drug distribution and protein binding
 
-**Study-ready candidate, not studied.** Jab medicine blood mein aa jaati hai, toh uska kaam sirf circulation mein rehna nahi hota. Aaj hum dekhenge ki drug blood se tissues tak kaise pahunchti hai aur nurse plasma drug level ko samajhte waqt kya check karti hai.
+**Study-ready candidate, not studied.** After a medicine enters the blood, it does not simply stay in circulation. This guide explains how drugs move from blood into tissues and what nurses should check when interpreting plasma drug levels.
 
 [Chapter](../README.md) · [20 original MCQs](../MCQs/03-Drug-Distribution-and-Protein-Binding-20-MCQs.md) · [Evidence](../Previous-Year-Questions/03-Drug-Distribution-and-Protein-Binding-Evidence.md)
 
-## Distribution ka meaning aur blood flow
+<a name="distribution-ka-meaning-aur-blood-flow"></a>
 
-Distribution ka matlab hai blood aur tissues ke beech drug ka movement. Socho blood circulation ek delivery network hai. Jahan blood supply zyada hai, wahan drug jaldi pahunch sakti hai, agar us tissue ki barrier ko cross karna possible ho. Brain, liver aur kidneys mein blood supply rich hoti hai. Resting muscle aur fat tak delivery slower ho sakti hai. Lekin brain ki capillary barrier bahut selective hai. Isliye rich blood supply ka matlab har medicine brain tak easily pahunch jaayegi nahi hai.
+## What distribution means and how blood flow affects it
 
-Drug pehle capillary se interstitial fluid yani cells ke bahar wale fluid tak pahunch sakti hai. Cell membrane ko cross karna ek separate step hai. Drug ki lipid solubility, size, ionization, tissue affinity aur specific transport proteins decide kar sakte hain ki drug kitni andar jaati hai. Agar patient ke tissue ka blood flow kam hai, toh perfusion-limited medicine ki local delivery slow ho sakti hai.
+Distribution is the movement of a drug between blood and tissues. Think of blood circulation as a delivery network. A drug may reach well-supplied tissues quickly if it can cross their barriers. The brain, liver and kidneys have rich blood supplies. Delivery to resting muscles and fat may be slower. However, the brain's capillary barrier is very selective, so a rich blood supply does not mean every drug reaches the brain easily.
+
+A drug can first move from a capillary into interstitial fluid, the fluid outside the cells. Crossing the cell membrane is a separate step. Lipid solubility, size, ionization, tissue affinity and specific transport proteins can influence how much drug enters. Reduced blood flow to a tissue may slow delivery of medicines whose arrival depends mainly on blood flow.
 
 ![Original plasma binding and tissue distribution schematic](../Assets/drug-distribution-protein-binding.svg)
 
 ## Plasma protein binding
 
-Blood ke plasma mein kuch carrier proteins hote hain. Albumin kai acidic drugs ko bind kar sakta hai. Alpha-1 acid glycoprotein kai basic drugs ke binding mein role play karta hai. Binding reversible hoti hai. Free drug generally passive diffusion ke liye available hoti hai, jabki bound drug free fraction ko replenish kar sakti hai. Yeh transport aur elimination ka dynamic balance hai.
+Blood plasma contains carrier proteins. Albumin binds many acidic drugs. Alpha-1 acid glycoprotein helps bind many basic drugs. Binding is reversible: unbound drug is generally available for passive diffusion, while bound drug can be released to replenish the unbound fraction. This is a changing balance between transport and elimination.
 
-Agar total level 20 mg/L hai aur 75 percent bound hai, toh 25 percent free hai. 20 times 0.25 se 5 mg/L free concentration milti hai. Yeh sirf us time ke sample ka calculation hai. Actual later concentration dose, distribution aur clearance se change ho sakti hai.
+If the total level is 20 mg/L and 75 percent is bound, 25 percent is free. Multiplying 20 by 0.25 gives a free concentration of 5 mg/L. This applies to the sample at that time. Later concentrations may change with dose, distribution and clearance.
 
-Low albumin mein free fraction badh sakta hai. Inflammation ke dauraan alpha-1 acid glycoprotein badh sakta hai, jiski wajah se kuch basic drugs ka free fraction same total concentration par kam ho sakta hai. Jab binding sites saturation ke paas pahunchti hain, toh drug concentration badhne ke saath proportionally zyada drug free form mein reh sakti hai.
+Low albumin can increase the free fraction. During inflammation, alpha-1 acid glycoprotein may increase, reducing the free fraction of some basic drugs at the same total concentration. Near saturation of binding sites, an increase in drug concentration may result in a proportionally larger amount of unbound drug.
 
-Drug displacement ko dekhkar har case mein permanent toxicity assume nahi karni chahiye. Free fraction initially badh sakta hai, lekin redistribution aur clearance us exposure ko change kar sakte hain. High-risk drugs ke liye nurse clinical assessment aur drug-specific monitoring plan follow karti hai.
+Do not assume every drug displacement interaction causes lasting toxicity. The free fraction may initially increase, but redistribution and clearance can alter exposure. For high-risk drugs, follow clinical assessment and the specific monitoring plan.
 
 ## Apparent volume of distribution (Vd)
 
-Vd ek calculated parameter hai. Yeh body mein drug ki amount ko measured plasma concentration ke relation mein batata hai. Iska formula hai:
+Vd is a calculated value describing the amount of drug in the body relative to its measured plasma concentration. Its formula is:
 
 `Vd (L) = amount of drug in body (mg) / plasma concentration (mg/L)`
 
-Agar body mein 240 mg drug hai aur plasma level 6 mg/L hai, toh 240/6 se 40 L aata hai. Yeh actual anatomical volume nahi hai. Drug ka plasma level low ho sakta hai kyunki drug tissues mein distribute hui hai. Isliye Vd body ke real fluid volume se bada bhi ho sakta hai.
+If the body contains 240 mg of drug and the plasma level is 6 mg/L, dividing 240 by 6 gives 40 L. This is not a real anatomical volume. The plasma level may be low because drug has distributed into tissues, so Vd can even exceed the body's actual fluid volume.
 
-Critical illness mein extracellular fluid resuscitation aur capillary leak se badh sakta hai. Water-soluble drugs ke liye apparent distribution volume badhne se early plasma exposure kam ho sakti hai. Nurse fluid balance, updated clinical condition aur prescribed monitoring ko team ke saath review karti hai. Obesity aur infancy mein body composition ka effect drug-specific hota hai. Har medication par ek hi weight-based formula apply nahi karte.
+In critical illness, fluid resuscitation and capillary leakage can increase extracellular fluid. A larger apparent distribution volume for water-soluble medicines may lower early plasma exposure. Review fluid balance, the updated condition and prescribed monitoring with the team. Effects of body composition in obesity and infancy vary by drug; one weight-based formula does not suit every medicine.
 
-## Redistribution aur tissue stores
+<a name="redistribution-aur-tissue-stores"></a>
 
-Thiopental jaise lipid-soluble anesthetic ki single IV dose brain tak jaldi pahunch sakti hai. Uska initial effect brain se drug ke doosre tissues tak redistribute hone se khatam ho sakta hai. Is waqt drug body se poori tarah eliminate hona zaroori nahi hai. Repeated exposure ke baad fat stores drug ko dheere dheere release kar sakte hain. Isliye early recovery aur complete elimination alag cheezein hain.
+## Redistribution and tissue stores
+
+A single IV dose of a lipid-soluble anesthetic such as thiopental may reach the brain quickly. Its early effect may wear off when the drug moves from the brain into other tissues, even before all the drug has left the body. After repeated exposure, fat stores may gradually release drug. Early recovery and complete elimination are therefore different.
 
 ## Nursing application: free phenytoin, dialysis and pregnancy
 
-Phenytoin ek antiseizure medicine hai. Renal disease, hepatic disease ya low albumin mein free fraction change ho sakta hai. Agar patient ko gait unsteadiness ya nystagmus jaise new symptoms develop hon, toh total level ko akela dekhkar toxicity dismiss nahi karni chahiye. Nurse neurological assessment karti hai aur urgent clinical review ke saath free phenytoin monitoring discuss karti hai. Dose apne aap double ya permanently discontinue nahi karwati.
+Phenytoin is an antiseizure medicine. Kidney disease, liver disease or low albumin may alter its free fraction. If the patient develops new unsteadiness or nystagmus (uncontrolled eye movements), do not dismiss possible toxicity based only on a total drug level. Assess neurological signs and discuss free phenytoin monitoring during urgent clinical review. Do not independently double the dose or permanently discontinue it.
 
-Dialysis ke through drug removal kai factors par depend karta hai. Small molecule, lower protein binding aur smaller apparent Vd generally blood se removal favor kar sakte hain, lekin actual dialyzer, flow, drug aur patient-specific protocol bhi matter karte hain. Yeh principle dose adjustment ka automatic rule nahi hai.
+Removal of a drug by dialysis depends on several factors. Small molecules, lower protein binding and a smaller apparent Vd generally favor removal from the blood. The dialyzer, flow, particular medicine and individual protocol also matter. This principle is not an automatic dose-adjustment rule.
 
-Placenta har medicine ko completely block nahi karta. Drug ki size, binding, permeability aur transport mechanisms fetal exposure influence karte hain. Pregnancy mein prescribed medication ko independently stop karne ke bajay maternal benefit aur fetal risk clinical team ke saath review karna chahiye.
+The placenta does not completely block every medicine. Drug size, binding, permeability and transport mechanisms influence fetal exposure. During pregnancy, discuss maternal benefit and fetal risk with the clinical team rather than independently stopping a prescribed medicine.
 
 ## Sampling and safety
 
-Drug level collect karte waqt actual dose time, infusion time aur sample time document karna important hai. Kuch drugs ka level distribution ke baad collect karna hota hai. Agar sample too early liya gaya ho, toh plasma result misleading ho sakta hai. Nurse protocol ke according repeat sampling ya interpretation clarify karti hai.
+When collecting a drug level, document the actual dose time, infusion time and sample time. Some drug levels must be collected after distribution. A sample taken too early may give a misleading plasma result. Clarify repeat sampling or interpretation according to protocol.
 
-Tacrolimus ki monitoring mein sample type bhi important hai. Yeh medicine blood cells ke saath extensively associate ho sakti hai, isliye prescribed whole-blood trough aur plasma concentration interchangeable nahi hain. Nurse laboratory instructions aur actual dose timing follow karti hai.
+Sample type also matters in tacrolimus monitoring. This medicine can bind extensively to blood cells, so the prescribed whole-blood trough and plasma concentration are not interchangeable. Follow laboratory instructions and the actual dose timing.
 
 - [DailyMed tacrolimus capsule label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=393cd10e-133c-4d6b-b024-270eb82edbb3) — indexed labeling supports whole-blood trough monitoring and blood/plasma partitioning. Direct text review pending.
 
@@ -56,7 +60,7 @@ Tacrolimus ki monitoring mein sample type bhi important hai. Yeh medicine blood 
 
 - Teaching lead: [Pharmacokinetics — Drug Distribution](https://www.youtube.com/watch?v=gD9LiXpq0Tk), indexed chapters list protein binding at 08:00 and volume of distribution at 17:05. These are topic markers, not verified question timestamps. Channel and playback pending.
 - Practice lead: [Physics Wallah RRB Pharmacist distribution, binding and metabolism MCQ session](https://www.youtube.com/watch?v=AKpyMguaUAw), indexed description, direct opening failed. Nursing-specific item coverage and playback pending.
-- [Solve the 20 original practice questions](../MCQs/03-Drug-Distribution-and-Protein-Binding-20-MCQs.md). Pehle khud option choose karo, phir har option ki explanation padho.
+- [Solve the 20 original practice questions](../MCQs/03-Drug-Distribution-and-Protein-Binding-20-MCQs.md). Choose your own answer first, then read the explanation for each option.
 
 ## Clinical and syllabus references
 

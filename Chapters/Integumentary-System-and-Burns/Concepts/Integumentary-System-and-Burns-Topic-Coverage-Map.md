@@ -17,19 +17,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Burn airway
 
-Smoke aur heat se airway ki lining swell ho sakti hai. Hoarse voice aur soot early clues hain. Nurse airway emergency ke liye help leti hai kyunki swelling ke baad tube lagana mushkil ho sakta hai.
+Smoke and heat may cause swelling in the lining of the airway. A hoarse voice and soot are early clues. Obtain help for an airway emergency because swelling may make later intubation difficult.
 
 ### Burn resuscitation
 
-Burn ke baad fluid blood vessels se tissues mein leak ho sakta hai. Urine kam hona kidney ko blood kam milne ka sign ho sakta hai. Nurse vitals aur fluid balance check karke treatment team ko batati hai.
+After burns, fluid can leak from blood vessels into tissues. Reduced urine output may indicate poor kidney blood flow. Check vital signs and fluid balance and inform the treatment team.
 
 ### Wound healing
 
-Jab germs wound mein grow karte hain, toh body inflammation karti hai. Pus, fever aur badhti redness infection ke signs ho sakte hain. Nurse wound assess karti hai aur prescribed review arrange karti hai.
+When germs grow in a wound, the body produces an inflammatory response. Pus, fever and increasing redness may indicate infection. Assess the wound and arrange the prescribed clinical review.
 
 ### Skin infection
 
-Skin aur neeche ke tissues mein infection spread ho sakta hai. Nurse redness ki extent, pain aur vitals check karti hai. Rapid spread aur fever ko jaldi report karna chahiye.
+Infection may spread through the skin and underlying tissues. Check the extent of redness, pain and vital signs. Report rapidly spreading redness and fever promptly.
 
 ## Sources
 

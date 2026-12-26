@@ -16,19 +16,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Neutropenia
 
-Neutrophils infection se ladne wale white cells hain. Chemotherapy se ye bahut kam ho sakte hain. Fever serious infection ka eklauta early sign bhi ho sakta hai, isliye urgent protocol chahiye.
+Neutrophils are white blood cells that help fight infection. Chemotherapy may greatly reduce their number. Fever may be the only early sign of serious infection, so urgent assessment according to protocol is needed.
 
 ### Extravasation
 
-Vesicant medicine vein se bahar leak ho toh tissue damage ho sakta hai. Nurse infusion stop karti hai aur drug-specific protocol follow karti hai. Cannula aspiration ke liye temporarily needed ho sakti hai.
+If a vesicant medicine leaks outside a vein, it may damage tissue. Stop the infusion and follow the drug-specific protocol. The cannula may temporarily be needed to withdraw remaining medicine.
 
 ### Tumor lysis syndrome
 
-Cancer cells bahut jaldi tootne par unke andar ke substances blood mein aa jaate hain. Kidney aur heart ko harm ho sakta hai. Nurse labs aur ECG ke saath urgent treatment review leti hai.
+When cancer cells break down rapidly, substances inside the cells enter the blood. This can harm the kidneys and heart. Seek urgent treatment review with laboratory results and ECG assessment.
 
 ### Palliative care
 
-Palliative care ka aim symptoms kam karke comfort aur quality of life improve karna hai. Nurse pain ki intensity aur patient ki preference samajhkar treatment team se plan review karati hai.
+Palliative care aims to reduce symptoms and improve comfort and quality of life. Assess pain intensity and the patient's preferences and arrange review of the treatment plan with the clinical team.
 
 ## Sources
 

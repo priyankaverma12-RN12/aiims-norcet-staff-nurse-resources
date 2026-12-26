@@ -18,19 +18,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Epidemiology
 
-Incidence naye cases ko measure karti hai. Yahan 40 ko 2,000 se divide karke 100 se multiply karo, toh 2% aata hai.
+Incidence measures new cases. Divide 40 by 2,000 and multiply by 100 to obtain 2%.
 
 ### Screening
 
-Screening ka kaam disease ka risk jaldi identify karna hai. Positive result ke baad diagnostic test ki need ho sakti hai. Nurse referral aur follow-up arrange karti hai.
+Screening helps identify disease risk early. A positive screening result may require a diagnostic test. Arrange referral and follow-up.
 
 ### Cold chain
 
-Kuch vaccines freeze hone se permanently damage ho sakti hain. Nurse vaccine ko use se alag rakhti hai aur cold-chain supervisor ke protocol se assess karti hai.
+Freezing can permanently damage some vaccines. Separate the affected vaccine from usable stock and follow the cold-chain supervisor's assessment protocol.
 
 ### Prevention levels
 
-Secondary prevention disease ko early stage mein pakadne aur treatment shuru karne se related hai. BP screening isi liye useful hai.
+Secondary prevention means detecting disease early and starting treatment. This is why blood pressure screening is useful.
 
 ## Sources
 

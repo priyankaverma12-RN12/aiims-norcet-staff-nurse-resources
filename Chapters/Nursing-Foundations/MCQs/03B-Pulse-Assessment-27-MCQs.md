@@ -13,20 +13,20 @@
 - **C.** The thumb directly measures heart rhythm electrically
 - **D.** The examiner's own thumb pulsation may be mistaken for the patient's pulse
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. The examiner's own thumb pulsation may be mistaken for the patient's pulse**
 
-Jab heart blood ko arteries mein pump karta hai, toh pressure ki ek wave wrist tak travel karti hai. Radial pulse assess karte waqt nurse isi wave ko fingers se feel karti hai. Nurse index aur middle fingers ke soft pads use karti hai. Thumb mein examiner ki khud ki arterial pulsation prominent ho sakti hai. Maan lo patient ki pulse bahut weak hai aur nurse thumb use kar rahi hai. Nurse apni pulse ko patient ki pulse samajh sakti hai. Kisi bhi finger se bahut zyada pressure lagane par artery compress ho sakti hai, isliye gentle pressure bhi important hai.
+When the heart pumps blood into the arteries, a pressure wave travels to the wrist. The nurse feels this wave during radial pulse assessment using the pads of the index and middle fingers. The examiner's own arterial pulsation can be prominent in the thumb. If the patient's pulse is very weak, the examiner may mistake their own thumb pulse for the patient's. Excessive pressure with any finger can compress an artery, so use gentle pressure.
 
 **Option-by-option reasoning**
 
-- **A:** Thumb har baar artery ko completely block nahi karta. Artery compress hogi ya nahi, ye applied pressure par bhi depend karta hai.
-- **B:** Thumb se arterial pulsation bhi feel ho sakti hai. Sirf venous flow detect hone ki baat correct nahi hai.
-- **C:** Palpation se mechanical pressure wave feel hoti hai. Heart ki electrical rhythm assess karne ke liye ECG use hota hai.
-- **D:** Examiner ki khud ki thumb pulsation patient ki pulse se confuse ho sakti hai. Isliye D sahi hai.
+- **A:** A thumb does not always completely block the artery. Compression also depends on the pressure applied.
+- **B:** Arterial pulsation can also be felt with the thumb. It does not detect only venous flow.
+- **C:** Palpation detects a mechanical pressure wave. ECG assesses the electrical heart rhythm.
+- **D:** The examiner's thumb pulse can be confused with the patient's pulse.
 
-**Exam clue:** Radial pulse feel karne ke liye index aur middle fingers ke pads se gentle pressure use karo, thumb se nahi.
+**Exam clue:** Use gentle pressure with the pads of the index and middle fingers for radial pulse assessment, not the thumb.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/24-3-nursing-assessment)
 <!-- /job5-rationale -->
@@ -51,20 +51,20 @@ Jab heart blood ko arteries mein pump karta hai, toh pressure ki ek wave wrist t
 - **C.** Record rate and observed irregularity, assess clinical context and arrange rhythm evaluation as indicated
 - **D.** Record normal rhythm because rate is normal
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Record rate and observed irregularity, assess clinical context and arrange rhythm evaluation as indicated**
 
-Pulse rate batati hai ki ek minute mein kitni palpable beats mil rahi hain, jabki rhythm batati hai ki un beats ke beech ka interval regular hai ya nahi. Is patient ki rate 84/min hai, jo adult resting range mein ho sakti hai. Lekin baar-baar early beats aur pauses milna rhythm abnormality ka clue hai. Nurse full minute pulse count karti hai aur symptoms, BP aur perfusion assess karti hai. Premature contractions ya doosri rhythm variations possible hain. Exact rhythm identify karne ke liye indicated ECG evaluation arrange ki ja sakti hai.
+Pulse rate is the number of palpable beats in one minute. Rhythm describes whether the intervals between beats are regular. A rate of 84/min may be within the normal adult resting range, but repeated early beats and pauses suggest a rhythm change. Count for a full minute and assess symptoms, BP and perfusion. Premature contractions or other rhythm variations are possible. Arrange an indicated ECG to identify the precise rhythm.
 
 **Option-by-option reasoning**
 
-- **A:** Sirf pulse feel karke atrial fibrillation confirm nahi kar sakte. Specific rhythm diagnosis ke liye appropriate electrical rhythm evidence chahiye.
-- **B:** Jo early beats actually feel hui hain, unhe count se hataane par recorded rate aur observed pattern inaccurate ho sakte hain.
-- **C:** Actual rate aur irregularity record karna, patient ko assess karna aur indicated rhythm evaluation arrange karna appropriate hai. Isliye C sahi hai.
-- **D:** 84/min rate expected range mein ho sakti hai, lekin usse rhythm normal prove nahi hoti. Dono characteristics alag assess karni chahiye.
+- **A:** Atrial fibrillation cannot be confirmed simply by feeling a pulse. A specific rhythm diagnosis requires appropriate electrical rhythm evidence.
+- **B:** Excluding early beats that were actually felt may make the documented rate and pattern inaccurate.
+- **C:** Document the actual rate and irregularity, assess the patient, and arrange indicated rhythm evaluation.
+- **D:** A rate of 84/min may be expected, but this does not prove that the rhythm is normal. Assess both separately.
 
-**Exam clue:** Normal pulse rate ke bawajood rhythm irregular ho sakti hai. Rate aur rhythm ko separately record karo.
+**Exam clue:** A normal pulse rate can occur with an irregular rhythm. Record rate and rhythm separately.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/24-3-nursing-assessment)
 <!-- /job5-rationale -->
@@ -89,20 +89,20 @@ Pulse rate batati hai ki ek minute mein kitni palpable beats mil rahi hain, jabk
 - **C.** Each S1 and S2 as separate beats
 - **D.** Every second complete pair
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. One complete S1–S2 sound pair**
 
-Heart ko stethoscope se sunne par normally lub-dub jaisi sounds sunai deti hain. Lub ko S1 kehte hain, jo usually atrioventricular valves ke close hone aur systole shuru hone se associated hai. Dub ko S2 kehte hain, jo semilunar valves ke close hone aur diastole shuru hone se associated hai. Ek S1 aur uske baad ek S2 milkar ek cardiac cycle ki main sound pair banate hain. Nurse poore lub-dub pair ko ek heartbeat count karti hai. Apical heart rate assess karne ke liye full minute counting useful hai.
+When listening to the heart with a stethoscope, the usual sounds are like lub-dub. The first sound, S1, generally corresponds to closure of the atrioventricular valves and the beginning of systole. The second, S2, relates to closure of the semilunar valves and the beginning of diastole. One S1 followed by S2 forms the main sound pair of one cardiac cycle. Count one full lub-dub pair as one heartbeat. Counting for a full minute is useful for apical rate assessment.
 
 **Option-by-option reasoning**
 
-- **A:** Respiratory sounds air movement se related hain. Unhe heartbeat count mein include nahi karna chahiye.
-- **B:** Ek complete S1–S2 pair ek heartbeat represent karta hai. Isliye B sahi hai.
-- **C:** S1 aur S2 ko alag beats count karne se ek heartbeat do baar count hogi aur rate lagbhag double ho jaayegi.
-- **D:** Har doosra pair hi count karne se actual heartbeats miss hongi aur rate underestimate ho jaayegi.
+- **A:** Breathing sounds come from air movement. Do not count them as heartbeats.
+- **B:** One complete S1–S2 pair represents one heartbeat.
+- **C:** Counting S1 and S2 separately counts one heartbeat twice, producing about double the actual rate.
+- **D:** Counting only alternate pairs misses actual heartbeats and underestimates the rate.
 
-**Exam clue:** Apical pulse count karte waqt ek complete lub-dub ko ek heartbeat maano.
+**Exam clue:** Count one complete lub-dub as one apical heartbeat.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/24-3-nursing-assessment)
 <!-- /job5-rationale -->
@@ -127,20 +127,20 @@ Heart ko stethoscope se sunne par normally lub-dub jaisi sounds sunai deti hain.
 - **C.** Left second intercostal space parasternal
 - **D.** Midline below umbilicus
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Left fifth intercostal space near the midclavicular line**
 
-Apical heart rate assess karne ke liye nurse stethoscope ko heart ke apex ke suitable auscultation area par rakhti hai. Ordinary adult anatomy mein ye usually left fifth intercostal space mein midclavicular line ke paas hota hai. Intercostal space ka matlab do ribs ke beech ki jagah hai. Midclavicular line clavicle ke midpoint se neeche jaane wali imaginary line hai. Nurse ribs aur spaces carefully identify karti hai. Patient ki position, anatomy ya cardiac enlargement ki wajah se apical location vary kar sakti hai, isliye actual findings bhi consider karo.
+To assess the apical heart rate, place the stethoscope at an appropriate auscultation area near the heart's apex. In usual adult anatomy, this is near the midclavicular line in the left fifth intercostal space. An intercostal space is the gap between two ribs. The midclavicular line is an imaginary line running down from the midpoint of the collarbone. Identify ribs and spaces carefully. Position, anatomy and cardiac enlargement may alter the apex location, so consider the actual findings.
 
 **Option-by-option reasoning**
 
-- **A:** Left fifth intercostal space near midclavicular line usual adult apical assessment landmark hai. Isliye A sahi hai.
-- **B:** Right second intercostal space sternum ke paas aortic valve area ke sounds assess karne ka common landmark hai. Ye usual apical site nahi hai.
-- **C:** Left second intercostal space sternum ke paas pulmonic valve area ka common landmark hai. Ye usual apical site se alag hai.
-- **D:** Umbilicus ke neeche midline abdominal area hai. Ordinary adult apical heart sounds assess karne ka usual site nahi hai.
+- **A:** The left fifth intercostal space near the midclavicular line is the usual adult apex assessment landmark.
+- **B:** The right second intercostal space near the sternum is a common landmark for listening to the aortic valve, not the apex.
+- **C:** The left second intercostal space near the sternum is a common landmark for listening to the pulmonic valve rather than the apical site.
+- **D:** The area below the umbilicus on the midline is an abdominal site, not the usual apical heart sound site.
 
-**Exam clue:** Usual adult apex left fifth intercostal space mein midclavicular line ke paas hota hai. Anatomy vary ho toh assessment accordingly adjust karo.
+**Exam clue:** The usual adult apex is near the midclavicular line at the left fifth intercostal space. Adjust for anatomical variation.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/24-3-nursing-assessment)
 <!-- /job5-rationale -->
@@ -165,20 +165,20 @@ Apical heart rate assess karne ke liye nurse stethoscope ko heart ke apex ke sui
 - **C.** Separate intervals may introduce rate variation and obscure the actual deficit
 - **D.** Simultaneous assessment treats arrhythmia
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Separate intervals may introduce rate variation and obscure the actual deficit**
 
-Pulse deficit tab calculate karte hain jab apical heart rate aur palpable radial pulse rate mein difference check karna ho. Kuch cardiac contractions se wrist tak sufficient palpable pressure wave nahi pahunchti. Dono rates ek hi interval mein count karna zaroori hai, kyunki heart rate khud time ke saath badal sakti hai. Ideally do trained observers same 60 seconds mein apical aur radial rates count karte hain. Maan lo simultaneous apical rate 96/min aur radial rate 82/min hai. Pulse deficit 96 − 82 = 14/min hoga. Alag-alag time ki readings ka difference actual deficit ko distort kar sakta hai.
+Pulse deficit measures the difference between the apical heart rate and the palpable radial pulse rate. Some heart contractions may not produce a strong enough pressure wave to be felt at the wrist. Count both rates in the same time interval because heart rate itself can change over time. Ideally two trained observers count apical and radial rates during the same 60 seconds. For example, simultaneous rates of 96/min apical and 82/min radial produce a deficit of 96 − 82 = 14/min. Measurements taken at different times can distort the actual deficit.
 
 **Option-by-option reasoning**
 
-- **A:** Heart rate different intervals mein change ho sakti hai. Isliye separately measured rates hamesha identical hone ki guarantee nahi hai.
-- **B:** Radial rate alone se ye pata nahi chalta ki usi waqt heart kitni baar beat kar raha tha. Difference ke liye apical rate bhi chahiye.
-- **C:** Same interval mein measurement karne se time-related heart rate variation ki wajah se hone wala error kam hota hai. Isliye C sahi hai.
-- **D:** Simultaneous assessment ek measurement technique hai. Ye arrhythmia ka treatment nahi hai.
+- **A:** Heart rate can change between intervals, so separate measurements are not guaranteed to be equal.
+- **B:** A radial rate alone does not show how often the heart was beating at that moment. Apical rate is needed for the difference.
+- **C:** Measuring during the same interval reduces errors caused by heart rate variation over time.
+- **D:** Simultaneous assessment is a measurement technique, not a treatment for arrhythmia.
 
-**Exam clue:** Pulse deficit ke liye apical aur radial rates same time interval mein count karke difference nikaalo.
+**Exam clue:** Calculate pulse deficit from the apical and radial rates measured in the same time interval.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/24-3-nursing-assessment)
 <!-- /job5-rationale -->
@@ -203,20 +203,20 @@ Pulse deficit tab calculate karte hain jab apical heart rate aur palpable radial
 - **C.** Regular rhythm establishes adequate stroke volume
 - **D.** Weak amplitude necessarily means tachycardia
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Rhythm and amplitude are independent pulse characteristics**
 
-Pulse rate, rhythm aur amplitude alag characteristics hain. Rate ek minute mein beats ki sankhya batati hai. Rhythm se pata chalta hai ki beats regular intervals par aa rahi hain ya nahi. Amplitude palpation mein pulse ki strength batati hai. Maan lo patient ki beats bilkul regular hain, lekin har beat bahut weak feel ho rahi hai. Timing regular hone ke bawajood low stroke volume ya peripheral perfusion concern possible ho sakta hai. Nurse actual strength, equality aur relevant clinical signs separately assess karti hai.
+Pulse rate, rhythm and amplitude are separate features. Rate counts beats in one minute, rhythm describes the timing pattern, and amplitude describes the strength felt during palpation. A pulse may be regular but each beat may feel weak. Despite regular timing, low stroke volume or poor peripheral perfusion may be concerns. Assess actual strength, equality and relevant clinical signs separately.
 
 **Option-by-option reasoning**
 
-- **A:** Rhythm sirf beats ke intervals batati hai. Isse palpable strength calculate nahi ki ja sakti.
-- **B:** Rhythm ki regularity aur amplitude ki strength do separate descriptive findings hain. Isliye B sahi hai.
-- **C:** Regular timing se ye confirm nahi hota ki har contraction adequate blood volume pump kar raha hai. Stroke volume aur perfusion ke liye further assessment chahiye.
-- **D:** Weak pulse slow, normal ya fast rate ke saath mil sakti hai. Weak amplitude se tachycardia automatically establish nahi hoti.
+- **A:** Rhythm describes the intervals between beats and does not calculate palpable strength.
+- **B:** Regularity of rhythm and strength of amplitude are separate assessment findings.
+- **C:** Regular timing does not confirm that each contraction pumps adequate blood volume. Stroke volume and perfusion need further assessment.
+- **D:** A weak pulse can occur with a slow, normal or fast rate. Weak amplitude does not automatically indicate tachycardia.
 
-**Exam clue:** Pulse ki rate, rhythm, strength aur dono sides ki equality ko separately assess karo.
+**Exam clue:** Assess pulse rate, rhythm, strength and equality on both sides separately.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/24-3-nursing-assessment)
 <!-- /job5-rationale -->
@@ -241,20 +241,20 @@ Pulse rate, rhythm aur amplitude alag characteristics hain. Rate ek minute mein 
 - **C.** Chart normal palpable pulses because the foot is warm
 - **D.** Massage forcefully to restore a pulse
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Compare both limbs and verify using appropriate Doppler assessment if indicated**
 
-Dorsalis pedis artery foot ki upper surface par palpate ki ja sakti hai. Kabhi edema, anatomy, assessment technique ya vascular compromise ki wajah se pulse feel karna difficult hota hai. Foot warm hona useful finding hai, lekin isse adequate circulation automatically confirm nahi hoti. Nurse dono limbs compare karti hai aur colour, temperature, capillary refill, sensation, movement aur symptoms assess karti hai. Indicated ho toh trained Doppler assessment se arterial signal verify kiya ja sakta hai. Agar nayi absent pulse, sudden pain, coldness ya numbness ho, toh prompt urgent clinical review chahiye.
+The dorsalis pedis artery can be felt on the upper surface of the foot. Swelling, anatomical differences, assessment technique or vascular compromise may make the pulse difficult to feel. A warm foot is useful information but does not automatically confirm adequate circulation. Compare both limbs and assess color, temperature, capillary refill, sensation, movement and symptoms. A trained Doppler assessment may verify an arterial signal when indicated. A newly absent pulse, sudden pain, coldness or numbness requires urgent clinical review.
 
 **Option-by-option reasoning**
 
-- **A:** Dono limbs compare karne aur neurovascular findings assess karne se clinical picture clear hoti hai. Indicated Doppler assessment pulse signal verify karne mein help kar sakti hai. Isliye A sahi hai.
-- **B:** Sirf ek nonpalpable pulse se limb nonviable declare nahi kar sakte. Further circulation assessment zaroori hai.
-- **C:** Warm foot ki observation ko normal palpable pulse ke roop mein record nahi karna chahiye. Jo actual finding hai, wahi document karo.
-- **D:** Forceful massage se vascular problem reliably resolve nahi hoti aur patient ko harm ho sakta hai. Assessment aur indicated escalation safer hain.
+- **A:** Comparing both limbs and assessing blood supply and nerve function clarifies the clinical picture. An indicated Doppler assessment can help verify a pulse signal.
+- **B:** A single nonpalpable pulse does not establish that the limb is nonviable. Further circulation assessment is necessary.
+- **C:** Do not record a warm foot as evidence of a normal palpable pulse. Record the actual finding.
+- **D:** Forceful massage does not reliably resolve circulation problems and may cause harm. Assessment and indicated escalation are safer.
 
-**Exam clue:** Pulse feel na hona aur blood flow absent hona ek hi baat nahi hai. Actual neurovascular condition assess aur verify karo.
+**Exam clue:** A pulse that cannot be felt does not necessarily mean blood flow is absent. Assess and verify the actual neurovascular condition.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/books/NBK593199/)
 <!-- /job5-rationale -->
@@ -279,20 +279,20 @@ Dorsalis pedis artery foot ki upper surface par palpate ki ja sakti hai. Kabhi e
 - **C.** Maintain strong pressure routinely for several minutes
 - **D.** Gently, on one side at a time
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Gently, on one side at a time**
 
-Carotid arteries neck mein hoti hain aur brain ki blood supply mein important role play karti hain. Jab stable patient mein carotid pulse assess karna clinically indicated ho, toh nurse ek time par sirf ek side gently palpate karti hai. Dono sides ko ek saath compress karne se cerebral blood flow compromise ho sakta hai. Strong pressure ya carotid sinus stimulation susceptible patient mein heart rate aur BP bhi reduce kar sakti hai. Routine pulse assessment aur carotid sinus massage alag procedures hain.
+The carotid arteries are in the neck and contribute to blood supply to the brain. When carotid pulse assessment is clinically indicated in a stable patient, gently palpate one side at a time. Compressing both sides together may compromise cerebral blood flow. Strong pressure or carotid sinus stimulation may also reduce heart rate and BP in a susceptible patient. Routine pulse assessment is different from carotid sinus massage.
 
 **Option-by-option reasoning**
 
-- **A:** Dono carotids simultaneously compress karne se brain tak blood flow reduce ho sakta hai. Isliye bilateral palpation avoid karni chahiye.
-- **B:** Carotid sinus massage routine pulse counting ki technique nahi hai. Ye heart rate aur BP affect kar sakti hai.
-- **C:** Strong pressure ko kai minutes tak maintain karna pulse assessment ke liye unnecessary hai aur harm ka risk badha sakta hai.
-- **D:** Gentle pressure ke saath ek time par ek side assess karna appropriate technique hai. Isliye D sahi hai.
+- **A:** Simultaneously compressing both carotid arteries may reduce blood flow to the brain. Avoid bilateral palpation.
+- **B:** Carotid sinus massage is not a routine pulse-counting technique. It can affect heart rate and BP.
+- **C:** Holding strong pressure for several minutes is unnecessary for pulse assessment and may cause harm.
+- **D:** Using gentle pressure on one side at a time is appropriate.
 
-**Exam clue:** Stable patient mein indicated carotid palpation gently ek side par karo. Dono carotids ko simultaneously compress mat karo.
+**Exam clue:** When carotid palpation is indicated in a stable patient, assess one side gently. Do not compress both simultaneously.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/24-3-nursing-assessment)
 <!-- /job5-rationale -->
@@ -317,20 +317,20 @@ Carotid arteries neck mein hoti hain aur brain ki blood supply mein important ro
 - **C.** Count a faint radial pulse for five seconds
 - **D.** Use adult resting reference alone
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Auscultate the apical heart rate for a full minute**
 
-Newborn ki peripheral arteries chhoti hoti hain aur wrist par pulse reliably feel karna difficult ho sakta hai. Routine heart-rate assessment mein nurse stethoscope se apical heart sounds sunti hai aur full 60 seconds count karti hai. Ek complete lub-dub pair ko ek beat maana jaata hai. Newborn ki expected heart rate adult se alag hoti hai aur sleep, crying aur current illness se change ho sakti hai. Agar newborn ko resuscitation chahiye, toh rapid heart-rate assessment aur appropriate monitoring ke liye separate emergency protocol follow hota hai.
+Newborns have small peripheral arteries, making it difficult to feel a reliable wrist pulse. For routine heart rate assessment, listen to apical heart sounds with a stethoscope and count for a full 60 seconds. Each complete lub-dub pair is one beat. The expected newborn heart rate differs from an adult's and can vary with sleep, crying or illness. If the newborn needs resuscitation, follow the separate emergency protocol for rapid heart rate assessment and monitoring.
 
 **Option-by-option reasoning**
 
-- **A:** Umbilical cord pulsation har infant aur har age mein routine heart-rate assessment ka suitable method nahi hai.
-- **B:** Full minute apical auscultation routine newborn heart rate accurately count karne mein help karti hai. Isliye B sahi hai.
-- **C:** Weak radial pulse ko sirf paanch seconds count karke multiply karne se significant counting error ho sakta hai.
-- **D:** Adult resting range newborn par directly apply nahi karni chahiye. Age-specific reference aur clinical condition important hain.
+- **A:** Umbilical cord pulsation is not a suitable method of routine heart rate assessment in every infant and at every age.
+- **B:** Apical auscultation for a full minute helps accurately count a newborn's routine heart rate.
+- **C:** Counting a weak radial pulse for only five seconds and multiplying may cause considerable error.
+- **D:** Do not directly apply the adult resting range to a newborn. Consider age-specific reference ranges and clinical condition.
 
-**Exam clue:** Routine newborn heart rate stethoscope se apical site par full minute count karo aur age-specific context mein interpret karo.
+**Exam clue:** Count a routine newborn apical heart rate using a stethoscope for a full minute and interpret it according to age.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/books/NBK596717/)
 <!-- /job5-rationale -->
@@ -355,20 +355,20 @@ Newborn ki peripheral arteries chhoti hoti hain aur wrist par pulse reliably fee
 - **C.** At the lateral epicondyle of the elbow
 - **D.** Over the patella
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Behind and below the medial malleolus**
 
-Posterior tibial artery ankle ki medial side se pass karti hai. Medial malleolus ankle ke andar ki taraf feel hone wala bony prominence hai. Nurse is prominence ke peeche aur thoda neeche finger pads se gently pulse locate karti hai. Foot ki distal circulation assess karne ke liye dorsalis pedis aur posterior tibial findings compare ki ja sakti hain. Agar pulse feel nahi hoti, toh patient ke symptoms, skin temperature, colour aur other neurovascular findings ko assess karke indicated verification arrange karo.
+The posterior tibial artery passes along the inner side of the ankle. The medial malleolus is the bony prominence on the inside of the ankle. Gently use the finger pads to find the pulse behind and slightly below it. To assess distal foot circulation, compare dorsalis pedis and posterior tibial findings. If a pulse cannot be felt, assess symptoms, skin temperature, color and other neurovascular findings and arrange verification when indicated.
 
 **Option-by-option reasoning**
 
-- **A:** Medial malleolus ke peeche aur thoda neeche posterior tibial pulse ka usual landmark hai. Isliye A sahi hai.
-- **B:** Foot ki upper surface par extensor tendons ke paas dorsalis pedis pulse locate ki jaati hai. Ye posterior tibial site nahi hai.
-- **C:** Lateral epicondyle elbow ki bony landmark hai. Posterior tibial artery ankle ke area mein assess hoti hai.
-- **D:** Patella knee ke front par kneecap hai. Ye posterior tibial pulse ka usual location nahi hai.
+- **A:** Behind and slightly below the medial malleolus is the usual posterior tibial pulse landmark.
+- **B:** The dorsalis pedis pulse is found near the extensor tendons on the upper foot, not at the posterior tibial site.
+- **C:** The lateral epicondyle is a bony landmark at the elbow, whereas the posterior tibial artery is assessed at the ankle.
+- **D:** The patella is the kneecap at the front of the knee, not the usual posterior tibial pulse location.
 
-**Exam clue:** Posterior tibial pulse ko ankle ke andar wali bony prominence ke peeche aur thoda neeche locate karo.
+**Exam clue:** Find the posterior tibial pulse behind and slightly below the bony prominence on the inner side of the ankle.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/books/NBK593199/)
 <!-- /job5-rationale -->
@@ -393,20 +393,20 @@ Posterior tibial artery ankle ki medial side se pass karti hai. Medial malleolus
 - **C.** Anterior elbow crease
 - **D.** Deep within the popliteal fossa behind the knee
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Deep within the popliteal fossa behind the knee**
 
-Popliteal artery knee ke peeche ek relatively deep area se pass karti hai, jise popliteal fossa kehte hain. Patient ko relaxed position mein rakhkar knee ko thoda bend karne se surrounding muscles relax ho sakti hain aur pulse locate karna aasaan ho sakta hai. Nurse suitable pressure se artery palpate karti hai aur zaroorat ke hisaab se doosri side se compare karti hai. Agar pulse aasani se feel nahi hoti, toh iska matlab automatically ye nahi hai ki blood flow absent hai. Patient ke symptoms aur other circulation findings bhi check karni chahiye.
+The popliteal artery passes through a relatively deep area behind the knee called the popliteal fossa. Relaxing the patient and slightly bending the knee may relax surrounding muscles and make the pulse easier to find. Palpate using suitable pressure and compare with the other side as needed. A pulse that is difficult to feel does not automatically establish absent blood flow. Check symptoms and other circulation findings.
 
 **Option-by-option reasoning**
 
-- **A:** Anterior ankle aur foot ki upper surface ke paas dorsalis pedis artery assess ki ja sakti hai. Ye knee ke peeche wala popliteal site nahi hai.
-- **B:** Thumb wali wrist side radial pulse ka usual area hai. Popliteal artery lower limb mein knee ke peeche hoti hai.
-- **C:** Anterior elbow crease ke paas brachial pulse assess ki ja sakti hai. Ye upper limb ka landmark hai, popliteal ka nahi.
-- **D:** Knee ke peeche deep popliteal fossa mein popliteal artery locate ki jaati hai. Isliye D sahi hai.
+- **A:** The dorsalis pedis pulse is assessed near the front of the ankle and upper surface of the foot, not behind the knee.
+- **B:** The thumb side of the wrist is the usual radial pulse area. The popliteal artery is behind the knee in the lower limb.
+- **C:** The brachial pulse can be felt near the front of the elbow crease. This is an upper-limb landmark, not popliteal.
+- **D:** The popliteal artery is located deep in the popliteal fossa behind the knee.
 
-**Exam clue:** Popliteal pulse ko knee ke peeche locate karo aur difficult palpation ko absent circulation ka proof mat samjho.
+**Exam clue:** Find the popliteal pulse behind the knee. Difficult palpation alone does not establish absent circulation.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/books/NBK593199/)
 <!-- /job5-rationale -->
@@ -431,20 +431,20 @@ Popliteal artery knee ke peeche ek relatively deep area se pass karti hai, jise 
 - **C.** Medial aspect of the upper arm
 - **D.** Lateral aspect of the ankle
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Medial aspect of the upper arm**
 
-Infant mein brachial pulse upper arm ke andar wali side par feel ki ja sakti hai. Maan lo nurse baby ki arm ko gently support karti hai aur biceps aur triceps ke beech medial region mein finger pads se pulse locate karti hai. Chhote infant mein wrist ki pulse feel karna difficult ho sakta hai. Routine assessment mein pulse site aur rate ka purpose samajhna chahiye. Agar resuscitation ki zaroorat hai, toh age-specific emergency protocol follow karna hota hai.
+The brachial pulse in an infant can be felt on the inner side of the upper arm. Gently support the baby's arm and use finger pads between the biceps and triceps in the medial region. A wrist pulse may be difficult to feel in a small infant. Understand the purpose of the pulse site and rate during routine assessment. If resuscitation is needed, follow the age-specific emergency protocol.
 
 **Option-by-option reasoning**
 
-- **A:** Little finger wali wrist side ulnar artery ke region se related hai. Brachial pulse upper arm mein locate hoti hai.
-- **B:** Posterior neck ke midline par brachial artery nahi hoti. Brachial artery arm ko blood supply dene wali vessel hai.
-- **C:** Upper arm ki medial side par brachial artery gently palpate ki ja sakti hai. Isliye C sahi hai.
-- **D:** Lateral ankle lower limb ka area hai. Is location se upper-arm brachial pulse assess nahi ki jaati.
+- **A:** The little-finger side of the wrist is related to the ulnar artery. The brachial pulse is in the upper arm.
+- **B:** The brachial artery is not at the midline of the back of the neck; it supplies the arm.
+- **C:** The brachial artery can be gently palpated along the inner upper arm.
+- **D:** The outer ankle is in the lower limb, not the upper-arm brachial pulse site.
 
-**Exam clue:** Infant mein brachial pulse ke liye upper arm ki andar wali side identify karo.
+**Exam clue:** Identify the inner side of the upper arm for an infant's brachial pulse.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/books/NBK596717/)
 <!-- /job5-rationale -->
@@ -469,20 +469,20 @@ Infant mein brachial pulse upper arm ke andar wali side par feel ki ja sakti hai
 - **C.** Markedly diminished or weak
 - **D.** Bounding pulse
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Expected or normal palpable amplitude**
 
-Pulse amplitude ka matlab hai ki arterial pulse fingers ke neeche kitni strong feel hoti hai. Common 0–4+ scale mein 0 ka matlab pulse palpable nahi hai, 1+ weak, 2+ expected, 3+ increased aur 4+ bounding pulse hoti hai. Maan lo nurse ko patient ki pulse normal strength ke saath feel hoti hai. Is specified scale mein woh 2+ record kar sakti hai. Alag institutions ki grading scales vary kar sakti hain, isliye actual scale aur descriptive finding clear rakhna chahiye. Rate aur rhythm bhi separately record karo.
+Pulse amplitude is the strength of the arterial pulsation felt under the fingers. A common 0–4+ scale uses 0 for absent, 1+ for weak, 2+ for expected, 3+ for increased and 4+ for bounding. If the pulse has the expected strength, grade it 2+ on this scale. Because institutional scales may differ, make the scale and descriptive finding clear. Record rate and rhythm separately.
 
 **Option-by-option reasoning**
 
-- **A:** Is specified 0–4+ scale mein expected palpable strength ko 2+ grade diya jaata hai. Isliye A sahi hai.
-- **B:** Agar pulse palpate nahi hoti, toh is scale mein grade 0 hota hai. Further circulation assessment ki zaroorat ho sakti hai.
-- **C:** Weak ya diminished pulse commonly 1+ hoti hai. Ye expected 2+ amplitude se kam strength describe karti hai.
-- **D:** Bounding pulse unusually strong feel hoti hai aur is scale mein generally 4+ grade hoti hai.
+- **A:** Expected palpable strength is graded 2+ on this specified scale.
+- **B:** If the pulse cannot be felt, the grade is 0 on this scale. Further circulation assessment may be required.
+- **C:** A weak or diminished pulse is commonly graded 1+, which is less than the expected 2+ amplitude.
+- **D:** A bounding pulse is unusually strong and generally graded 4+ on this scale.
 
-**Exam clue:** Pulse grade interpret karne se pehle facility ki scale check karo. Common 0–4+ scale mein 2+ expected amplitude hai.
+**Exam clue:** Check the facility's grading scale. On the common 0–4+ scale, 2+ indicates expected amplitude.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/books/NBK596717/)
 <!-- /job5-rationale -->
@@ -507,20 +507,20 @@ Pulse amplitude ka matlab hai ki arterial pulse fingers ke neeche kitni strong f
 - **C.** Confirmed aortic regurgitation from amplitude alone
 - **D.** Bounding pulse with site, rate and rhythm recorded
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Bounding pulse with site, rate and rhythm recorded**
 
-Bounding pulse ka matlab hai ki artery ki pressure wave unusually strong ya large feel ho rahi hai. Exercise ke baad, fever mein ya hyperdynamic circulation mein aisi finding mil sakti hai. Kuch cardiac disorders mein bhi bounding pulse possible hai. Nurse actual site, rate, rhythm, amplitude aur patient ke relevant symptoms record karti hai. Sirf pulse ki strength se exact underlying disease confirm nahi hoti. Agar finding nayi hai ya symptoms ke saath milti hai, toh appropriate clinical review chahiye.
+A bounding pulse is an unusually strong or large arterial pressure wave felt during palpation. It may occur after exercise, during fever or with hyperdynamic circulation. Some cardiac disorders can also cause it. Record the actual site, rate, rhythm, amplitude and relevant symptoms. Pulse strength alone does not establish the cause. A new finding or one accompanied by symptoms needs appropriate clinical review.
 
 **Option-by-option reasoning**
 
-- **A:** Pulse deficit calculate karne ke liye simultaneous apical aur radial rates compare karne padte hain. Strong pulse se deficit automatically establish nahi hota.
-- **B:** Rhythm beats ki timing batati hai, jabki amplitude unki palpable strength batati hai. Normal timing se normal amplitude prove nahi hoti.
-- **C:** Aortic regurgitation mein bounding pulse mil sakti hai, lekin sirf is finding se disease confirm nahi hoti. Further cardiac evaluation chahiye.
-- **D:** Bounding pulse ke saath site, rate aur rhythm record karne se actual observed finding clearly describe hoti hai. Isliye D sahi hai.
+- **A:** Pulse deficit requires comparison of simultaneous apical and radial pulse rates. A strong pulse does not automatically establish a deficit.
+- **B:** Rhythm describes timing, while amplitude describes palpable strength. Normal timing does not prove normal strength.
+- **C:** Aortic regurgitation can cause a bounding pulse, but this finding alone does not diagnose the condition. Further cardiac evaluation is needed.
+- **D:** Documenting a bounding pulse with its site, rate and rhythm accurately describes the observation.
 
-**Exam clue:** Pehle pulse ki actual strength aur doosri characteristics describe karo. Sirf ek finding se specific diagnosis confirm mat karo.
+**Exam clue:** Describe actual pulse strength and the other features first. Do not diagnose a specific disease from a single finding.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/24-3-nursing-assessment)
 <!-- /job5-rationale -->
@@ -545,20 +545,20 @@ Bounding pulse ka matlab hai ki artery ki pressure wave unusually strong ya larg
 - **C.** 78/min
 - **D.** 39/min
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. 78/min**
 
-Stable adult mein agar radial pulse regular hai aur facility policy allow karti hai, toh nurse 30 seconds count karke per-minute rate calculate kar sakti hai. Ek minute mein 60 seconds hote hain. Yahan 30 seconds mein 39 beats mili hain. Isliye 60 seconds ke liye conversion factor 60/30 = 2 hai. 39 ko 2 se multiply karne par 78 beats per minute milti hain. Agar pulse irregular hai, reading unexpected hai ya clinical concern hai, toh full minute count karna better hai.
+When a stable adult has a regular radial pulse and facility policy allows it, count for 30 seconds and calculate the rate per minute. One minute has 60 seconds, so the conversion factor is 60/30 = 2. Counting 39 beats in 30 seconds gives 39 × 2 = 78 beats per minute. Count for a full minute if the pulse is irregular, unexpected or clinically concerning.
 
 **Option-by-option reasoning**
 
-- **A:** 117/min tab aata hai jab 39 ko 3 se multiply karte hain. Yahan sample 30 seconds ka hai, isliye factor 3 nahi hoga.
-- **B:** 156/min ke liye 39 ko 4 se multiply kiya gaya hai. Factor 4, jab appropriate ho, 15-second sample ke liye use hota hai.
-- **C:** 39 × 2 = 78 beats/min hai. Isliye C sahi hai.
-- **D:** 39 sirf 30 seconds mein count hui beats hain. Per-minute rate ke liye ise 2 se multiply karna chahiye.
+- **A:** 117/min comes from multiplying 39 by three. The sample is 30 seconds, so the factor is two.
+- **B:** 156/min comes from multiplying 39 by four. A factor of four, when appropriate, is for a 15-second sample.
+- **C:** 39 × 2 = 78 beats/min.
+- **D:** 39 is the number of beats counted in 30 seconds. Multiply by two to calculate the per-minute rate.
 
-**Exam clue:** Regular stable pulse ka 30-second count double karo. Irregular pulse mein full minute count karo.
+**Exam clue:** Double a 30-second count of a regular stable pulse. Count an irregular pulse for a full minute.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/24-3-nursing-assessment)
 <!-- /job5-rationale -->
@@ -583,20 +583,20 @@ Stable adult mein agar radial pulse regular hai aur facility policy allow karti 
 - **C.** Every 15-second interval contains identical beat count
 - **D.** It directly measures stroke volume instead of rate
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Uneven intervals may make the short sample unrepresentative**
 
-Irregular pulse mein beats ke beech ka time interval same nahi hota. Maan lo nurse sirf 15 seconds count karti hai aur us time mein ek long pause aa jaata hai. Agle 15 seconds mein kaafi beats ho sakti hain. Pehle short sample ko 4 se multiply karne par poore minute ka rate inaccurately represent ho sakta hai. Isliye irregular pulse mein nurse full 60 seconds count karti hai aur appropriate rhythm assessment arrange karti hai. Patient ke symptoms aur perfusion bhi check karna important hai.
+In an irregular pulse, the intervals between beats are not equal. A 15-second sample may contain a long pause, while the next 15 seconds may contain many beats. Multiplying the first short sample by four can misrepresent the full-minute rate. Count an irregular pulse for 60 seconds and arrange appropriate rhythm assessment. Also assess symptoms and perfusion.
 
 **Option-by-option reasoning**
 
-- **A:** Counting interval chhota karne se heart aur peripheral pulse ke beech ka actual deficit khatam nahi hota. Ye sirf measurement method change karta hai.
-- **B:** Uneven intervals ki wajah se short sample poore minute ka representative nahi ho sakta. Isliye B sahi hai.
-- **C:** Irregular rhythm mein har 15-second period ka beat count equal hona zaroori nahi hai. Isi wajah se short sample unreliable ho sakta hai.
-- **D:** Palpation se palpable beats count hoti hain. Stroke volume, yaani ek contraction mein eject hua blood volume, directly measure nahi hota.
+- **A:** A shorter counting period does not remove a true pulse deficit between the heart and peripheral pulse. It changes only the measurement method.
+- **B:** Uneven intervals mean a short sample may not represent the entire minute.
+- **C:** The number of beats need not be equal during every 15-second interval in an irregular rhythm, making a short sample unreliable.
+- **D:** Palpation counts palpable beats. It does not directly measure stroke volume, the blood volume ejected with each contraction.
 
-**Exam clue:** Irregular pulse ko full 60 seconds count karo aur rhythm ko separately assess karo.
+**Exam clue:** Count an irregular pulse for the full 60 seconds and assess rhythm separately.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/24-3-nursing-assessment)
 <!-- /job5-rationale -->
@@ -621,20 +621,20 @@ Irregular pulse mein beats ke beech ka time interval same nahi hota. Maan lo nur
 - **C.** Immediately record a corrected rate of 60/min
 - **D.** Interpret the value with baseline, conditioning, medicines and clinical status
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Interpret the value with baseline, conditioning, medicines and clinical status**
 
-Endurance training se heart aur circulation mein adaptations ho sakti hain. Rest ke waqt parasympathetic ya vagal influence zyada hone ki wajah se kuch trained athletes ka heart rate 60/min se kam hota hai. Yahan athlete ka pulse 54/min hai aur koi symptoms nahi hain. Nurse uski usual baseline, training, medicines, rhythm aur clinical condition check karti hai. Agar ye expected stable baseline hai, toh physiological variation ho sakti hai. Lekin nayi slow pulse ya dizziness, fainting aur low BP ko athlete hone ke naam par ignore nahi karna chahiye.
+Endurance training can cause adaptations in the heart and circulation. Some trained athletes have a resting heart rate below 60/min because of increased parasympathetic or vagal influence. This athlete has a pulse of 54/min and no symptoms. Review the usual baseline, training, medicines, rhythm and clinical condition. A stable expected baseline may be a normal physiological variation. Do not dismiss a new slow pulse, dizziness, fainting or low BP just because the patient is an athlete.
 
 **Option-by-option reasoning**
 
-- **A:** Sirf rate 54/min hone se pathological heart block confirm nahi hota. Rhythm aur appropriate clinical evidence chahiye.
-- **B:** Athletes bhi conduction disease ya symptomatic bradycardia develop kar sakte hain. Fitness se har cardiac problem exclude nahi hoti.
-- **C:** Actual measured rate ko 60/min bana kar record karna inaccurate documentation hai. Nurse ko 54/min hi record karna chahiye.
-- **D:** Baseline, conditioning, medicines aur clinical status ko saath mein consider karne se finding appropriately interpret hoti hai. Isliye D sahi hai.
+- **A:** A rate of 54/min alone does not establish a pathological heart block. Appropriate rhythm and clinical evidence is needed.
+- **B:** Athletes can develop conduction disease or symptomatic bradycardia. Fitness does not exclude every heart problem.
+- **C:** Changing an actual measurement of 54/min to 60/min creates an inaccurate record. Document the measured value.
+- **D:** Considering baseline, fitness, medicines and clinical status helps interpret this finding appropriately.
 
-**Exam clue:** Stable athlete ki usual slow pulse aur nayi symptomatic bradycardia ko alag samjho.
+**Exam clue:** Distinguish an athlete's usual stable slow pulse from newly symptomatic bradycardia.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/books/NBK596717/)
 <!-- /job5-rationale -->
@@ -659,20 +659,20 @@ Endurance training se heart aur circulation mein adaptations ho sakti hain. Rest
 - **C.** Promptly assess perfusion and escalate according to clinical condition
 - **D.** Wait for routine observations because slow rate may be normal in athletes
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Promptly assess perfusion and escalate according to clinical condition**
 
-Heart rate bahut slow ho jaaye toh kuch patients mein heart har minute sufficient blood pump nahi kar paata. Cardiac output heart rate aur stroke volume ke product se related hai. Actual effect patient ke underlying cause aur compensation par depend karta hai. Yahan slow pulse ke saath dizziness aur low BP nayi findings hain, jo compromised perfusion ka concern raise karti hain. Nurse promptly ABCDE assessment karti hai, mental status, BP aur perfusion assess karti hai aur indicated ECG monitoring aur urgent clinical help arrange karti hai. Treatment applicable authorized emergency protocol ke according hota hai.
+A very slow heart rate may prevent sufficient blood from being pumped each minute in some patients. Cardiac output is related to heart rate multiplied by stroke volume. The actual effect depends on the cause and compensatory response. Here new dizziness and low BP with a slow pulse raise concern for poor perfusion. Promptly assess ABCDE, mental status, BP and perfusion, arrange indicated ECG monitoring and urgent clinical help, and follow the authorized emergency protocol.
 
 **Option-by-option reasoning**
 
-- **A:** Dizzy aur hypotensive patient ko exercise karwane se fall ya further deterioration ka risk ho sakta hai. Pehle urgent assessment chahiye.
-- **B:** Sirf pulse record karne se low BP aur dizziness ka clinical significance address nahi hota. Overall perfusion assess karna zaroori hai.
-- **C:** Prompt perfusion assessment aur clinical condition ke according escalation se time-sensitive problem address hoti hai. Isliye C sahi hai.
-- **D:** Asymptomatic athlete ka slow baseline is symptomatic patient ke liye reassurance nahi hai. Nayi dizziness aur hypotension urgent concern hain.
+- **A:** Exercising a dizzy patient with low BP may cause a fall or deterioration. Urgent assessment comes first.
+- **B:** Recording pulse alone does not address the significance of low BP and dizziness. Assess overall perfusion.
+- **C:** Prompt perfusion assessment and escalation according to the condition address a time-sensitive problem.
+- **D:** A stable athlete's slow resting pulse does not provide reassurance for this symptomatic patient. New dizziness and hypotension are urgent concerns.
 
-**Exam clue:** Slow pulse ke saath dizziness aur low BP ho toh patient ki perfusion promptly assess karo aur help activate karo.
+**Exam clue:** If a slow pulse occurs with dizziness and low BP, promptly assess perfusion and activate help.
 
 [Concept reference](https://www.resus.org.uk/library/abcde-approach)
 <!-- /job5-rationale -->
@@ -697,20 +697,20 @@ Heart rate bahut slow ho jaaye toh kuch patients mein heart har minute sufficien
 - **C.** Assume every increase is benign and unrelated to risk
 - **D.** Stop all prescribed medications permanently without assessment
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Compare timing, dose, baseline and symptoms, and assess whether review is required**
 
-Kuch bronchodilators, especially beta-2 agonists, airways ko relax karne mein help karte hain aur heart rate bhi badha sakte hain. Lekin medicine dene ke baad pulse badhne se ye prove nahi hota ki sirf medicine hi cause hai. Patient ki breathing difficulty, low oxygen level, fever, anxiety ya doosri medicines bhi contribute kar sakti hain. Nurse dose aur administration timing ko baseline pulse se compare karti hai. Woh current rhythm, symptoms aur vital signs assess karti hai aur severe ya persistent concern mein timely clinical review arrange karti hai.
+Some bronchodilators, especially beta-2 agonists, relax the airways and may increase heart rate. However, a rise in pulse after administration does not establish that the medicine is the only cause. Breathing difficulty, low oxygen, fever, anxiety or other medicines may also contribute. Compare dose and administration time with baseline pulse. Assess rhythm, symptoms and vital signs, and arrange timely clinical review for severe or persistent concerns.
 
 **Option-by-option reasoning**
 
-- **A:** Pulse badhne se overdose automatically establish nahi hota. Dose, timing aur doosre clinical findings verify karne chahiye.
-- **B:** Medicine timing, dose, baseline aur symptoms compare karne se possible adverse effect aur other causes ko evaluate karne mein help milti hai. Isliye B sahi hai.
-- **C:** Har increase harmless maan lene se clinically important adverse response ya respiratory deterioration miss ho sakti hai.
-- **D:** Saari medicines permanently stop karna assessment aur authorized clinical review ke bina appropriate nahi hai. Urgent concern ko protocol ke according manage karo.
+- **A:** A rising pulse does not automatically establish an overdose. Verify dose, timing and other clinical findings.
+- **B:** Comparing administration time, dose, baseline and symptoms helps assess potential adverse effects and other causes.
+- **C:** Assuming every increase is harmless may miss a significant adverse response or respiratory deterioration.
+- **D:** Permanently stopping every medicine without assessment and authorized review is not appropriate. Manage urgent concern according to protocol.
 
-**Exam clue:** Bronchodilator ke baad fast pulse medicine ka possible effect hai, lekin patient ki overall condition assess karna zaroori hai.
+**Exam clue:** A faster pulse may be a bronchodilator effect, but assess the entire patient condition.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/24-3-nursing-assessment)
 <!-- /job5-rationale -->
@@ -735,20 +735,20 @@ Kuch bronchodilators, especially beta-2 agonists, airways ko relax karne mein he
 - **C.** Fever always produces the same exact increase in rate
 - **D.** A fast rate means fluid status is necessarily adequate
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Both physiological stressors may contribute, but assess the full clinical context**
 
-Fever mein body ki metabolic demand badh sakti hai. Dehydration mein circulating fluid volume kam ho sakta hai. Dono situations mein heart rate badhkar blood circulation maintain karne ki koshish kar sakti hai. Is patient mein fever aur dehydration tachycardia ke possible contributors hain, lekin nurse ko infection severity, pain, medicines, oxygenation aur doosre causes bhi assess karne chahiye. BP, skin perfusion, intake-output aur symptoms check karo. Persistent tachycardia ya worsening condition timely clinical review maangti hai.
+Fever can increase metabolic demand, and dehydration can decrease circulating fluid volume. The heart rate may rise in both situations to try to maintain circulation. Both are possible contributors to tachycardia, but also assess infection severity, pain, medicines, oxygenation and other causes. Check blood pressure, skin perfusion, intake and output, and symptoms. Persistent tachycardia or deterioration requires timely clinical review.
 
 **Option-by-option reasoning**
 
-- **A:** Fever aur dehydration dono heart rate badhne mein contribute kar sakte hain. Full clinical context assess karna appropriate hai, isliye A sahi hai.
-- **B:** Fast rate physiological compensation bhi ho sakti hai. Sirf tachycardia se primary arrhythmia prove nahi hoti.
-- **C:** Fever ka heart rate par effect har patient mein same exact amount ka nahi hota. Individual response aur other factors matter karte hain.
-- **D:** Fast pulse low circulating volume ke response mein bhi aa sakti hai. Isliye ye adequate fluid status ka proof nahi hai.
+- **A:** Fever and dehydration may both contribute to a faster heart rate. Assessing the full clinical context is appropriate.
+- **B:** A fast rate can be a compensatory response. Tachycardia alone does not prove a primary arrhythmia.
+- **C:** Fever does not increase heart rate by a fixed amount in every patient. Individual responses and other factors matter.
+- **D:** A fast pulse may occur in response to low circulating volume, so it does not prove adequate hydration.
 
-**Exam clue:** Fast pulse ko possible compensatory response samjho aur uska actual cause patient assessment se investigate karo.
+**Exam clue:** Consider a fast pulse as a possible compensatory response and investigate its cause through patient assessment.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/books/NBK596717/)
 <!-- /job5-rationale -->
@@ -773,20 +773,20 @@ Fever mein body ki metabolic demand badh sakti hai. Dehydration mein circulating
 - **C.** Possible compromised perfusion requiring prompt assessment and escalation
 - **D.** Normal peripheral finding unrelated to alertness
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Possible compromised perfusion requiring prompt assessment and escalation**
 
-Dono wrists par weak pulse, cool clammy skin aur worsening alertness ek saath mil rahi hain. Jab circulation compromise hoti hai, toh body sympathetic vasoconstriction ke through skin ki blood vessels narrow kar sakti hai, taaki vital organs ki perfusion preserve karne ki koshish ho. Isse skin cold ya clammy feel ho sakti hai. Altered alertness bhi concerning finding hai. Nurse prompt ABCDE assessment karti hai, BP, pulse, mental status aur doosre perfusion indicators check karti hai aur urgent help activate karti hai. Exact underlying cause further evaluation se establish hota hai.
+Weak pulses at both wrists, cool clammy skin and worsening alertness are occurring together. When circulation is compromised, sympathetic vasoconstriction may narrow skin vessels as the body attempts to preserve blood flow to vital organs. The skin can feel cold or clammy. Altered alertness is also concerning. Promptly assess ABCDE, BP, pulse, mental status and other perfusion indicators, and activate urgent help. Further evaluation is needed to establish the exact cause.
 
 **Option-by-option reasoning**
 
-- **A:** Weak bilateral pulses se dono wrist arteries mein irreversible blockage confirm nahi hoti. Systemic circulation compromise bhi possible hai.
-- **B:** Sirf wrist temperature likhne se weak pulses aur worsening alertness ka important clinical context miss ho jaayega.
-- **C:** Ye findings milkar possible compromised perfusion ka concern raise karti hain, jiske liye prompt assessment aur escalation chahiye. Isliye C sahi hai.
-- **D:** Worsening alertness ko normal peripheral finding kehkar dismiss karna unsafe hai. Patient ki changing condition urgently assess karo.
+- **A:** Weak pulses on both sides do not prove irreversible blockage of both wrist arteries. Systemic circulatory compromise is also possible.
+- **B:** Documenting only wrist temperature misses the important context of weak pulses and worsening alertness.
+- **C:** Together these findings suggest possible poor perfusion requiring prompt assessment and escalation.
+- **D:** Dismissing worsening alertness as a normal peripheral finding is unsafe. Urgently assess the patient's changing condition.
 
-**Exam clue:** Weak pulses, cool clammy skin aur altered alertness ek saath milen toh possible circulatory deterioration samjho.
+**Exam clue:** Weak pulses, cool clammy skin and altered alertness together may indicate circulatory deterioration.
 
 [Concept reference](https://www.resus.org.uk/library/abcde-approach)
 <!-- /job5-rationale -->
@@ -811,20 +811,20 @@ Dono wrists par weak pulse, cool clammy skin aur worsening alertness ek saath mi
 - **C.** Wait until discharge to compare again
 - **D.** Assume every patient has equal normal pulses regardless of current findings
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Perform prompt focused neurovascular assessment and report the new difference**
 
-Vascular procedure ke baad pulse ki nayi asymmetry previous baseline se important change ho sakti hai. Nurse dono sides ke distal pulses compare karti hai aur skin colour, warmth, capillary refill, pain, sensation aur movement assess karti hai. In findings ko neurovascular assessment kehte hain, kyunki nerve function aur circulation dono check hote hain. Indicated Doppler verification aur prompt reporting local post-procedure protocol ke according karo. Sudden limb ischemia time-sensitive ho sakti hai, isliye new change ko routine finding samajhkar delay nahi karna chahiye.
+A new difference in pulse strength after a vascular procedure can be an important change from baseline. Compare distal pulses on both sides, assess skin color, warmth, capillary refill, pain, sensation and movement. This neurovascular assessment checks both nerve function and circulation. Arrange indicated Doppler verification and prompt reporting according to the local post-procedure protocol. Sudden limb ischemia can be time-sensitive, so do not delay a new change as routine.
 
 **Option-by-option reasoning**
 
-- **A:** Extra pressure se artery compress ho sakti hai aur actual pulse difference hide ho sakta hai. Comparable appropriate technique use karo.
-- **B:** Focused neurovascular assessment aur new difference ki prompt reporting possible complication detect karne mein help karti hai. Isliye B sahi hai.
-- **C:** Discharge tak wait karne se circulation compromise ki timely identification aur treatment delay ho sakte hain.
-- **D:** Dono pulses equal assume karne ke bajay actual findings aur prior baseline compare karna chahiye.
+- **A:** Extra pressure may compress an artery and conceal the actual pulse difference. Use a comparable appropriate technique.
+- **B:** A focused neurovascular assessment and prompt reporting of a new difference help detect possible complications.
+- **C:** Waiting until discharge may delay identification and treatment of circulation problems.
+- **D:** Compare actual findings with prior baseline rather than assuming both pulses are equal.
 
-**Exam clue:** Vascular procedure ke baad nayi pulse asymmetry ko warning sign samjho aur prompt neurovascular assessment karo.
+**Exam clue:** New pulse asymmetry after a vascular procedure is a warning sign; promptly assess neurovascular status.
 
 [Concept reference](https://www.resus.org.uk/library/abcde-approach)
 <!-- /job5-rationale -->
@@ -849,20 +849,20 @@ Vascular procedure ke baad pulse ki nayi asymmetry previous baseline se importan
 - **C.** Record absent blood flow despite detected signal
 - **D.** Use Doppler signal as proof of adequate tissue perfusion
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Document that the pulse was not palpable but a Doppler signal was detected, with relevant clinical findings**
 
-Doppler assessment ultrasound ka use karke moving blood cells se reflected signal detect karne mein help karti hai. Kabhi nurse ko fingers se distal pulse feel nahi hoti, lekin Doppler se arterial signal mil jaata hai. Dono observations alag hain aur dono accurately record karni chahiye. Nurse actual site, assessment method aur relevant skin colour, temperature, sensation aur movement findings document karti hai. Doppler signal milne se ye automatically confirm nahi hota ki tissues tak sufficient oxygenated blood pahunch raha hai. Clinical condition ke according further vascular assessment chahiye ho sakti hai.
+A Doppler assessment uses ultrasound to detect signals reflected from moving blood cells. A distal pulse may not be felt with fingers even when an arterial Doppler signal can be detected. These are separate observations, and both should be recorded accurately. Document the actual site, method, skin color, temperature, sensation and movement findings. A Doppler signal does not automatically prove adequate oxygenated blood flow to tissues. Further vascular assessment may be needed depending on clinical condition.
 
 **Option-by-option reasoning**
 
-- **A:** Pulse palpate nahi hui lekin Doppler signal detected tha, aisa record actual findings ko accurately represent karta hai. Isliye A sahi hai.
-- **B:** 2+ palpable pulse ka grade tabhi record karna chahiye jab palpable strength actually establish hui ho. Doppler signal uska substitute nahi hai.
-- **C:** Arterial signal detect hone ke bawajood absolute absent flow record karna misleading hoga. Actual method aur result clearly likho.
-- **D:** Doppler signal circulation ka useful clue hai, lekin adequate tissue perfusion ki guarantee nahi hai. Overall neurovascular findings assess karo.
+- **A:** Documenting that the pulse was not palpable but a Doppler signal was detected accurately represents the observations.
+- **B:** A grade of 2+ for a palpable pulse requires an actual assessment of palpable strength. A Doppler signal does not replace palpation.
+- **C:** Recording blood flow as completely absent despite a detected arterial signal would be misleading. State the actual method and result.
+- **D:** A Doppler signal is useful evidence of circulation, but not a guarantee of adequate tissue perfusion. Assess overall neurovascular findings.
 
-**Exam clue:** Palpation aur Doppler ke results separately document karo aur tissue perfusion clinically assess karo.
+**Exam clue:** Document palpation and Doppler findings separately and assess tissue perfusion clinically.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/books/NBK593199/)
 <!-- /job5-rationale -->
@@ -887,20 +887,20 @@ Doppler assessment ultrasound ka use karke moving blood cells se reflected signa
 - **C.** Eupnea
 - **D.** Pulsus alternans
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Pulsus alternans**
 
-Pulsus alternans mein heartbeats ka timing regular ho sakta hai, lekin palpable pulse ki strength alternate karti hai. Maan lo nurse ko ek strong beat, phir weak beat, phir strong aur phir weak beat feel hoti hai. Ye pattern pulsus alternans ke description se match karta hai. Ventricular dysfunction ke saath aisa pattern mil sakta hai, lekin actual cause cardiac evaluation se verify karna chahiye. Is pattern ko breathing phase ke saath BP change ya irregularly timed beats se confuse nahi karna chahiye.
+In pulsus alternans, heartbeats may be regularly timed, but palpable pulse strength alternates. For example, a strong beat followed by a weak beat repeats throughout the pattern. This fits the description of pulsus alternans. Ventricular dysfunction may be associated with this pattern, but cardiac evaluation should verify the cause. Do not confuse it with changes in BP linked to breathing or irregularly timed beats.
 
 **Option-by-option reasoning**
 
-- **A:** Pulsus paradoxus inspiration ke dauran systolic BP ki exaggerated fall describe karta hai. Ye regular alternating pulse strength ka term nahi hai.
-- **B:** Pulse deficit ke liye simultaneous apical aur radial rates compare karne padte hain. Alternating strength se deficit automatically prove nahi hota.
-- **C:** Eupnea normal quiet breathing ka term hai. Ye arterial pulse amplitude ke alternating pattern ko describe nahi karta.
-- **D:** Regular timing ke saath strong aur weak pulse beats ka alternation pulsus alternans se match karta hai. Isliye D sahi hai.
+- **A:** Pulsus paradoxus describes an exaggerated fall in systolic BP during inspiration, not regular alternating pulse strength.
+- **B:** A pulse deficit requires comparing simultaneous apical and radial rates. Alternating strength alone does not establish it.
+- **C:** Eupnea means normal quiet breathing, not alternating arterial pulse strength.
+- **D:** Alternating strong and weak beats with regular timing fit the description of pulsus alternans.
 
-**Exam clue:** Pulsus alternans mein beats ki strength alternate karti hai, jabki timing regular ho sakti hai.
+**Exam clue:** In pulsus alternans, pulse strength alternates even though timing may be regular.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/sites/books/NBK557642/)
 <!-- /job5-rationale -->
@@ -925,20 +925,20 @@ Pulsus alternans mein heartbeats ka timing regular ho sakta hai, lekin palpable 
 - **C.** Blood flows backward through every artery during inspiration
 - **D.** Alternating large and small beats with regular rhythm
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. It describes an exaggerated inspiratory fall in systolic pressure, conventionally more than 10 mmHg**
 
-Normal inspiration, yaani saans andar lene ke dauran, systolic BP thoda decrease ho sakta hai. Jab ye inspiratory fall conventionally 10 mmHg se zyada ho, toh ise pulsus paradoxus kehte hain. Maan lo expiration mein systolic pressure 120 mmHg aur inspiration mein 106 mmHg hai. Difference 14 mmHg hai. Cardiac tamponade aur severe obstructive airway disease mein ye finding mil sakti hai, lekin finding alone exact cause confirm nahi karti. Trained manual BP assessment aur clinical evaluation se isse assess kiya ja sakta hai. Is term ka matlab blood flow reverse hona nahi hai.
+Normal inspiration (breathing in) can cause a slight decrease in systolic blood pressure. An inspiratory fall traditionally greater than 10 mmHg is called pulsus paradoxus. For example, systolic pressure of 120 mmHg during expiration and 106 mmHg during inspiration gives a difference of 14 mmHg. It may occur in cardiac tamponade or severe obstructive airway disease, but the finding alone does not establish the cause. Assess it using trained manual BP measurement and clinical evaluation. It does not mean blood flow reverses.
 
 **Option-by-option reasoning**
 
-- **A:** Apical heart rate aur simultaneous radial rate ka difference pulse deficit kehlata hai. Ye pulsus paradoxus nahi hai.
-- **B:** Inspiration ke dauran systolic BP ki exaggerated fall, conventionally 10 mmHg se zyada, pulsus paradoxus ki definition hai. Isliye B sahi hai.
-- **C:** Inspiration mein har artery mein blood reverse flow karta hai, aisa is term ka meaning nahi hai. Yahan systolic pressure variation ki baat ho rahi hai.
-- **D:** Regular rhythm ke saath alternate strong aur weak beats pulsus alternans describe karti hain. Ye pulsus paradoxus se alag pattern hai.
+- **A:** The difference between simultaneous apical heart rate and radial pulse is called pulse deficit, not pulsus paradoxus.
+- **B:** An exaggerated inspiratory fall in systolic BP, traditionally more than 10 mmHg, defines pulsus paradoxus.
+- **C:** The term does not mean that blood in every artery flows backward during inspiration. It describes systolic pressure variation.
+- **D:** Alternating strong and weak beats with a regular rhythm describe pulsus alternans, a different pattern.
 
-**Exam clue:** Pulsus paradoxus mein inspiration ke dauran systolic BP ki fall 10 mmHg se zyada hoti hai.
+**Exam clue:** In pulsus paradoxus, systolic BP falls by more than 10 mmHg during inspiration.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/books/NBK482292/)
 <!-- /job5-rationale -->
@@ -963,20 +963,20 @@ Normal inspiration, yaani saans andar lene ke dauran, systolic BP thoda decrease
 - **C.** A fixed subtraction to estimate resting rate
 - **D.** An assumption that any increase is abnormal
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Activity, measurement timing, symptoms and recovery trend as appropriate**
 
-Walking exercise ke dauran muscles ki oxygen aur energy demand badh jaati hai. Body sympathetic response se heart rate badha sakti hai, taaki active muscles tak blood flow support ho. Isliye exercise ke turant baad li gayi pulse ko resting pulse nahi kehna chahiye. Nurse relevant activity, measurement ka time, symptoms aur recovery trend record karti hai. Maan lo pulse rest ke baad gradually baseline ki taraf aa rahi hai. Ye context interpretation mein useful hai. Agar rate unexpectedly high rahe ya symptoms develop hon, toh clinical review chahiye.
+During walking exercise, muscle oxygen and energy requirements rise. The sympathetic response may increase heart rate to support blood flow to active muscles. A pulse measured immediately after exercise is therefore not a resting pulse. Document the activity, measurement time, symptoms and recovery trend. For example, a rate that gradually returns toward baseline after rest provides useful context. An unexpectedly high persistent rate or new symptoms require clinical review.
 
 **Option-by-option reasoning**
 
-- **A:** Activity, timing, symptoms aur recovery record karne se pulse reading ka actual context samajh aata hai. Isliye A sahi hai.
-- **B:** Post-exercise rate ko resting label karne se measurement conditions inaccurately represent hoti hain.
-- **C:** Fixed number subtract karke resting rate estimate karna reliable nahi hai, kyunki exercise response individual hota hai.
-- **D:** Exercise ke baad physiological pulse rise ho sakti hai. Har increase automatically abnormal nahi hai, lekin symptoms aur recovery assess karo.
+- **A:** Recording activity, timing, symptoms and recovery explains the actual context of the pulse reading.
+- **B:** Calling a post-exercise rate a resting value incorrectly describes the measurement conditions.
+- **C:** Subtracting a fixed number to estimate a resting rate is unreliable because exercise responses differ between people.
+- **D:** A physiological rise in pulse after exercise is possible. Not every increase is automatically abnormal, but assess symptoms and recovery.
 
-**Exam clue:** Post-exercise pulse ke saath activity aur measurement timing likho aur recovery ko assess karo.
+**Exam clue:** Document recent activity and measurement timing with post-exercise pulse, and assess recovery.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/24-3-nursing-assessment)
 <!-- /job5-rationale -->
@@ -1001,20 +1001,20 @@ Walking exercise ke dauran muscles ki oxygen aur energy demand badh jaati hai. B
 - **C.** The monitor should always override clinical findings
 - **D.** Electrical heart rate and palpable perfusing beats may differ, and either signal may require verification
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Electrical heart rate and palpable perfusing beats may differ, and either signal may require verification**
 
-ECG monitor heart ki electrical activity detect karta hai, jabki peripheral pulse heart ke mechanical contraction se artery mein generate hui pressure wave hai. Har electrical beat se equally strong peripheral pulsation milna zaroori nahi hai. Kuch beats weak mechanical output generate kar sakti hain aur monitor mein artifact bhi possible hai. Agar monitor regular electrical rate dikha raha hai lekin patient ki palpable pulse irregular hai, toh nurse patient ki perfusion, apical aur peripheral rates aur ECG signal verify karti hai. Agar patient unstable hai, toh equipment troubleshooting ke liye urgent assessment delay nahi karna chahiye.
+An ECG monitor detects the heart's electrical activity, whereas a peripheral pulse is the arterial pressure wave caused by a mechanical heart contraction. Not every electrical beat necessarily produces an equally strong peripheral pulsation. Some beats may produce weak mechanical output, and monitors may also show artifacts. If the monitor displays a regular electrical rate but the palpable pulse is irregular, assess perfusion, apical and peripheral rates and the ECG signal. Do not delay urgent patient assessment for equipment troubleshooting if the patient is unstable.
 
 **Option-by-option reasoning**
 
-- **A:** Electrical beat present hone se equal mechanical ejection aur peripheral perfusion guaranteed nahi hoti. Patient ki actual circulation assess karni chahiye.
-- **B:** Palpation se pulse ka mechanical pattern pata chalta hai. Exact electrical rhythm diagnosis ke liye appropriate ECG assessment chahiye.
-- **C:** Monitor signal mein artifact ho sakta hai aur patient mein real deterioration bhi possible hai. Isliye clinical findings ko automatically override nahi karna chahiye.
-- **D:** Electrical rate aur palpable perfusing beats differ kar sakte hain aur dono signals ki verification zaroori ho sakti hai. Isliye D sahi hai.
+- **A:** An electrical beat does not guarantee equal mechanical ejection or peripheral blood flow. Assess the patient's actual circulation.
+- **B:** Palpation identifies the mechanical pulse pattern. An exact electrical rhythm diagnosis requires suitable ECG assessment.
+- **C:** Monitor artifacts and real patient deterioration are both possible. Do not automatically override clinical findings.
+- **D:** Electrical rate and palpable effective beats can differ, and both signals may need verification.
 
-**Exam clue:** Electrical activity aur effective mechanical perfusion alag cheezein hain. Discrepancy ho toh patient aur monitor dono verify karo.
+**Exam clue:** Electrical activity and effective mechanical perfusion are distinct. When they disagree, verify the patient and monitor.
 
 [Concept reference](https://www.resus.org.uk/library/abcde-approach)
 <!-- /job5-rationale -->

@@ -16,19 +16,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Consent
 
-Adult patient agar decision samajhkar competent hai, toh refusal ka right generally respect hota hai. Nurse concern clarify karti hai aur team ko inform karke accurate record rakhti hai.
+If an adult patient understands the decision and has decision-making capacity, their right to refuse is generally respected. Clarify the concern, inform the clinical team and keep an accurate record.
 
 ### Confidentiality
 
-Patient ki health information private hoti hai. Nurse pehle check karti hai ki requesting person ko information milne ka right hai ya nahi.
+A patient's health information is private. First check whether the person requesting it is authorized to receive the information.
 
 ### Documentation
 
-Clinical record mein correction honest aur traceable honi chahiye. Approved process se original history aur correction ka time identify hota hai.
+Corrections to clinical records must be honest and traceable. Use the approved process so the original entry and time of correction remain identifiable.
 
 ### Informatics
 
-Phishing email login details chura sakti hai. Nurse credentials share nahi karti aur official security team se verify karti hai.
+A phishing email may steal login details. Do not share credentials, and verify suspicious messages with the official security team.
 
 ## Sources
 

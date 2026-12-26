@@ -18,19 +18,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### GI bleeding
 
-Black tarry stool ko melena kehte hain. Ye digested blood ka sign ho sakta hai. Chakkar aur fast pulse blood loss ke clues hain, isliye BP aur circulation jaldi assess karo.
+Black, tarry stool is called melena and may indicate digested blood. Dizziness and a fast pulse can suggest blood loss. Promptly assess blood pressure and circulation.
 
 ### Bowel obstruction
 
-Bowel obstruction mein intestine ke andar food aur fluid aage nahi ja paate. Vomiting se paani aur salts kam ho sakte hain. Nurse patient ko NPO rakhti hai aur prescribed fluids aur decompression plan follow karti hai.
+In bowel obstruction, food and fluid cannot move normally through the intestine. Vomiting can cause water and salt losses. Keep the patient without oral intake (NPO) and follow the prescribed fluid and decompression plan.
 
 ### Ostomy
 
-Stoma intestine ka hissa hai jo skin par laya gaya hai. Healthy stoma mein blood supply hoti hai. Dark aur cold stoma ko blood kam milne ka doubt hai, isliye jaldi report karo.
+A stoma is a part of the intestine brought out to the skin. A healthy stoma has a blood supply. A dark, cold stoma may indicate poor blood flow and needs prompt reporting.
 
 ### Enteral feeding
 
-Feed lungs mein ja sakta hai, jise aspiration kehte hain. Jab cough aur breathing problem aaye, toh feed rok kar saans assess karni chahiye.
+Feed can enter the lungs, which is called aspiration. Stop the feed and assess breathing if coughing and breathing difficulty occur.
 
 ## Sources
 

@@ -6,7 +6,7 @@
 
 ## 🟠 Therapeutic response
 
-🟠 **HIGH YIELD.** Medication dene ke baad nursing responsibility finish nahi hoti. Assess karo ki intended effect achieve hua ya nahi and unintended effects develop hue ya nahi. Baseline assessment se comparison possible hota hai. Reassessment timing onset, route, clinical urgency and hospital policy par depend karti hai.
+🟠 **HIGH YIELD.** Nursing responsibility continues after a medicine is administered. Assess whether the intended benefit was achieved and whether unintended effects have occurred. Baseline observations allow comparison. Timing of reassessment depends on onset, route, clinical urgency and hospital policy.
 
 | Treatment purpose | Meaningful response |
 |---|---|
@@ -15,7 +15,7 @@
 | Antihypertensive | BP trend, symptoms and postural tolerance |
 | Sedating medication | Intended response plus alertness, respiratory rate and ventilation |
 
-Example: oxygen support par SpO2 normal ho sakti hai despite inadequate ventilation. New shallow breathing, difficulty waking or severe circulatory changes ko normal reading ke basis par ignore mat karo. Urgent assessment and escalation required. Opioid toxicity suspected ho toh emergency support, ventilation and authorized reversal protocol follow karo.
+For example, SpO2 may remain normal on oxygen support despite inadequate ventilation. Do not ignore new shallow breathing, difficulty waking the patient or serious circulatory changes because the saturation appears normal. Urgent assessment and escalation are required. If opioid toxicity is suspected, follow emergency support, ventilation and authorized reversal protocols.
 
 [Q1–6](../MCQs/06C-Medication-Monitoring-and-Response-26-MCQs.md#q1-a-patient-receives-an-analgesic-for-pain-rated-7-out-of-10-which-observation-best-evaluates-its-therapeutic-effect).
 
@@ -23,11 +23,11 @@ Example: oxygen support par SpO2 normal ho sakti hai despite inadequate ventilat
 
 ## 🔴 Adverse reactions
 
-🔴 **MOST IMPORTANT.** Therapeutic effect intended benefit hai. Side effect additional effect hai jo known ho sakta hai. ADR harmful unintended reaction hai during medicine use, even when medicine correctly given. Side effect and ADR terminology may overlap. Allergy immune-mediated reaction ho sakti hai, intolerance alag mechanism se ho sakti hai. Report exact symptoms and timing rather than automatically assign allergy label.
+🔴 **MOST IMPORTANT.** A therapeutic effect is the intended benefit. A side effect is an additional effect, which may be known. An adverse drug reaction (ADR) is a harmful unintended reaction during medicine use, even when administered correctly. The terms side effect and ADR may overlap. Allergy may be immune-mediated, while intolerance may involve a different mechanism. Report exact symptoms and timing instead of automatically assigning an allergy label.
 
-Anaphylaxis mein airway, breathing or circulation compromise rapidly develop ho sakta hai, visible rash absent bhi ho sakti hai. Suspected anaphylaxis mein trigger exposure stop where feasible, urgent help, ABCDE assessment and immediate IM adrenaline according to emergency protocol. Antihistamine alone severe airway/circulation compromise treat nahi karta. Patient ko stand or walk karne ke liye mat bolo. Appropriate positioning and ongoing monitoring follow clinical protocol. Blistering rash plus mucosal lesions urgent severe-reaction assessment require karte hain.
+Anaphylaxis can rapidly compromise airway, breathing or circulation, and a visible rash may be absent. For suspected anaphylaxis, stop exposure when feasible, call urgent help, assess ABCDE and give immediate intramuscular adrenaline according to emergency protocol. Antihistamines alone do not treat severe airway or circulation compromise. Do not ask the patient to stand or walk. Follow clinical protocol for appropriate positioning and ongoing monitoring. A blistering rash with mucosal lesions requires urgent assessment for a severe reaction.
 
-Suspected ADR ka record: medicine, dose, route, timing, symptoms, observations, actions and outcome. Causality fully proven hona necessary nahi for suspected reaction reporting. Local pharmacovigilance route follow karo. Report patient response and update allergy or adverse reaction record after appropriate clinical review.
+For a suspected ADR, record the medicine, dose, route, timing, symptoms, observations, actions and outcome. A suspected reaction can be reported even without fully established causality. Follow local pharmacovigilance reporting routes. Report the patient's response and update the allergy or adverse reaction record after appropriate clinical review.
 
 [Q7–12](../MCQs/06C-Medication-Monitoring-and-Response-26-MCQs.md#q7-a-patient-reports-mild-nausea-after-starting-a-medication-what-should-guide-the-nurses-response).
 
@@ -37,9 +37,9 @@ Suspected ADR ka record: medicine, dose, route, timing, symptoms, observations, 
 
 🟠 **HIGH YIELD.**
 
-Narrow therapeutic window mein effective exposure and toxic exposure ke beech safety margin limited ho sakti hai. Drug-specific concentration monitoring required ho sakti hai. Trough sample usually next dose se pehle specified timing par collect hota hai. Exact sampling schedule drug-specific hai. Mistimed sample ko valid trough label mat karo. Actual sample and dose time record karke laboratory and clinical team ko clarify karo. Unexpected level mein symptoms, dosing timeline and organ function assess karo. Independently dose change mat karo.
+A narrow therapeutic window means a limited safety margin between effective and toxic exposure. Drug-specific concentration monitoring may be needed. A trough is usually collected at the specified time before the next dose; the exact sampling schedule depends on the drug. Do not label a wrongly timed sample as a valid trough. Document actual dose and collection times and clarify with the laboratory and clinical team. With an unexpected level, assess symptoms, dosing history and organ function. Do not independently change the dose.
 
-Some therapies ka expected benefit weeks mein develop hota hai. Patient ko realistic response timing and follow-up explain karo. Early lack of relief se automatic extra dose safe nahi ho jaati.
+The expected benefit of some treatments develops over weeks. Explain realistic response timing and follow-up. Lack of early relief does not make an extra dose automatically safe.
 
 [Q13–16](../MCQs/06C-Medication-Monitoring-and-Response-26-MCQs.md#q13-a-drug-level-was-ordered-as-a-trough-but-the-blood-specimen-was-taken-shortly-after-administration-what-should-the-nurse-do).
 
@@ -68,7 +68,7 @@ Disease-specific pharmacology and exact therapeutic ranges remain in the relevan
 
 🟠 **HIGH YIELD.**
 
-Patient refusal mein concern explore karo, understanding assess karo and authorized alternatives discuss karo. Coercion or false administration record unacceptable hai. Time-critical medicine ke essential pre-check pending ho toh urgent assessment and escalation arrange karo, silent omission or unsafe administration nahi. Handover mein intended response, adverse effects, upcoming tests and escalation triggers include karo. Recurrent hypoglycemia mein immediate protocol-based treatment ke baad pattern review and recurrence prevention plan necessary hai.
+When a patient refuses a medicine, explore the concern, assess understanding and discuss authorized alternatives. Coercion or false administration records are unacceptable. If essential checks are pending for a time-critical medicine, arrange urgent assessment and escalation rather than silently omitting it or administering it unsafely. Include intended response, adverse effects, upcoming tests and escalation triggers in handover. For recurrent hypoglycemia, review the pattern and create a recurrence prevention plan after immediate protocol-based treatment.
 
 ```mermaid
 flowchart TD

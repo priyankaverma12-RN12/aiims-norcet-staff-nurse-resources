@@ -1,6 +1,6 @@
 # Pharmacology — 04 Drug metabolism
 
-**20 new original questions, unattempted.** Ye NORCET aur all-India nursing recruitment ke liye study-ready candidate hai. Actual reported previous-year practice separately rakhi gayi hai.
+**20 new original questions, unattempted.** These are study-ready candidates for NORCET and all-India nursing recruitment. Reported previous-year practice is kept separately.
 
 [Chapter](../README.md) · [Concepts](../Concepts/04-Drug-Metabolism.md) · [Historical and video evidence](../Previous-Year-Questions/04-Drug-Metabolism-Reported-Evidence.md)
 
@@ -13,17 +13,17 @@
 - **C.** Passive diffusion
 - **D.** Receptor antagonism
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Phase II conjugation**
 
-- **A. Kyun galat hai:** Renal filtration mein blood se small molecules kidney ke filtrate mein jaate hain. Yeh drug mein chemical group attach karne wali reaction nahi hai.
+- **A. Why incorrect:** In renal filtration, small molecules pass from blood into kidney filtrate. This is not a reaction that attaches a chemical group to a drug.
 
-- **B. Kyun sahi hai:** Glucuronic acid attach karna glucuronidation hai. Yeh Phase II conjugation ka example hai aur aksar drug ko zyada polar bana kar removal mein help karta hai.
+- **B. Why correct:** Attaching glucuronic acid is called glucuronidation. It is an example of Phase II conjugation and often helps removal by making a drug more polar.
 
-- **C. Kyun galat hai:** Passive diffusion mein molecule concentration gradient ke along move karta hai. Is movement ke liye chemical structure badalna zaroori nahi hai.
+- **C. Why incorrect:** In passive diffusion, molecules move along a concentration gradient. Chemical structure does not necessarily change.
 
-- **D. Kyun galat hai:** Receptor antagonism drug ke target par action se related hai. Glucuronic acid attach hone ka process metabolism hai.
+- **D. Why incorrect:** Receptor antagonism concerns the drug's action at a target. Attaching glucuronic acid is metabolism.
 
 **▶️ Topic-level MCQ lead:** [Dr. Vishalkumar Modi — Drug Metabolism MCQs](https://www.youtube.com/watch?v=JlC625EvyaM). Description covers Phase I/II and factors affecting metabolism, B.Pharm level. Exact item coverage and playback pending.
 
@@ -38,17 +38,17 @@
 - **C.** Both phases always take place only in the kidney
 - **D.** Every administered drug must undergo both phases before excretion
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Some drugs undergo conjugation directly without a preceding Phase I reaction**
 
-- **A. Kyun sahi hai:** Agar drug mein conjugation ke liye suitable chemical group pehle se available hai, toh direct Phase II reaction possible hai. Phase numbers compulsory sequence nahi batate.
+- **A. Why correct:** If a drug already contains a suitable chemical group for conjugation, a direct Phase II reaction is possible. The phase numbers do not establish a compulsory sequence.
 
-- **B. Kyun galat hai:** Kuch drugs mein Phase II pehle ya independently ho sakti hai, lekin har drug ke liye yeh sequence fixed nahi hai.
+- **B. Why incorrect:** Phase II may occur first or independently for some drugs, but this is not a fixed sequence for every drug.
 
-- **C. Kyun galat hai:** Liver metabolism ka major organ hai aur other tissues bhi contribute karte hain. Dono phases sirf kidney tak limited nahi hain.
+- **C. Why incorrect:** The liver is the main organ for metabolism, and other tissues also contribute. The two phases are not restricted to the kidney.
 
-- **D. Kyun galat hai:** Kuch drugs unchanged excrete ho jaati hain aur kuch sirf ek type ki metabolic reaction se guzarti hain. Dono phases compulsory nahi hain.
+- **D. Why incorrect:** Some drugs are excreted unchanged, and others undergo only one type of metabolic reaction. Both phases are not required for every drug.
 
 **▶️ Topic-level MCQ lead:** [Dr. Vishalkumar Modi — Drug Metabolism MCQs](https://www.youtube.com/watch?v=JlC625EvyaM). Description covers Phase I/II and factors affecting metabolism, B.Pharm level. Exact item coverage and playback pending.
 
@@ -63,17 +63,17 @@
 - **C.** All metabolites are eliminated before producing any effect
 - **D.** An active metabolite can contribute to continuing pharmacological activity
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. An active metabolite can contribute to continuing pharmacological activity**
 
-- **A. Kyun galat hai:** Parent concentration pehle measured thi aur metabolite bhi present hai. Is finding se circulation entry fail hone ka conclusion nahi nikalta.
+- **A. Why incorrect:** The parent concentration was measured previously, and the metabolite is present. This does not establish that entry into systemic circulation failed.
 
-- **B. Kyun galat hai:** Metabolite ka therapeutic effect question mein establish hai. Isliye usko necessarily inactive kehna galat hai.
+- **B. Why incorrect:** The metabolite has a therapeutic effect in the question, so it cannot necessarily be called inactive.
 
-- **C. Kyun galat hai:** Kuch metabolites elimination se pehle target receptors ya other pathways par action kar sakte hain. Elimination immediate hona compulsory nahi hai.
+- **C. Why incorrect:** Some metabolites can act on receptors or other pathways before elimination. Immediate elimination is not required.
 
-- **D. Kyun sahi hai:** Drug metabolism se kabhi active metabolite banta hai jo parent drug kam hone ke baad bhi effect contribute kar sakta hai. Nurse clinical duration ko sirf parent level se judge nahi karti.
+- **D. Why correct:** Metabolism may produce an active metabolite that continues to contribute to the therapeutic effect after the parent concentration falls. Do not judge clinical duration only from the parent drug level.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage is not established.
 
@@ -88,17 +88,17 @@
 - **C.** Smooth endoplasmic reticulum
 - **D.** Lysosomal membranes exclusively
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Smooth endoplasmic reticulum**
 
-- **A. Kyun galat hai:** Genes enzyme production ki information rakhte hain, lekin active microsomal CYP enzymes sirf nuclear chromosomes par located nahi hote.
+- **A. Why incorrect:** Genes contain instructions for enzyme production, but active microsomal CYP enzymes are not found only on nuclear chromosomes.
 
-- **B. Kyun galat hai:** Opioid receptors target response mein role play karte hain. CYP enzymes drug ka chemical transformation karte hain.
+- **B. Why incorrect:** Opioid receptors contribute to the target response. CYP enzymes chemically transform drugs.
 
-- **C. Kyun sahi hai:** Smooth endoplasmic reticulum hepatocyte ke andar membrane network hai. Kai microsomal CYP enzymes yahan drug metabolism mein contribute karte hain.
+- **C. Why correct:** The smooth endoplasmic reticulum is a membrane network within a liver cell. Many microsomal CYP enzymes located there contribute to drug metabolism.
 
-- **D. Kyun galat hai:** Lysosomes cellular material breakdown karte hain. Yeh many microsomal CYP enzymes ki classic location nahi hai.
+- **D. Why incorrect:** Lysosomes break down cellular material. They are not the classic location of many microsomal CYP enzymes.
 
 **▶️ Topic-level MCQ lead:** [Dr. Vishalkumar Modi — Drug Metabolism MCQs](https://www.youtube.com/watch?v=JlC625EvyaM). Description covers Phase I/II and factors affecting metabolism, B.Pharm level. Exact item coverage and playback pending.
 
@@ -113,17 +113,17 @@
 - **C.** An inducer is necessarily an inactive metabolite
 - **D.** Substrates and inducers are interchangeable terms
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. A substrate is acted upon by the enzyme, whereas an inducer can increase the enzyme's activity or expression**
 
-- **A. Kyun sahi hai:** Substrate woh drug hai jise enzyme chemically transform kar sakta hai. Inducer enzyme expression ya activity badha sakta hai, isliye dono roles ko separately samajhna chahiye.
+- **A. Why correct:** A substrate is a drug that an enzyme can chemically transform. An inducer may increase enzyme expression or activity. These are different roles.
 
-- **B. Kyun galat hai:** Substrate hona enzyme ko irreversible block karne ke barabar nahi hai. Inhibition ek separate interaction mechanism hai.
+- **B. Why incorrect:** Being a substrate does not mean irreversibly blocking the enzyme. Inhibition is a separate interaction mechanism.
 
-- **C. Kyun galat hai:** Inducer khud active medicine ho sakti hai. Uska definition inactive metabolite hona nahi hai.
+- **C. Why incorrect:** An inducer can itself be an active medicine. Its definition is not an inactive metabolite.
 
-- **D. Kyun galat hai:** Ek drug multiple roles rakh sakti hai, lekin substrate aur inducer ka meaning same nahi hai. Interaction review mein precise role important hai.
+- **D. Why incorrect:** A drug can have more than one role, but the terms substrate and inducer have different meanings. The exact role matters when reviewing interactions.
 
 **▶️ Topic-level MCQ lead:** [Dr. Vishalkumar Modi — Drug Metabolism MCQs](https://www.youtube.com/watch?v=JlC625EvyaM). Description covers Phase I/II and factors affecting metabolism, B.Pharm level. Exact item coverage and playback pending.
 
@@ -138,17 +138,17 @@
 - **C.** Its exposure may decrease at the same dose
 - **D.** Its protein binding must become complete
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Its exposure may decrease at the same dose**
 
-- **A. Kyun galat hai:** Induction se metabolic capacity increase ho sakti hai. Main pathway ki clearance stop hona given situation ke opposite hai.
+- **A. Why incorrect:** Induction may increase metabolic capacity. Stopping clearance through the main pathway would be the opposite of the given situation.
 
-- **B. Kyun galat hai:** Metabolism ki speed change hone se receptor action ka class automatically change nahi hota. Antagonist banna separate pharmacodynamic property hai.
+- **B. Why incorrect:** Changing the speed of metabolism does not automatically change the type of receptor action. Becoming an antagonist is a separate pharmacodynamic property.
 
-- **C. Kyun sahi hai:** Jab main inactivating enzyme ki capacity badhti hai, toh same prescribed dose par active drug ki exposure kam ho sakti hai. Nurse reduced therapeutic response assess karke clinical team ko inform karti hai.
+- **C. Why correct:** Increasing the capacity of the main enzyme that inactivates the drug may lower active drug exposure at the same prescribed dose. Assess any reduced therapeutic response and inform the clinical team.
 
-- **D. Kyun galat hai:** Induction se plasma protein binding complete hone ka necessary relation nahi hai. Question metabolic clearance par focus karta hai.
+- **D. Why incorrect:** Induction does not necessarily cause complete plasma protein binding. The question concerns metabolic clearance.
 
 **▶️ Topic-level MCQ lead:** [Dr. Vishalkumar Modi — Drug Metabolism MCQs](https://www.youtube.com/watch?v=JlC625EvyaM). Description covers Phase I/II and factors affecting metabolism, B.Pharm level. Exact item coverage and playback pending.
 
@@ -163,17 +163,17 @@
 - **C.** Stopping the inducer abolishes all adverse effects
 - **D.** Enzyme activity can return toward baseline over time and exposure of the second drug may rise
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Enzyme activity can return toward baseline over time and exposure of the second drug may rise**
 
-- **A. Kyun galat hai:** Enzyme induction ka effect last dose ke saath immediately disappear hona zaroori nahi hai. Existing enzymes ko turnover hone mein time lag sakta hai.
+- **A. Why incorrect:** The effect of induction does not necessarily disappear with the last dose of an inducer. Existing enzymes may take time to turn over.
 
-- **B. Kyun galat hai:** Enzymes ka permanent inactivation stopping an inducer ka usual outcome nahi hai. Activity gradually baseline ki taraf aa sakti hai.
+- **B. Why incorrect:** Permanent enzyme inactivation is not the usual result of stopping an inducer. Activity may gradually return toward baseline.
 
-- **C. Kyun galat hai:** Combination ke dauraan adjusted dose baad mein excessive ho sakti hai. Isliye adverse effects ka risk automatically zero nahi hota.
+- **C. Why incorrect:** A dose adjusted during combination treatment may later become excessive, so side effect risk is not automatically zero.
 
-- **D. Kyun sahi hai:** Induction kam hone par second active drug ka metabolic clearance kam ho sakta hai. Agar dose pehle increase ki gayi thi, toh exposure rise kar sakti hai aur prescribed monitoring aur dose review zaroori hai.
+- **D. Why correct:** When induction decreases, metabolic clearance of the second active drug may fall. If its dose was previously increased, exposure may rise, requiring prescribed monitoring and dose review.
 
 **▶️ Topic-level MCQ lead:** [Dr. Vishalkumar Modi — Drug Metabolism MCQs](https://www.youtube.com/watch?v=JlC625EvyaM). Description covers Phase I/II and factors affecting metabolism, B.Pharm level. Exact item coverage and playback pending.
 
@@ -188,17 +188,17 @@
 - **C.** Advise independently doubling the contraceptive tablets
 - **D.** Recommend stopping tuberculosis treatment without review
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Arrange review of contraceptive effectiveness and an appropriate alternative or additional method**
 
-- **A. Kyun galat hai:** Rifampicin kai metabolic enzymes induce karti hai aur combined hormonal contraception ki effectiveness reduce kar sakti hai. Improvement ka assurance unsafe hai.
+- **A. Why incorrect:** Rifampicin induces several metabolic enzymes and can reduce the effectiveness of combined hormonal contraception. Assuring improved effectiveness is unsafe.
 
-- **B. Kyun sahi hai:** Nurse patient ko interaction samjhati hai aur clinical team se suitable contraception plan arrange karwati hai. Method choice aur required duration applicable guidance ke hisaab se decide hoti hai.
+- **B. Why correct:** Explain the interaction and arrange a suitable contraception plan with the clinical team. Choice of method and duration depend on applicable guidance.
 
-- **C. Kyun galat hai:** Contraceptive dose apne aap double karna reliable solution nahi hai aur adverse effects ka risk badha sakta hai. Method-specific advice leni chahiye.
+- **C. Why incorrect:** Independently doubling the contraceptive dose is not a reliable solution and may increase side effects. Seek method-specific advice.
 
-- **D. Kyun galat hai:** TB medicines bina clinical advice stop karne se treatment failure ka risk ho sakta hai. Interaction ko coordinated management se address karna chahiye.
+- **D. Why incorrect:** Stopping TB medicines without clinical advice may lead to treatment failure. Address the interaction through coordinated management.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage is not established.
 
@@ -213,17 +213,17 @@
 - **C.** Clopidogrel cannot be affected by metabolic interactions
 - **D.** The combination requires every patient to stop antiplatelet treatment permanently
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Omeprazole can reduce formation of clopidogrel's active metabolite through CYP2C19 inhibition**
 
-- **A. Kyun sahi hai:** Clopidogrel ko active metabolite banane ke liye CYP2C19 ka contribution chahiye. Omeprazole is pathway ko inhibit kar sakti hai, isliye label combination avoid karne ko kehta hai aur nurse alternative review karwati hai.
+- **A. Why correct:** CYP2C19 contributes to forming clopidogrel's active metabolite. Omeprazole can inhibit this pathway, which is why the label advises avoiding the combination. Arrange a review of alternatives.
 
-- **B. Kyun galat hai:** Activation kam ho sakti hai, isliye stronger platelet inhibition guaranteed nahi hai. Dono medicines ka actual interaction review karna chahiye.
+- **B. Why incorrect:** Activation may decrease, so stronger platelet inhibition is not guaranteed. Review the actual interaction between the medicines.
 
-- **C. Kyun galat hai:** Clopidogrel metabolic activation par depend karti hai. Is wajah se enzyme interactions clinically important ho sakte hain.
+- **C. Why incorrect:** Clopidogrel depends on metabolic activation, making enzyme interactions clinically important.
 
-- **D. Kyun galat hai:** Antiplatelet drug ko independent permanently stop karna thrombosis ka risk badha sakta hai. Clinical team appropriate acid-reducing alternative ya treatment plan decide karti hai.
+- **D. Why incorrect:** Independently stopping antiplatelet therapy permanently may increase thrombosis risk. The clinical team decides on an appropriate acid-reducing alternative or treatment plan.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage is not established.
 
@@ -238,17 +238,17 @@
 - **C.** Inhibition of intestinal CYP3A4 may increase systemic drug exposure
 - **D.** Grapefruit converts every drug into an inactive protein
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Inhibition of intestinal CYP3A4 may increase systemic drug exposure**
 
-- **A. Kyun galat hai:** Grapefruit ka documented interaction intestinal enzyme activity se related ho sakta hai. Yeh renal filtration ko permanently block karne ka explanation nahi hai.
+- **A. Why incorrect:** A documented grapefruit interaction can involve intestinal enzyme activity. It does not explain permanent blockage of renal filtration.
 
-- **B. Kyun galat hai:** Food interactions drug-specific hote hain. Grapefruit stomach mein har medicine neutralize nahi karti.
+- **B. Why incorrect:** Food interactions differ by drug. Grapefruit does not neutralize every medicine in the stomach.
 
-- **C. Kyun sahi hai:** Intestine mein CYP3A4 activity inhibit hone se kuch susceptible oral drugs ka presystemic breakdown kam ho sakta hai. Isliye unchanged medicine zyada systemic blood tak pahunch sakti hai aur product warning follow karni chahiye.
+- **C. Why correct:** Inhibiting intestinal CYP3A4 can reduce presystemic breakdown of susceptible oral medicines. More unchanged drug may reach systemic circulation, so follow the product warning.
 
-- **D. Kyun galat hai:** Drug ka protein mein convert hona is interaction ka mechanism nahi hai. Enzyme inhibition aur absorption effects ko separately consider karte hain.
+- **D. Why incorrect:** Conversion of the drug to protein is not the mechanism of this interaction. Consider enzyme inhibition and absorption effects separately.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage is not established.
 
@@ -263,17 +263,17 @@
 - **C.** All opioid receptors are absent
 - **D.** The patient is protected from opioid adverse effects
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Morphine formation may increase and raise the risk of serious respiratory depression**
 
-- **A. Kyun galat hai:** CYP2D6 genetic variation mainly metabolic enzyme activity se related hai. Is finding se intestinal entry fail hona prove nahi hota.
+- **A. Why incorrect:** CYP2D6 genetic variation mainly affects metabolic enzyme activity. It does not prove that intestinal entry has failed.
 
-- **B. Kyun sahi hai:** Codeine ka kuch hissa CYP2D6 se morphine mein convert hota hai. Ultrarapid metabolism mein morphine exposure zyada ho sakti hai aur serious breathing depression ka risk hota hai, isliye prescription promptly review karwani chahiye.
+- **B. Why correct:** CYP2D6 converts some codeine to morphine. Ultrarapid metabolism may increase morphine exposure and risk serious breathing depression, so the prescription needs prompt review.
 
-- **C. Kyun galat hai:** Enzyme genotype se opioid receptors ki complete absence establish nahi hoti. Metabolic activation aur receptor action alag steps hain.
+- **C. Why incorrect:** The enzyme genotype does not establish complete absence of opioid receptors. Metabolic activation and receptor action are separate steps.
 
-- **D. Kyun galat hai:** Zyada active metabolite exposure adverse effects ka risk increase kar sakti hai. Genetic report ko safety protection nahi samajhna chahiye.
+- **D. Why incorrect:** Higher active metabolite exposure can increase adverse effects. Do not treat this genetic finding as a safety protection.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage is not established.
 
@@ -288,17 +288,17 @@
 - **C.** Phenytoin never undergoes hepatic metabolism
 - **D.** Saturation of metabolism can cause a disproportionate concentration increase
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Saturation of metabolism can cause a disproportionate concentration increase**
 
-- **A. Kyun galat hai:** Sweat phenytoin clearance ka main route nahi hai. Is medicine ka hepatic metabolism clinically important hai.
+- **A. Why incorrect:** Sweat is not the main route of phenytoin clearance. Liver metabolism is clinically important.
 
-- **B. Kyun galat hai:** Phenytoin ke metabolism mein capacity limitation aa sakti hai. Isliye dose aur concentration ka relation har range mein linear nahi rehta.
+- **B. Why incorrect:** Phenytoin metabolism can reach a capacity limit, so the dose-concentration relationship is not linear at every concentration.
 
-- **C. Kyun galat hai:** Phenytoin liver enzymes se metabolize hoti hai. Hepatic metabolism hi is dose-change caution ka important reason hai.
+- **C. Why incorrect:** Liver enzymes metabolize phenytoin. Hepatic metabolism is an important reason for caution during dose changes.
 
-- **D. Kyun sahi hai:** Metabolic enzymes saturation ke paas hon toh chhota dose increase bhi concentration ko disproportionately badha sakta hai. Nurse order, levels aur neurological signs ko review ke liye communicate karti hai.
+- **D. Why correct:** Near enzyme saturation, even a small increase in dose can raise concentration disproportionately. Communicate the order, drug levels and neurological signs for review.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage is not established.
 
@@ -313,17 +313,17 @@
 - **C.** Ignore the active metabolite because it has been metabolized
 - **D.** Treat every detectable metabolite as evidence of toxicity
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Interpret both measurements according to drug-specific reference ranges and clinical response**
 
-- **A. Kyun sahi hai:** Kuch medicines ke clinical effect mein parent aur active metabolite dono contribute karte hain. Drug-specific reporting aur clinical condition se hi meaningful interpretation hoti hai.
+- **A. Why correct:** Both the parent medicine and active metabolite contribute to the clinical effect of some drugs. Meaningful interpretation requires drug-specific reporting and clinical context.
 
-- **B. Kyun galat hai:** Concentrations add karna tabhi meaningful ho sakta hai jab validated drug-specific method aisa kehta ho. Unrelated range apply karna unsafe hai.
+- **B. Why incorrect:** Adding concentrations is meaningful only when a validated drug-specific method allows it. Applying an unrelated range is unsafe.
 
-- **C. Kyun galat hai:** Metabolized hona necessarily inactive hona nahi hai. Active metabolite clinical response aur adverse effects mein contribute kar sakta hai.
+- **C. Why incorrect:** Metabolism does not necessarily make the drug inactive. Active metabolites can contribute to the clinical response and adverse effects.
 
-- **D. Kyun galat hai:** Detectable metabolite normal therapeutic handling ka part ho sakta hai. Toxicity ka conclusion specific level, timing aur clinical findings se nikalte hain.
+- **D. Why incorrect:** A measurable metabolite may be part of normal therapeutic handling. Toxicity depends on the specific level, timing and clinical findings.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage is not established.
 
@@ -338,17 +338,17 @@
 - **C.** Glucuronidation and sulfation are major pathways, while a smaller fraction forms a reactive metabolite
 - **D.** Only plasma protein binding removes paracetamol from the body
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Glucuronidation and sulfation are major pathways, while a smaller fraction forms a reactive metabolite**
 
-- **A. Kyun galat hai:** Usual therapeutic conditions mein poori dose reactive pathway se nahi guzarti. Major conjugation pathways drug handling mein important hote hain.
+- **A. Why incorrect:** Under usual therapeutic conditions, the entire dose does not pass through the reactive pathway. The main conjugation pathways are important.
 
-- **B. Kyun galat hai:** Paracetamol ka substantial hepatic metabolism hota hai. Unchanged excretion uske total handling ka ekmatra mechanism nahi hai.
+- **B. Why incorrect:** Paracetamol undergoes substantial liver metabolism. Unchanged excretion is not its only handling mechanism.
 
-- **C. Kyun sahi hai:** Liver paracetamol ka bada hissa glucuronide aur sulfate forms mein convert karta hai. Chhota fraction reactive metabolite banata hai jise normal conditions mein glutathione detoxify karne mein help karta hai.
+- **C. Why correct:** The liver converts most paracetamol to glucuronide and sulfate forms. A small fraction forms a reactive metabolite that glutathione helps detoxify under normal conditions.
 
-- **D. Kyun galat hai:** Protein binding drug distribution ko influence karti hai, elimination ka sole mechanism nahi hai. Metabolism aur excretion separate processes hain.
+- **D. Why incorrect:** Protein binding influences distribution but is not the sole means of elimination. Metabolism and excretion are separate processes.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage is not established.
 
@@ -363,17 +363,17 @@
 - **C.** Recommend another paracetamol-containing product
 - **D.** Reassure the patient that conjugation prevents toxicity at every dose
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Obtain an accurate product and dose history and arrange prompt poisoning assessment even if the patient feels well**
 
-- **A. Kyun galat hai:** Early paracetamol toxicity mein symptoms mild ya absent ho sakte hain. Jaundice ka wait karne se timely assessment delay ho sakti hai.
+- **A. Why incorrect:** Early paracetamol toxicity can cause mild or no symptoms. Waiting for jaundice may delay timely assessment.
 
-- **B. Kyun sahi hai:** Different combination products se total exposure unknowingly increase ho sakti hai. Nurse actual timing aur products document karti hai aur urgent poisoning assessment arrange karti hai, kyunki symptoms alone risk exclude nahi karte.
+- **B. Why correct:** Using different combination products can unintentionally increase total exposure. Record the actual products and times and arrange urgent poisoning assessment, since symptoms alone do not rule out risk.
 
-- **C. Kyun galat hai:** Another paracetamol product total exposure aur badha sakta hai. Suspected excess mein extra product recommend nahi karna chahiye.
+- **C. Why incorrect:** Another paracetamol product could further increase total exposure. Do not recommend an additional product when excess exposure is suspected.
 
-- **D. Kyun galat hai:** Normal detoxification capacity har exposure mein unlimited nahi hoti. Excess drug se liver injury ho sakti hai, isliye reassurance ke bajay clinical evaluation chahiye.
+- **D. Why incorrect:** Normal detoxification capacity is not unlimited. Excess drug can cause liver injury, so clinical assessment is needed rather than reassurance.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage is not established.
 
@@ -388,17 +388,17 @@
 - **C.** Glucuronidation is unrelated to maturation
 - **D.** Immature metabolic pathways may alter clearance, so use neonatal-specific prescribing and monitoring
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Immature metabolic pathways may alter clearance, so use neonatal-specific prescribing and monitoring**
 
-- **A. Kyun galat hai:** Neonatal metabolic pathways ki maturity enzyme-specific hoti hai. Sab enzymes ko faster assume karna unsafe hai.
+- **A. Why incorrect:** Maturation of neonatal metabolic pathways differs by enzyme. Assuming all enzymes work faster is unsafe.
 
-- **B. Kyun galat hai:** Adult regimen newborn ke metabolism, weight aur organ maturity ko consider nahi karta. Neonatal-specific dosing verify karna zaroori hai.
+- **B. Why incorrect:** An adult regimen does not account for a newborn's metabolism, weight and organ maturity. Verify neonatal-specific dosing.
 
-- **C. Kyun galat hai:** Glucuronidation capacity age aur enzyme maturation se influence ho sakti hai. Isliye neonatal pharmacology mein developmental changes matter karte hain.
+- **C. Why incorrect:** Age and enzyme maturation may affect glucuronidation capacity. Developmental differences matter in neonatal pharmacology.
 
-- **D. Kyun sahi hai:** Newborn mein kuch conjugation pathways immature ho sakte hain. Nurse gestational age, postnatal age aur neonatal protocol ke according prescribed regimen verify karti hai.
+- **D. Why correct:** Some conjugation pathways may be immature in a newborn. Verify the prescribed regimen according to gestational age, postnatal age and the neonatal protocol.
 
 **▶️ Topic-level MCQ lead:** [Dr. Vishalkumar Modi — Drug Metabolism MCQs](https://www.youtube.com/watch?v=JlC625EvyaM). Description covers Phase I/II and factors affecting metabolism, B.Pharm level. Exact item coverage and playback pending.
 
@@ -413,17 +413,17 @@
 - **C.** High extraction guarantees an increased clearance during shock
 - **D.** The drug must immediately be eliminated unchanged by the kidney
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: A. Reduced liver blood flow may reduce hepatic clearance of the drug**
 
-- **A. Kyun sahi hai:** High hepatic extraction medicines ki clearance blood flow se strongly influence ho sakti hai. Liver perfusion kam ho toh removal slow ho sakta hai, isliye clinical review important hai.
+- **A. Why correct:** Clearance of medicines with high hepatic extraction can depend strongly on liver blood flow. Reduced liver perfusion may slow removal, requiring clinical review.
 
-- **B. Kyun galat hai:** IV administration initial absorption aur first pass bypass karti hai. Baad ki systemic hepatic clearance blood flow se ab bhi influenced ho sakti hai.
+- **B. Why incorrect:** IV administration bypasses initial absorption and first-pass metabolism. Later systemic liver clearance can still depend on blood flow.
 
-- **C. Kyun galat hai:** Shock mein hepatic flow reduced ho sakta hai. High extraction ka matlab har low-flow state mein clearance increase hona nahi hai.
+- **C. Why incorrect:** Shock can reduce hepatic blood flow. High extraction does not mean clearance increases in every low-flow state.
 
-- **D. Kyun galat hai:** Hepatic flow change se drug ka renal excretion pathway automatically replace nahi ho jaata. Actual clearance route drug-specific hai.
+- **D. Why incorrect:** Changes in hepatic blood flow do not automatically replace liver clearance with renal excretion. The actual route is drug-specific.
 
 **▶️ Topic-level MCQ lead:** [Dr. Vishalkumar Modi — Drug Metabolism MCQs](https://www.youtube.com/watch?v=JlC625EvyaM). Description covers Phase I/II and factors affecting metabolism, B.Pharm level. Exact item coverage and playback pending.
 
@@ -438,17 +438,17 @@
 - **C.** Arrange urgent evaluation for possible drug-induced hepatitis and follow the treatment program's medication-holding instructions
 - **D.** Advise taking additional isoniazid to overcome the symptoms
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: C. Arrange urgent evaluation for possible drug-induced hepatitis and follow the treatment program's medication-holding instructions**
 
-- **A. Kyun galat hai:** Nausea, fatigue aur dark urine possible liver injury ke warning signs ho sakte hain. Inko successful therapy ka proof nahi samajhna chahiye.
+- **A. Why incorrect:** Nausea, fatigue and dark urine may be warning signs of liver injury. They should not be viewed as evidence of successful treatment.
 
-- **B. Kyun galat hai:** Suspected serious adverse reaction mein routine appointment ka wait harm badha sakta hai. Prompt clinical assessment chahiye.
+- **B. Why incorrect:** Waiting for a routine appointment with a suspected serious adverse reaction may increase harm. Prompt clinical assessment is required.
 
-- **C. Kyun sahi hai:** Isoniazid hepatitis cause kar sakti hai. Nurse urgent assessment aur treating TB program ko inform karti hai aur suspected hepatotoxicity ke liye current protocol ke medication-holding instructions follow karti hai.
+- **C. Why correct:** Isoniazid can cause hepatitis. Arrange urgent assessment, inform the treating TB program and follow the current protocol's instructions for withholding medicine in suspected liver toxicity.
 
-- **D. Kyun galat hai:** Extra isoniazid potential adverse effect ko worsen kar sakti hai. Dose apne aap increase nahi karni chahiye.
+- **D. Why incorrect:** Extra isoniazid may worsen a potential adverse effect. Do not independently increase the dose.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage is not established.
 
@@ -463,17 +463,17 @@
 - **C.** Replace every prescribed medicine with the herbal product
 - **D.** Assume the product inhibits all metabolic enzymes equally
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: B. Check the product and all current medicines for interactions before endorsing its use**
 
-- **A. Kyun galat hai:** Herbal products bhi metabolic enzymes aur transporters ko influence kar sakte hain. Natural label interaction-free hone ki guarantee nahi hai.
+- **A. Why incorrect:** Herbal products can affect metabolic enzymes and transporters. A natural label does not guarantee an interaction-free product.
 
-- **B. Kyun sahi hai:** St. John's wort kuch enzyme aur transporter pathways induce kar sakta hai. Nurse complete medication list review karwati hai aur specific product ke interaction risks check karti hai.
+- **B. Why correct:** St. John's wort can induce some enzyme and transporter pathways. Arrange a full medication review and check specific interaction risks for this product.
 
-- **C. Kyun galat hai:** Herbal product ko prescribed therapies ka universal replacement banana unsafe hai. Indications aur evidence individual review maangte hain.
+- **C. Why incorrect:** Using an herbal product as a universal replacement for prescribed treatment is unsafe. Indications and evidence require individual review.
 
-- **D. Kyun galat hai:** Is product ko har enzyme ka equal inhibitor kehna sahi nahi hai. Interaction ka direction aur magnitude affected pathway aur formulation par depend karta hai.
+- **D. Why incorrect:** St. John's wort should not be called an equal inhibitor of every enzyme. The interaction's direction and size depend on the affected pathway and formulation.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage is not established.
 
@@ -488,17 +488,17 @@
 - **C.** Treat all enzyme interactions as equally severe
 - **D.** Check the specific interaction, notify the appropriate clinical team and confirm the safe administration and monitoring plan
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct: D. Check the specific interaction, notify the appropriate clinical team and confirm the safe administration and monitoring plan**
 
-- **A. Kyun galat hai:** Drug interactions symptoms develop hone se pehle identify karna patient safety ka part hai. Adverse event ka wait karna preventable harm ka risk badha sakta hai.
+- **A. Why incorrect:** Identifying interactions before symptoms appear is part of patient safety. Waiting for an adverse event may increase preventable harm.
 
-- **B. Kyun galat hai:** Har inhibitor ka strength aur affected drug ka therapeutic margin alag hota hai. Generic dose change bina authorization safe nahi hai.
+- **B. Why incorrect:** Inhibitor strength and the affected medicine's therapeutic margin vary. A generic unauthorized dose change is unsafe.
 
-- **C. Kyun galat hai:** Kuch interactions minor ho sakte hain aur kuch serious. Drug-specific evidence aur patient condition severity decide karne mein help karte hain.
+- **C. Why incorrect:** Some interactions are minor and others are serious. Drug-specific evidence and the patient's condition help determine severity.
 
-- **D. Kyun sahi hai:** Nurse exact medicines, timing, relevant labs aur interaction warning verify karti hai. Clinical team se plan clarify karke prescribed monitoring aur administration instructions follow karna appropriate hai.
+- **D. Why correct:** Verify the exact medicines, timing, relevant laboratory results and interaction warning. Clarify the plan with the clinical team and follow prescribed monitoring and administration instructions.
 
 **YouTube MCQ practice: verification pending.** Specific question-solving coverage is not established.
 

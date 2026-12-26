@@ -13,20 +13,20 @@
 - **C.** One inspiration followed by one expiration
 - **D.** Each inspiration and expiration counted separately
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. One inspiration followed by one expiration**
 
-Jab hum saans andar lete hain, toh ise inspiration kehte hain. Chest expand hoti hai aur air lungs mein enter karti hai. Jab saans bahar nikalti hai, toh ise expiration kehte hain aur chest wapas neeche aati hai. Nurse chest ka ek complete rise aur fall ek breath count karti hai. Rate ke saath breathing ki depth, rhythm aur effort bhi observe karna chahiye, kyunki sirf movement count karne se adequate gas exchange confirm nahi hota.
+Breathing in is inspiration: the chest expands as air enters the lungs. Breathing out is expiration and the chest moves down again. Count one complete rise and fall of the chest as one breath. Also assess depth, rhythm and effort, because counting movement alone does not confirm adequate gas exchange.
 
 **Option-by-option reasoning**
 
-- **A:** Do inspirations alag respiratory cycles ke parts hain. Ek complete breath ke liye ek inspiration aur uske baad expiration chahiye.
-- **B:** Heart ka lub-dub cardiac cycle represent karta hai. Isse respiratory cycle count nahi hoti.
-- **C:** Ek baar saans andar aur ek baar bahar jaane se ek respiratory cycle complete hoti hai. Isliye C sahi hai.
-- **D:** Inspiration aur expiration ko separately ek-ek breath count karne se actual rate lagbhag double record ho jaayegi.
+- **A:** Two inspirations belong to different breathing cycles. One complete breath requires one inspiration and the following expiration.
+- **B:** The heart's lub-dub represents a cardiac cycle, not a breathing cycle.
+- **C:** One breath in and one breath out complete one respiratory cycle.
+- **D:** Counting inspiration and expiration separately would approximately double the true respiratory rate.
 
-**Exam clue:** Chest ka ek rise aur uske baad ek fall milkar ek complete breath hota hai.
+**Exam clue:** One chest rise followed by one fall is one complete breath.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/15-6-respiration)
 <!-- /job5-rationale -->
@@ -51,20 +51,20 @@ Jab hum saans andar lete hain, toh ise inspiration kehte hain. Chest expand hoti
 - **C.** 8 breaths/min
 - **D.** 24 breaths/min
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. 16 breaths/min**
 
-Respiratory rate batati hai ki patient ek minute mein kitni complete breaths le raha hai. Yahan stable patient ki breathing regular hai aur 30 seconds mein aath breaths count hui hain. Agar facility policy allow karti hai, toh half-minute count ko double karke minute ka rate calculate kar sakte hain. Ek minute 60 seconds ka hai, isliye 60/30 = 2. Aath ko do se multiply karne par 16 breaths/min milti hain. Agar breathing irregular ho ya clinical concern ho, toh full minute count karna preferable hai.
+Respiratory rate is the number of complete breaths in a minute. Here, a stable patient with regular breathing takes eight breaths in 30 seconds. If facility policy allows, double the half-minute count to obtain the rate per minute. 60/30 = 2, so eight multiplied by two is 16 breaths/min. Count for a full minute if breathing is irregular or clinically concerning.
 
 **Option-by-option reasoning**
 
-- **A:** 32 breaths/min tab milti hain jab aath ko chaar se multiply karte hain. Factor chaar 15-second sample ke liye hota hai, 30 seconds ke liye nahi.
-- **B:** 8 × 2 = 16 breaths/min hai. Isliye B sahi hai.
-- **C:** Aath breaths sirf 30 seconds ka count hai. Ise directly per-minute rate ke roop mein record nahi karna chahiye.
-- **D:** 24 breaths/min ke liye aath ko teen se multiply kiya gaya hai. Given 30-second duration mein factor do hoga.
+- **A:** 32 breaths/min is obtained by multiplying eight by four. That factor applies to a 15-second rather than a 30-second sample.
+- **B:** 8 × 2 = 16 breaths/min.
+- **C:** Eight is the count in 30 seconds, not the per-minute rate.
+- **D:** 24 breaths/min comes from multiplying eight by three. With a 30-second duration, the factor is two.
 
-**Exam clue:** Regular stable breathing mein 30-second count ko double kar sakte hain. Irregular pattern ho toh full minute count karo.
+**Exam clue:** Double a 30-second count for stable regular breathing; count irregular breathing for a full minute.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/15-6-respiration)
 <!-- /job5-rationale -->
@@ -89,20 +89,20 @@ Respiratory rate batati hai ki patient ek minute mein kitni complete breaths le 
 - **C.** Count only breaths occurring at regular intervals
 - **D.** Use heart rate as the respiratory rate
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Observe for a full minute, noting the pattern and pauses**
 
-Irregular breathing mein har breath ke beech ka interval same nahi hota. Maan lo patient kuch der fast breaths leta hai aur phir pause aa jaata hai. Agar nurse sirf paanch seconds observe kare, toh pause ya breath cluster miss ho sakta hai aur calculated rate misleading ho sakti hai. Full minute observe karne se breathing pattern aur pauses better capture hote hain. Nurse pauses ki duration, depth, breathing effort, alertness aur oxygenation bhi assess karti hai. Agar patient deteriorate kar raha hai, toh counting complete karne ka wait kiye bina urgent action lena chahiye.
+In irregular breathing, intervals between breaths differ. A patient may breathe rapidly for a while and then pause. Observing only five seconds can miss a pause or cluster of breaths and give a misleading rate. A full minute is more likely to capture the pattern and pauses. Also assess pause duration, depth, breathing effort, alertness and oxygenation. Do not wait for the counting period to finish before taking urgent action if the patient is deteriorating.
 
 **Option-by-option reasoning**
 
-- **A:** Full minute observation mein irregular breaths aur pauses dono capture karne ka better mauka milta hai. Isliye A sahi hai.
-- **B:** Paanch seconds ka sample poore minute ko accurately represent nahi kar sakta, khaaskar jab pauses aa rahe hon.
-- **C:** Sirf regular intervals wali breaths count karne se patient ka actual respiratory pattern hide ho jaayega.
-- **D:** Heart rate aur respiratory rate alag physiological measurements hain. Ek se doosri directly calculate nahi hoti.
+- **A:** A full-minute observation is more likely to capture irregular breaths and pauses.
+- **B:** Five seconds may not accurately represent the full minute, especially with pauses.
+- **C:** Counting only breaths that occur at regular intervals would hide the true respiratory pattern.
+- **D:** Heart and respiratory rates are separate physiological measurements. One cannot be directly calculated from the other.
 
-**Exam clue:** Irregular breathing mein full minute observe karo aur pauses document karo. Emergency action ko counting ke liye delay mat karo.
+**Exam clue:** Observe irregular breathing for a full minute, document pauses and never delay emergency action to finish counting.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/15-6-respiration)
 <!-- /job5-rationale -->
@@ -127,20 +127,20 @@ Irregular breathing mein har breath ke beech ka interval same nahi hota. Maan lo
 - **C.** Whether the nurse can document breaths per minute
 - **D.** Whether ventilation is adequate
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Whether ventilation is adequate**
 
-Respiratory rate sirf ye batati hai ki patient ek minute mein kitni breaths le raha hai. Tidal volume ka matlab har breath ke saath move hone wali air ki quantity hai. Maan lo patient ek minute mein normal sankhya mein breaths le raha hai, lekin har breath bahut shallow hai. Lungs ke gas exchange wale area, yaani alveoli, tak sufficient fresh air nahi pahunch sakti. Isliye normal rate par bhi effective alveolar ventilation inadequate ho sakti hai aur carbon dioxide retain ho sakti hai. Nurse breathing depth, effort, consciousness aur relevant clinical findings assess karti hai aur indicated tests arrange karti hai.
+Respiratory rate tells how many breaths occur in a minute. Tidal volume is the amount of air moved with each breath. With a normal number of very shallow breaths, not enough fresh air may reach the alveoli, where gas exchange occurs. Effective alveolar ventilation may therefore be inadequate even when the rate is normal, and carbon dioxide may be retained. Assess depth, effort, consciousness and relevant clinical findings, and arrange tests when indicated.
 
 **Option-by-option reasoning**
 
-- **A:** Rate count karne se frequency pata chalti hai aur use expected reference range se compare kar sakte hain.
-- **B:** Breaths ka count aur observation duration rate calculation ke liye use hote hain. Question us rate ki clinical limitation ke baare mein hai.
-- **C:** Nurse observed breaths per minute document kar sakti hai. Normal frequency record karne se ventilation ki adequacy establish nahi hoti.
-- **D:** Effective ventilation breath ki depth aur dead space jaise factors par bhi depend karti hai. Sirf rate se adequate ventilation confirm nahi hoti, isliye D sahi hai.
+- **A:** Counting breaths gives breathing frequency, which can be compared with the expected range.
+- **B:** Breath count and observation time are used to calculate the rate. The question asks about the rate's clinical limitation.
+- **C:** The nurse can document the observed breaths per minute. A normal frequency does not establish adequate ventilation.
+- **D:** Effective ventilation also depends on breath depth and dead space. Rate alone cannot establish that ventilation is adequate.
 
-**Exam clue:** Normal respiratory rate ko normal ventilation ka proof mat samjho. Breath ki depth aur patient ki condition bhi assess karo.
+**Exam clue:** A normal respiratory rate does not prove normal ventilation. Assess depth of breathing and the patient's clinical condition.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/books/NBK482502/?report=printable)
 <!-- /job5-rationale -->
@@ -165,20 +165,20 @@ Respiratory rate sirf ye batati hai ki patient ek minute mein kitni breaths le r
 - **C.** Record the result as resting regardless of activity
 - **D.** Subtract a fixed number of breaths to estimate rest
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Activity context and whether the patient has recovered toward resting status**
 
-Walking ke dauran muscles ko energy banane ke liye zyada oxygen ki zaroorat pad sakti hai aur carbon dioxide production bhi badh sakti hai. Body is demand ko meet karne ke liye breathing frequency temporarily badha sakti hai. Nurse reading ke saath record karti hai ki patient abhi bathroom tak chal kar aaya hai aur koi symptom hai ya nahi. Agar patient stable hai, toh rest ke baad reassessment se recovery ka idea mil sakta hai. Agar breathlessness ya fast breathing persist karti hai, toh use sirf activity ka normal effect maan kar ignore nahi karna chahiye.
+Walking may increase oxygen requirements and carbon dioxide production in the muscles. Breathing frequency can temporarily rise to meet this need. Record that the patient recently walked to the bathroom and note any symptoms. If stable, reassess after rest to see whether the breathing pattern returns toward baseline. Persistent breathlessness or rapid breathing should not be dismissed as a normal activity effect.
 
 **Option-by-option reasoning**
 
-- **A:** Activity respiratory rate affect kar sakti hai, lekin serious respiratory ya circulatory problem exclude nahi karti. Persistent symptoms assess karne chahiye.
-- **B:** Activity aur resting baseline ki taraf recovery ka context reading ko correctly interpret karne mein help karta hai. Isliye B sahi hai.
-- **C:** Walking ke turant baad reading ko resting rate label karna actual measurement conditions ko misrepresent karega.
-- **D:** Exercise response har patient mein different ho sakta hai. Fixed breaths subtract karke resting rate estimate karna reliable nahi hai.
+- **A:** Activity can affect respiratory rate but does not exclude a serious respiratory or circulatory problem. Persistent symptoms need assessment.
+- **B:** Knowing the recent activity and recovery toward baseline helps interpret the reading correctly.
+- **C:** Labeling the rate immediately after walking as resting would misrepresent the measurement conditions.
+- **D:** Exercise responses differ across patients. Subtracting a fixed number of breaths is not a reliable way to estimate resting rate.
 
-**Exam clue:** Activity, symptoms aur recovery trend record karo aur concerning findings par clinical review arrange karo.
+**Exam clue:** Record activity, symptoms and recovery trend, and arrange clinical review for concerning findings.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/15-6-respiration)
 <!-- /job5-rationale -->
@@ -203,20 +203,20 @@ Walking ke dauran muscles ko energy banane ke liye zyada oxygen ki zaroorat pad 
 - **C.** Count spoken words as respirations
 - **D.** Use the previous shift's rate as current
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Allow a quiet interval and assess spontaneous breathing**
 
-Baat karte waqt hum apni breathing ko naturally modify karte hain, kyunki words bolne ke liye air expiration ke dauran bahar nikalti hai. Isliye continuously baat karne wale stable patient ki respiratory rate natural resting pattern se different ho sakti hai. Nurse patient ko general assessment samjha kar ek quiet interval deti hai aur spontaneous breathing observe karti hai. Patient ko deliberately deep ya fast breaths lene ke liye nahi kehna chahiye. Agar patient respiratory distress mein hai, toh routine measurement ke ideal conditions ka wait kiye bina immediate assessment karna chahiye.
+Speaking naturally changes breathing because air is released during expiration to form words. A stable patient who keeps talking may therefore have a rate different from their normal resting pattern. Explain the general assessment, allow a quiet interval and observe spontaneous breathing. Do not ask the patient to deliberately take deep or fast breaths. If the patient has respiratory distress, assess immediately without waiting for ideal routine measurement conditions.
 
 **Option-by-option reasoning**
 
-- **A:** Quiet interval mein spontaneous breathing observe karne se resting pattern better capture ho sakta hai. Isliye A sahi hai.
-- **B:** Patient ko aur fast bolne ke liye kehne se breathing pattern aur modify hoga. Isse resting rate accurately measure nahi hogi.
-- **C:** Spoken words respiratory cycles nahi hain. Ek breath mein patient multiple words bol sakta hai.
-- **D:** Previous shift ki rate comparison ke liye useful hai, lekin current breathing assessment ka substitute nahi hai.
+- **A:** Observing spontaneous breathing in a quiet interval helps capture the usual resting pattern.
+- **B:** Asking a patient to speak faster would alter the breathing pattern further rather than measure the resting rate accurately.
+- **C:** Spoken words are not complete breathing cycles. A person can speak several words in one breath.
+- **D:** A rate from a previous shift is useful for comparison but does not substitute for current breathing assessment.
 
-**Exam clue:** Routine resting respiration mein quiet spontaneous breaths count karo, conversation ke words nahi.
+**Exam clue:** Count quiet spontaneous breaths during routine resting respiration, not spoken words.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/15-6-respiration)
 <!-- /job5-rationale -->
@@ -241,20 +241,20 @@ Baat karte waqt hum apni breathing ko naturally modify karte hain, kyunki words 
 - **C.** Simple isolated tachypnea
 - **D.** Cheyne–Stokes respiration
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Cheyne–Stokes respiration**
 
-Cheyne–Stokes breathing mein breaths ki depth ek cycle mein gradually badhti hai, phir gradually kam hoti hai aur uske baad breathing ka pause ya marked hypopnea aa sakti hai. Maan lo pehle shallow breaths hain, phir deeper breaths aati hain aur dheere-dheere shallow hokar pause aa jaata hai. Ye cycle repeat ho sakti hai. Heart failure, neurological disease aur sleep-related conditions mein aisi breathing mil sakti hai. Sirf pattern se exact cause ya prognosis confirm nahi hota. Naya ya symptomatic pattern milne par nurse patient ki condition assess karti hai aur appropriate escalation karti hai.
+In Cheyne–Stokes respiration, breathing depth gradually increases and then decreases in each cycle, followed by a pause or markedly reduced breathing. For example, shallow breaths become deeper, then gradually become shallow again before a pause. This cycle can repeat. It may occur with heart failure, neurological disease or sleep-related conditions. The pattern alone does not establish the exact cause or prognosis. Assess and escalate appropriately if the pattern is new or symptomatic.
 
 **Option-by-option reasoning**
 
-- **A:** Kussmaul breathing mein generally sustained deep breaths hoti hain jo metabolic acidosis ko compensate karne mein help karti hain. Repeated gradual depth changes aur apnea iska classic pattern nahi hai.
-- **B:** Eupnea normal comfortable breathing ko kehte hain. Given repeated apnea aur changing depth normal quiet pattern nahi hain.
-- **C:** Tachypnea sirf increased respiratory frequency describe karti hai. Is term se cyclic depth changes aur pauses explain nahi hote.
-- **D:** Gradually increasing depth, gradually decreasing depth aur repeated pauses Cheyne–Stokes pattern ke features hain. Isliye D sahi hai.
+- **A:** Kussmaul breathing is generally sustained deep respiration that helps compensate for metabolic acidosis. Repeated gradual depth changes and apnea are not its classic pattern.
+- **B:** Eupnea is normal comfortable breathing; repeated apnea and varying depth do not fit.
+- **C:** Tachypnea describes increased breathing frequency alone, not cycles of depth changes and pauses.
+- **D:** Gradually increasing depth followed by gradually decreasing depth and repeated pauses are features of Cheyne–Stokes respiration.
 
-**Exam clue:** Cheyne–Stokes mein depth pehle badhti hai, phir kam hoti hai aur phir breathing pause aa sakta hai.
+**Exam clue:** In Cheyne–Stokes respiration, breath depth increases, then decreases, and a pause may follow.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/15-6-respiration)
 <!-- /job5-rationale -->
@@ -279,20 +279,20 @@ Cheyne–Stokes breathing mein breaths ki depth ek cycle mein gradually badhti h
 - **C.** Kussmaul breathing
 - **D.** Cheyne–Stokes breathing
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Kussmaul breathing**
 
-Metabolic acidosis mein body ke acid-base balance ki wajah se blood ka pH low ho sakta hai. Body respiration ke through carbon dioxide bahar nikal kar disturbance ko partially compensate karne ki koshish karti hai. Is wajah se patient sustained unusually deep aur aksar rapid breaths le sakta hai. Ise Kussmaul breathing kehte hain. Diabetic ketoacidosis iska classic example hai, lekin doosre metabolic acidosis causes bhi possible hain. Nurse underlying cause ki urgent evaluation aur treatment facilitate karti hai. Compensatory breathing ko independently suppress nahi karna chahiye.
+Metabolic acidosis can lower blood pH. The body attempts to partly compensate by exhaling carbon dioxide. This can produce sustained unusually deep and often rapid breathing, called Kussmaul breathing. Diabetic ketoacidosis is a classic example, but other causes of metabolic acidosis are possible. Facilitate urgent assessment and treatment of the cause. Do not independently suppress compensatory breathing.
 
 **Option-by-option reasoning**
 
-- **A:** Eupnea normal quiet comfortable breathing hai. Severe acidosis ke saath unusual sustained deep respiration us description se match nahi karti.
-- **B:** Apnea mein breathing absent hoti hai. Yahan patient active deep breaths le raha hai.
-- **C:** Kussmaul breathing metabolic acidosis mein deep sustained compensatory respiration ka classic description hai. Isliye C sahi hai.
-- **D:** Cheyne–Stokes mein respiratory depth cyclically badhti aur kam hoti hai aur pauses aa sakte hain. Yahan sustained deep breathing describe hui hai.
+- **A:** Eupnea is normal, quiet and comfortable breathing, not sustained unusually deep respirations with severe acidosis.
+- **B:** Apnea means absent breathing, whereas this patient is actively taking deep breaths.
+- **C:** Kussmaul breathing is the classic description of sustained deep compensatory respiration in metabolic acidosis.
+- **D:** Cheyne–Stokes breathing has cycles of increasing and decreasing depth with possible pauses. This question describes sustained deep breathing.
 
-**Exam clue:** Metabolic acidosis mein sustained deep compensatory breaths ko Kussmaul breathing ke roop mein pehchaano.
+**Exam clue:** Sustained deep compensatory breathing in metabolic acidosis is characteristic of Kussmaul breathing.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/15-6-respiration)
 <!-- /job5-rationale -->
@@ -317,20 +317,20 @@ Metabolic acidosis mein body ke acid-base balance ki wajah se blood ka pH low ho
 - **C.** Regular eupnea
 - **D.** Simple tachypnea alone
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Biot-type or cluster breathing**
 
-Traditional nursing terminology mein Biot-type ya cluster breathing mein breaths ke groups ke beech irregular apneic pauses aa sakte hain. Maan lo patient kuch breaths leta hai, phir breathing rukti hai aur phir doosra cluster shuru hota hai. Cheyne–Stokes ki tarah depth gradually badhne aur kam hone ka clear cyclic pattern yahan nahi hai. Textbooks mein Biot aur ataxic breathing ki terminology vary kar sakti hai, isliye nurse actual depth, rhythm aur pause duration objectively document karti hai. New irregular apnea neurological ya respiratory deterioration ka sign ho sakti hai aur prompt assessment chahiye.
+In traditional nursing terminology, Biot-type or cluster breathing may consist of groups of breaths separated by irregular pauses in breathing. A patient may take several breaths, stop breathing briefly and then begin another cluster. Unlike Cheyne–Stokes breathing, there is no clear cycle of depth gradually increasing and decreasing. Terminology for Biot and ataxic breathing varies between textbooks, so document actual depth, rhythm and pause duration. New irregular apnea may indicate neurological or respiratory deterioration and requires prompt assessment.
 
 **Option-by-option reasoning**
 
-- **A:** Breaths ke clusters aur irregular apneic pauses traditional Biot-type description se match karte hain. Isliye A sahi hai.
-- **B:** Cheyne–Stokes breathing mein depth ka gradual increase aur decrease characteristic hai. Question mein ye feature absent hai.
-- **C:** Eupnea quiet regular breathing ko describe karti hai. Apneic pauses aur clustered breaths is normal pattern mein expected nahi hain.
-- **D:** Tachypnea increased frequency ka term hai. Sirf isse clusters aur apnea wala pattern describe nahi hota.
+- **A:** Clusters of breaths and irregular pauses match the traditional description of Biot-type breathing.
+- **B:** Cheyne–Stokes breathing characteristically involves gradually increasing and decreasing depth, which is absent here.
+- **C:** Eupnea describes quiet, regular breathing. Clusters with apnea are not expected in this normal pattern.
+- **D:** Tachypnea only means increased frequency. It does not alone describe clusters and pauses.
 
-**Exam clue:** Irregular clusters aur pauses mein actual breathing pattern document karo. Gradual waxing-waning na ho toh Biot-type pattern consider karo.
+**Exam clue:** Document irregular clusters and pauses precisely. A Biot-type pattern may be considered when there is no gradual increasing and decreasing depth.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/15-6-respiration)
 <!-- /job5-rationale -->
@@ -355,20 +355,20 @@ Traditional nursing terminology mein Biot-type ya cluster breathing mein breaths
 - **C.** Apnea
 - **D.** Tachypnea
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Tachypnea**
 
-Tachypnea ka matlab hai ki patient ki breathing frequency uski age aur clinical situation ke expected range se zyada hai. Resting adults mein commonly 12–20 breaths/min reference range use hoti hai, lekin infants aur children mein expected rates alag hoti hain. Fever, pain, respiratory compromise ya metabolic acidosis ki wajah se rate badh sakti hai. Nurse actual rate ke saath effort, depth, symptoms aur oxygenation assess karti hai. Sirf fast breathing se exact underlying cause diagnose nahi hota.
+Tachypnea is a breathing frequency above the expected range for the patient's age and clinical status. A common resting adult range is 12–20 breaths/min, but expected rates in infants and children differ. Fever, pain, respiratory compromise or metabolic acidosis may raise the rate. Assess actual rate alongside effort, depth, symptoms and oxygenation. Fast breathing alone does not diagnose the underlying cause.
 
 **Option-by-option reasoning**
 
-- **A:** Bradypnea ka matlab expected range se slow breathing hai. Ye fast frequency ka opposite description hai.
-- **B:** Orthopnea mein patient ko flat letne par saans lene mein difficulty hoti hai aur upright position mein relief mil sakta hai. Ye rate ka term nahi hai.
-- **C:** Apnea mein breathing temporarily absent hoti hai. Tachypnea mein breathing present hai, lekin frequency fast hai.
-- **D:** Expected range se increased respiratory frequency ko tachypnea kehte hain. Isliye D sahi hai.
+- **A:** Bradypnea means a rate below the expected range, the opposite of increased frequency.
+- **B:** Orthopnea is difficulty breathing while lying flat, which may improve upright. It does not describe frequency.
+- **C:** Apnea means breathing temporarily stops. Tachypnea means breathing remains present but is faster.
+- **D:** A respiratory rate above the expected range is called tachypnea.
 
-**Exam clue:** Tachypnea fast breathing aur bradypnea slow breathing ko describe karti hain. Age aur clinical context zaroor consider karo.
+**Exam clue:** Tachypnea means fast breathing and bradypnea means slow breathing relative to age and clinical context.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/15-6-respiration)
 <!-- /job5-rationale -->
@@ -393,20 +393,20 @@ Tachypnea ka matlab hai ki patient ki breathing frequency uski age aur clinical 
 - **C.** Hyperventilation means alveolar ventilation exceeds metabolic CO2 production, not just increased frequency
 - **D.** Any rate above 20 guarantees low PaCO2
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Hyperventilation means alveolar ventilation exceeds metabolic CO2 production, not just increased frequency**
 
-Tachypnea ka matlab hai ki patient expected range se zyada baar saans le raha hai. Hyperventilation ka meaning alag hai. Jab alveoli, yaani lungs ki gas exchange wali chhoti hawa ki thailiyon, tak pahunchne wali fresh air body mein banne wali carbon dioxide ki quantity ke comparison mein zyada hoti hai, toh PaCO2 usually kam ho jaati hai. Yahan patient 28 baar saans le raha hai, lekin breaths shallow hain. Har breath ka kaafi hissa dead space mein reh sakta hai, jahan effective gas exchange nahi hota. Isliye fast rate ke bawajood CO2 clearance inadequate ho sakti hai. Nurse clinical condition aur indicated blood gas findings se ventilation interpret karti hai.
+Tachypnea means more breaths than expected. Hyperventilation is different: fresh air reaching the alveoli (small air sacs used for gas exchange) exceeds the body's carbon dioxide production, and PaCO2 usually decreases. This patient takes 28 shallow breaths a minute. Much of each breath may remain in dead space, where effective gas exchange does not occur. Even a fast rate can therefore be associated with inadequate carbon dioxide removal. Interpret ventilation using clinical condition and indicated blood gas findings.
 
 **Option-by-option reasoning**
 
-- **A:** Breathing absent hone ko apnea kehte hain. Hyperventilation mein ventilation present hoti hai aur metabolic requirement se excessive hoti hai.
-- **B:** Blood ka oxygen content hemoglobin aur oxygenation se related hai. Tachypnea breathing ki frequency describe karti hai, oxygen content nahi.
-- **C:** Hyperventilation mein alveolar ventilation CO2 production ke comparison mein zyada hoti hai. Isliye C sahi hai.
-- **D:** 20/min se zyada rate hone par bhi shallow breaths ki wajah se alveolar ventilation inadequate ho sakti hai. Low PaCO2 automatically confirm nahi hoti.
+- **A:** Absent breathing is apnea. Hyperventilation means ventilation is present and exceeds metabolic needs.
+- **B:** Oxygen content relates to hemoglobin and oxygenation. Tachypnea describes breathing frequency, not oxygen content.
+- **C:** Hyperventilation occurs when alveolar ventilation exceeds metabolic carbon dioxide production.
+- **D:** Even above 20 breaths/min, shallow breaths may produce inadequate alveolar ventilation. Low PaCO2 is not automatically established.
 
-**Exam clue:** Fast respiratory rate ko hyperventilation mat samjho. Breath ki depth aur effective CO2 clearance bhi matter karti hai.
+**Exam clue:** Fast respiratory rate does not necessarily mean hyperventilation. Breath depth and effective carbon dioxide clearance matter.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/books/NBK482502/?report=printable)
 <!-- /job5-rationale -->
@@ -431,20 +431,20 @@ Tachypnea ka matlab hai ki patient expected range se zyada baar saans le raha ha
 - **C.** Pain on swallowing
 - **D.** Breathing only through the nose
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Breathlessness when lying flat that improves on sitting or standing**
 
-Orthopnea mein patient ko flat letne par saans lene mein difficulty hoti hai aur baithne ya khade hone par relief milta hai. Maan lo patient raat ko seedha let nahi paa raha aur multiple pillows lagakar sota hai. Supine position mein blood ya fluid redistribution aur breathing mechanics mein changes susceptible patient ki breathlessness badha sakte hain. Heart failure ek possible association hai, lekin sirf orthopnea se heart failure confirm nahi hota. Nurse onset, usual sleeping position, pillows ki requirement aur associated symptoms assess karti hai.
+Orthopnea is difficulty breathing while lying flat that improves when sitting or standing. For example, the patient may be unable to lie flat at night and sleep with several pillows. Blood or fluid redistribution in the supine position and changes in breathing mechanics may worsen breathlessness in susceptible patients. Heart failure is a possible association but is not established by orthopnea alone. Assess onset, usual sleeping position, number of pillows needed and associated symptoms.
 
 **Option-by-option reasoning**
 
-- **A:** Activity ke dauran breathlessness exertional dyspnea ho sakti hai. Orthopnea specifically lying-flat position se related symptom hai.
-- **B:** Flat letne par breathlessness aur upright hone par relief orthopnea ki definition se match karte hain. Isliye B sahi hai.
-- **C:** Swallow karte waqt pain hone ko odynophagia kehte hain. Ye breathing posture se related symptom nahi hai.
-- **D:** Nose se breathing karna normal respiration ka ek route hai. Isse orthopnea define nahi hoti.
+- **A:** Breathlessness during activity may be exertional dyspnea. Orthopnea specifically relates to lying flat.
+- **B:** Breathlessness while lying flat that improves upright matches the definition of orthopnea.
+- **C:** Pain on swallowing is odynophagia, not a symptom defined by breathing position.
+- **D:** Breathing through the nose is one normal route of respiration; it does not define orthopnea.
 
-**Exam clue:** Orthopnea mein flat position se breathlessness badhti hai aur upright position se relief mil sakta hai.
+**Exam clue:** Orthopnea worsens when lying flat and may improve when upright.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/15-6-respiration)
 <!-- /job5-rationale -->
@@ -469,20 +469,20 @@ Orthopnea mein patient ko flat letne par saans lene mein difficulty hoti hai aur
 - **C.** Record that the patient denies breathlessness
 - **D.** Acknowledge dyspnea as a subjective symptom and assess relevant findings
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Acknowledge dyspnea as a subjective symptom and assess relevant findings**
 
-Dyspnea patient ka khud ka experience hai, jab use saans lene mein discomfort ya difficulty feel hoti hai. Maan lo patient kehta hai ki use saans poori nahi aa rahi, lekin nurse ko us waqt obvious chest retractions nahi dikh rahi hain. Iska matlab ye nahi ki symptom false hai. Nurse uski baat sunti hai aur onset, severity, triggers, chest pain, respiratory rate, SpO2 aur other relevant findings assess karti hai. New ya severe breathlessness mein timely escalation chahiye. Anxiety bhi possible cause hai, lekin relevant physical causes assess kiye bina conclusion nahi nikalna chahiye.
+Dyspnea is the patient's own experience of uncomfortable or difficult breathing. A patient may report being unable to take a full breath even when the nurse sees no obvious chest retractions. This does not make the symptom false. Listen and assess onset, severity, triggers, chest pain, respiratory rate, SpO2 and other observations. New or severe breathlessness requires timely escalation. Anxiety is one possible cause, but do not assume it before assessing relevant physical causes.
 
 **Option-by-option reasoning**
 
-- **A:** Visible respiratory effort absent hone se patient ka subjective symptom invalid nahi ho jaata. Actual concern assess karna zaroori hai.
-- **B:** Bina assessment psychiatric cause decide karne se respiratory ya cardiovascular problem miss ho sakti hai.
-- **C:** Patient ne breathlessness report ki hai, isliye denies breathlessness likhna inaccurate documentation hoga.
-- **D:** Patient ki reported dyspnea acknowledge karna aur relevant clinical findings assess karna appropriate hai. Isliye D sahi hai.
+- **A:** The absence of visible breathing effort does not invalidate a subjective symptom. Assess the concern.
+- **B:** Assuming a psychiatric cause without assessment may miss respiratory or cardiovascular disease.
+- **C:** The patient reported breathlessness. Recording that they deny it would be inaccurate.
+- **D:** Acknowledge the patient's dyspnea and assess relevant clinical findings.
 
-**Exam clue:** Dyspnea subjective symptom hai aur visible breathing effort objective finding hai. Dono ko independently assess karo.
+**Exam clue:** Dyspnea is a subjective symptom, whereas visible respiratory effort is an objective finding. Assess both independently.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/15-6-respiration)
 <!-- /job5-rationale -->
@@ -507,20 +507,20 @@ Dyspnea patient ka khud ka experience hai, jab use saans lene mein discomfort ya
 - **C.** Visible inward movement of soft tissues during inspiration
 - **D.** Only the numerical respiratory rate
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Visible inward movement of soft tissues during inspiration**
 
-Retractions mein patient inspiration ke dauran extra effort karta hai aur chest ke soft tissues andar ki taraf pull hote dikhte hain. Ye ribs ke beech, ribs ke neeche ya sternum ke upar dikh sakte hain. Difficult airflow ke context mein patient ko zyada negative intrathoracic pressure generate karna pad sakta hai, jisse soft tissues inward move karte hain. Nurse location, severity, respiratory rate aur other distress signs assess karti hai. Infants mein significant retractions prompt clinical review maang sakti hain.
+Retractions occur when increased effort during inspiration visibly pulls the soft tissues of the chest inward. They may appear between or below the ribs or above the sternum. When airflow is difficult, greater negative pressure within the chest can draw these tissues inward. Assess location, severity, respiratory rate and other distress signs. Significant retractions in infants may need prompt clinical review.
 
 **Option-by-option reasoning**
 
-- **A:** Radial pulse ki strength circulation ka finding hai. Isse inspiration ke dauran chest tissues ka inward movement identify nahi hota.
-- **B:** Temperature infection ya other clinical causes assess karne mein useful ho sakti hai. Ye retractions ki characteristic movement nahi batati.
-- **C:** Inspiration par soft tissues ka visibly andar khinchna retractions ka characteristic sign hai. Isliye C sahi hai.
-- **D:** Respiratory rate breaths ki sankhya batati hai. Sirf numerical rate se retractions ka presence ya severity pata nahi chalti.
+- **A:** Radial pulse strength is a circulatory finding. It does not identify the inward movement of chest tissues during inspiration.
+- **B:** Temperature can help assess infection or other causes, but does not describe the characteristic movement of retractions.
+- **C:** Visible inward movement of soft tissues during inspiration is a characteristic sign of retractions.
+- **D:** Respiratory rate measures frequency. A number alone does not identify the presence or severity of retractions.
 
-**Exam clue:** Retractions ko pehchaanne ke liye inspiration ke waqt chest ke soft tissues ka inward movement dekho.
+**Exam clue:** Look for visible inward movement of chest soft tissues during inspiration when assessing retractions.
 
 [Concept reference](https://www.rch.org.au/clinicalguide/guideline_index/Assessment_of_severity_of_respiratory_conditions/)
 <!-- /job5-rationale -->
@@ -545,20 +545,20 @@ Retractions mein patient inspiration ke dauran extra effort karta hai aur chest 
 - **C.** It always establishes a specific lung infection
 - **D.** It is a substitute for counting breaths
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. It may indicate increased respiratory effort and requires assessment in context**
 
-Nasal flaring mein infant ki nostrils saans andar lete waqt widen hoti hain. Jab baby ko saans lene ke liye zyada effort karna pad raha ho, toh ye airflow facilitate karne ki compensatory attempt ho sakti hai. Nurse sirf nostrils ko nahi dekhti. Woh respiratory rate, chest indrawing, grunting, feeding ability, colour, oxygenation aur alertness bhi assess karti hai. Agar flaring nayi hai, persist karti hai ya doosre distress signs ke saath hai, toh prompt pediatric review zaroori hai.
+Nasal flaring occurs when an infant's nostrils widen during inspiration. It may be an attempt to improve airflow when breathing requires increased effort. Assess more than the nostrils: check respiratory rate, chest indrawing, grunting, feeding, color, oxygenation and alertness. New or persistent flaring, or flaring with other distress signs, requires prompt pediatric review.
 
 **Option-by-option reasoning**
 
-- **A:** Zyada effort karna ye prove nahi karta ki lungs effectively ventilate ho rahe hain. Infant ki overall respiratory condition assess karni chahiye.
-- **B:** Nasal flaring increased work of breathing ka possible clue hai aur clinical context mein assessment chahiye. Isliye B sahi hai.
-- **C:** Nasal flaring ke multiple possible causes ho sakte hain. Sirf is sign se specific lung infection confirm nahi hota.
-- **D:** Nasal flaring ko observe karne ke bawajood actual respiratory rate aur other relevant findings separately assess karni chahiye.
+- **A:** Increased effort does not prove that the lungs are ventilating effectively. Assess the infant's whole respiratory condition.
+- **B:** Nasal flaring may indicate increased work of breathing and requires assessment in context.
+- **C:** It can have several causes; the sign alone does not establish a specific lung infection.
+- **D:** Even when nasal flaring is observed, separately assess actual breathing frequency and other relevant findings.
 
-**Exam clue:** Infant mein nasal flaring ko possible breathing distress ka clue samjho, definitive diagnosis nahi.
+**Exam clue:** Nasal flaring in an infant suggests possible respiratory distress, not a definitive diagnosis.
 
 [Concept reference](https://www.rch.org.au/clinicalguide/guideline_index/Assessment_of_severity_of_respiratory_conditions/)
 <!-- /job5-rationale -->
@@ -583,20 +583,20 @@ Nasal flaring mein infant ki nostrils saans andar lete waqt widen hoti hain. Jab
 - **C.** Every patient using this posture has asthma
 - **D.** The nurse should force the patient flat for routine assessment
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. The posture may help breathing mechanics but can indicate significant respiratory distress**
 
-Jab patient aage jhukkar baithta hai aur apni arms kisi support par rakhta hai, toh ise tripod-type posture kehte hain. Arms support karne se shoulder girdle stable ho sakti hai aur accessory respiratory muscles breathing mein better assist kar sakti hain. Patient khud aisi position choose kar sakta hai kyunki usmein breathing comparatively comfortable lagti hai. Lekin agar woh saans lene ke liye struggle kar raha hai, toh posture ko improvement ka proof nahi maanna chahiye. Nurse prompt respiratory assessment aur escalation karti hai aur patient ko unnecessarily flat position mein force nahi karti.
+A patient leaning forward with their arms supported is in a tripod-type position. Supporting the arms can stabilize the shoulder girdle and help accessory breathing muscles. A patient may choose this position because it makes breathing more comfortable, but struggling to breathe in this posture does not prove improvement. Promptly assess respiration and escalate, and avoid unnecessarily forcing the patient to lie flat.
 
 **Option-by-option reasoning**
 
-- **A:** Supported forward-leaning posture breathing mechanics mein help kar sakti hai, lekin respiratory distress ka sign bhi ho sakti hai. Isliye A sahi hai.
-- **B:** Patient baith paa raha hai, isse adequate oxygenation ya ventilation automatically prove nahi hoti.
-- **C:** Asthma mein ye posture mil sakti hai, lekin COPD aur doosri respiratory conditions mein bhi possible hai. Exact cause further assessment se establish hota hai.
-- **D:** Patient ko flat letne ke liye force karna breathlessness worsen kar sakta hai. Safe comfortable position aur urgent assessment ko priority do.
+- **A:** A supported forward-leaning posture may improve breathing mechanics but can also signal respiratory distress.
+- **B:** Being able to sit does not automatically establish adequate oxygenation or ventilation.
+- **C:** This posture may occur in asthma, COPD and other respiratory conditions. Further assessment determines the exact cause.
+- **D:** Forcing the patient to lie flat may worsen breathlessness. Prioritize a safe, comfortable position and urgent assessment.
 
-**Exam clue:** Tripod posture respiratory effort ko support kar sakti hai. Struggling breathing ho toh urgent clinical assessment karo.
+**Exam clue:** A tripod posture may assist breathing. Urgently assess a patient who is struggling to breathe.
 
 [Concept reference](https://www.resus.org.uk/library/abcde-approach)
 <!-- /job5-rationale -->
@@ -621,20 +621,20 @@ Jab patient aage jhukkar baithta hai aur apni arms kisi support par rakhta hai, 
 - **C.** Urgent reassessment and escalation because reduced effort may reflect fatigue rather than recovery
 - **D.** Assume quiet breathing always means improvement
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Urgent reassessment and escalation because reduced effort may reflect fatigue rather than recovery**
 
-Respiratory muscles ko agar lambe samay tak extra kaam karna pade, toh woh thak sakti hain. Maan lo patient pehle bahut zor laga kar saans le raha tha aur ab achanak quiet ho gaya hai, lekin exhausted dikh raha hai. Ho sakta hai uske paas effective ventilation maintain karne ke liye sufficient muscle strength nahi bachi ho. Ye recovery ke bajay respiratory failure ka warning sign ho sakta hai. Nurse airway, rate, depth, consciousness, oxygenation aur perfusion urgently reassess karti hai. Emergency help aur indicated respiratory support applicable protocol ke according arrange karna chahiye.
+Respiratory muscles may become tired after prolonged increased work. If a patient previously struggled to breathe but suddenly becomes quiet and looks exhausted, they may lack the muscle strength needed to maintain ventilation. This may warn of respiratory failure instead of improvement. Urgently reassess airway, rate, depth, consciousness, oxygenation and perfusion. Arrange emergency help and indicated breathing support according to protocol.
 
 **Option-by-option reasoning**
 
-- **A:** Scheduled observation tak wait karne se worsening respiratory failure detect aur treat karne mein dangerous delay ho sakta hai.
-- **B:** Breathing quiet hone ko resolution likhne se pehle actual condition reassess karni chahiye. Exhaustion ko ignore karna unsafe hai.
-- **C:** Urgent reassessment aur escalation possible respiratory muscle fatigue aur ventilatory failure ka risk address karti hain. Isliye C sahi hai.
-- **D:** Quiet breathing kabhi improvement ho sakti hai, lekin exhaustion aur deterioration ke saath ye dangerous sign bhi ho sakti hai.
+- **A:** Waiting until the scheduled observation may dangerously delay detection and treatment of respiratory failure.
+- **B:** Reassess the actual condition before documenting resolution just because breathing is quieter. Do not ignore exhaustion.
+- **C:** Urgent reassessment and escalation address possible respiratory muscle fatigue and ventilatory failure.
+- **D:** Quiet breathing may indicate improvement in some cases, but with exhaustion and deterioration it may be dangerous.
 
-**Exam clue:** Reduced breathing effort ke saath exhaustion ho toh recovery assume mat karo. Patient ko urgently reassess karo.
+**Exam clue:** Reduced breathing effort with exhaustion is not necessarily recovery. Urgently reassess the patient.
 
 [Concept reference](https://www.resus.org.uk/library/abcde-approach)
 <!-- /job5-rationale -->
@@ -659,20 +659,20 @@ Respiratory muscles ko agar lambe samay tak extra kaam karna pade, toh woh thak 
 - **C.** A normal sign of quiet breathing
 - **D.** Proof that lower-airway secretions are the only cause
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Possible upper-airway narrowing requiring urgent assessment**
 
-Stridor ek harsh, high-pitched breathing sound hai jo aksar inspiration ke dauran zyada sunai deti hai. Jab upper airway ka passage narrow hota hai, toh airflow turbulent ho sakta hai aur aisi sound produce ho sakti hai. New audible inspiratory stridor allergy-related swelling, foreign body ya doosre upper-airway obstruction ka clue ho sakti hai. Nurse immediate airway assessment aur emergency expert help arrange karti hai. Patient ko unnecessarily distress nahi karna chahiye aur cause confirm karne ke wait mein required airway support delay nahi karna chahiye.
+Stridor is a harsh, high-pitched breathing sound often most noticeable on inspiration. Narrowing of the upper airway can cause turbulent airflow and this sound. New inspiratory stridor may suggest allergic swelling, a foreign body or another upper-airway obstruction. Arrange immediate airway assessment and emergency expert help. Avoid unnecessary distress and do not delay required airway support while waiting to establish the cause.
 
 **Option-by-option reasoning**
 
-- **A:** New stridor possible airway emergency hai. Routine discharge teaching se pehle patient ki immediate safety address karni chahiye.
-- **B:** Inspiratory stridor upper-airway narrowing ka concern raise karti hai, jiske liye urgent assessment chahiye. Isliye B sahi hai.
-- **C:** Normal quiet breathing mein nayi harsh high-pitched stridor expected finding nahi hai.
-- **D:** Lower-airway secretions se other respiratory sounds ho sakti hain, lekin new inspiratory stridor ka cause sirf secretions maan lena unsupported hai.
+- **A:** New stridor can indicate an airway emergency; address immediate safety before routine discharge teaching.
+- **B:** Inspiratory stridor suggests possible upper-airway narrowing that requires urgent assessment.
+- **C:** New harsh, high-pitched stridor is not expected during normal quiet breathing.
+- **D:** Lower-airway secretions may produce other sounds, but it is unsupported to assume they alone cause new inspiratory stridor.
 
-**Exam clue:** Nayi stridor sunai de toh upper airway ko urgently assess karo aur appropriate emergency help arrange karo.
+**Exam clue:** Urgently assess the upper airway and arrange appropriate emergency help for new stridor.
 
 [Concept reference](https://www.resus.org.uk/library/abcde-approach)
 <!-- /job5-rationale -->
@@ -697,20 +697,20 @@ Stridor ek harsh, high-pitched breathing sound hai jo aksar inspiration ke daura
 - **C.** A pause without any breath or sound
 - **D.** A numerical pulse deficit
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. A brief sound during expiration that may accompany increased respiratory effort**
 
-Expiratory grunting mein infant saans bahar nikalte waqt ek short sound produce karta hai. Kabhi glottis, yaani vocal cords ke beech wala opening, partially close hone se ye sound banti hai. Baby is tarah expiration ke end par lungs mein kuch pressure aur volume maintain karne ki koshish kar sakta hai. Persistent grunting ya other distress signs ke saath grunting ko normal nahi maanna chahiye. Nurse feeding, respiratory effort, retractions, oxygenation, colour aur alertness assess karti hai aur prompt pediatric review arrange karti hai.
+During expiratory grunting, an infant produces a short sound when breathing out. Partial closure of the glottis, the opening between the vocal cords, may produce this sound. The infant may be trying to maintain some pressure and volume in the lungs at the end of expiration. Do not treat persistent grunting or grunting associated with distress as normal. Assess feeding, breathing effort, retractions, oxygenation, color and alertness, and arrange prompt pediatric review.
 
 **Option-by-option reasoning**
 
-- **A:** Expiration ke waqt short respiratory sound grunting ke description se match karti hai aur increased effort ka clue ho sakti hai. Isliye A sahi hai.
-- **B:** Heart sounds cardiac cycle se related hoti hain. Expiration par respiratory grunt ek alag sound hai.
-- **C:** Breathing ka pause jahan breath absent ho, apnea describe kar sakta hai. Grunting mein expiration ke waqt sound present hoti hai.
-- **D:** Pulse deficit apical aur radial rates ka difference hai. Ye infant ki respiratory sound ka term nahi hai.
+- **A:** A short sound during expiration matches the description of grunting and may indicate increased effort.
+- **B:** Heart sounds are associated with the cardiac cycle, whereas an expiratory grunt is a different respiratory sound.
+- **C:** A pause with absent breathing is apnea. An expiratory grunt is a sound present during breathing out.
+- **D:** Pulse deficit is the difference between apical and radial rates, not an infant's respiratory sound.
 
-**Exam clue:** Infant mein expiratory grunt ko possible respiratory distress ka clue samjho aur poori clinical condition assess karo.
+**Exam clue:** An expiratory grunt in an infant may suggest respiratory distress. Assess the whole clinical condition.
 
 [Concept reference](https://www.rch.org.au/clinicalguide/guideline_index/Assessment_of_severity_of_respiratory_conditions/)
 <!-- /job5-rationale -->
@@ -735,20 +735,20 @@ Expiratory grunting mein infant saans bahar nikalte waqt ek short sound produce 
 - **C.** Force repeated deep breaths despite severe pain
 - **D.** Asymmetric expansion warrants focused assessment and clinical review based on onset and severity
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Asymmetric expansion warrants focused assessment and clinical review based on onset and severity**
 
-Chest expansion assess karte waqt nurse dekhti hai ki inspiration aur expiration ke dauran chest ki dono sides comparable tareeke se move ho rahi hain ya nahi. Ek side kam move kare toh pain, chest wall restriction, pleural space mein air ya fluid, ya other lung pathology possible hai. Sirf asymmetry se exact disease confirm nahi hoti. Nurse onset, trauma history, pain, breath sounds, oxygenation aur breathing distress assess karti hai. Agar asymmetry sudden hai aur patient unstable hai, toh urgent escalation karni chahiye.
+Assess chest expansion by comparing movement on both sides during inspiration and expiration. Less movement on one side may be due to pain, restricted chest wall movement, air or fluid in the pleural space, or another lung problem. Asymmetry alone does not establish an exact cause. Assess onset, trauma history, pain, breath sounds, oxygenation and breathing distress. Sudden asymmetry in an unstable patient requires urgent escalation.
 
 **Option-by-option reasoning**
 
-- **A:** Ek physical sign ke multiple causes ho sakte hain. Exact diagnosis ke liye related history, examination aur indicated investigations chahiye.
-- **B:** Respiratory rate normal hone se chest expansion normal prove nahi hoti. Asymmetry phir bhi clinically important ho sakti hai.
-- **C:** Severe pain ke bawajood repeated deep breaths force karne se discomfort badh sakta hai. Safe assessment aur timely clinical review chahiye.
-- **D:** Onset aur severity ke hisaab se focused respiratory assessment aur clinical review arrange karna appropriate hai. Isliye D sahi hai.
+- **A:** A single physical sign may have several causes. Diagnosis requires related history, examination and indicated investigations.
+- **B:** A normal respiratory rate does not prove chest expansion is normal. Asymmetry can still be important.
+- **C:** Forcing repeated deep breaths despite severe pain can worsen discomfort. Use safe assessment and timely clinical review.
+- **D:** Focused respiratory assessment and clinical review should be based on onset and severity.
 
-**Exam clue:** Chest expansion ki nayi asymmetry ko respiratory rate se alag assess karo aur instability hone par urgent help lo.
+**Exam clue:** Assess new asymmetric chest expansion independently of respiratory rate, and obtain urgent help if the patient is unstable.
 
 [Concept reference](https://www.resus.org.uk/library/abcde-approach)
 <!-- /job5-rationale -->
@@ -773,20 +773,20 @@ Chest expansion assess karte waqt nurse dekhti hai ki inspiration aur expiration
 - **C.** Ignore because a single measurement is not diagnostic
 - **D.** Assign the increase entirely to anxiety without assessment
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: B. Review the trend and assess for causes or early deterioration**
 
-Respiratory rate ka trend patient ki condition mein early change dikha sakta hai. Yahan rate 16 se 24/min tak badhi hai aur obvious exercise bhi nahi hui hai. Fever, pain, infection, respiratory compromise ya metabolic disturbance ki wajah se breathing demand badh sakti hai. Nurse pehle actual resting rate verify karti hai aur symptoms, breathing effort, SpO2, other vital signs aur perfusion assess karti hai. Trend se concern ho toh sirf formal escalation score ke threshold cross hone ka wait nahi karna chahiye.
+A respiratory-rate trend may show an early change in the patient's condition. Here the rate rises from 16 to 24/min without obvious exertion. Fever, pain, infection, respiratory compromise or metabolic disturbance may increase breathing demand. Verify actual resting rate and assess symptoms, effort, SpO2, other vital signs and perfusion. If the trend raises concern, do not wait solely for a formal escalation score to reach its threshold.
 
 **Option-by-option reasoning**
 
-- **A:** Earlier normal reading ko current value ki jagah record karne se real deterioration ka trend hide ho sakta hai. Actual reading preserve karo.
-- **B:** Rising rate ka trend aur possible causes assess karna early deterioration identify karne mein help karta hai. Isliye B sahi hai.
-- **C:** Ek reading se diagnosis confirm na hone ke bawajood repeated observations ka trend clinically important ho sakta hai.
-- **D:** Anxiety rate badha sakti hai, lekin bina assessment poora change anxiety ko assign karne se serious causes miss ho sakte hain.
+- **A:** Replacing the current value with an earlier normal reading could hide a real deterioration trend. Record the actual reading.
+- **B:** Reviewing the rising rate and assessing possible causes helps identify early deterioration.
+- **C:** Even though one reading does not establish a diagnosis, a trend across repeated observations can be clinically important.
+- **D:** Anxiety can increase rate, but assigning the entire change to anxiety without assessment may miss serious causes.
 
-**Exam clue:** Resting respiratory rate steadily badh rahi ho toh trend aur patient ki changing condition ko investigate karo.
+**Exam clue:** Investigate a rising resting respiratory rate and the patient's changing condition.
 
 [Concept reference](https://www.resus.org.uk/library/abcde-approach)
 <!-- /job5-rationale -->
@@ -811,20 +811,20 @@ Respiratory rate ka trend patient ki condition mein early change dikha sakta hai
 - **C.** Assume shallow breathing proves pneumonia
 - **D.** Wait for severe hypoxemia before assessing breathing
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Assess pain, depth of breathing, sedation and other relevant respiratory findings**
 
-Operation ke baad pain ki wajah se patient deep breath lene se bach sakta hai aur chest ya abdomen ko protect kar sakta hai. Shallow breathing se lungs ke kuch areas adequately expand nahi ho paate aur atelectasis ka risk badh sakta hai. Pain relief useful hai, lekin opioid medicines sedation aur respiratory depression bhi cause kar sakti hain. Nurse pain score ke saath breathing ki depth, rate, effort, oxygenation aur alertness assess karti hai. In findings aur authorized care plan ke according appropriate intervention aur reassessment arrange karna chahiye.
+After surgery, pain may cause the patient to avoid deep breaths and protect the chest or abdomen. Shallow breathing can prevent adequate expansion of parts of the lungs and increase the risk of atelectasis. Pain relief is helpful, but opioids may also cause sedation and respiratory depression. Assess pain, breathing depth, rate, effort, oxygenation and alertness. Arrange suitable interventions and reassessment according to the authorized care plan and clinical findings.
 
 **Option-by-option reasoning**
 
-- **A:** Pain aur respiratory status dono assess karne se inadequate lung expansion aur excessive sedation jaise concerns samajhne mein help milti hai. Isliye A sahi hai.
-- **B:** Pain score se discomfort ka idea milta hai, lekin adequate ventilation confirm nahi hoti. Breathing aur alertness bhi check karni chahiye.
-- **C:** Shallow breathing pain ya sedation ki wajah se ho sakti hai. Sirf is finding se pneumonia diagnose nahi hoti.
-- **D:** Severe hypoxemia hone ka wait karne se ventilation problem ke early signs miss ho sakte hain. Timely respiratory assessment zaroori hai.
+- **A:** Assessing pain and breathing together helps identify inadequate lung expansion and excessive sedation.
+- **B:** A pain score measures discomfort but does not establish adequate ventilation. Assess breathing and alertness too.
+- **C:** Shallow breathing may result from pain or sedation. The finding alone does not diagnose pneumonia.
+- **D:** Waiting for severe hypoxemia can miss early signs of poor ventilation. Timely respiratory assessment is necessary.
 
-**Exam clue:** Postoperative care mein pain relief ke saath sedation, breathing depth aur ventilation bhi assess karo.
+**Exam clue:** In postoperative care, assess sedation, breathing depth and ventilation alongside pain relief.
 
 [Concept reference](https://openstax.org/books/clinical-nursing-skills/pages/15-6-respiration)
 <!-- /job5-rationale -->
@@ -849,20 +849,20 @@ Operation ke baad pain ki wajah se patient deep breath lene se bach sakta hai au
 - **C.** Chart only the value that looks most normal
 - **D.** Compare with a direct clinical count and verify equipment or signal integrity
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Compare with a direct clinical count and verify equipment or signal integrity**
 
-Respiratory monitor device ke type ke according chest impedance, capnography ya doosre signal se respiratory rate estimate kar sakta hai. Motion, loose leads ya poor signal quality ki wajah se displayed rate achanak change ho sakti hai, even jab actual breathing steady ho. Nurse patient ko directly observe karti hai aur suitable interval mein actual breaths count karti hai. Phir equipment connection aur signal integrity verify karke results compare karti hai. Agar patient mein real distress ya concerning findings hain, toh urgent action equipment troubleshooting se pehle ya saath mein lena chahiye. Actual observations accurately document karo.
+Depending on the device, a respiratory monitor may estimate breathing rate from chest impedance, capnography or other signals. Movement, loose leads and poor signal quality can change the displayed rate abruptly, even if breathing remains steady. Observe the patient directly and count actual breaths for a suitable interval. Verify connections and signal quality and compare the results. If the patient has real distress or concerning findings, take urgent action before or alongside equipment troubleshooting. Record actual observations.
 
 **Option-by-option reasoning**
 
-- **A:** Monitor useful hai, lekin artifact ki wajah se reading incorrect bhi ho sakti hai. Har number ko bina verification definitive mat maano.
-- **B:** Saari monitoring disable karne se important deterioration miss ho sakti hai. Equipment problem ko appropriately assess aur resolve karo.
-- **C:** Sabse normal dikhne wali value choose karna actual assessment ko distort karta hai. Measured findings aur verification ka result record karo.
-- **D:** Direct clinical count aur equipment signal verify karne se discrepancy evaluate ki ja sakti hai. Isliye D sahi hai.
+- **A:** A monitor is useful but may give an incorrect reading because of artifacts. Verify unexpected numbers.
+- **B:** Disabling all monitoring may cause important deterioration to be missed. Assess and resolve the equipment concern appropriately.
+- **C:** Selecting the most normal-looking value distorts the assessment. Record the measurements and verification results.
+- **D:** A direct clinical count combined with signal verification helps evaluate the discrepancy.
 
-**Exam clue:** Monitor reading aur patient ka actual breathing pattern match na kare toh patient assess karo aur signal verify karo.
+**Exam clue:** If a monitor reading and the actual breathing pattern disagree, assess the patient and verify the signal.
 
 [Concept reference](https://www.resus.org.uk/library/abcde-approach)
 <!-- /job5-rationale -->
@@ -887,20 +887,20 @@ Respiratory monitor device ke type ke according chest impedance, capnography ya 
 - **C.** 6 L/min
 - **D.** 0.6 L/min
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. 6 L/min**
 
-Minute ventilation ka matlab hai ek minute mein lungs ke andar aur bahar move hone wali total air quantity. Ise calculate karne ke liye respiratory rate ko tidal volume se multiply karte hain. Tidal volume har breath mein move hone wali air hai. Yahan respiratory rate 20/min aur tidal volume 300 mL hai. Dono multiply karne par 6000 mL/min aata hai. Kyunki 1000 mL ek liter hota hai, isliye total minute ventilation 6 L/min hai. Ye total moved air hai, sirf gas exchange mein participate karne wali alveolar air nahi.
+Minute ventilation is the total volume of air moving into and out of the lungs each minute. Calculate it by multiplying breathing rate by tidal volume, the air moved in each breath. A rate of 20/min and tidal volume of 300 mL give 6000 mL/min. Because 1000 mL is one liter, total minute ventilation is 6 L/min. This is all the moved air, not just the fraction reaching the gas-exchanging alveoli.
 
 **Option-by-option reasoning**
 
-- **A:** 20 breaths/min breathing frequency hai. Ise directly 20 L/min volume nahi maan sakte.
-- **B:** 60 L/min correct result se ten times zyada hai. 6000 mL ko liters mein convert karne par 6 L milte hain.
-- **C:** 20 × 300 mL = 6000 mL/min, yaani 6 L/min hai. Isliye C sahi hai.
-- **D:** 0.6 L/min sirf 600 mL/min hota hai, jo calculated 6000 mL/min se ten times kam hai.
+- **A:** 20 breaths/min is a frequency, not necessarily 20 L/min of air.
+- **B:** 60 L/min is ten times the correct value. 6000 mL is 6 L.
+- **C:** 20 × 300 mL = 6000 mL/min, or 6 L/min.
+- **D:** 0.6 L/min equals 600 mL/min, ten times less than the calculated 6000 mL/min.
 
-**Exam clue:** Total minute ventilation ke liye respiratory rate aur tidal volume multiply karo, phir mL ko L mein correctly convert karo.
+**Exam clue:** Multiply breathing rate by tidal volume to calculate total minute ventilation, then convert milliliters to liters correctly.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/books/NBK482502/?report=printable)
 <!-- /job5-rationale -->
@@ -925,20 +925,20 @@ Minute ventilation ka matlab hai ek minute mein lungs ke andar aur bahar move ho
 - **C.** Total and alveolar ventilation are always identical
 - **D.** Respiratory rate directly measures blood oxygen content
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. A larger fraction of each shallow breath may ventilate dead space rather than gas-exchanging alveoli**
 
-Total minute ventilation mein har breath ki poori air include hoti hai. Lekin air ka kuch hissa dead space mein reh sakta hai, jahan effective gas exchange nahi hota. Alveolar ventilation ka estimate respiratory rate × (tidal volume − physiological dead space) se milta hai. Maan lo example mein dono patients ka dead space 150 mL hai. Pehla patient 12 breaths/min aur 500 mL tidal volume leta hai, toh total ventilation 6 L/min aur alveolar ventilation 12 × 350 mL = 4.2 L/min hai. Doosra 24 breaths/min aur 250 mL tidal volume leta hai, toh total ventilation bhi 6 L/min hai, lekin alveolar ventilation 24 × 100 mL = 2.4 L/min hogi. Actual dead space patient ke according vary karta hai.
+Total minute ventilation includes all air moved with each breath, but some remains in dead space and does not participate in effective gas exchange. Estimate alveolar ventilation as respiratory rate × (tidal volume − physiological dead space). Suppose both patients have 150 mL of dead space. The first breathes 12/min with 500 mL tidal volume: total ventilation is 6 L/min and alveolar ventilation is 12 × 350 mL = 4.2 L/min. The second breathes 24/min with 250 mL tidal volume: total ventilation is also 6 L/min but alveolar ventilation is 24 × 100 mL = 2.4 L/min. Actual dead space varies by patient.
 
 **Option-by-option reasoning**
 
-- **A:** Shallow breath mein dead space ka relative hissa zyada ho sakta hai, isliye same total ventilation par effective alveolar ventilation kam ho sakti hai. Isliye A sahi hai.
-- **B:** Fast breathing se anatomical ya physiological dead space automatically disappear nahi hota. Har breath ka effective volume phir bhi matter karta hai.
-- **C:** Total ventilation mein dead-space ventilation bhi include hoti hai. Isliye total aur alveolar ventilation hamesha identical nahi hoti.
-- **D:** Respiratory rate breaths ki sankhya batati hai. Blood oxygen content directly measure nahi karti.
+- **A:** A larger fraction of a shallow breath may remain in dead space, so effective alveolar ventilation can be lower despite the same total ventilation.
+- **B:** Faster breathing does not automatically eliminate anatomical or physiological dead space. Effective volume per breath still matters.
+- **C:** Total ventilation includes dead-space ventilation, so it is not always identical to alveolar ventilation.
+- **D:** Respiratory rate counts breaths and does not directly measure oxygen content in the blood.
 
-**Exam clue:** Same total minute ventilation hone par bhi tidal volume aur dead space ke hisaab se alveolar ventilation different ho sakti hai.
+**Exam clue:** The same total minute ventilation may give different alveolar ventilation depending on tidal volume and dead space.
 
 [Concept reference](https://www.ncbi.nlm.nih.gov/books/NBK482502/?report=printable)
 <!-- /job5-rationale -->
@@ -963,20 +963,20 @@ Total minute ventilation mein har breath ki poori air include hoti hai. Lekin ai
 - **C.** Record the previous normal rate and return later
 - **D.** Activate the emergency response and follow the appropriate resuscitation assessment rather than complete routine charting first
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: D. Activate the emergency response and follow the appropriate resuscitation assessment rather than complete routine charting first**
 
-Agar assessment ke dauran adult unresponsive ho jaaye aur normal breathing absent ho, toh possible cardiac ya respiratory arrest ka concern hai. Occasional gasping ko normal effective breathing nahi maanna chahiye. Nurse immediately emergency response activate karti hai aur apni training aur applicable healthcare-provider resuscitation protocol ke according assessment follow karti hai. Indicated pulse assessment aur required CPR ya ventilation support timely start karna chahiye. Routine respiratory count aur charting emergency care ke baad actual events ke according complete ki ja sakti hain.
+If an adult becomes unresponsive and stops breathing normally during assessment, consider possible cardiac or respiratory arrest. Occasional gasping is not normal effective breathing. Activate emergency response immediately and follow the healthcare-provider resuscitation assessment according to training and applicable protocol. Start indicated pulse assessment and any required CPR or ventilation support promptly. Routine respiratory counting and documentation can be completed after emergency care based on the actual events.
 
 **Option-by-option reasoning**
 
-- **A:** Full-minute respiratory count finish karne ke liye emergency help delay karne se life-saving care late ho sakti hai.
-- **B:** Unresponsive patient mein normal breathing absent ho toh arbitrary apnea duration complete hone ka wait unsafe hai. Prompt resuscitation assessment chahiye.
-- **C:** Previous normal rate record karke chale jaana current emergency conceal karega aur necessary care delay karega.
-- **D:** Emergency response activate karna aur appropriate resuscitation assessment follow karna routine charting se pehle priority hai. Isliye D sahi hai.
+- **A:** Delaying emergency help to finish a full-minute respiratory count could delay life-saving care.
+- **B:** For an unresponsive patient with no normal breathing, waiting for an arbitrary apnea duration is unsafe. Prompt resuscitation assessment is needed.
+- **C:** Recording the previous normal rate and leaving would conceal the current emergency and delay necessary care.
+- **D:** Activating emergency response and following the appropriate resuscitation assessment take priority over routine charting.
 
-**Exam clue:** Unresponsive patient ki normal breathing absent ho toh emergency response aur indicated resuscitation care ko priority do.
+**Exam clue:** If an unresponsive patient is not breathing normally, prioritize emergency response and indicated resuscitation care.
 
 [Concept reference](https://www.resus.org.uk/library/abcde-approach)
 <!-- /job5-rationale -->

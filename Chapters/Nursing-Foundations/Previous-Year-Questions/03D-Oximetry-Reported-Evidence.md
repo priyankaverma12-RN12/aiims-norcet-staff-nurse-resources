@@ -15,21 +15,21 @@ Which pair of measurements is normally displayed by a conventional bedside pulse
 - **C.** Hemoglobin concentration and arterial pH
 - **D.** Systolic pressure and diastolic pressure
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: A. Peripheral oxygen saturation and pulse rate**
 
 <!-- job5-rationale -->
-Conventional pulse oximeter red aur infrared light use karta hai. Oxygenated aur deoxygenated hemoglobin in lights ko alag tareeke se absorb karte hain. Device heartbeat ke saath arterial blood volume ki optical changes analyze karke SpO2 aur peripheral pulse rate estimate karta hai. SpO2 batati hai ki functional hemoglobin ka approximate kitna proportion oxygen se bound hai. Ye hemoglobin ki quantity ya ventilation directly measure nahi karti. Poor perfusion, motion, pigmentation-related bias aur abnormal hemoglobin forms reading affect kar sakte hain. Nurse symptoms aur available waveform quality bhi check karti hai.
+A conventional pulse oximeter uses red and infrared light, which oxygenated and deoxygenated hemoglobin absorb differently. The device analyzes optical changes in arterial blood volume with each heartbeat to estimate SpO2 and peripheral pulse rate. SpO2 estimates the proportion of functional hemoglobin bound to oxygen, not hemoglobin quantity or ventilation directly. Poor perfusion, movement, pigmentation-related bias and abnormal hemoglobin forms can affect readings. Assess symptoms and available waveform quality as well.
 
 **Option-by-option reasoning**
 
-- **A:** SpO2 aur optical pulse rate conventional bedside pulse oximeter ke main outputs hain. Isliye A sahi hai.
-- **B:** PaCO2 arterial carbon dioxide pressure hai, jo blood gas se assess hoti hai. Respiratory rate separately count ya suitable respiratory monitor se assess hoti hai.
-- **C:** Hemoglobin concentration blood count se aur arterial pH blood gas test se milta hai. Ordinary pulse oximeter ye quantities directly measure nahi karta.
-- **D:** Systolic aur diastolic pressure BP-measuring equipment se milte hain. Conventional standalone oximeter pressure-measuring device nahi hai.
+- **A:** SpO2 and optical pulse rate are the main outputs of a conventional bedside pulse oximeter.
+- **B:** PaCO2 is arterial carbon dioxide pressure assessed by a blood gas test. Respiratory rate is assessed by counting or a suitable respiratory monitor.
+- **C:** Hemoglobin concentration is obtained from a blood count and arterial pH from a blood gas test. An ordinary pulse oximeter does not measure these directly.
+- **D:** BP equipment measures systolic and diastolic pressure. A conventional standalone oximeter is not a pressure-measuring device.
 
-**Exam clue:** Conventional oximeter SpO2 aur peripheral pulse rate estimate karta hai. BP, PaCO2 aur hemoglobin concentration ke liye alag measurements chahiye.
+**Exam clue:** A conventional oximeter estimates SpO2 and peripheral pulse rate. BP, PaCO2 and hemoglobin concentration require separate measurements.
 
 [Clinical concept reference](https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters)
 
@@ -56,21 +56,21 @@ Which finding cannot be directly obtained from a conventional standalone pulse o
 - **C.** Electrocardiographic changes
 - **D.** A pulsatile optical signal on a waveform-capable model
 
-<details><summary>✅ Sahi answer aur explanation dekho</summary>
+<details><summary>✅ Answer and explanation</summary>
 
 **Correct answer: C. Electrocardiographic changes**
 
 <!-- job5-rationale -->
-ECG heart ki electrical activity skin electrodes ke through record karta hai. Pulse oximeter light ke through peripheral blood volume changes detect karta hai, jise photoplethysmography kehte hain. Dono devices heartbeat se related information de sakte hain, lekin inka measurement principle alag hai. Arrhythmia ya poor perfusion mein electrical heart rate aur peripheral pulse rate different ho sakte hain. Waveform-capable oximeter par pleth waveform dikh sakti hai, lekin woh ECG tracing nahi hai. Standalone conventional oximeter electrocardiographic changes directly detect nahi karta.
+An ECG records the heart's electrical activity through skin electrodes. A pulse oximeter uses light to detect changes in peripheral blood volume, known as photoplethysmography. Both devices provide heartbeat-related information using different measurement principles. In an arrhythmia or poor perfusion, the electrical heart rate and peripheral pulse rate may differ. A waveform-capable oximeter may display a pleth waveform, but it is not an ECG tracing. A standalone conventional oximeter does not directly detect electrocardiographic changes.
 
 **Option-by-option reasoning**
 
-- **A:** Estimated oxygen saturation percentage conventional pulse oximeter ka standard output hai. Ye device se obtain ki ja sakti hai.
-- **B:** Optical pulsations ke intervals se peripheral pulse rate estimate ki ja sakti hai. Ye exact electrical rhythm ka proof nahi hai.
-- **C:** ECG changes assess karne ke liye electrical ECG measurement chahiye. Standalone optical oximeter ye directly nahi karta, isliye C sahi hai.
-- **D:** Waveform-capable oximeter optical plethysmogram dikha sakta hai, jo pulsatile blood volume changes represent karta hai. Ye ECG waveform nahi hai.
+- **A:** Estimated oxygen saturation percentage is a standard output of a conventional pulse oximeter.
+- **B:** Intervals between optical pulsations can estimate peripheral pulse rate. They do not establish the exact electrical rhythm.
+- **C:** Detecting ECG changes requires an electrical ECG measurement. A standalone optical oximeter does not directly provide this.
+- **D:** A waveform-capable oximeter may display an optical plethysmogram representing pulsatile blood volume changes. It is not an ECG waveform.
 
-**Exam clue:** ECG electrical activity record karta hai aur pleth optical blood volume changes dikhati hai. Dono signals ko interchangeable mat samjho.
+**Exam clue:** ECG measures electrical activity and a pleth waveform shows optical blood volume changes. Do not treat the signals as interchangeable.
 
 [Clinical concept reference](https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters)
 

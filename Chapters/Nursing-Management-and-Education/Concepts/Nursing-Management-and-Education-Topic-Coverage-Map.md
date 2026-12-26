@@ -17,19 +17,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Delegation
 
-Stable patient ki routine hygiene trained worker ko delegate ho sakti hai. Registered nurse assessment, judgment aur supervision ki responsibility rakhti hai. Local scope follow karna zaroori hai.
+Routine hygiene for a stable patient may be delegated to an appropriately trained worker. The registered nurse remains responsible for assessment, judgment and supervision. Follow the local scope of practice.
 
 ### Quality improvement
 
-Near-miss mein harm nahi hua par risk tha. Process analyze karke handover aur verification improve ki ja sakti hai. Reporting se future errors prevent karne mein help milti hai.
+A near miss did not cause harm, but could have. Analyzing the process may improve handover and verification. Reporting helps prevent future errors.
 
 ### Patient education
 
-Teach-back mein patient apne words mein baat samjhata hai. Return demonstration se nurse dekh sakti hai ki skill sahi aayi ya nahi.
+In teach-back, the patient explains the information in their own words. A return demonstration helps the nurse check whether the patient has learned a skill correctly.
 
 ### Prioritization
 
-New low BP aur confusion organs ko blood kam milne ka sign ho sakte hain. Experienced assessment urgent hai. Stable routine tasks ko safe delegation ya later care se manage kiya ja sakta hai.
+New low BP and confusion may indicate reduced blood flow to organs. Prompt assessment by an appropriately experienced nurse is needed. Stable routine tasks may be managed through safe delegation or later care.
 
 ## Sources
 

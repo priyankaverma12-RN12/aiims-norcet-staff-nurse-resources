@@ -16,29 +16,29 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Newborn resuscitation
 
-Newborn ki heart rate low hone ka common reason lungs mein air na pahunchna hai. Apnea aur HR 100 se kam ho toh effective ventilation priority hoti hai. Current neonatal protocol follow karna hai.
+A common cause of a low heart rate in a newborn is inadequate air entering the lungs. When apnea is present and heart rate is below 100, effective ventilation is the priority. Follow the current neonatal protocol.
 
 ### Thermal care
 
-Skin-to-skin contact se mother ki body heat baby ko warm rakhne mein help karti hai. Kangaroo mother care feeding aur bonding support kar sakti hai. Baby ka monitoring phir bhi zaroori hai.
+Skin-to-skin contact allows the mother's body heat to help keep the baby warm. Kangaroo mother care can support feeding and bonding. The baby still needs monitoring.
 
 ### Neonatal jaundice
 
-Birth ke pehle 24 ghante mein jaundice early warning sign hai. Hemolysis ya doosri disease possible ho sakti hai. Bilirubin age in hours aur risk factors ke hisaab se assess hota hai.
+Jaundice within the first 24 hours after birth is an early warning sign. Hemolysis or another disease may be present. Assess bilirubin according to age in hours and risk factors.
 
 ### Neonatal hypoglycemia
 
-Pregnancy mein baby insulin zyada bana sakta hai. Delivery ke baad maa se glucose supply rukti hai aur baby ki sugar gir sakti hai. Jitteriness aur poor feeding ke saath glucose check zaroori hai.
+During pregnancy, the baby may produce extra insulin. After delivery, the supply of glucose from the mother stops, and the baby's blood glucose may fall. Check glucose when jitteriness and poor feeding occur.
 
 ### Kangaroo Mother Care (KMC) — current guideline and nursing safety
 
-KMC mein preterm ya low birth weight baby ko caregiver ke chest par prolonged skin-to-skin contact mein rakha jata hai aur breast milk feeding support ki jati hai. Isse baby ko warm rakhne, feeding support karne aur infection ka risk kam karne mein help milti hai. WHO ki 2022 recommendations ke according KMC birth ke baad jitni jaldi clinically possible ho, start karni chahiye. Routine mein har baby ko pehle incubator mein completely stable hone tak wait karana zaroori nahi hai.
+Kangaroo mother care (KMC) involves prolonged skin-to-skin contact of a preterm or low-birth-weight baby with a caregiver's chest, together with breast milk feeding support. This helps keep the baby warm, supports feeding and can reduce infection risk. According to the WHO 2022 recommendations, start KMC as soon after birth as clinically possible. It is not necessary to routinely wait for every baby to become fully stable in an incubator.
 
-Facility mein agar baby resuscitation ke baad bhi apne aap breathe nahi kar pa raha hai, shock mein hai ya mechanical ventilation chahiye, toh urgent stabilization aur neonatal team ke plan ko priority do. KMC required respiratory support ya emergency care ka replacement nahi hai. Trained team baby ka airway open rakhti hai aur breathing, heart rate, colour, temperature aur available oxygen saturation monitor karti hai. Mother available na ho toh trained support ke saath doosra caregiver bhi KMC de sakta hai.
+In a facility, if a baby cannot breathe independently after resuscitation, is in shock or needs mechanical ventilation, prioritize urgent stabilization and the neonatal team's plan. KMC is not a substitute for required breathing support or emergency care. A trained team keeps the airway open and monitors breathing, heart rate, color, temperature and available oxygen saturation. If the mother is unavailable, another caregiver may provide KMC with trained support.
 
-**Exam clue:** Immediate KMC aur emergency stabilization ko opposite choices mat samjho. Baby ki clinical condition, airway safety aur monitoring ke hisaab se dono ko coordinate karna hota hai.
+**Exam clue:** Immediate KMC and emergency stabilization are not opposing choices. Coordinate them according to the baby's condition, airway safety and monitoring needs.
 
-**Concept learning resources:** [WHO KMC practical guide with instructional video index](https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/newborn-health/kangaroo-mother-care-practice-guide) mein current positioning, facility care aur family counselling ke modules hain. [AIIMS New Delhi facility-based newborn nursing training guide](https://newbornwhocc.org/Learners-Guide-Nursing.aspx) older teaching demonstrations ke liye institutional reference hai. Purane demonstrations ko current WHO guidance ke saath compare karo. Specific YouTube MCQ practice aur exact video coverage abhi verification pending hai.
+**Concept learning resources:** The [WHO KMC practical guide with instructional video index](https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/newborn-health/kangaroo-mother-care-practice-guide) contains current modules on positioning, facility care and family counseling. The [AIIMS New Delhi facility-based newborn nursing training guide](https://newbornwhocc.org/Learners-Guide-Nursing.aspx) is an institutional reference for older teaching demonstrations. Compare earlier demonstrations with current WHO guidance. Specific YouTube MCQ practice and exact video coverage are still pending verification.
 
 **Clinical reference:** [WHO 2022 recommendations A.1a and A.1b with safety remarks](https://www.ncbi.nlm.nih.gov/books/NBK586699/).
 

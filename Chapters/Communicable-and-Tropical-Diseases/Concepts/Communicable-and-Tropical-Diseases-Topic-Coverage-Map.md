@@ -18,19 +18,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Dengue
 
-Dengue mein fever girne ke aas-paas fluid blood vessels se leak ho sakta hai. Hematocrit badh sakta hai aur shock ka risk hota hai. Warning signs par urgent review chahiye.
+Around the time fever falls in dengue, fluid can leak from the blood vessels. Hematocrit may rise and shock may develop. Warning signs require urgent review.
 
 ### Malaria
 
-Malaria mein parasites RBC ko infect karte hain. Severe disease brain ko affect kar sakti hai. Altered consciousness ke saath urgent glucose, airway aur diagnostic assessment chahiye.
+Malaria parasites infect red blood cells. Severe disease can affect the brain. Altered consciousness requires urgent blood glucose, airway and diagnostic assessment.
 
 ### Rabies exposure
 
-Rabies virus bite wound se body mein enter kar sakta hai. Achhi tarah wash karne se virus ki quantity kam ho sakti hai. Vaccine aur immunoglobulin ki need exposure category se assess hoti hai.
+Rabies virus can enter the body through a bite wound. Thorough washing may reduce the amount of virus in the wound. The need for vaccine and immunoglobulin is assessed according to the exposure category.
 
 ### HIV
 
-HIV specific body fluids ke exposure se spread hota hai. Haath milane aur saath baithne se spread nahi hota. Nurse patient ko respectful care aur standard precautions deti hai.
+HIV is transmitted through exposure to specific body fluids. It does not spread by shaking hands or sitting together. Provide respectful care and follow standard precautions.
 
 ## Sources
 

@@ -1,42 +1,42 @@
 # Pharmacology — Drug excretion
 
-**Study-ready candidate, not studied.** Medicine body mein effect dene ke baad remove bhi hoti hai. Agar body expected speed se drug remove nahi kar paati, toh same dose par exposure change ho sakti hai.
+**Study-ready candidate, not studied.** After producing its effect, a medicine is also removed from the body. If the body does not remove it at the expected rate, exposure may change even at the same dose.
 
 [Chapter](../README.md) · [20 original MCQs](../MCQs/05-Drug-Excretion-20-MCQs.md) · [Evidence](../Previous-Year-Questions/05-Drug-Excretion-Evidence.md)
 
 ## Elimination and excretion
 
-Elimination parent drug ka removal metabolism aur excretion se describe karti hai. Excretion mein unchanged drug ya metabolite body se bahar nikalta hai. Kidney many medicines ke liye important hai, lekin drug-specific nonrenal routes bhi hote hain.
+Elimination describes the removal of the original drug through metabolism and excretion. During excretion, an unchanged drug or its metabolite leaves the body. The kidneys are important for many medicines, but some drugs also have nonrenal routes.
 
 ## Renal handling
 
 ![Original renal drug handling diagram](../Assets/drug-excretion-nephron.svg)
 
-Glomerular filtration mein blood se small freely filterable molecules Bowman's space mein aate hain. Albumin-bound drug normally directly filter nahi hoti. Jab free drug filter hoti hai, toh reversible binding se aur drug free ho sakti hai. Tubular secretion mein transport proteins drug ko peritubular blood se lumen mein transfer karte hain. Probenecid susceptible penicillins ki secretion inhibit kar sakti hai aur plasma exposure prolong kar sakti hai.
+During glomerular filtration, small freely filterable molecules move from blood into Bowman's space. Albumin-bound drug normally does not pass directly through the filter. When free drug is filtered, reversible binding may release more free drug. In tubular secretion, transport proteins move drug from the blood surrounding the tubules into the tubular lumen. Probenecid can inhibit secretion of susceptible penicillins and prolong plasma drug exposure.
 
-Tubular reabsorption mein drug lumen se blood mein wapas aati hai. Un-ionized lipid-soluble forms passive diffusion se return kar sakti hain. Urine pH ionization ko affect kar sakta hai, lekin is theoretical concept ko independently urine pH change karne ka clinical instruction nahi samajhna chahiye.
+In tubular reabsorption, a drug returns from the tubular lumen to the blood. Un-ionized, lipid-soluble forms may return by passive diffusion. Urine pH can affect ionization, but do not interpret this theoretical principle as an instruction to change urine pH independently.
 
-Net urinary excretion = filtration + secretion − reabsorption, assuming no other renal handling. Ek hour mein 30 mg filter, 20 mg secrete aur 10 mg reabsorb ho toh urine mein 40 mg bachegi. Reabsorbed amount subtract karte hain kyunki woh blood mein return ho gayi hai.
+Net urinary excretion = filtration + secretion − reabsorption, assuming no other renal handling. If 30 mg is filtered, 20 mg secreted and 10 mg reabsorbed over one hour, 40 mg remains in the urine. Subtract the reabsorbed amount because it has returned to the blood.
 
 ## Renal clearance and calculations
 
-Clearance apparent plasma volume per unit time hai. Urine collection complete aur appropriate plasma concentration available ho toh unchanged urinary drug excretion rate ko plasma concentration se divide karte hain. Example mein two hours mein 36 mg excrete hui aur average concentration 6 mg/L thi. Excretion rate 18 mg/h aur renal clearance 3 L/h hogi.
+Clearance is the apparent volume of plasma cleared of drug per unit of time. If urine collection is complete and the appropriate plasma concentration is available, divide the unchanged drug excretion rate in urine by the plasma concentration. For example, if 36 mg is excreted in two hours and the average concentration is 6 mg/L, the excretion rate is 18 mg/h and renal clearance is 3 L/h.
 
-Filtration-only model mein free fraction times GFR predicted clearance deti hai. Agar GFR 100 mL/min aur free fraction 0.5 hai, toh clearance 50 mL/min hai. Freely filtered unbound drug ka clearance GFR se zyada ho toh net secretion possible hai. Agar secretion aur renal metabolism absent hon aur clearance GFR se kam ho, toh reabsorption possible explanation hai.
+In a filtration-only model, the free fraction multiplied by GFR gives the predicted clearance. If GFR is 100 mL/min and the free fraction is 0.5, the clearance is 50 mL/min. For a freely filtered unbound drug, clearance greater than GFR may indicate net secretion. If secretion and renal metabolism are absent and clearance is lower than GFR, reabsorption is a possible explanation.
 
 ## Kidney function and nursing decisions
 
-Serum creatinine normal hone par bhi low muscle mass wale frail patients mein actual kidney function reduced ho sakti hai. AKI mein creatinine rapidly change ho toh steady-state equations inaccurate ho sakti hain. Nurse trend, urine output aur clinical condition check karke drug-specific plan review karwati hai. Har product label mein same estimating equation nahi hoti.
+Frail patients with low muscle mass can have reduced kidney function even if their serum creatinine is normal. During acute kidney injury (AKI), rapidly changing creatinine can make steady-state estimating equations inaccurate. Check trends, urine output and clinical condition, and arrange a review of the drug-specific plan. Not every product label uses the same estimating equation.
 
-Indexed eGFR standard BSA 1.73 m² ke relative hoti hai. Jab validated drug protocol absolute mL/min maangta hai toh de-indexing relevant ho sakti hai. Example: indexed 60 times actual BSA 2.00 divided by 1.73 approximately 69 mL/min hai. Har drug ke liye automatic conversion ya dose decision nahi karte.
+Indexed eGFR is expressed relative to a standard body surface area (BSA) of 1.73 m². When a validated drug protocol requires absolute mL/min, adjusting for the patient's actual body surface area may be relevant. For example, indexed eGFR of 60 multiplied by actual BSA of 2.00 and divided by 1.73 is approximately 69 mL/min. Do not automatically convert values or make dose decisions for every drug.
 
-Trimethoprim tubular creatinine secretion inhibit kar sakti hai, lekin true kidney injury aur potassium changes possible hain. Gabapentin primarily unchanged renal excretion se remove hoti hai, isliye advanced kidney disease mein new sedation prompt assessment maangti hai. Kuch critically ill patients mein augmented renal clearance se antimicrobial exposure unexpectedly low bhi ho sakti hai. Drug-specific monitoring aur clinical team ka review important hai.
+Trimethoprim may inhibit tubular creatinine secretion, but true kidney injury and changes in potassium are also possible. Gabapentin is mainly removed unchanged through the kidneys, so new sedation in advanced kidney disease needs prompt assessment. Some critically ill patients have augmented renal clearance, which can lead to unexpectedly low antimicrobial exposure. Drug-specific monitoring and clinical review are important.
 
-Dialysis drug removal medicine aur modality par depend karta hai. Agar post-dialysis supplemental dose prescribed hai aur session cancel ho jaata hai, toh extra dose independently administer karne ke bajay schedule clarify karna chahiye.
+Drug removal by dialysis depends on the medicine and dialysis method. If a supplemental dose is prescribed after dialysis but the session is canceled, clarify the schedule instead of independently giving the extra dose.
 
 ## Nonrenal routes
 
-Drug bile se intestine tak pahunch sakti hai aur kuch hissa reabsorb ho sakta hai. Isko enterohepatic recirculation kehte hain. Volatile anesthetics lungs ke through exhale ho sakti hain. Breast milk mein transfer drug-specific hai. Nurse reliable lactation guidance se maternal treatment aur infant safety review karwati hai.
+A drug can reach the intestine through bile, and some may be reabsorbed. This is called enterohepatic recirculation. Volatile anesthetics may be exhaled through the lungs. Transfer into breast milk varies by drug. Use reliable lactation guidance to review maternal treatment and infant safety with the clinical team.
 
 ## Video resources
 

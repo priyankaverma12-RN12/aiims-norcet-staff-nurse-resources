@@ -19,19 +19,19 @@ This is a curriculum-based checklist, not full theory notes. No learning complet
 
 ### Nursing process
 
-Sabse pehle nurse patient se pain ki jagah aur intensity poochti hai. Saath mein vital signs aur doosre symptoms dekhti hai. Is information ke baad hi diagnosis aur care plan banta hai.
+First, ask the patient about the location and intensity of pain. Check vital signs and other symptoms at the same time. This information helps form the nursing diagnosis and care plan.
 
 ### Medication safety
 
-Jab identity match nahi karti, toh galat patient ko dawai mil sakti hai. Nurse administration rok kar do approved identifiers aur order ko verify karti hai.
+If the identity does not match, medication could be given to the wrong patient. Stop administration and verify the order and two approved patient identifiers.
 
 ### Pressure injury
 
-Pressure se skin ko blood kam milta hai. Jab skin abhi phati nahi hai lekin redness pressure hatane par bhi gayab nahi hoti, toh stage 1 pressure injury suspect hoti hai. Pressure hatana aur skin assess karna zaroori hai.
+Pressure reduces blood flow to the skin. If the skin is intact but the redness does not fade after pressure is removed, suspect a stage 1 pressure injury. Relieve pressure and assess the skin.
 
 ### Urinary catheter care
 
-Urine gravity se bag mein jaata hai. Bag bladder ke upar hoga toh urine wapas ja sakta hai. Isliye bag neeche rakho aur closed system ko intact rakho.
+Urine flows into the drainage bag by gravity. When the bag is above bladder level, urine may flow back. Keep the bag below the bladder and maintain the closed drainage system.
 
 ## Sources
 
@@ -133,9 +133,9 @@ Group 08 legacy allocation (20 IDs exactly once): 08A Q4,5,6,7,13,14,17,18 (8); 
 
 - [IV complications and compatibility](08B-IV-Complications-and-Compatibility.md), 30 allocated (25 new + five preserved). [Diagram](../Assets/08B-IV-Complication-Response.svg) · [MCQs](../MCQs/08B-IV-Complications-and-Compatibility-25-MCQs.md) · [Reported evidence](../Previous-Year-Questions/08B-IV-Complications-Reported-Evidence.md).
 
-- [Central venous access](08C-Central-Venous-Access.md) mein 28 naye aur do purane questions milakar 30 allocate hue hain. [Diagram](../Assets/08C-Central-Access-Devices.svg) · [MCQs](../MCQs/08C-Central-Venous-Access-28-MCQs.md) · [Reported evidence](../Previous-Year-Questions/08C-Central-Access-Reported-Evidence.md).
+- [Central venous access](08C-Central-Venous-Access.md): 30 allocated questions (28 new and two previously existing). [Diagram](../Assets/08C-Central-Access-Devices.svg) · [MCQs](../MCQs/08C-Central-Venous-Access-28-MCQs.md) · [Reported evidence](../Previous-Year-Questions/08C-Central-Access-Reported-Evidence.md).
 
-Group 09 urinary elimination aur catheter care ka subdivision shuru ho gaya hai. Full clinical aur semantic audit abhi baaki hai.
+Subdivision of Group 09 urinary elimination and catheter care has started. Full clinical and semantic audit is still pending.
 
 - [Urinary elimination assessment and continence care](09A-Urinary-Elimination-Assessment-and-Continence-Care.md): 30 allocated (26 new + four preserved). [Diagram](../Assets/09A-Urinary-Elimination-Assessment.svg) · [MCQs](../MCQs/09A-Urinary-Elimination-Assessment-and-Continence-Care-26-MCQs.md) · [Reported evidence](../Previous-Year-Questions/09A-Urinary-Elimination-Reported-Evidence.md).
 
@@ -145,4 +145,4 @@ Group 09 legacy allocation (all 20 IDs once): 09A Q9,10,18,19 allocated (4). 09B
 
 - [Catheter maintenance and CAUTI prevention](09C-Catheter-Maintenance-and-CAUTI-Prevention.md): 30 allocated (23 new + seven preserved). [Diagram](../Assets/09C-Catheter-Maintenance-and-Irrigation.svg) · [MCQs](../MCQs/09C-Catheter-Maintenance-and-CAUTI-Prevention-23-MCQs.md) · [Evidence](../Previous-Year-Questions/09C-Catheter-Maintenance-Reported-Evidence.md). Full clinical and semantic audit pending. Next Group10 mobility, positioning and body mechanics.
 
-- [Urinary specimen collection](09D-Urinary-Specimen-Collection.md): 30 allocated (27 new + three preserved). [Diagram](../Assets/09D-Urinary-Specimen-Collection.svg) · [MCQs](../MCQs/09D-Urinary-Specimen-Collection-27-MCQs.md) · [Evidence](../Previous-Year-Questions/09D-Urinary-Specimen-Reported-Evidence.md). Group09A–D allocation complete. Independent clinical and semantic audit pending. Agla topic Group10 mobility, positioning aur body mechanics hai.
+- [Urinary specimen collection](09D-Urinary-Specimen-Collection.md): 30 allocated (27 new + three preserved). [Diagram](../Assets/09D-Urinary-Specimen-Collection.svg) · [MCQs](../MCQs/09D-Urinary-Specimen-Collection-27-MCQs.md) · [Evidence](../Previous-Year-Questions/09D-Urinary-Specimen-Reported-Evidence.md). Group09A–D allocation complete. Independent clinical and semantic audit pending. The next topic is Group10 mobility, positioning and body mechanics.

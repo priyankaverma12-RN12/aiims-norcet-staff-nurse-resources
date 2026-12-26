@@ -6,18 +6,18 @@
 
 ## 🔹 Field preparation and boundaries
 
-Medical asepsis ka meaning microorganisms ki quantity aur spread reduce karna hai. Surgical asepsis ka goal required working field aur critical supplies ko sterile maintain karna hai. Example: routine clean bed preparation aur sterile invasive procedure ke setup ka risk same nahi hota. Sterile field create karne se pehle patient ki condition, planned procedure, required supplies, lighting, dry working surface aur assistant ki need assess karo. Opened supplies ko unnecessary delay tak expose mat rakho.
+Medical asepsis reduces the number and spread of microorganisms. Surgical asepsis keeps the required working field and critical supplies sterile. Routine clean bed preparation and setup for a sterile invasive procedure have different risks. Before creating a sterile field, assess the patient's condition, planned procedure, supplies, lighting, dry work surface and any need for an assistant. Avoid exposing opened supplies for unnecessary periods.
 
 | Situation | Nursing judgment |
 |---|---|
 | Wet work surface | Required disinfectant contact time complete karke surface dry hone do |
-| Package integrity doubtful | Suitable intact verified replacement arrange karo |
-| Four-flap wrapper | Far flap, side flaps individually, near flap last. Exposed center ke upar nonsterile arm cross na kare |
-| Outer one-inch margin | Conventional teaching mein contaminated boundary maana jaata hai |
-| Drape hanging below tabletop | Sterile working plane ke outside |
-| Heavy sterile item | Trained sterile-gloved assistant se controlled transfer |
-| Sterile solution | Side se controlled no-contact pour, splashing avoid karo |
-| Open field unattended | Integrity uncertain hai, policy ke according fresh setup |
+| Package integrity doubtful | Arrange a suitable intact, verified replacement. |
+| Four-flap wrapper | Open the far flap, then each side flap, then the near flap last. Do not cross a nonsterile arm over the exposed center. |
+| Outer one-inch margin | Conventionally taught as the contaminated boundary. |
+| Drape hanging below tabletop | Outside the sterile working plane. |
+| Heavy sterile item | Use a trained assistant wearing sterile gloves for controlled transfer. |
+| Sterile solution | Pour from the side in a controlled way without contact; avoid splashing. |
+| Open field unattended | Its integrity is uncertain; arrange a fresh setup according to policy. |
 
 ```mermaid
 flowchart TD
@@ -29,7 +29,7 @@ flowchart TD
  E --> F[Reassess, document and dispose safely]
 ```
 
-Example: ek sterile instrument outer border par touch ho gaya. Usko center mein move karne se microorganisms remove nahi honge. Item replace karo and check whether other supplies were affected. Aseptic technique mein appearance se zyada actual contact history important hai.
+For example, if a sterile instrument touches the outer border, moving it back to the center will not remove microorganisms. Replace the instrument and check whether other supplies were affected. Actual contact history matters more than appearance in aseptic technique.
 
 [Questions Q1–10](../MCQs/05A-Bedside-Sterile-Field-Clinical-Judgment-26-MCQs.md#q1-a-disinfected-bedside-table-is-still-wet-before-the-nurse-opens-a-sterile-kit-which-preparation-is-appropriate).
 
@@ -37,9 +37,9 @@ Example: ek sterile instrument outer border par touch ho gaya. Usko center mein 
 
 ## 🔹 Gloves and breach response
 
-Open sterile gloving mein bare hand se folded inner cuff ke intended skin-contact area ko handle karte hain. Outer working surface protect karo. Gloving central sterile field ke above perform mat karo. Bare wrist, unsterile clothing, damaged gloves ya uncertain contact compromise create kar sakte hain. Pause karke affected gloves and supplies replace karo. Hand hygiene glove use se pehle aur removal ke baad applicable policy ke according required hai. Gloves ko hand rub se sterile restore karne ka attempt mat karo.
+During open sterile gloving, use a bare hand to handle only the intended skin-contact surface of the folded inner cuff. Protect the outer working surface. Do not perform gloving over the central sterile field. Contact with a bare wrist or nonsterile clothing, damaged gloves or uncertainty about contact may compromise sterility. Pause and replace affected gloves and supplies. Follow applicable hand hygiene policy before putting on gloves and after removing them. Do not attempt to restore glove sterility with hand rub.
 
-Patient ya visitor ko respectfully explain karo ki field boundary kyun maintain karni hai. Coughing or unexpected movement ho toh patient ki needs address karo, field exposure assess karo aur compromised supplies replace karo. Emergency care ko routine aseptic setup preserve karne ke liye delay mat karo.
+Respectfully explain the reason for sterile field boundaries to patients and visitors. If coughing or unexpected movement occurs, address the patient's needs, assess field exposure and replace compromised supplies. Do not delay emergency care just to preserve a routine aseptic setup.
 
 [Questions Q11–17](../MCQs/05A-Bedside-Sterile-Field-Clinical-Judgment-26-MCQs.md#q11-during-open-sterile-gloving-why-may-an-ungloved-hand-touch-the-folded-inner-cuff-as-instructed).
 
@@ -49,12 +49,12 @@ Patient ya visitor ko respectfully explain karo ki field boundary kyun maintain 
 
 | Term | Meaning and example |
 |---|---|
-| Key part | Device ka critical contact surface, e.g. sterile connector that contacts access site |
-| Key site | Patient ka vulnerable site, e.g. access site or open wound |
-| Aseptic non-touch technique | Key part and site ko unnecessary contact se protect karna |
-| Critical sterile field | Complex procedures mein several exposed key parts protect karne ke liye appropriate controlled field |
+| Key part | A critical contact surface of a device, such as a sterile connector contacting an access site. |
+| Key site | A vulnerable patient site, such as an access site or open wound. |
+| Aseptic non-touch technique | Protects key parts and sites from unnecessary contact. |
+| Critical sterile field | An appropriate controlled field to protect several exposed key parts during complex procedures. |
 
-Simple approved non-touch task mein barriers risk and policy ke hisaab se select karo. Complex invasive procedure with exposed key parts may require sterile gloves and critical field. Clean gloves sterile working surface create nahi karti. Antisepsis living tissue par microbial load reduce karti hai, complete sterility guarantee nahi karti.
+For a simple approved non-touch task, select barriers according to risk and policy. Complex invasive procedures with exposed key parts may require sterile gloves and a critical field. Clean gloves do not create a sterile working surface. Antisepsis reduces microorganisms on living tissue but does not guarantee complete sterility.
 
 [Questions Q18–21](../MCQs/05A-Bedside-Sterile-Field-Clinical-Judgment-26-MCQs.md#q18-which-item-is-a-key-part-in-an-aseptic-procedure-because-contamination-could-directly-introduce-microbes-to-the-patient).
 
@@ -62,7 +62,7 @@ Simple approved non-touch task mein barriers risk and policy ke hisaab se select
 
 ## 🔹 Clinical judgment and audit
 
-Surgical conscience ka meaning hai ki suspected contamination ko honestly identify, report and correct karo, even if nobody else noticed. Supplies missing hon toh stable patient's planned sterile procedure pause karke correct items arrange karo. Unnecessary exposure aur crowding avoid karo. Competency assessment mein nurse ka actual technique, field monitoring, breach recognition and safe corrective response observe karo. Definition ya attendance alone competence prove nahi karte.
+Surgical conscience means honestly identifying, reporting and correcting suspected contamination even if nobody else noticed. If supplies are missing, pause a stable patient's planned sterile procedure and arrange the correct items. Avoid unnecessary exposure and crowding. Assess competence by observing actual technique, field monitoring, recognition of breaches and safe corrective responses. Knowing definitions or attending training alone does not establish competence.
 
 [Questions Q22–26](../MCQs/05A-Bedside-Sterile-Field-Clinical-Judgment-26-MCQs.md#q22-a-sterile-kit-has-been-opened-for-a-procedure-that-is-postponed-a-colleague-proposes-keeping-it-open-until-the-next-shift-what-should-guide-the-decision) · [Reported evidence](../Previous-Year-Questions/05A-Asepsis-Reported-Evidence.md).
 
