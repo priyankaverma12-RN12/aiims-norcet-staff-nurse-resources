@@ -1,6 +1,6 @@
 # 09C — Catheter Maintenance and CAUTI Prevention — 23 Original MCQs
 
-**Study-ready, not yet studied.** Is bank mein 23 naye original questions hain (11 Medium, 12 Difficult). Group 09 Q2,3,4,5,7,13,14 pehle se present hain aur ek baar allocate kiye jaate hain. Isse 30 allocated slots bante hain. IPC CAUTI bank ki routine questions ko dobara count nahi kiya gaya hai. Irrigation aur catheter care trained staff ke authorized clinical protocol ke under hote hain.
+**Study-ready, not yet studied.** This bank contains 23 new original questions (11 Medium, 12 Difficult). Existing Group 09 questions 2, 3, 4, 5, 7, 13 and 14 are allocated once, giving 30 allocated slots. Routine questions from the IPC CAUTI bank are not counted again. Irrigation and catheter care follow the authorized clinical protocol for trained staff.
 
 [Chapter](../README.md) · [Concepts](../Concepts/09C-Catheter-Maintenance-and-CAUTI-Prevention.md) · [Evidence](../Previous-Year-Questions/09C-Catheter-Maintenance-Reported-Evidence.md)
 
@@ -17,13 +17,13 @@
 
 **Correct answer: C. They can form a matrix-associated biofilm attached to the catheter surface**
 
-**A. Kyun galat hai:** Gravity fluid ko move karti hai. Ye surface microorganisms ko sterilize nahi karti.
+**A. Why incorrect:** Gravity moves fluid but does not sterilize microorganisms on the surface.
 
-**B. Kyun galat hai:** Urine flow kuch organisms ko wash out kar sakta hai, lekin adherent biofilm remain kar sakti hai.
+**B. Why incorrect:** Urine flow may wash away some organisms, but attached biofilm can remain.
 
-**C. Kyun sahi hai:** Biofilm mein microorganisms surface par chipak kar protective matrix bana sakte hain. Isliye normal drainage hona catheter ke sterile hone ka proof nahi hai.
+**C. Why correct:** Microorganisms can attach to the surface and form a protective matrix called a biofilm. Normal drainage does not prove that the catheter is sterile.
 
-**D. Kyun galat hai:** Retention balloon catheter ko bladder mein hold karta hai. Standard balloon antibiotic secrete nahi karta.
+**D. Why incorrect:** The retention balloon holds the catheter in the bladder. A standard balloon does not release antibiotics.
 
 **Clinical reference:** [Guidance](https://nurses.uroweb.org/guidelines/indwelling-catheterisation-in-adults-urethral-and-suprapubic/chapter/catheter-complications).
 
@@ -48,13 +48,13 @@
 
 **Correct answer: A. Urease splits urea and raises urinary pH, encouraging crystal deposition**
 
-**A. Kyun sahi hai:** Proteus jaise urease-producing bacteria urea ko break karte hain aur ammonia formation se urine alkaline ho sakta hai. Is environment mein struvite aur calcium phosphate crystals catheter par deposit ho sakte hain.
+**A. Why correct:** Urease-producing bacteria such as Proteus break down urea. Ammonia formation can make urine alkaline, allowing struvite and calcium phosphate crystals to accumulate on the catheter.
 
-**B. Kyun galat hai:** Insulin glucose regulation ka hormone hai. Is finding ka relevant mechanism bacterial urease hai, na ki insulin.
+**B. Why incorrect:** Insulin is a hormone that regulates glucose. Bacterial urease, not insulin, explains this finding.
 
-**C. Kyun galat hai:** Alkaline urine mein kuch mineral salts precipitate kar sakte hain. Oxygen production se crystals dissolve hone ka ye mechanism nahi hai.
+**C. Why incorrect:** Some mineral salts can precipitate in alkaline urine. Oxygen production does not explain dissolution of these crystals.
 
-**D. Kyun galat hai:** Albuminuria kidney disease mein ho sakti hai. Lekin alkaline urine aur crystalline catheter deposits ko urease mechanism better explain karta hai.
+**D. Why incorrect:** Albuminuria may occur in kidney disease, but urease activity better explains alkaline urine and crystalline catheter deposits.
 
 **Clinical reference:** [Guidance](https://nurses.uroweb.org/guidelines/indwelling-catheterisation-in-adults-urethral-and-suprapubic/chapter/catheter-complications).
 
@@ -79,13 +79,13 @@
 
 **Correct answer: D. Clinical review for recurrent encrustation, bladder stones and possible infection**
 
-**A. Kyun galat hai:** Bada balloon deposits ka cause solve nahi karta aur bladder irritation badha sakta hai.
+**A. Why incorrect:** A larger balloon does not address the cause of the deposits and may worsen bladder irritation.
 
-**B. Kyun galat hai:** Forceful washout tissue injury aur infection ka risk badha sakta hai. Specialist-directed indication ke bina routine washouts appropriate nahi hain.
+**B. Why incorrect:** Forceful washout can increase tissue injury and infection risk. Routine washout is not appropriate without a specialist-directed indication.
 
-**C. Kyun galat hai:** Previous records se blockage ka interval aur catheter type compare kar sakte hain. Records delete karna clinical assessment ko difficult banata hai.
+**C. Why incorrect:** Previous records help compare blockage intervals and catheter types. Removing them makes clinical assessment harder.
 
-**D. Kyun sahi hai:** Repeated blockage mein underlying stones, crystalline deposits aur infection jaise causes assess karna chahiye. Cause samajhne se individualized prevention plan ban sakta hai.
+**D. Why correct:** Repeated blockage requires assessment for underlying stones, crystalline deposits and infection. Understanding the cause helps guide an individualized prevention plan.
 
 **Clinical reference:** [Guidance](https://nurses.uroweb.org/guidelines/indwelling-catheterisation-in-adults-urethral-and-suprapubic/chapter/catheter-complications).
 
@@ -110,13 +110,13 @@
 
 **Correct answer: B. Bypassing is a symptom requiring assessment of its cause, not proof that the catheter diameter is too small**
 
-**A. Kyun galat hai:** Largest bore use karna universal solution nahi hai. Large diameter mucosal irritation aur spasm worsen kar sakta hai.
+**A. Why incorrect:** The largest catheter is not a universal solution. A large diameter can worsen mucosal irritation and spasms.
 
-**B. Kyun sahi hai:** Catheter ke around leakage ko bypassing kehte hain. Partial blockage, spasm, constipation, traction aur oversized catheter bhi cause ho sakte hain, isliye pehle cause assess karo.
+**B. Why correct:** Leakage around a catheter is called bypassing. Partial blockage, spasms, constipation, traction or an oversized catheter may cause it, so assess the cause first.
 
-**C. Kyun galat hai:** Extra balloon fluid bypassing ka safe treatment nahi hai. Isse bladder neck aur urethra ko harm ho sakta hai.
+**C. Why incorrect:** Extra balloon fluid is not a safe treatment for bypassing. It can harm the bladder neck and urethra.
 
-**D. Kyun galat hai:** Detrusor muscle catheter present hone par bhi involuntarily contract kar sakti hai. Isliye spasm ek possible contributor hai.
+**D. Why incorrect:** The detrusor muscle can contract involuntarily even with a catheter present, so spasms are a possible contributor.
 
 **Clinical reference:** [Guidance](https://nurses.uroweb.org/guidelines/indwelling-catheterisation-in-adults-urethral-and-suprapubic/chapter/catheter-complications).
 
@@ -141,13 +141,13 @@
 
 **Correct answer: D. Report possible bladder spasm and request review of appropriate prescribed therapy**
 
-**A. Kyun galat hai:** Balloon empty hona pain ka only cause nahi hai. Patient symptoms aur device assessment ke basis par cause identify karo.
+**A. Why incorrect:** An empty balloon is not the only cause of pain. Identify the cause by assessing symptoms and the device.
 
-**B. Kyun galat hai:** Unauthorized balloon inflation se trauma ho sakta hai. Spasm ko treat karne ke liye balloon ko blindly inflate nahi karte.
+**B. Why incorrect:** Unauthorized balloon inflation may cause trauma. Blind inflation is not a treatment for spasm.
 
-**C. Kyun galat hai:** Catheter bladder muscle ko paralyse nahi karta. Detrusor contractions aur urgency sensations continue ho sakti hain.
+**C. Why incorrect:** A catheter does not paralyze the bladder muscle. Detrusor contractions and urgency may continue.
 
-**D. Kyun sahi hai:** Bladder spasm mein detrusor muscle achanak contract karti hai. Patent drainage ke bawajood cramping ho sakti hai, aur clinician suitable anticholinergic therapy consider kar sakta hai.
+**D. Why correct:** Bladder spasms involve sudden detrusor contractions. Cramping may occur despite patent drainage, and the clinician may consider suitable anticholinergic therapy.
 
 **Clinical reference:** [Guidance](https://nurses.uroweb.org/guidelines/indwelling-catheterisation-in-adults-urethral-and-suprapubic/chapter/catheter-complications).
 
@@ -172,13 +172,13 @@
 
 **Correct answer: C. Assess constipation and arrange an individualized bowel management plan**
 
-**A. Kyun galat hai:** Diameter increase karne se constipation solve nahi hoti. Large catheter irritation bhi badha sakta hai.
+**A. Why incorrect:** Increasing the diameter does not resolve constipation. A larger catheter may also increase irritation.
 
-**B. Kyun galat hai:** Fluid advice kidney aur heart condition ke according tailor karni chahiye. Fixed excessive fluid intake unsafe ho sakta hai.
+**B. Why incorrect:** Fluid advice should be tailored to kidney and heart conditions. Fixed excessive fluid intake may be unsafe.
 
-**C. Kyun sahi hai:** Constipation bladder ke nearby pressure aur irritation contribute kar sakti hai. Bowel assessment, suitable fibre, activity aur prescribed treatment se discomfort reduce ho sakta hai.
+**C. Why correct:** Constipation can contribute to nearby bladder pressure and irritation. Bowel assessment, suitable fibre, activity and prescribed treatment can reduce discomfort.
 
-**D. Kyun galat hai:** Bowel aur bladder pelvic space share karte hain. Constipation bladder spasms aur catheter-related pain ke saath associated ho sakti hai.
+**D. Why incorrect:** The bowel and bladder share pelvic space. Constipation may be associated with bladder spasms and catheter-related pain.
 
 **Clinical reference:** [Guidance](https://nurses.uroweb.org/guidelines/indwelling-catheterisation-in-adults-urethral-and-suprapubic/chapter/catheter-complications).
 
@@ -203,13 +203,13 @@
 
 **Correct answer: A. Dates of recent changes, reason for each change, catheter details and deposits observed**
 
-**A. Kyun sahi hai:** Recent change dates, blockage reason aur deposits ko compare karne se pattern dikhta hai. Catheter type aur observed findings management review mein useful hote hain.
+**A. Why correct:** Comparing recent change dates, blockage reasons and deposits reveals patterns. Catheter type and observed findings are useful for management review.
 
-**B. Kyun galat hai:** Clothing colour catheter performance ka clinical record nahi hai.
+**B. Why incorrect:** Clothing colour is not a clinical record of catheter performance.
 
-**C. Kyun galat hai:** Visitors ki number se encrustation timing ya device details identify nahi hote.
+**C. Why incorrect:** The number of visitors does not reveal encrustation timing or device details.
 
-**D. Kyun galat hai:** Sirf initial date se repeated failures ka interval aur cause assess nahi ho sakta. Subsequent details bhi document karo.
+**D. Why incorrect:** The initial insertion date alone does not reveal the timing or causes of repeated failures. Document subsequent details too.
 
 **Clinical reference:** [Guidance](https://nurses.uroweb.org/guidelines/indwelling-catheterisation-in-adults-urethral-and-suprapubic/chapter/documentation).
 
@@ -234,13 +234,13 @@
 
 **Correct answer: B. Request a suitability assessment before changing drainage because the valve requires safe storage and reliable emptying**
 
-**A. Kyun galat hai:** Poore din valve closed rakhna overdistension aur pressure ka risk badha sakta hai.
+**A. Why incorrect:** Keeping the valve closed all day may increase overdistension and pressure risk.
 
-**B. Kyun sahi hai:** Valve bladder mein urine store karne deta hai aur planned emptying chahiye. Low capacity aur memory difficulty ke karan suitability aur support assess karna zaroori hai.
+**B. Why correct:** A valve allows urine storage in the bladder and requires planned emptying. Small capacity and memory difficulties require assessment of suitability and support.
 
-**C. Kyun galat hai:** Har patient ka bladder function, renal risk aur ability different hoti hai. Valve automatically appropriate nahi hota.
+**C. Why incorrect:** Bladder function, renal risk and personal abilities differ. A valve is not automatically appropriate for everyone.
 
-**D. Kyun galat hai:** Valve infection risk ko eliminate nahi karta. Patient suitability aur safe care principles important hain.
+**D. Why incorrect:** A valve does not eliminate infection risk. Patient suitability and safe care principles matter.
 
 **Clinical reference:** [Guidance](https://nurses.uroweb.org/guidelines/indwelling-catheterisation-in-adults-urethral-and-suprapubic/chapter/equipment-and-products).
 
@@ -265,13 +265,13 @@
 
 **Correct answer: C. Connect the compatible bag according to training and leave the valve open for overnight drainage**
 
-**A. Kyun galat hai:** Closed valve flow block karega, jabki plan overnight free drainage ka hai.
+**A. Why incorrect:** A closed valve blocks flow, but the prescribed plan calls for free overnight drainage.
 
-**B. Kyun galat hai:** Repeated catheter disconnection se contamination ka risk badhta hai. Approved linked system ka use karna chahiye.
+**B. Why incorrect:** Repeated catheter disconnection increases contamination risk. Use an approved linked drainage system.
 
-**C. Kyun sahi hai:** Compatible night bag ke saath open valve se urine continuously drain hota hai. Patient ko prescribed setup aur connection hygiene sikhani chahiye.
+**C. Why correct:** An open valve with a compatible night bag allows continuous drainage. Teach the prescribed setup and connection hygiene.
 
-**D. Kyun galat hai:** Bag bladder se neeche rehna chahiye. Upar rakhne se backflow ka risk ho sakta hai.
+**D. Why incorrect:** The bag should remain below the bladder. Placing it above bladder level may cause backflow.
 
 **Clinical reference:** [Guidance](https://nurses.uroweb.org/guidelines/indwelling-catheterisation-in-adults-urethral-and-suprapubic/chapter/equipment-and-products).
 
@@ -296,13 +296,13 @@
 
 **Correct answer: B. Support the bag with the correct holder and empty it before its weight causes traction**
 
-**A. Kyun galat hai:** Tubing ko bag ka weight support karne ke liye use nahi karte. Traction urethral injury cause kar sakti hai.
+**A. Why incorrect:** Tubing should not support the weight of the bag. Traction can cause urethral injury.
 
-**B. Kyun sahi hai:** Bag ka weight suitable holder par rehna chahiye, catheter par nahi. Timely emptying aur comfortable support se traction aur skin injury ka risk reduce hota hai.
+**B. Why correct:** A suitable holder should support the bag rather than the catheter. Timely emptying and comfortable support reduce traction and skin injury risk.
 
-**C. Kyun galat hai:** Straps secure hone chahiye lekin constriction nahi karna chahiye. Skin aur circulation protect karna important hai.
+**C. Why incorrect:** Straps should be secure without constricting the leg. Protect skin and circulation.
 
-**D. Kyun galat hai:** Bag waist ke upar ya bladder se upar rakhne par backflow ka risk ho sakta hai. Correct support better solution hai.
+**D. Why incorrect:** Placing the bag above waist or bladder level may cause backflow. Correct support is a better solution.
 
 **Clinical reference:** [Guidance](https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html).
 
@@ -327,13 +327,13 @@
 
 **Correct answer: A. Relieve device pressure, reassess the skin and reposition or support the tubing safely**
 
-**A. Kyun sahi hai:** Medical device ke pressure se localized skin injury ho sakti hai. Pressure relieve karke skin reassess karna aur tubing ko safely support karna chahiye.
+**A. Why correct:** Medical device pressure can cause localized skin injury. Relieve pressure, reassess the skin and support the tubing safely.
 
-**B. Kyun galat hai:** Sirf cover karne se pressure ka cause remove nahi hota. Skin deterioration miss ho sakti hai.
+**B. Why incorrect:** Covering the mark alone does not remove the cause of pressure. Skin deterioration may go unnoticed.
 
-**C. Kyun galat hai:** Tension badhane se pressure aur urethral traction worsen ho sakti hai.
+**C. Why incorrect:** Increasing tension may worsen pressure and urethral traction.
 
-**D. Kyun galat hai:** Reddened pressure area ko vigorously massage karna tissue harm kar sakta hai. Pressure relief priority hai.
+**D. Why incorrect:** Vigorous massage of a reddened pressure area may damage tissue. Relieving pressure is the priority.
 
 **Clinical reference:** [Guidance](https://nurses.uroweb.org/guidelines/indwelling-catheterisation-in-adults-urethral-and-suprapubic/chapter/catheter-complications).
 
@@ -358,13 +358,13 @@
 
 **Correct answer: D. The inflation valve specified by the device manufacturer**
 
-**A. Kyun galat hai:** Large outlet urine aur irrigant ko drainage bag tak le jaata hai. Ye balloon channel nahi hai.
+**A. Why incorrect:** The large outlet carries urine and irrigant into the drainage bag. It is not the balloon channel.
 
-**B. Kyun galat hai:** Irrigation inflow port bladder mein prescribed fluid bhejta hai. Balloon inflate karne ke liye iska use nahi hota.
+**B. Why incorrect:** The irrigation inflow port delivers prescribed fluid to the bladder. It is not used to inflate the balloon.
 
-**C. Kyun galat hai:** Bag ka tap collected drainage empty karne ke liye hota hai. Balloon se iska connection nahi hai.
+**C. Why incorrect:** The bag tap empties collected drainage. It is not connected to the balloon.
 
-**D. Kyun sahi hai:** Retention balloon ka apna designated inflation channel hota hai. Irrigation fluid ko galat port mein connect karna bladder drainage ke badle balloon ko overinflate kar sakta hai.
+**D. Why correct:** The retention balloon has its own designated inflation channel. Connecting irrigation fluid to the wrong port may overinflate the balloon instead of irrigating the bladder.
 
 **Clinical reference:** [Guidance](https://www.baus.org.uk/trainees/bladder_washout_irrigation.aspx).
 
@@ -389,13 +389,13 @@
 
 **Correct answer: B. Use the prescribed sterile saline irrigation solution and verify its identity and route**
 
-**A. Kyun galat hai:** Tap water sterile prescribed irrigant ka substitute nahi hai. Invasive bladder irrigation mein infection aur other risks ho sakte hain.
+**A. Why incorrect:** Tap water does not replace the prescribed sterile irrigant. Invasive bladder irrigation can introduce infection and other risks.
 
-**B. Kyun sahi hai:** Prescribed sterile saline irrigation mein correct concentration aur route verify karna zaroori hai. Isse unsuitable solution aur contamination ka risk reduce hota hai.
+**B. Why correct:** Verify the correct concentration and route of prescribed sterile saline. This reduces the risk of unsuitable solutions and contamination.
 
-**C. Kyun galat hai:** Antiseptic bladder mucosa ko irritate ya injure kar sakta hai. Routine CBI ke liye prescribed sterile solution use karo.
+**C. Why incorrect:** Antiseptics may irritate or injure bladder mucosa. Use the prescribed sterile solution for routine CBI.
 
-**D. Kyun galat hai:** Oral rehydration drink bladder irrigation ke liye manufactured sterile product nahi hai. Correct route aur product important hain.
+**D. Why incorrect:** Oral rehydration drinks are not sterile products manufactured for bladder irrigation. Use the correct route and product.
 
 **Clinical reference:** [Guidance](https://www.baus.org.uk/trainees/bladder_washout_irrigation.aspx).
 
@@ -420,13 +420,13 @@
 
 **Correct answer: C. 420 mL**
 
-**A. Kyun galat hai:** 2820 mL total drainage hai, urine alone nahi. Irrigant ko subtract karna chahiye.
+**A. Why incorrect:** 2820 mL is the total drainage, not urine alone. Subtract the irrigant.
 
-**B. Kyun galat hai:** 5220 mL addition se aata hai. Is calculation mein instilled irrigant subtract karna hai.
+**B. Why incorrect:** 5220 mL is the sum. The instilled irrigant must be subtracted.
 
-**C. Kyun sahi hai:** Total drainage mein irrigant aur patient ka urinary output dono included hain. Isliye 2820 minus 2400 = 420 mL net drainage hai. Calculation tab valid hai jab input aur output same interval ke aur correctly measured hon.
+**C. Why correct:** Total drainage includes both irrigant and urinary output. The net drainage is 2820 minus 2400 = 420 mL. This calculation requires accurate measurements from the same interval.
 
-**D. Kyun galat hai:** 2400 mL sirf instilled irrigation volume hai. Ye kidney se produced urine ka measurement nahi hai.
+**D. Why incorrect:** 2400 mL is only the instilled irrigation volume, not urine produced by the kidneys.
 
 **Clinical reference:** [Guidance](https://aci.health.nsw.gov.au/networks/urology/resources/bladder-irrigation/overview).
 
@@ -451,13 +451,13 @@
 
 **Correct answer: A. Stop irrigation inflow, assess for impaired outflow and urgently obtain trained help under the local protocol**
 
-**A. Kyun sahi hai:** Input se 400 mL kam drainage aur pain possible retained fluid ya clot obstruction ka warning hai. Further inflow rokne se overdistension ka risk kam hota hai aur urgent patency assessment chahiye.
+**A. Why correct:** Drainage 400 mL below input together with pain may indicate retained fluid or clot obstruction. Stop further inflow to reduce overdistension risk and arrange urgent assessment of patency.
 
-**B. Kyun galat hai:** Inflow increase karne se blocked bladder aur distend ho sakta hai. Clot ko force karna unsafe hai.
+**B. Why incorrect:** Increasing inflow can further distend a blocked bladder. Forcing a clot through is unsafe.
 
-**C. Kyun galat hai:** Negative value true negative urine production nahi hoti. Ye measurement error, leakage ya retained irrigant ka signal ho sakti hai.
+**C. Why incorrect:** A negative balance does not mean negative urine production. It may indicate measurement error, leakage or retained irrigant.
 
-**D. Kyun galat hai:** Outflow clamp karke inflow continue karna pressure aur injury ka risk badhata hai. Drainage restore karne ka authorized plan chahiye.
+**D. Why incorrect:** Continuing inflow with outflow clamped raises pressure and injury risk. Follow an authorized plan to restore drainage.
 
 **Clinical reference:** [Guidance](https://aci.health.nsw.gov.au/networks/urology/resources/bladder-irrigation/overview).
 
@@ -482,13 +482,13 @@
 
 **Correct answer: D. Stop forceful manipulation and seek immediate urology assessment according to protocol**
 
-**A. Kyun galat hai:** Zyada pressure bladder ya urethra injure kar sakta hai. Resistance ko force se overcome nahi karna chahiye.
+**A. Why incorrect:** Excessive pressure can injure the bladder or urethra. Do not overcome resistance by force.
 
-**B. Kyun galat hai:** Pain aur resistance normal placement ka proof nahi hain. Safety reassessment zaroori hai.
+**B. Why incorrect:** Pain and resistance do not establish normal placement. Safety reassessment is necessary.
 
-**C. Kyun galat hai:** Return verify kiye bina extra volume se bladder overdistend ho sakta hai. Authorized protocol aur clinical help follow karo.
+**C. Why incorrect:** Extra volume without confirming return may cause bladder overdistension. Follow authorized protocol and seek clinical help.
 
-**D. Kyun sahi hai:** Marked resistance aur severe pain obstruction, malposition ya injury ka concern raise karte hain. Force rokna aur competent urgent assessment karwana tissue damage prevent karta hai.
+**D. Why correct:** Marked resistance and severe pain raise concern for obstruction, malposition or injury. Stop forcing irrigation and arrange urgent competent assessment to prevent tissue damage.
 
 **Clinical reference:** [Guidance](https://nurses.uroweb.org/guidelines/indwelling-catheterisation-in-adults-urethral-and-suprapubic/chapter/appendices).
 
@@ -513,13 +513,13 @@
 
 **Correct answer: C. Escalate possible ongoing bleeding promptly and assess circulation and prescribed monitoring**
 
-**A. Kyun galat hai:** Drainage flow present hone par bhi bleeding continue ho sakti hai. Patency haemodynamic stability ka proof nahi hai.
+**A. Why incorrect:** Bleeding may continue despite drainage flow. Patency does not prove circulatory stability.
 
-**B. Kyun galat hai:** Vital signs aur symptoms bleeding severity assess karne mein important hain. Delay deterioration miss kar sakta hai.
+**B. Why incorrect:** Vital signs and symptoms help assess bleeding severity. Delaying assessment may miss deterioration.
 
-**C. Kyun sahi hai:** Patent tubing sirf fluid flow establish karti hai. Worsening haematuria, pallor aur tachycardia ongoing blood loss indicate kar sakte hain, isliye circulation assessment aur urgent surgical review chahiye.
+**C. Why correct:** Patent tubing establishes fluid flow only. Worsening haematuria, pallor and tachycardia may indicate ongoing blood loss, requiring circulation assessment and urgent surgical review.
 
-**D. Kyun galat hai:** Bag tak fluid pahunchna adequate clinical recovery prove nahi karta. Output, clots, colour aur patient stability monitor karte rehna chahiye.
+**D. Why incorrect:** Fluid reaching the bag does not prove clinical recovery. Continue to monitor output, clots, colour and patient stability.
 
 **Clinical reference:** [Guidance](https://www.baus.org.uk/trainees/bladder_washout_irrigation.aspx).
 
@@ -544,13 +544,13 @@
 
 **Correct answer: A. Total irrigant instilled, total drainage, net output, clot and colour trends, and patient response**
 
-**A. Kyun sahi hai:** Irrigant input aur total drainage alag record karne se net output calculate hota hai. Colour, clots aur patient response se patency aur bleeding assess hoti hai.
+**A. Why correct:** Separate irrigant input and total drainage records allow calculation of net output. Colour, clots and patient response help assess patency and bleeding.
 
-**B. Kyun galat hai:** Hanging bags ki number actual delivered volume nahi batati. Remaining fluid aur measured input bhi important hain.
+**B. Why incorrect:** The number of hanging bags does not tell the actual volume delivered. Measure input and account for remaining fluid.
 
-**C. Kyun galat hai:** Blood pressure important hai, lekin irrigation balance aur catheter patency ko alone explain nahi karta.
+**C. Why incorrect:** Blood pressure is important but does not by itself explain irrigation balance or catheter patency.
 
-**D. Kyun galat hai:** Total drainage ko urine label karne se fluid balance overestimate ho sakta hai. Irrigant subtract karke net value record karo.
+**D. Why incorrect:** Labelling all drainage as urine may overestimate the fluid balance. Subtract the irrigant and record the net value.
 
 **Clinical reference:** [Guidance](https://aci.health.nsw.gov.au/networks/urology/resources/bladder-irrigation/overview).
 
@@ -575,13 +575,13 @@
 
 **Correct answer: B. Pyuria alone does not establish symptomatic catheter-associated UTI**
 
-**A. Kyun galat hai:** White cells renal infection ki location aur severity prove nahi karte. Clinical findings se interpretation hoti hai.
+**A. Why incorrect:** White cells do not establish the location and severity of a renal infection. Interpret them alongside clinical findings.
 
-**B. Kyun sahi hai:** Catheterized patients mein white cells colonization ya inflammation ke saath bhi mil sakte hain. EAU kehta hai ki pyuria alone symptomatic CAUTI establish nahi karti. Symptoms aur clinical assessment important hain.
+**B. Why correct:** White cells may occur with colonization or inflammation in catheterized patients. EAU notes that pyuria alone does not establish symptomatic CAUTI. Symptoms and clinical assessment matter.
 
-**C. Kyun galat hai:** Antibiotic indication sirf white cells dekhkar decide nahi karni chahiye. Unnecessary use resistance aur adverse effects badha sakta hai.
+**C. Why incorrect:** An antibiotic indication should not be based on white cells alone. Unnecessary antibiotic use can increase resistance and adverse effects.
 
-**D. Kyun galat hai:** Pyuria inflammation ka marker ho sakti hai. Ye sterility ka proof nahi hai.
+**D. Why incorrect:** Pyuria may mark inflammation. It does not establish sterility.
 
 **Clinical reference:** [Guidance](https://uroweb.org/guidelines/urological-infections/chapter/the-guideline).
 
@@ -606,13 +606,13 @@
 
 **Correct answer: D. Arrange consideration of prompt catheter replacement without delaying indicated antibiotic treatment**
 
-**A. Kyun galat hai:** Infection treatment delay se patient worsen ho sakta hai. Replacement aur antibiotic plan coordinate karo.
+**A. Why incorrect:** Delayed infection treatment may worsen the patient's condition. Coordinate the replacement and antibiotic plans.
 
-**B. Kyun galat hai:** One-month interval ka wait symptomatic CAUTI ke liye NICE recommendation nahi hai. Clinical indication priority hai.
+**B. Why incorrect:** Waiting one month is not NICE's recommendation for symptomatic CAUTI. Clinical indications take priority.
 
-**C. Kyun galat hai:** Har ward patient ke catheter ko same action dena appropriate nahi hai. Individual need, symptoms aur device status evaluate karo.
+**C. Why incorrect:** Applying the same action to all ward patients is inappropriate. Evaluate individual need, symptoms and device status.
 
-**D. Kyun sahi hai:** NICE NG113 seven days se zyada purane catheter mein symptomatic CAUTI par remove ya, agar needed ho, change consider karta hai. Antibiotic treatment ko is procedure ke liye delay nahi karna chahiye.
+**D. Why correct:** NICE NG113 advises considering removal or replacement, if still needed, for a catheter in place more than seven days with symptomatic CAUTI. Do not delay antibiotics for this procedure.
 
 **Clinical reference:** [Guidance](https://www.nice.org.uk/guidance/ng113/chapter/Recommendations).
 
@@ -637,13 +637,13 @@
 
 **Correct answer: A. Distinguish manufacturer limits and individualized long-term plans from arbitrary infection-prevention changes, and follow authorized local policy**
 
-**A. Kyun sahi hai:** Guideline ka purpose aur patient context samajhna zaroori hai. Device labeling, obstruction, infection, compromised system aur individualized long-term care plan change timing affect karte hain. Arbitrary infection prevention interval ko universal rule na banao.
+**A. Why correct:** Understand each guideline's purpose and patient context. Device labeling, obstruction, infection, a compromised system and an individualized long-term care plan influence change timing. Avoid treating arbitrary prevention intervals as universal rules.
 
-**B. Kyun galat hai:** Daily replacement ka blanket rule unnecessary trauma aur contamination badha sakta hai.
+**B. Why incorrect:** A blanket daily replacement rule may increase unnecessary trauma and contamination.
 
-**C. Kyun galat hai:** Manufacturer limits device safety ka part hain. CDC prevention guidance ko product instructions ignore karne ke liye use nahi karna chahiye.
+**C. Why incorrect:** Manufacturer limits are part of device safety. CDC prevention guidance is not a reason to ignore product instructions.
 
-**D. Kyun galat hai:** Intervals ko add karna evidence-based decision nahi hai. Authorized local plan aur patient condition follow karo.
+**D. Why incorrect:** Adding intervals is not an evidence-based decision. Follow the authorized local plan and patient condition.
 
 **Clinical reference:** [Guidance](https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html).
 
@@ -668,13 +668,13 @@
 
 **Correct answer: B. A fresh aseptically obtained specimen from the newly placed catheter sampling port**
 
-**A. Kyun galat hai:** Overnight bag urine fresh bladder specimen nahi hai. Old bag colonization result distort kar sakti hai.
+**A. Why incorrect:** Overnight bag urine is not a fresh bladder specimen. Colonization of the old bag can distort results.
 
-**B. Kyun sahi hai:** NICE new catheter replace hone par sample new catheter se lene ko recommend karta hai. Fresh aseptic specimen old device biofilm contamination ko reduce kar sakta hai. Treatment delay nahi karna chahiye.
+**B. Why correct:** NICE recommends collecting a specimen from the new catheter after replacement. A fresh aseptic specimen may reduce old catheter biofilm contamination. Do not delay treatment.
 
-**C. Kyun galat hai:** Balloon valve retention fluid ke liye hota hai. Ye urine culture ka source nahi hai.
+**C. Why incorrect:** The balloon valve is for retention fluid. It is not a source of urine for culture.
 
-**D. Kyun galat hai:** Old tubing mein biofilm aur retained urine ho sakte hain. New catheter ka appropriate sampling port use karna better hai.
+**D. Why incorrect:** Old tubing may contain biofilm and retained urine. Use the appropriate sampling port on the new catheter.
 
 **Clinical reference:** [Guidance](https://www.nice.org.uk/guidance/ng113/chapter/Recommendations).
 
@@ -699,13 +699,13 @@
 
 **Correct answer: C. A properly collected midstream voided sample after removal**
 
-**A. Kyun galat hai:** Balloon fluid urine nahi hai aur urinary pathogen assessment ke liye suitable nahi hai.
+**A. Why incorrect:** Balloon fluid is not urine and cannot appropriately assess urinary pathogens.
 
-**B. Kyun galat hai:** Drainage bag ka external swab bladder infection ka reliable specimen nahi hai.
+**B. Why incorrect:** A swab from the outside of a drainage bag is not a reliable specimen for bladder infection.
 
-**C. Kyun sahi hai:** Catheter discontinue hone ke baad patient ka fresh midstream voided specimen culture ke liye appropriate ho sakta hai. Sample ko antibiotic se pehle collect karna useful hai agar urgent therapy delay na ho.
+**C. Why correct:** After catheter discontinuation, a fresh midstream voided specimen may be appropriate for culture. Collection before antibiotics is useful if it does not delay urgent treatment.
 
-**D. Kyun galat hai:** Cleansing solution urine specimen nahi hota. Isse urinary culture interpret nahi kar sakte.
+**D. Why incorrect:** Cleansing solution is not a urine specimen. A urinary culture cannot be interpreted from it.
 
 **Clinical reference:** [Guidance](https://uroweb.org/guidelines/urological-infections/chapter/the-guideline).
 
