@@ -4,7 +4,7 @@
 
 **Topic priority:** 🟠 HIGH YIELD · **Study-ready, not studied.** Earlier group 02 Q5, 8, 17, 19 (4) + [26 new MCQs](../MCQs/02C-Clinical-Handover-and-Team-Communication-26-MCQs.md) = 30 allocated. Transfer/admission and management chapters have separate clinical scope, avoid repeated stems.
 
-Handover ka matlab hai ki nurse patient ki relevant information aur current care responsibility ko next responsible clinician ya team tak safely transfer karti hai. Sirf message bhejna kaafi nahi hai. Receiving person ko information samajhni chahiye, relevant tasks accept karne chahiye aur unclear baat clarify karni chahiye. Facility-approved structured format use karna helpful hai. Nurse pehle current serious condition aur urgency batati hai, phir relevant background aur pending tasks explain karti hai. Approved patient identifiers se patient identity verify karni chahiye.
+Clinical handover is the safe transfer of relevant patient information and current care responsibility to the next responsible clinician or team. Sending a message alone is not enough: the receiving person must understand the information, accept appropriate tasks and clarify uncertainties. Use a facility-approved structured format. Start with the current serious condition and urgency, then explain relevant background and pending tasks. Verify the patient's identity using approved identifiers.
 
 <a name="sbar-and-i-pass"></a>
 
@@ -24,20 +24,20 @@ Handover ka matlab hai ki nurse patient ki relevant information aur current care
 
 | SBAR | Meaning |
 |---|---|
-| Situation | Nurse batati hai ki patient kaun hai, abhi kya ho raha hai aur problem kitni urgent hai. |
-| Background | Nurse relevant diagnosis, history, treatment ya recent procedure batati hai, taaki receiving team ko context samajh aaye. |
-| Assessment | Nurse actual current findings aur unke basis par apni clinical concern batati hai. |
-| Recommendation | Nurse clearly batati hai ki kaunsa action ya review chahiye aur kitni jaldi chahiye. |
+| Situation | State who the patient is, what is happening now and how urgent the problem is. |
+| Background | Describe the relevant diagnosis, history, treatment or recent procedure so the receiving team understands the context. |
+| Assessment | Give actual current findings and the clinical concern based on them. |
+| Recommendation | Clearly state what action or review is needed and how soon. |
 
-SBAR ko ek example se samjho. Situation mein nurse batati hai ki patient mein naya concerning change aaya hai. Background mein recent treatment aur relevant diagnosis batati hai. Assessment mein actual observations aur apni concern explain karti hai. Recommendation mein prompt bedside review aur agreed escalation request karti hai. Agar emergency hai, toh template complete karne ke chakkar mein urgent care delay nahi karni chahiye. ISBAR mein local format ke according Identification ya Introduction bhi add hota hai.
+For an SBAR example, Situation describes a new concerning change. Background explains recent treatment and relevant diagnosis. Assessment includes actual observations and clinical concern. Recommendation requests prompt bedside review and agreed escalation. In an emergency, do not delay urgent care just to finish the template. ISBAR also adds Identification or Introduction according to the local format.
 
 | I-PASS | Meaning |
 |---|---|
-| Illness severity | Nurse patient ki current stability aur urgency batati hai. |
-| Patient summary | Nurse relevant clinical background aur ab tak patient ki condition ka course summarize karti hai. |
-| Action list | Nurse batati hai ki kaunsa task baaki hai, kaun karega aur kab tak karna hai. |
-| Situation awareness and contingency planning | Nurse batati hai ki kaunse changes par dhyan dena hai aur agar woh changes aayein toh kya action lena hai. |
-| Synthesis by receiver | Receiving clinician important information apne words mein confirm karta hai aur unclear points clarify karta hai. |
+| Illness severity | State the patient's current stability and urgency. |
+| Patient summary | Summarize relevant clinical background and the patient's course so far. |
+| Action list | Identify pending tasks, who will complete them and when they are due. |
+| Situation awareness and contingency planning | Explain which changes to watch for and what to do if they occur. |
+| Synthesis by receiver | The receiving clinician confirms key information in their own words and clarifies unclear points. |
 
 ```mermaid
 flowchart TD
@@ -48,9 +48,9 @@ flowchart TD
  D --> B
 ```
 
-Closed-loop communication mein sender message deta hai, receiver important information repeat karta hai aur sender confirm karta hai ki message sahi samjha gaya ya zaroorat par correction karta hai. Is method ko check-back kehte hain. Teach-back mein patient ki understanding check ki jaati hai, jabki check-back staff ke beech message ki accuracy verify karta hai.
+In closed-loop communication, the sender gives a message, the receiver repeats key information, and the sender confirms that it is correct or corrects it as needed. This method is called check-back. Teach-back checks a patient's understanding, whereas check-back verifies accuracy of messages between staff.
 
-Call-out mein important urgent information team ko clearly announce ki jaati hai. Task assign karte waqt responsible person ya role clear hona chahiye aur uski acknowledgment milni chahiye. Brief mein activity se pehle team shared plan banati hai. Huddle mein situation badalne par plan dobara discuss kiya jaata hai. Debrief mein activity ke baad team learning review karti hai. Agar safety concern resolve nahi hua hai, toh nurse respectfully concern dobara batati hai, supporting evidence share karti hai aur approved escalation pathway follow karti hai.
+A call-out communicates important urgent information clearly to the team. When assigning a task, identify the responsible person or role and obtain acknowledgment. A brief establishes a shared plan before an activity. A huddle reviews the plan when circumstances change. A debrief reviews learning after an activity. If a safety concern remains unresolved, restate it respectfully, provide supporting evidence and follow the approved escalation pathway.
 
 <a name="transfer-and-shift-safety"></a>
 
@@ -68,9 +68,9 @@ Call-out mein important urgent information team ko clearly announce ki jaati hai
 **YouTube MCQ practice: verification pending** — dedicated handover question-solving video not verified. [Supplementary written handoff and SBAR practice](https://nursing.growthoval.com/practice/fundamentals-safety/handoff-sbar/) (indexed; not a YouTube video or Indian exam provenance).
 <!-- /job4-metadata -->
 
-Shift ya transfer handover mein nurse relevant current medicines aur infusions, vascular access, allergies aur reaction ke baare mein uncertainty, precautions, functional needs, restrictions, observations, pending tests, consultations aur escalation plan communicate karti hai. Agar orders mein difference mile, toh current authorized orders se verify karna chahiye. Time-sensitive pending task ke liye responsible person aur due time clear hona chahiye. Secure message bhejne se automatically prove nahi hota ki receiving person ne use padha aur action liya.
+During shift or transfer handover, communicate relevant medicines and infusions, vascular access, allergies and uncertainty about reactions, precautions, functional needs, restrictions, observations, pending tests, consultations and the escalation plan. If orders differ, verify the current authorized orders. For a time-sensitive pending task, make the responsible person and due time clear. Sending a secure message does not automatically establish that the receiver read it or acted.
 
-Handover ko nonurgent interruptions se protect karna useful hai, lekin emergency response hamesha priority rehta hai. Bedside par patient ko appropriately involve karne se kuch discrepancies identify ho sakti hain. Sensitive details consent aur applicable law ke hisaab se authorized team ke saath private tareeke se share karni chahiye. Jo information incomplete hai, use clearly incomplete batana chahiye. Gaps ko invent nahi karna chahiye. Receiving team policy ke according current responsibility accept karti hai. Clinical chart aur handover dono ek doosre ko complement karte hain.
+Protect handover from nonurgent interruptions when possible, but emergency response always comes first. Appropriately involving the patient at the bedside can help identify discrepancies. Share sensitive details privately with authorized team members according to consent and applicable law. Clearly state incomplete information rather than inventing missing details. The receiving team accepts current responsibility according to policy. The clinical chart and handover complement each other.
 
 <a name="sources-and-resources"></a>
 

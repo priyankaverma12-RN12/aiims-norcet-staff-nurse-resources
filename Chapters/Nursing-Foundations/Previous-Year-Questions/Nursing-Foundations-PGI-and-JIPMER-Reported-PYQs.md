@@ -15,18 +15,18 @@
 - **C.** Tie tubing tightly to a moving side rail
 - **D.** Remove every securement device during movement
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Secure the catheter using an appropriate device with slack**
 
-Urinary catheter par tension se urethral lining injure ho sakti hai. Securement device catheter ko stable rakhta hai, slack patient ki movement allow karta hai aur drainage bag ka weight separately support hota hai. Securement location patient ki anatomy, device aur facility policy ke hisaab se choose karo.
+Tension on a urinary catheter can injure the urethral lining. Securement helps stabilize the catheter, slack allows patient movement, and the drainage bag's weight is supported separately. Choose the securement site according to patient anatomy, device and facility policy.
 
-**Har option ka reason**
+**Option-by-option reasoning**
 
-- **A (Sahi):** Suitable device aur slack urethral traction kam karte hain.
-- **B (Galat):** Heavy bag catheter se latkane par bag ka weight urethra par pull karta hai.
-- **C (Galat):** Moving rail catheter ko kheench sakti hai, especially jab rail reposition hoti hai.
-- **D (Galat):** Securement remove karne se patient movement catheter par transfer ho sakti hai.
+- **A (Correct):** Suitable securement and slack reduce urethral traction.
+- **B (Incorrect):** Suspending a heavy bag from the catheter pulls on the urethra.
+- **C (Incorrect):** A moving rail may pull on the catheter, especially when repositioned.
+- **D (Incorrect):** Without securement, patient movement may be transferred to the catheter.
 
 **Exam clue:** Secure catheter and bag separately, no traction.
 
@@ -47,18 +47,18 @@ Urinary catheter par tension se urethral lining injure ho sakti hai. Securement 
 - **C.** On the opposite bed without slack
 - **D.** Upper thigh with slack to avoid traction
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Upper thigh with slack to avoid traction**
 
-Female catheter ki tubing ko commonly upper thigh par appropriate device se secure kiya ja sakta hai. Isse patient movement ke waqt urethral opening par tension kam hoti hai. Correct site device instructions aur local policy par depend karti hai, isliye upper thigh ko har situation ka universal rule mat samjho.
+Female catheter tubing can commonly be secured to the upper thigh with a suitable device. This reduces tension at the urinary opening during movement. The correct site depends on device instructions and local policy, so do not treat the upper thigh as a universal rule.
 
-**Har option ka reason**
+**Option-by-option reasoning**
 
-- **A (Galat):** Urethral opening par direct tension mucosa ko injure kar sakti hai.
-- **B (Galat):** Moving rail ka position change catheter kheench sakta hai.
-- **C (Galat):** Opposite bed par bina slack fixation patient movement restrict karti hai aur traction badhati hai.
-- **D (Sahi):** Upper thigh par suitable securement aur slack commonly appropriate hai, agar protocol permit kare.
+- **A (Incorrect):** Direct tension on the urethral opening may injure the mucosa.
+- **B (Incorrect):** Repositioning a moving rail can pull on the catheter.
+- **C (Incorrect):** Fixing the catheter to the opposite bed without slack restricts movement and increases traction.
+- **D (Correct):** Suitable securement on the upper thigh with slack is commonly appropriate when protocol permits.
 
 **Exam clue:** Site is individualized, the principle is zero urethral traction.
 
@@ -79,18 +79,18 @@ Female catheter ki tubing ko commonly upper thigh par appropriate device se secu
 - **C.** Disconnect the closed drainage system repeatedly without clinical need
 - **D.** Maintain unobstructed urine flow
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Disconnect the closed drainage system repeatedly without clinical need**
 
-CAUTI catheter-associated urinary tract infection hai. Unnecessary catheter use aur open drainage connections bacteria ko urinary tract tak pahunchne ka chance dete hain. Closed drainage, hand hygiene, unobstructed flow aur prompt removal main prevention measures hain. Agar system compromise ho toh authorized aseptic replacement protocol follow karo.
+CAUTI means catheter-associated urinary tract infection. Unnecessary catheter use and open drainage connections give bacteria an opportunity to reach the urinary tract. Key measures include closed drainage, hand hygiene, unobstructed flow and timely removal. Follow the authorized aseptic replacement protocol if the system is compromised.
 
-**Har option ka reason**
+**Option-by-option reasoning**
 
-- **A (Galat):** Indication khatam hone par removal catheter exposure kam karti hai. Yeh recommended measure hai.
-- **B (Galat):** Handling se pehle aur baad hand hygiene microorganisms transfer ka risk kam karti hai. Yeh appropriate measure hai.
-- **C (Sahi):** Repeated unnecessary disconnection contamination ka rasta kholti hai. Yeh inappropriate practice hai aur negative stem ka correct answer hai.
-- **D (Galat):** Unobstructed flow maintain karna urine stagnation aur backflow risk kam karne mein madad karta hai. Yeh appropriate measure hai.
+- **A (Incorrect):** Removing the catheter when its indication ends reduces exposure. This is a recommended measure.
+- **B (Incorrect):** Hand hygiene before and after handling reduces transfer of microorganisms. This is appropriate.
+- **C (Correct):** Repeated unnecessary disconnection creates a pathway for contamination. This is inappropriate and is the correct answer to the negative question.
+- **D (Incorrect):** Maintaining unobstructed flow helps reduce urine stagnation and backflow. This is appropriate.
 
 **Exam clue:** Negative stem: identify the unsafe action, not the prevention measure.
 
@@ -113,11 +113,11 @@ CAUTI catheter-associated urinary tract infection hai. Unnecessary catheter use 
 - **C.** Choose the cheapest product regardless of prescription
 - **D.** Replace medication reconciliation
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Deliver the prescribed dose using the available concentration**
 
-Correct dose calculation se underdose aur overdose ka risk kam hota hai. Cost, reconciliation aur pharmacokinetics separate concerns hain. Year source snippet mein clear nahi tha, isliye invent nahi kiya.
+Correct dose calculation reduces underdosing and overdosing. Cost, reconciliation and pharmacokinetics are separate concerns. The year was unclear in the source snippet and has not been invented.
 
 </details>
 
@@ -132,11 +132,11 @@ Correct dose calculation se underdose aur overdose ka risk kam hota hai. Cost, r
 - **C.** Assessment
 - **D.** Planning
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Medication administration**
 
-ADPIE assessment, diagnosis, planning, implementation aur evaluation hai. Medication administration implementation phase ka specific action ho sakta hai, separate main stage nahi. Exam year source snippet mein visible nahi tha.
+ADPIE means assessment, diagnosis, planning, implementation and evaluation. Medication administration may be an action in the implementation phase, not a separate main stage. The exam year was not visible in the source snippet.
 
 </details>
 

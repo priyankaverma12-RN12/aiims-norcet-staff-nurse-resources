@@ -12,9 +12,9 @@
 **YouTube MCQ practice: verification pending** — specific Morse calculations and reassessment scenarios not confirmed. Existing teaching video below is separate. [Question bank](../MCQs/04A-Fall-Risk-and-Prevention-24-MCQs.md).
 <!-- /job4-metadata -->
 
-Fall ka matlab hai ki patient bina planning ke floor ya kisi neeche ke level par gir jaata hai. Agar injury nahi bhi hui, tab bhi ise fall maana jaata hai. Jab patient admit hota hai, tab nurse uske girne ka risk assess karti hai. Agar patient ki condition ya medicine badalti hai, ward transfer hota hai ya patient gir jaata hai, toh nurse risk dobara assess karti hai. Pehle gir chuka patient, chalne mein kamzori, anjaan room, kam dikhna, khade hote hi chakkar aana, neend laane wali medicines, jaldi toilet jaane ki zarurat aur sochne ya samajhne mein dikkat jaise factors risk badha sakte hain. Risk score nurse ki clinical judgment ko support karta hai, lekin patient ko dekhkar liye gaye decision ki jagah nahi leta.
+A fall is an unplanned event in which a patient comes to rest on the floor or another lower level, even if no injury occurs. Assess fall risk on admission and reassess when the patient's condition or medications change, after ward transfer, or after a fall. Previous falls, walking difficulty, unfamiliar surroundings, poor vision, dizziness on standing, sedating medicines, urgent toileting needs and difficulties with understanding or thinking can increase risk. A risk score supports clinical judgment but does not replace assessment of the individual patient.
 
-Morse Fall Scale ek tool hai jise hospital mein admitted adult patients ka fall risk assess karne ke liye aam taur par use kiya jaata hai. Ismein alag-alag risk factors ke points jodkar score nikala jaata hai. Neeche kuch example item weights diye gaye hain:
+The Morse Fall Scale is a commonly used tool for assessing fall risk in adult hospital inpatients. Add points for its individual risk factors to obtain a score. Some example item weights are listed below:
 
 | Factor | Example scores |
 |---|---|
@@ -25,7 +25,7 @@ Morse Fall Scale ek tool hai jise hospital mein admitted adult patients ka fall 
 | Gait | Impaired 20, weak 10, normal or bed rest 0 |
 | Awareness of mobility limitations | Overestimates or forgets 15, recognizes limitations 0 |
 
-Example: 25 + 15 + 15 + 20 + 10 + 0 = 85. Is patient ka total score 85 aata hai. Nurse apni facility mein validated tool ke version aur uske cutoff ke hisaab se score interpret karti hai, kyunki har setting mein threshold same nahi hota. Mental status wale item mein nurse dekhti hai ki patient apni chalne ki limitations ko samajhta hai ya apni ability ko zarurat se zyada maanta hai. Sirf aaj ki date sahi bata dene se yeh item decide nahi hota.
+Example: 25 + 15 + 15 + 20 + 10 + 0 = 85. The patient's total score is 85. Interpret it using the validated version and cutoff adopted in the facility because thresholds vary between settings. For the mental status item, assess whether the patient recognizes their mobility limitations or overestimates their ability. Correctly stating today's date alone does not determine this item.
 
 [MCQ Q1–4](../MCQs/04A-Fall-Risk-and-Prevention-24-MCQs.md).
 
@@ -39,7 +39,7 @@ Example: 25 + 15 + 15 + 20 + 10 + 0 = 85. Is patient ka total score 85 aata hai.
 **YouTube MCQ practice: verification pending** — the general patient-safety session below remains supplementary.
 <!-- /job4-metadata -->
 
-🟠 HIGH YIELD. Universal precautions woh basic safety measures hain jo har patient ke liye useful hote hain. Nurse floor se rukawat hataati hai, roshni theek rakhti hai, bed ko safe position mein rakhkar brakes lagati hai aur call bell aur zaruri samaan patient ki reach mein rakhti hai. Nurse suitable footwear aur room ki orientation bhi ensure karti hai. Ab individual plan mein patient ke actual risk ke hisaab se extra help add hoti hai. Agar patient ko baar-baar jaldi toilet jaana padta hai, toh nurse samay par assisted toileting arrange karti hai. Agar patient ko kam dikhta hai, toh room ka layout consistent rakha jaata hai. Agar patient ko chakkar aata hai, toh chalne se pehle symptoms assess kiye jaate hain. Kamzori hone par trained staff aur prescribed walking aid ki madad li jaati hai. Nurse patient aur family ko plan samjhati hai aur teach-back se check karti hai ki woh apne shabdon mein sahi safety steps bata pa rahe hain.
+🟠 HIGH YIELD. Universal precautions are basic safety measures useful for every patient. Remove floor obstacles, provide adequate lighting, keep the bed in a safe position with brakes applied, and place the call bell and essential items within reach. Provide suitable footwear and orient the patient to the room. Then add individualized measures based on actual risk. Arrange timely assisted toileting for a patient with frequent urgency, maintain a consistent room layout for someone with poor vision, assess dizziness before walking, and arrange trained staff assistance and prescribed walking aids for weakness. Explain the plan to the patient and family and use teach-back to confirm that they can explain the safety steps in their own words.
 
 ```mermaid
 flowchart TD
@@ -50,7 +50,7 @@ flowchart TD
  E --> B
 ```
 
-Alarm staff ko alert karta hai, wristband risk ki pehchan mein madad karta hai aur score assessment ko organize karta hai. Lekin in teenon se apne aap fall nahi rukta. Staff ka samay par response dena aur patient ke hisaab se care dena zaruri hai. Nurse side rails use karne se pehle patient ke liye unka benefit aur hazard assess karti hai. Har patient ke saare rails utha dena ya routine sedation dena safe fall prevention nahi hai. Agar patient rail ke upar se utarne ki koshish karta hai, toh usse aur zyada injury ho sakti hai. Restraint ki policy aur indications ko alag topic mein samjhenge.
+An alarm alerts staff, a wristband helps identify risk, and a score organizes assessment. These tools alone cannot prevent falls. Staff must respond promptly and provide individualized care. Assess both possible benefits and hazards before using bed rails. Raising every rail for every patient or routinely providing sedation is not safe fall prevention. A patient who tries to climb over a rail may sustain greater injury. Restraint policies and indications are covered separately.
 
 [MCQ Q5–15](../MCQs/04A-Fall-Risk-and-Prevention-24-MCQs.md).
 
@@ -62,7 +62,7 @@ Alarm staff ko alert karta hai, wristband risk ki pehchan mein madad karta hai a
 **YouTube MCQ practice: verification pending** — dedicated post-fall assessment and injury escalation question coverage not established. [Related question bank](../MCQs/04A-Fall-Risk-and-Prevention-24-MCQs.md).
 <!-- /job4-metadata -->
 
-🔴 MOST IMPORTANT. Jab patient gir jaata hai, toh nurse sabse pehle surroundings ki safety dekhti hai aur patient ki responsiveness, breathing aur circulation assess karti hai. Zarurat ke hisaab se urgent help bulayi jaati hai. Agar head ya spinal injury ka doubt ho, severe pain ho, body part ki shape badli ho ya neurological changes dikh rahe hon, toh unnecessary movement se bacha jaata hai aur local emergency protocol follow kiya jaata hai. Agar anticoagulant medicine lene wale patient ke sir par chot lagi hai, toh shuru mein theek dikhne par bhi prompt clinical assessment chahiye, kyunki bleeding baad mein bhi nazar aa sakti hai. Injury turant nazar na aaye tab bhi relevant observations aur escalation zaruri hain. Nurse event ki objective details, di gayi care, patient ka response aur monitoring record karti hai. Uske baad local procedure ke mutabik incident report complete karti hai, fall prevention plan revise karti hai aur team ko changes batati hai.
+🔴 MOST IMPORTANT. After a fall, first check environmental safety and assess responsiveness, breathing and circulation. Call urgent help when needed. Avoid unnecessary movement and follow local emergency protocol if head or spinal injury is suspected, severe pain or deformity is present, or neurological changes occur. A patient taking anticoagulants who hits their head requires prompt clinical assessment even if initially well, because bleeding may become apparent later. Relevant observation and escalation are needed even if injury is not immediately visible. Document objective details, care given, response and monitoring. Then complete the incident report according to local procedure, revise the prevention plan and inform the team.
 
 [MCQ Q16–20](../MCQs/04A-Fall-Risk-and-Prevention-24-MCQs.md).
 
@@ -74,7 +74,7 @@ Alarm staff ko alert karta hai, wristband risk ki pehchan mein madad karta hai a
 **YouTube MCQ practice: verification pending** — fall-rate calculations and rehabilitation safety scenarios not confirmed. [Related question bank](../MCQs/04A-Fall-Risk-and-Prevention-24-MCQs.md).
 <!-- /job4-metadata -->
 
-Fall rate per 1,000 patient-days = number of falls / patient-days × 1,000. Patient-days ka matlab hai ki sabhi admitted patients ke hospital mein rehne ke din jode jaate hain. Example: agar 2,000 patient-days mein 6 falls hue, toh 6 / 2,000 × 1,000 = 3 falls per 1,000 patient-days hoga. Do wards ke rates compare karte samay patient population aur reporting ke differences ko dhyan mein rakhna chahiye. Sirf risk score complete karna is baat ka proof nahi hai ki patient ko safety care bhi mili. Nurse aur quality team check karte hain ki patient-specific interventions sach mein implement hue ya nahi. Supervised mobility aur rehabilitation patient ki function aur strength preserve karne mein madad karte hain. Bina zarurat bed rest dene se muscles kamzor ho sakti hain aur deconditioning, yaani physical capacity kam hone ki problem, badh sakti hai.
+Fall rate per 1,000 patient-days = number of falls / patient-days × 1,000. Patient-days are the total hospital days of all admitted patients. Example: six falls in 2,000 patient-days gives 6 / 2,000 × 1,000 = three falls per 1,000 patient-days. Consider differences in patient populations and reporting when comparing wards. Completing a risk score does not prove the patient received safety measures. Nurses and the quality team check whether individual interventions were actually implemented. Supervised mobility and rehabilitation support function and strength. Unnecessary bed rest may cause muscle weakness and deconditioning, meaning a loss of physical capacity.
 
 [MCQ Q21–24](../MCQs/04A-Fall-Risk-and-Prevention-24-MCQs.md).
 
