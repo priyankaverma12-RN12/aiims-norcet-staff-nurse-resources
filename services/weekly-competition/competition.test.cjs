@@ -25,3 +25,15 @@ const d=api.start({consent:true,shareScore:true});time+=4*SECTION_MS;
 assert.equal(api.state(d.token).completed,true);assert.equal(api.state(d.token).skipped,160);
 assert.throws(()=>api.answer(d.token,{questionId:'Q1',option:'A'}),/closed/);
 api.close();console.log('Weekly competition tests passed');
+
+let verifiedTime=1000000000000;const verifiedApi=createCompetition({storagePath:':memory:',schedule,now:()=>verifiedTime,verifiedIdentitySecret:'a'.repeat(32)});
+assert.throws(()=>verifiedApi.start({consent:true,shareScore:true,subject:'forged'}),/Verified participant/);
+const v=verifiedApi.start({consent:true,shareScore:true},'verified-account');
+assert.throws(()=>verifiedApi.start({consent:true,shareScore:false},'verified-account'),/already entered/);
+verifiedApi.answer(v.token,{questionId:'Q1',option:'A'});verifiedTime+=SECTION_MS;
+assert.equal(verifiedApi.state(v.token).serverNow,verifiedTime);assert.equal(verifiedApi.state(v.token).section,2);
+verifiedTime-=SECTION_MS;assert.equal(verifiedApi.state(v.token).section,2);assert.throws(()=>verifiedApi.answer(v.token,{questionId:'Q1',option:'D'}),/locked/);
+assert.equal(verifiedApi.submit(v.token).score,1);assert.equal(verifiedApi.leaderboard('fixture-week').identityVerified,true);
+verifiedApi.remove(v.token);assert.equal(verifiedApi.leaderboard('fixture-week').participants,0);
+assert.throws(()=>verifiedApi.start({consent:true,shareScore:true},'verified-account'),/already entered/);
+verifiedApi.close();console.log('Verified weekly identity and clock tests passed');
