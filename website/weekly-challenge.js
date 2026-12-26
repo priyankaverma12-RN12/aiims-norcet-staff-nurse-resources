@@ -40,7 +40,7 @@ function mountWeeklyChallenge(){
   body.append(node('h3',paper.title||'NORCET Mains practice mock'),node('p','160 questions · 180 minutes · Four timed sections · Negative marking','muted'));
   if(rows.length){const best=rows[0];body.append(node('strong','Best this week: '+best.outcome.score.toFixed(2)+' / 160'),node('p',rows.length+' completed attempt'+(rows.length===1?'':'s')+' on this paper','muted'))}
   else body.append(node('p','No completed attempts for this week.','muted'));
-  const link=node('a','Open full-syllabus mock series →','panel-text-link');link.href='./master-series.html';body.append(link);
+  const link=node('a','Open full-syllabus mock series →','panel-text-link');link.href='./master-series.html?paper='+encodeURIComponent(paper.path);body.append(link);
  }
  render();Promise.resolve(getMetrics()).then(v=>{metrics=v||{};render()}).catch(()=>{metrics={};render()});
  document.addEventListener('study-history-change',render);window.addEventListener('focus',render);window.addEventListener('storage',render);
