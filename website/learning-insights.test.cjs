@@ -1,0 +1,14 @@
+'use strict';const assert=require('node:assert/strict'),x=require('./learning-insights.js');
+const p='Chapters/Nursing-Foundations/MCQs/A.md',q='Chapters/Nursing-Foundations/MCQs/B.md',old='Chapters/Nursing-Foundations/MCQs/Archived.md';
+const keys=['a','b','c','d','e','f'];
+const metrics={chapters:[{records:[{path:p,scoreable:6,questionKeys:keys,category:'mcq'},{path:q,scoreable:6,questionKeys:keys,category:'mcq'}]}]};
+const routine={days:{'2026-12-23':{[p]:['a']},'2026-12-24':{[p]:['a']},'2026-12-25':{[p]:['a','b','c','d','e','e','stale']}},banks:{[p]:{questions:{a:{due:'2026-12-24'},stale:{due:'2026-12-24'}}}}};
+assert.deepEqual(x.studyStreak(routine,'2026-12-26'),{current:3,longest:3,activeToday:false});
+assert.equal(x.studyStreak(routine,'2026-12-27').current,0);
+assert.deepEqual(x.chooseChallenge(metrics,routine,'2026-12-25',{day:'2026-12-25',path:p}),{day:'2026-12-25',path:p,checked:5,target:5});
+const outcomes=new Map([[p,new Map([['a','correct'],['b','incorrect'],['c','incorrect'],['d','correct'],['e','incorrect'],['stale','correct']])],[old,new Map([['a','correct']])]]);
+const rows=x.chapterRows(metrics,routine,outcomes,[{path:p,fingerprint:'a',durationMs:10000,outcome:'correct'},{path:p,fingerprint:'b',durationMs:null,outcome:'incorrect'},{path:p,fingerprint:'stale',durationMs:100000,outcome:'correct'},{path:old,fingerprint:'a',durationMs:20000,outcome:'correct'}],'2026-12-25');
+assert.equal(rows.length,1);assert.equal(rows[0].attempted,5);assert.equal(rows[0].accuracy,40);assert.equal(rows[0].due,1);assert.equal(rows[0].timed,1);assert.equal(rows[0].averageMs,10000);
+assert.equal(x.timingLabel(null),'Not recorded');assert.equal(x.timingLabel(62000),'1m 2s');assert.equal(x.timingLabel(0),'0s');
+assert.equal(x.chapterRows(metrics,routine,outcomes,[],'2026-12-25')[0].averageMs,null);
+console.log('Learning insights tests passed');

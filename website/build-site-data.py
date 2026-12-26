@@ -78,3 +78,5 @@ for item in (missing+invalid_svg):print("SOURCE ISSUE:",json.dumps(item,ensure_a
 # Inventory is generated from this exact checkout, not from filenames or headline claims.
 import subprocess
 subprocess.run(['node',str(site/'build-metrics.cjs')],check=True)
+# Structured question presentation indexes use the same exact active parser identities.
+subprocess.run(['node',str(site/'build-question-index.cjs')],check=True)

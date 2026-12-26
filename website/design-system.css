@@ -550,3 +550,57 @@ html[data-theme=dark]{
 
 .studio-react #reader #content .chapter-topic-shortcuts {display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:4px 0}
 .studio-react #reader #content .chapter-topic-shortcuts>a {display:inline-flex;align-items:center;min-width:0;max-width:100%;min-height:var(--ds-control);padding:5px 8px;border-radius:var(--ds-radius);font-size:12px;line-height:1.3;text-decoration:none}
+
+/* Time spent is neutral information, not an urgent countdown or accuracy state. */
+.studio-react :is(.attempt-duration,.question-time,.question-timing) {
+  color:var(--muted);font-size:12px;line-height:1.35;font-variant-numeric:tabular-nums;
+  min-width:0;max-width:100%;overflow-wrap:anywhere;
+}
+.studio-react .insight-metrics :is(.attempt-duration,.question-time) {
+  display:inline-flex;align-items:center;gap:4px;padding:3px 6px;border:1px solid var(--line);
+  border-radius:6px;background:var(--ambient-raised);font-weight:650;
+}
+.studio-react #reader .quiz-panel p.attempt-duration {margin:4px 0;display:block;font-weight:650}
+.studio-react #reader .review-card-meta .question-time {display:inline;white-space:normal}
+.studio-react #home details.timing-history.study-panel {
+  min-width:0;margin:6px 0 8px;box-shadow:none;border:1px solid var(--line);border-radius:var(--ds-radius);
+}
+.studio-react #home details.timing-history.study-panel>summary {
+  cursor:pointer;min-height:var(--ds-control);padding:7px 10px;font-size:14px;line-height:1.3;color:var(--ink);
+}
+.studio-react #home .timing-summary {margin:0;color:var(--muted);font-size:12px;line-height:1.4}
+.studio-react :is(#test-history-panel,.timing-history) .study-panel-body {gap:6px;padding:8px 10px}
+.studio-react :is(#test-history-panel,.timing-history) .insight-filter {justify-content:flex-start;gap:6px;margin:0}
+.studio-react :is(#test-history-panel,.timing-history) .insight-filter>select {min-height:var(--ds-control);font-size:13px}
+.studio-react :is(#test-history-panel,.timing-history) .insight-card {padding:6px 8px;gap:6px;border-radius:var(--ds-radius)}
+.studio-react :is(#test-history-panel,.timing-history) .insight-meta {font-size:11px;line-height:1.35;margin:2px 0}
+.studio-react :is(#test-history-panel,.timing-history) .insight-metrics {gap:4px}
+.studio-react :is(#test-history-panel,.timing-history) .insight-card>.panel-text-link {min-height:var(--ds-control);padding:4px 8px;font-size:12px}
+@media(max-width:600px){
+  .studio-react :is(#test-history-panel,.timing-history) .insight-filter>select {font-size:16px}
+  .studio-react :is(#test-history-panel,.timing-history) .insight-card {padding:6px 7px}
+}
+
+/* Integrated read-only PYQ evidence: compact static text, never hide sources or answers. */
+.studio-react #reader #content .unified-pyq :is(.unified-pyq-help,.unified-pyq-summary,.unified-pyq-readonly) {margin:0;font-size:12px;line-height:1.4}
+.studio-react #reader #content .unified-pyq-filters {margin:0}
+.studio-react #reader #content .unified-pyq-filters>label {line-height:1.25}
+.studio-react #reader #content .unified-pyq-filters :is(input,select) {margin:0}
+.studio-react #reader #content .unified-pyq-card[data-mode=source]>.pyq-card {margin:0;padding:2px 0;border:0;border-radius:0;background:transparent;box-shadow:none}
+.studio-react #reader #content .unified-pyq-card[data-mode=source] .pyq-card :is(h3,h4) {margin:0 0 4px;font-size:15px;line-height:1.45}
+.studio-react #reader #content .unified-pyq-card[data-mode=source] .pyq-card>p {margin:3px 0;font-size:13px;line-height:1.4}
+.studio-react #reader #content .unified-pyq-card[data-mode=source] .pyq-options {margin:5px 0;gap:4px}
+.studio-react #reader #content .unified-pyq-card[data-mode=source] .pyq-options>li {padding:6px 8px;border-radius:var(--ds-radius);font-size:14px;line-height:1.45}
+.studio-react #reader #content .unified-pyq-card[data-mode=source] .pyq-explanation {margin:4px 0;padding:0 8px;border-radius:var(--ds-radius)}
+.studio-react #reader #content .unified-pyq-card[data-mode=source] .pyq-explanation>summary {min-height:var(--ds-control);padding:7px 0;line-height:1.35;cursor:pointer}
+
+/* Direct original PYQ evidence routes share the same compact static-card language. */
+.studio-react #reader #content.study-ui.compact-mobile-bank>.pyq-card {margin:6px 0;padding:8px 10px;border-radius:var(--ds-radius);box-shadow:none}
+.studio-react #reader #content.study-ui.compact-mobile-bank>.pyq-card :is(h3,h4) {margin:4px 0;font-size:15px;line-height:1.45}
+.studio-react #reader #content.study-ui.compact-mobile-bank>.pyq-card>p {margin:4px 0;font-size:14px;line-height:1.45}
+.studio-react #reader #content.study-ui.compact-mobile-bank>.pyq-card .pyq-options {margin:5px 0;gap:4px}
+.studio-react #reader #content.study-ui.compact-mobile-bank>.pyq-card .pyq-options>li {padding:6px 8px;border-radius:var(--ds-radius);font-size:14px;line-height:1.45}
+.studio-react #reader #content.study-ui.compact-mobile-bank>.pyq-card .pyq-explanation {margin:4px 0;padding:0 8px;border-radius:var(--ds-radius)}
+.studio-react #reader #content.study-ui.compact-mobile-bank>.pyq-card .pyq-explanation>summary {min-height:var(--ds-control);padding:7px 0;line-height:1.35;cursor:pointer}
+.studio-react #reader #content.study-ui.compact-mobile-bank>:is(.mobile-bank-context,.bank-supporting-references) {margin:4px 0;padding:0 8px;border-radius:var(--ds-radius)}
+.studio-react #reader #content.study-ui.compact-mobile-bank>:is(.mobile-bank-context,.bank-supporting-references)>summary {min-height:var(--ds-control)}

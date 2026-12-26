@@ -247,7 +247,15 @@ function videoCompletionMetrics(videos,done,kind){
 // Video view preferences are URL-backed and never write to learner history.
 function normalizeVideoStatus(value){return value==='pending'||value==='done'?value:''}
 function pendingVideoHref(chapter=''){return './?progress=1&kind=videos&videoStatus=pending'+(chapter?'&chapter='+encodeURIComponent(chapter):'')}
-function pendingVideoLink(chapter=''){const link=node('a','Pending videos →','panel-text-link');link.href=pendingVideoHref(chapter);link.dataset.pendingVideos='';return link}
+function updatePendingVideoLink(link,done=loadVideoDone()){
+ // Before metrics hydrate, keep the destination available rather than assuming
+ // the learner has no videos. Once loaded, use the exact deduplicated IDs.
+ if(!studyInventory?.videoCatalog)return;
+ const chapter=link.dataset.pendingVideoChapter,catalog=studyInventory.videoCatalog,videos=chapter?(catalog[chapter]||[]):Object.values(catalog).flat();
+ link.hidden=videoCompletionMetrics(videos,done).pending===0;
+}
+function refreshPendingVideoLinks(done=loadVideoDone()){for(const link of document.querySelectorAll('[data-pending-videos]'))updatePendingVideoLink(link,done)}
+function pendingVideoLink(chapter=''){const link=node('a','Pending videos →','panel-text-link');link.href=pendingVideoHref(chapter);link.dataset.pendingVideos='';link.dataset.pendingVideoChapter=chapter;updatePendingVideoLink(link);return link}
 // A video's manual status is independent of written-resource completion.
 function filterStudyVideos(videos,done,state='',search='',chapterName=''){
  return (videos||[]).filter(v=>v&&validVideoId(v.id)&&
@@ -260,7 +268,7 @@ function bindVideoProgress(el,videos,kind,meter){
  el.dataset.videoProgress='';videoProgressBindings.set(el,update);update(loadVideoDone());return el;
 }
 function setVideoDone(id,done){if(!validVideoId(id))return false;const ids=loadVideoDone();if(done)ids.add(id);else ids.delete(id);const saved=storage(videoDoneKey,JSON.stringify([...ids]));refreshVideoDone();drawVideoResume();document.dispatchEvent(new Event('video-progress-change'));return parseVideoDone(saved).has(id)===done}
-function refreshVideoDone(){const ids=loadVideoDone();for(const el of document.querySelectorAll('[data-video-progress]'))videoProgressBindings.get(el)?.(ids);for(const el of document.querySelectorAll('[data-video-section][data-video-chapter]')){const videos=studyInventory?.videoCatalog?.[el.dataset.videoChapter]||[],unique=new Set(videos.filter(v=>v.kind===el.dataset.videoSection&&validVideoId(v.id)).map(v=>v.id));el.textContent=[...unique].filter(id=>ids.has(id)).length+' / '+unique.size+' videos done'}for(const button of document.querySelectorAll('button[data-video-done]')){const done=ids.has(button.dataset.videoDone);button.setAttribute('aria-pressed',String(done));button.textContent=done?'✓ Done':'Mark done';button.title=done?'Mark as not done':'Mark video as done';button.setAttribute('aria-label',(done?'Mark as not done: ':'Mark video as done: ')+button.dataset.videoTitle)}}
+function refreshVideoDone(){const ids=loadVideoDone();for(const el of document.querySelectorAll('[data-video-progress]'))videoProgressBindings.get(el)?.(ids);for(const el of document.querySelectorAll('[data-video-section][data-video-chapter]')){const videos=studyInventory?.videoCatalog?.[el.dataset.videoChapter]||[],unique=new Set(videos.filter(v=>v.kind===el.dataset.videoSection&&validVideoId(v.id)).map(v=>v.id));el.textContent=[...unique].filter(id=>ids.has(id)).length+' / '+unique.size+' videos done'}for(const button of document.querySelectorAll('button[data-video-done]')){const done=ids.has(button.dataset.videoDone);button.setAttribute('aria-pressed',String(done));button.textContent=done?'✓ Done':'Mark done';button.title=done?'Mark as not done':'Mark video as done';button.setAttribute('aria-label',(done?'Mark as not done: ':'Mark video as done: ')+button.dataset.videoTitle)}refreshPendingVideoLinks(ids)}
 if(typeof window!=='undefined')window.addEventListener('storage',e=>{if(e.key===videoDoneKey||e.key===null){refreshVideoDone();document.dispatchEvent(new Event('video-progress-change'))}});
 function videoDoneButton(v){const button=node('button',undefined,'video-done-toggle');button.type='button';button.dataset.videoDone=v.id;button.dataset.videoTitle=v.title;const update=()=>{const done=loadVideoDone().has(v.id);button.setAttribute('aria-pressed',String(done));button.textContent=done?'✓ Done':'Mark done';button.title=done?'Mark as not done':'Mark video as done';button.setAttribute('aria-label',(done?'Mark as not done: ':'Mark video as done: ')+v.title)};update();button.onclick=()=>{setVideoDone(v.id,!loadVideoDone().has(v.id));update()};return button}
 // Remember the most recently opened unfinished video; external YouTube controls playback position.
