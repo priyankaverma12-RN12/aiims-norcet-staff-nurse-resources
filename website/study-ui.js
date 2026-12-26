@@ -3,6 +3,9 @@ const metricLabels={mcq:'Topic MCQs',mock:'Mock questions',pyq:'PYQ / reported p
 let metricsPromise,resourceCatalog={};
 function getResourceMeta(p,heading='',slots=null){return heading?resourceMeta(p,heading,slots??resourceCatalog[p]?.slots??null):(resourceCatalog[p]||resourceMeta(p,'',slots))}
 function knownTitle(p){return getResourceMeta(p).title}
+// Editorial checklists are not learning topics. Only suppress verified, zero-slot maps; never hide a question-bearing source.
+function isEditorialCoverageMap(p,meta=getResourceMeta(p)){return /^Chapters\/[^/]+\/Concepts\/[^/]+-Topic-Coverage-Map\.md$/i.test(p)&&meta?.type==='Study guide'&&meta.slots===0}
+function coverageMapDestination(p){return 'Chapters/'+p.split('/')[1]+'/Concepts/'}
 function linkTitle(target,href,original){try{const hash=new URL(href).hash;if(hash){const label=cleanTitle(original),section=resourceCatalog[target]?.anchors?.[decodeURIComponent(hash.slice(1))];return /^(?:open|read|view|click|go to)(?:\s|$)|^(?:theory|MCQs?|notes|revision|details|source|here)$/i.test(label)?cleanTitle(section)||knownTitle(target):label||knownTitle(target)}}catch{}return knownTitle(target)}
 function getMetrics(){if(!metricsPromise)metricsPromise=fetch('./study-metrics.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Inventory is unavailable');return r.json()}).then(data=>{resourceCatalog=data.resources||{};studyInventory=data;return data}).catch(()=>null);return metricsPromise}
 function displayTitle(s){return String(s||'').replace(/[*_\x60]/g,'').trim()}
@@ -106,7 +109,7 @@ function compactIndex(content,p,catalog){
  const scope=indexScopeKind(p),overview=/^Chapters\/[^/]+\/README\.md$/.test(p),groups=new Map(),seen=new Set();
  for(const a of content.querySelectorAll('a[href]')){
   let target;try{const u=new URL(a.href);if(u.origin!==location.origin||!u.searchParams.has('doc'))continue;target=u.searchParams.get('doc')}catch{continue}
-  if(!safe(target)||target===p||seen.has(a.href)||!a.textContent.trim())continue;
+  if(!safe(target)||target===p||seen.has(a.href)||!a.textContent.trim()||isEditorialCoverageMap(target))continue;
   const label=indexLinkKind(target,getResourceMeta(target));
   if(scope&&label!==scope)continue;
   seen.add(a.href);if(!groups.has(label))groups.set(label,[]);groups.get(label).push({text:linkTitle(target,a.href,a.textContent.trim()),href:a.href,path:target});

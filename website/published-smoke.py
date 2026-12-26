@@ -918,7 +918,6 @@ with sync_playwright() as p:
         print("Mixed guides isolated from Theory; original reader path and interactive practice retained.",flush=True)
         # Published section isolation at both desktop and mobile viewports.
         for scoped_path,kind in [
-            ("Chapters/Nursing-Foundations/Concepts/Nursing-Foundations-Topic-Coverage-Map.md","theory"),
             ("Chapters/Nursing-Foundations/MCQs/Nursing-Foundations-Topic-Wise-MCQ-Index.md","mcq"),
             ("Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-Test-Plan.md","mock"),
             ("Chapters/Nursing-Foundations/Previous-Year-Questions/Nursing-Foundations-Previous-Year-Questions-Index.md","pyq"),
@@ -936,6 +935,14 @@ with sync_playwright() as p:
             if kind=="external":
                 expect(group.locator(".index-link-list a[href*=Medical-Surgical-Test-01-Imported-60]")).to_be_visible()
             fit()
+        map_path="Chapters/Anatomy-and-Physiology/Concepts/Anatomy-and-Physiology-Topic-Coverage-Map.md"
+        go({"doc":map_path})
+        ready()
+        assert page.evaluate("new URL(location.href).searchParams.get(\'doc\')")=="Chapters/Anatomy-and-Physiology/Concepts/"
+        expect(page.locator(".file-card[href*=Topic-Coverage-Map]")).to_have_count(0)
+        expect(page.locator("#original-index")).to_have_count(0)
+        expect(page.locator("#reader-concept-videos")).to_be_visible()
+        fit()
         go({"doc":"Chapters/Respiratory-System/Revision/"})
         ready()
         expect(page.locator(".file-card").first).to_be_visible()
